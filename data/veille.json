@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-11-30T22:07:46Z",
+ "generated_at": "2026-11-30T22:52:33Z",
  "threats": {
   "posts": [
+   {
+    "title": "https://www.afg.aero/",
+    "group": "termite",
+    "date": "2026-11-30T23:22:37Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/6af30dbcd40f57d90c211e27",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "https://www.nationalfoodnw.com/",
+    "group": "termite",
+    "date": "2026-11-30T23:22:36Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/6af32464d40f57d90c211f6d",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Burns White",
+    "group": "leakeddata",
+    "date": "2026-11-30T23:22:14Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/leakeddata",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Whiting-Turner Contracting Company",
     "group": "takahashi",
@@ -286,44 +316,11 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "grupodapsa.com",
-    "group": "lockbit5",
-    "date": "2026-11-30T13:16:34Z",
-    "country": "ES",
-    "sector": "Manufacturing",
-    "domain": "grupodapsa.com",
-    "url": "https://www.ransomware.live/id/Z3J1cG9kYXBzYS5jb21AbG9ja2JpdDU=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "directenergy.com",
-    "group": "lockbit5",
-    "date": "2026-11-30T13:15:49Z",
-    "country": "US",
-    "sector": "Energy & Utilities",
-    "domain": "directenergy.com",
-    "url": "https://www.ransomware.live/id/ZGlyZWN0ZW5lcmd5LmNvbUBsb2NrYml0NQ==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "The Atlas Group",
-    "group": "aurora",
-    "date": "2026-11-30T11:05:57Z",
-    "country": null,
-    "sector": "Other",
-    "domain": "The Atlas Group",
-    "url": "https://www.ransomware.live/id/VGhlIEF0bGFzIEdyb3VwQGF1cm9yYQ==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 149,
+  "week_total": 151,
   "week_capped": false,
-  "sample": 149,
+  "sample": 151,
   "groups": [
    {
     "name": "qilin",
@@ -807,7 +804,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 23794,
+    "stars": 23798,
     "pushed": "2026-11-30T20:26:28Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1029,7 +1026,7 @@
    "repo": "ollama/ollama",
    "repo_meta": {
     "stars": 188643,
-    "pushed": "2026-11-30T21:04:42Z",
+    "pushed": "2026-11-30T22:29:28Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1115,7 +1112,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157040,
-    "pushed": "2026-11-30T22:06:57Z",
+    "pushed": "2026-11-30T22:52:29Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1291,7 +1288,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -1676,6 +1673,16 @@
      "source": "debian.org",
      "summary": "The Debian project is pleased to announce the eighth update of its stable distribution Debian 13 (codename trixie ). This point release mainly adds corrections for security issues, along with a few adjustments for…",
      "official": true,
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOTJtQlliQjNEdC1FVXdRNmxkc1p2WGtHY1FqMk1IYjdOTUFfRVhxcUtoMm1kS1J1cjA5ZDhVeVo5T2ZPYWNrUUVnNEVTUEZJNERiZEZQVWdCV2ZMT09qUFNJVk04cTBQSmk1dDFJdUlqTFdvQmZDaXpRb09xb1QwbU5oN3dQT0FNM1VhQzBLZw?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVBCaTA5QzRqVmFnSzNNaHlVckU4MUtKV2RtMG5KNWkyMFVVWHNPZ0V5aFM5d1d5SDN1YW5RRW9yLU9oTlpKQ0tZSENQYjd2TTdKWmhsSnpYWWN6TjFmVVlvWElmOHV1cGIzWGVvZmxnZmM5blJNbTRYbkVjSnlid2IwNXZDVzg1YkVLa2VvWE5rTV9icG0tWg?oc=5"
+      }
+     ],
      "new": false
     }
    ],
@@ -1776,44 +1783,47 @@
    ],
    "news": [
     {
-     "title": "First Ubuntu 27.04 monthly snapshot released for testing",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVzdWeFhhUV9KeVozLWFRSHdFOVVBMXlJY0VtUjUwS040bzFqd1lJZ1UxR3pjOFU4ckJKengxUVNjZG4xSmg4eFBxbi1oalJ5Q2dSVzZuOVA2VGdxQ1FjdGtRZlRzc29JS3NsbWRfMVRJWHlVUVYtaFVISUlkbkk3MtIBhgFBVV95cUxNUUFVVGZmcFpKWjFiVWstSm5nT1lKRkRJQTFQNlBmeEpqYVJoWVJybWdsb184b0VMdkNOWkpTV2FGMzRhSUNKY292UnpTN0N3RWxuanpQLUp4aUtyemI2M0xNSEdrVmRIdTV6ekRjNTFfRUxHNDh4UG9aZjhBTjU3RzkzSEZpZw?oc=5",
-     "date": "2026-11-29T19:55:25Z",
-     "source": "OMG! Ubuntu",
+     "title": "Linux Mint 27 Beta Adrien : base Ubuntu 26.04 LTS, noyau 7.0 et fin du cycle semestriel",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaEFEVWJmOTVVTEgxQXFlSng1Y01heUs3eHZFOGNxT0hwSXNMVXBKT0FlWmFvWmEzSFpHSnFpd202TGpiVXhmRDVXX05EXzNWZV82VXo5OS1zdC1oVjUxMFZjWm14YTl0M285RTJ0dm5uWTdjUkF4UU5ScENDYkJYVE9aalYxek9sTjZyWVRKTkRXdkIxM19NYUlLTjdjdV80M0JMN3FLTnY0bFJUTVY5d2R3?oc=5",
+     "date": "2026-11-30T12:24:55Z",
+     "source": "Foro3D",
+     "summary": "",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzJyVnpldFNzUmZVWWFXS0VUNWJpRnJDNDJQeV9JT0p2dkFjN29Xb28yS19PUHBTdmJweW01U05sWk1oTTdFNk9XWWgzcHNtTGdmOG9DaEZiTEljUmkxcXZEaDNQdkZyR21LY1BfX1R1TDJibm9UUmZkeEJuaEhRUWJHQWFzSkEwcURZc3FxVU4wWEloN3ZxUl9n?oc=5"
+      },
+      {
+       "source": "next.ink",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1VvNjVSZXZhZ1Iwc0N5cm9QVExpeHFMRHJWQmVRSmpLamZrMWdDbGNBdWtwTGhZSEpaNnJadXhzN3pWRGFIcGxCZnpDLWJaemtqLU5FVzJTbmotcFNFSXhFVkY5NnZUeWNjVTk5LUV2Z19wa1FjcS1FYW4zbkdFbTJtOE56RVNPWjhqOTNuZ3dlcEFXVGtZSnlIbU5Sdzg?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSTBJMnk2MWVxSldNY3pzZlJ3aFhzbGg3MnZZOTIxOW5CR0c1UHhiNDRQanhCNTVVbS1TUVFFOWdkUjhOUllwSkVfaW1XVjBBN1p2RVZFc3o1ZXoycDRRa1JXNnpPcDRmcHlNQ0RBQ2Zlc1VXUThBaV9senlfODZMZDUzVG55Z04zLVE?oc=5"
+      },
+      {
+       "source": "Redmondmag.com",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJZY1k4enFiMGRST1R5UFE2MDVCeDNoaDlvTGJENFpXSnMxcndkUEpfa2drY3FFSUFRcFZPRm5UTjUzNDNXc2I1YW5MSVZaZXNyX0dYeHF0VGFlSW1PaExPSW5URHkySnFUNlpMQnBrX2FvTk8wYjMwMWFYUTJWMnpPVVRsOHA2d1Q5MWRpX3E5UVcy?oc=5"
+      }
+     ],
+     "new": true
+    },
+    {
+     "title": "Ubuntu kernel patch delay: why estimates differ",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15RWZBZ3VMeGVZckh2TkFGcm05NXNkNWhGMC1JWjlPZ2p0MFVMYUd2ZU9EWHM1UW1rQy1NSG90TGRIODg2VF9YSElLT180eXYtSW5hMGpTSmExTllLM3J3RlFWTTdpNnZPQUxlZ1YzYnJ3Z09HMktoME1GVU8?oc=5",
+     "date": "2026-11-30T08:09:01Z",
+     "source": "NeoTeo",
      "summary": "",
      "lang": "en",
      "also": [
       {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeDZDc0U4YUxyaU9WZUZ0dHhtMEVRT3AxN3p6VndLLUt2enQ3S0tkUFlSZXB0YmpxQm9IcjJiWXpEQk1MZ3RiZnA5NXBIbWdfQTMzVy1VRDd5NHFOWHZxamZzd1RBZWhMR0JlUWg2bFlkRmpacl96YXc3ckNPMFRPbUVKVzVsWlZ4c2Y5NEd0TmVxZXVLVkx3eWx6Zw?oc=5"
-      },
-      {
-       "source": "TechPowerUp",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTndvbm5IRWNVQUV4aW03UXpiUU1DOWl1bVZJQzdQWnI0T2ltMHRJWE5hamg4YldBaFlTLUJaaV85Z1JtampDczFSY180TTNTZ1NhWko1cEpheEpMdEpxaVltLTc1QTMyQ1ZON3E2S2xINjdXNmo0NkYxVHlfRkp5ZXUxam9ZM0QtdlBMRzA0c3hiNXdLRVhmODdzVFB2dEF6WTd4NXRNbEZ1M2FqZDFCRFhjaUJSeDdwbGlONDNkTEtVZ9IBxwFBVV95cUxNOWhoM29rVm5qb0pqRm5qQVE2aU5ScUNBakRxb1lHamtGS1N3bFhySXo4TXZaY012TUhxRUNDUDB4dXFhSmFYaGFKR2FiVmxaZ0wyWGVNSG1PcEthUWRQeTAzT2laOERqMzgtR2dhdk1GS2otZEVBd3lTRi1LWFYzM0xXZHNzcF9CVVVLcFNSdlhkaVdLcGplOUJyYVFiamdTc1VkXzNBbWtSRWw0Ml83eUR2eVdSbFJDZ3o4VHgteF9kQ1AxNGhz?oc=5"
-      },
-      {
-       "source": "OMG! Ubuntu",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwLVBUWnprN1l3X2U4QUhyeTdNbk1QY1NsWlZWY29yTTBMS09MNi1GSlMtcWZWWVgzQVFOdWVoaHlZUlFmQ2dxUExpcEgwdjFaUVkyVGdtRVBlX0FtSTRQendIYXI4YUctWFlXb0dGNWNEcTZBd2dr0gF8QVVfeXFMUGRtZ2JhS0ktVEhNeUFwQkhqaXFUeEpmQ0c3N2FMSDVJTnFJUnRZSlZ1U3JTa3g1SHhRa0hLV0pjVzJtSE5GVE1rR0JiUVA1WmREVy1iUWM1cUtQWl8zWlhBMXBpTU51ZjBCTVlSa0tFMTZmZlVVcFNJalAyTA?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN2tmWDdRSV9xb1JsejlTbVJZV3VqYlF5X3JmWTJ5LTRrTHlOU0ZmY0hRSWlkT1dQVHRpWDN1WERXa0ZhS0l2WkZ2N2xoZGdDNVhCbUJWRFlKcjdKckR6cnBWclpTSkRyX0lkdjlrNkNpd0IzUkdYcHd1b01nOGYyTXFudFlyNnhsVUQtQUpwMUI?oc=5"
-      },
-      {
-       "source": "Meteora Web",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObzZtMGxmVzB4Sl9MT1BkdHhYWVd6R1E1WHc5SFpSZTVCQjNjM0VJLW5obWZkMDhHQzV0WG8zeklnZ1BEczVhRklSWlgyT1E3WmJQNG1Nb2NjbzRtNlp5TjBZSkUtdmEwTUktNU5tdTJTb0lJZk9VdFZJUy15djE2Y2JzckRnRExW?oc=5"
-      },
-      {
-       "source": "OMG! Ubuntu",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IYmhXRDgwemFPOFpvQjZlRHBFR2wzdUo4REJfQzZWWG9OMjlzbmYzN2phOGFyakxzNFZYQzNLS0ZzWldQcm9FRGJFeFdRTk5JNmhnTUZweURsTUJBZDVLRHVqZjFkV2M2eTRDYkhUNNIBdEFVX3lxTE1Udm1qNXE1ODE4cGYyQV8xMFE2RGpyalBEcnpXNC1fbEp0S3ZEV0praVVZcmE4U2RkN2RNb3plRTRuaE9kQUJiU3VzWi0yc0hsV1g2anp5M2xFdUdPejByTzRYakV6blU5WlJ2MWNEWV9uY2NQ?oc=5"
-      },
-      {
-       "source": "GoodTechInfo",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zeXgzR2g5SHdDT2lCdlVWb3NQM1NQYVNyRUlkeFgtN1djUzVLamh1MTBYUktUX3I2Q0dxcEh6TFJ5eThYanlCTzNIZzBQN0RsREc2NkhSVmt6cmZKb0JVNzRGSGlpUTQwNTAyRVU2WV84T2J6bVE3My1iZjB4NW8?oc=5"
-      },
-      {
-       "source": "Korben",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mVDhKcjBBVTNFS2Zxd3hDSE9ZLVQ3dWZTZXdJdDRadVVaZzJiLVFiNTMyWHV6cEJnYkFWZXFJNjFxcTdDUEFkMDhaSVBIMmJ0LWp3VUp3ekc5QUd5Z3o0bDhWaUtaMEN2YXc?oc=5"
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYXZDVHE3UThDWUhSWm1qNkE3aHVTZlBYeXZzeUhqWHdZeU1TekZYR21pOXdyYVI4STVid3QxRlktdkQ3bW9hMENLcWhwSWk0VFFZcnFLOU16bERkNm1kWlZTaXhSeU9iTFMzVmhtRnk4ZHN0V3F6b1o3dG94cXNRWGE3eTg0WEttOUIxNG13?oc=5"
       }
      ],
      "new": true
@@ -1849,8 +1859,8 @@
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYjMtRHhocFRzSmlDeTlpcUl0NWQyX1FpRG5RNmVwY0Y0eXB0TlJ6Wk1mekRraWhEc2VPTzFmcnI1bUpfVHhMRUl3S1MtRWlzWGdGcGJqcUtjbklHdHJQU3o1WEp1SnNaRGljWTZSWkNiR0Rfa0VUaTM4aG1xUjNnXzg0Q3p1TWR6ZlRsUFlpalRJUkFSSlhDWk5PYmRXZmY1aTdv?oc=5"
       },
       {
-       "source": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY1A0ZVFRcWtSU1R2NFM0WlEzOHJnNVdLeDZFaDB0bWZBTGxYSGh5cnpRcnc0bXY5aHlGaFVfU09vRkhja2FWc2x0eXA4VG5jeE9IckNsSzRKUDRaUDZ6c3Rha0dYVW85R2xTc1ZURXJRaktJZ2VyRkdKNEg0eDQxckIxMTFyZkNRSlNqaWJxSnZsVFJRdGtyajJtejA2d3g1?oc=5"
+       "source": "SQ Magazine",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LNmRUNjBISUdidV9oVi1tSDBhSmRQRS1URXRfQ1YwQnViQTVwNi1qdVMydlpMbkR3Rk04NW9wY0pJNEEzVnB5WXR5a0dnUElZNTh1OHFnby1XN0FQVFBoTEdNWnFlWXczTGc5YUxMVDhlZkI0Rm1SSA?oc=5"
       },
       {
        "source": "Rescana",
@@ -1872,12 +1882,40 @@
      "official": true,
      "also": [
       {
+       "source": "Buttondown",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzZNQ05UbEFhWEhhNW84QTRkeDFwOV8teHN0TWN0ZUw4OXo0RjNRZUd4clExa1Z2bnUxYXJ1QjB4cVZrZWZKeV80QzZHZnlVVjByVUQzRDl5bUlELW11MU1wV08wT2x1RjFFSGlZUEM0ZjJtWEpydTJZdUFQb3VMZVZValdBS0kyUFJUUG9meTNYNEU?oc=5"
+      },
+      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeFJrZnFjLWF2OVR5WDM3WmFPZ0RQRDZqODVVS1dBcXIyaFZnYXZRa3d1M3I5Q28tTV9QMWhfd0FVUUhpaU1Ga1pkM2FZNDZLUFJKeFlVUW9aaVNzRF9XanFWRmxucVJUbmh0VFhwQW51N3BTYk51Nk9KdDV1MUFDU0lIeTItaC1LOU5pNWZlRlNrdkE?oc=5"
       },
       {
+       "source": "The Hacker News",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb1RmLXRRNkltOVZZdWVWQmlIeEtBVk5JWHpDYWFTeVpOZnI5cUVfNTljckJKTTIzcEtsZjdWTGZldFMycEtYWGxfNzlKMl9LRzZ2bk9jY2pXeTltZUtlREtYRGhjUVlPekFrU3lJaDk3bkhMMV9vUG5feFN4V2pVXzJFbw?oc=5"
+      },
+      {
+       "source": "Meteora Web",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM3hReXdaN2tNQkF6VlNBWTRqbElKOERMdzJzd3p0RXdZT2wxcFpWNEV0elZCdkktdkF6b0xrOUh4QUI1SFlQN2kyYmJXYVhRYS1HWm9iQ0UtWjZqY2t6VDRjZGFLZDFsVFNSMFpaUzAwMEp2UUxYbEZiQ3FiaHVaUnhJSmRfeWdIMWxqYkZudGhzWEJ6WThxZXQ0ZnVTeXlVYm1zV0RjeXE?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcHlObmxZbWMtSnZHR0p0QUVWWmM2ejBlWm5nMTY2bkZqcWNNaU4tYllXeFlDX01ETVQ0YnM4TWh6dzhLWV9YU3BXQ1J2S0h1WHE1RkxxekFRLTZEN0o0aHBMRTlDVkJNaXZycTF6elJfTmljVjdjX2hObVZIOVZzUg?oc=5"
+      },
+      {
        "source": "Wazatech",
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaUoyV1BhakRwMjBpdVBUenpmZENGTFpqV2J4czFXcHM0M3RCN0tXc0RWbjVhTFNFZ2k3YUUtSklYVWE4T1llQXhoZG9WRHFfamxqTDBlZjFqenpwaHE4aXJLQUR1cTByMmlTM0xGbTZWVTR6eDNBUUlDZXdzZDNUek12ZG0yYzhOZFNYamtpZTBuNjU1U1lKdTVLdTEyQXk3WG1DZjNMaXhJdVFyUkkxRDZmOEhjVWtmNlRvU2c5UQ?oc=5"
+      },
+      {
+       "source": "Decrypt",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fMV9GamRaaTQwbVViMmRrbEN3bVh3SVQ3VV9vRHM5VE9BUEdyOG1fRTV5NzJCS2FIYzI5NTkzMEZ0WTJiOFZ4N1BlYmZtbnhBNVJrMUgyTWZGRWMwNlAzTDQzNnlUaTFsVWE5UXpCTDk?oc=5"
+      },
+      {
+       "source": "How-To Geek",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ2Q4WVBwNmlwNERFR1o2R2pFcWoyNkYwUEVUTUwwUDc0UVlsd2dMclBYbExDN0xnZjNmdEhzLUN4eFowT01CdmNfczU1VDZfME1INFp0d29pRjRrNEQxeVBSR1NBaEVVdlE2ZXprSmRNTmRPTVE2MFA4Wk45VFRJcGdxcmF1blNfczVmSDVBYW92cXNBUzlKR0VXRnRNeEpRVEdLOUE4dzZhdnlN?oc=5"
+      },
+      {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxVEt6MkZXWUR4ZVIyRVhiVVIxbUl2WjdSY2pacFNaMXVPellzNzNhTE9wc3ZpN2drWWJDUlBseDRVOTVSb2QwSXZfellBeFlsczBEYXlIRTA3QWcyMDk1V1k5b29tWUZ1WndVVG1HQ3NPdVlBM0E?oc=5"
       }
      ],
      "new": false
@@ -1890,7 +1928,7 @@
      "url": "https://ubuntu.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1940,8 +1978,8 @@
      "official": true,
      "also": [
       {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeXpyaDM3VXJVUEJZaDlJUXZBdVJrOTRHdTMzM1pzakVSM2FpX0tOSWdnc1dJSEhrUFB3ZnBBRUg0SGFHRFEyNkhZLVRkMmlTdFhUX1Z5TVpvc0ZNM0RsZDZWVmlCNDlWdFRJeWJZUElsRGNVWnYyck5Jejc2UzlBQk4ycDJTVTZ4d3g4YWFEaUJ0VkRG?oc=5"
+       "source": "infoq.com",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xR2piTlB5VmRlc2EzeHhVUTlEdzJad1lBcVBMUlE3NGVkYUNfQVFrdm1YUDNBU0dvM3N1Z0x2SkNJdHFLei04LTd1bDYtakduWlNEelN4RGxib1czY2plTVcxbDBkcW9sbXg1YVBIZFhMZw?oc=5"
       },
       {
        "source": "TOKENPOST",
@@ -2008,10 +2046,6 @@
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5"
       },
       {
-       "source": "2-Spyware",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NSXpYNFhlejhMREFaTEgwazZwOVl1TjBRVHNYNTR5UU1RdmtwZFhicXhOVmJrUnpwcnJkajJraW5zX0FMWDN5VTZDdzdvTVFzMk9QM1ZhY1RYYTc1TjJqaE1VUFMzRHlmNHFOVGd0X05ZaHZwZVF1ZlMtZmtpYlU?oc=5"
-      },
-      {
        "source": "ZDNET",
        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa3FRajRLc2NmQkRDbXIweUpqcGxqbWdvQjROM0l1MFNLSXRITTA0UEFhSHJYcTVZSkMwR3V3STNrSlYyYTgwTTlHUWQtUlNkcm5mSTl0X2oxNVA5aHpPcjhkdTd4VHlfVkZuUnRuOXFsdkFfQ3VEcUZWUUZiYkY4R1VJel9RUTU1VTR3bTJud1N3eDZUU0lEeGFyWGxsVmVGNGtDbEpYUjJOYkNCaUxqZkE2aENVYjJZalFUMzlUaU84bDdqZDBrcFNZZDFFVHVOQnhGbFdKa1lRbmZnenpXSEtSbXcwWndQRXgtUDNnQ2czVHJs?oc=5"
       },
@@ -2042,10 +2076,6 @@
       {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdVRNb3RvT2FYdjkzbGYwbXhPQ29WY2NHWUJPa2I1U1ZRVUVaN3BwdUoyc0ZGbFFsQTBDYnJ0UnpmVmt2bVdKYnVvUUJTeFRsU19XMW9FQlpBV1NOdXNhXzdhTDRHUUdWYXJPVGRVYWJPaEgwazBlX183cUhBcEJ3YU53OUF4VGZiQmtkV2ZYenRSOGI0V3BwNUN2Z1dyVFhxWkE?oc=5"
-      },
-      {
-       "source": "Mezha.net",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcnhONmZoSGVpSi1UTGs0Ymx6YUhid1FOUjBsajdRTWZ1TmZYQlAtNWJkQnE3NllTQ1BmZ3pvUlNST2NUS3dkLVp3LTFPQ0Z5NVdWME96MzBDeW5pN0gzS0hyd1JnWnEzNk82YWh1UVF3dWVDMnV4ZXJSTGtiQXNkRWxTVGtldUo0ZGxMMmtYTzJhcHVuTkRIVG10eU9KNjh2?oc=5"
       },
       {
        "source": "The Cyber Express",
@@ -2241,7 +2271,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9538,
+    "stars": 9537,
     "pushed": "2026-11-30T18:28:42Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -2811,7 +2841,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46269,
+    "stars": 46270,
     "pushed": "2026-11-30T11:17:16Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -2865,8 +2895,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 39933,
-    "pushed": "2026-11-30T22:03:18Z",
+    "stars": 39935,
+    "pushed": "2026-11-30T22:43:21Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3138,15 +3168,6 @@
      "new": false
     },
     {
-     "title": "Brave’s New Crypto Rewards Card Attracts 232,000 Waitlist",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VaVFuWkpQVFVra2N5UHZNY042V3VKUktmZ0RTLWNKVWFMMnpKQ3VQTjdFMEZRVGlCaFg4VFhENzNvMDlsSUpmZ0Y5TTA1aXl3c0lLcEJWck5TZw?oc=5",
-     "date": "2026-11-03T08:00:00Z",
-     "source": "Cryptonews.net",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "NY Times Accuses Brave Of Scraping And Exploiting Content",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaVc5X2xPNUpEUWRveDRET1BSODJZZnVvbkFlRTBDLWhaT2R1cmtHbG5KR01lWjBUUnZDdmNtOFlUb0hrdjRmcWdOV0F2VXFzTnR3Yk9UeTUyT0hyQW5SQTByV2dNd1FPc3VqUjBRdGJXYkNlYmh1UHNMb0pJenlsN1pUQWpzMnpaVzhrd1ZPazVWaWs5dThMb04xVFZXQndMeE13?oc=5",
      "date": "2026-11-02T08:00:00Z",
@@ -3174,7 +3195,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3286,7 +3307,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 4436,
+    "stars": 4437,
     "pushed": "2026-11-22T21:14:19Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3399,7 +3420,7 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -3482,7 +3503,7 @@
   "exploited": 4,
   "cves_critical": 14,
   "news": 70,
-  "new": 12,
+  "new": 13,
   "releases_week": 9
  },
  "history": {
@@ -4182,6 +4203,7 @@
   "https://korben.info/debian-skin-windows-xp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-11-30",
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1EtNEZlTDlQRmZSWS1WQmFJRXE3U1VxbWVYam1YZTlZWk5xZUNRdnlhVHRENmpHMzB2cnNITVM2cm9UV1hEVmJpYWQtSVlJOFRxM2xfckFObEp6ODM0ZFB0MTBXTXJmaWtyQ3dBTkR3cU1QZkhYdjZJaHE3VjROYkFzLXRkeDluSUdyU3ZaSDROMzFrRjNNUWUtb1o2bjA?oc=5": "2026-11-30",
   "https://github.com/git-for-windows/git/releases/tag/v2.56.1.windows.2": "2026-11-30",
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMXZpUjFVOUZaMU1iaHNKekloTTlVa0hyRG1LLVdfS1dwRWNYZlIzSE1sZWF3M3U0b2NPX1JlNE8wTWJjeUxYdGxLT1RiaGw2bnZoZ05qZWhNRWFSNFJpVlktTktTaGM0SjhNN242M0FWamVybWVnQWx6U3A1cmlEcm9HMlpBOG9xODZxdU55VQ?oc=5": "2026-11-30"
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMXZpUjFVOUZaMU1iaHNKekloTTlVa0hyRG1LLVdfS1dwRWNYZlIzSE1sZWF3M3U0b2NPX1JlNE8wTWJjeUxYdGxLT1RiaGw2bnZoZ05qZWhNRWFSNFJpVlktTktTaGM0SjhNN242M0FWamVybWVnQWx6U3A1cmlEcm9HMlpBOG9xODZxdU55VQ?oc=5": "2026-11-30",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE15RWZBZ3VMeGVZckh2TkFGcm05NXNkNWhGMC1JWjlPZ2p0MFVMYUd2ZU9EWHM1UW1rQy1NSG90TGRIODg2VF9YSElLT180eXYtSW5hMGpTSmExTllLM3J3RlFWTTdpNnZPQUxlZ1YzYnJ3Z09HMktoME1GVU8?oc=5": "2026-11-30"
  }
 }
