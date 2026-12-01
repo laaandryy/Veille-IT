@@ -1,29 +1,21 @@
 #!/bin/sh
 # Boucle de la veille autohébergée :
-#   1. clone (au premier lancement) puis met à jour le dépôt dans /repo ;
+#   1. télécharge la dernière version du dépôt dans /repo/src ;
 #   2. lance scripts/veille.py, qui écrit index.html et data/veille.json dans $VEILLE_OUT_DIR ;
 #   3. attend le prochain créneau (:00 / :30 avec l'intervalle par défaut) et recommence.
 set -u
 
-REPO_URL="${VEILLE_REPO_URL:-https://github.com/laaandryy/Veille-IT.git}"
-BRANCH="${VEILLE_BRANCH:-main}"
 INTERVAL_MIN="${VEILLE_INTERVAL_MINUTES:-30}"
-GIT_PULL="${VEILLE_GIT_PULL:-1}"
+AUTO_UPDATE="${VEILLE_AUTO_UPDATE:-1}"
 OUT="${VEILLE_OUT_DIR:-/srv/veille}"
-SRC=/repo
+SRC=/repo/src
 PERIOD=$((INTERVAL_MIN * 60))
 
 log() { echo "[veille $(date '+%Y-%m-%d %H:%M:%S')] $*"; }
 
 sync_repo() {
-    if [ ! -d "$SRC/.git" ]; then
-        log "Clonage de $REPO_URL ($BRANCH)"
-        git clone --quiet --depth 1 --branch "$BRANCH" "$REPO_URL" "$SRC"
-    elif [ "$GIT_PULL" = "1" ]; then
-        git -C "$SRC" fetch --quiet --depth 1 origin "$BRANCH" \
-            && git -C "$SRC" reset --quiet --hard FETCH_HEAD \
-            && log "Dépôt à jour ($(git -C "$SRC" log -1 --format=%h))"
-    fi
+    [ "$AUTO_UPDATE" = "1" ] || [ ! -d "$SRC" ] || return 0
+    python3 /usr/local/bin/veille-sync
 }
 
 # Premier démarrage : on reprend le dernier site publié et son historique
