@@ -33,8 +33,10 @@ ROOT = Path(__file__).resolve().parent.parent
 CSV_PATH = ROOT / "technologies.csv"
 SOURCES_PATH = ROOT / "scripts" / "sources.json"
 TEMPLATE_PATH = ROOT / "scripts" / "template.html"
-DATA_PATH = ROOT / "data" / "veille.json"
-OUT_PATH = ROOT / "index.html"
+# VEILLE_OUT_DIR : dossier de sortie (autohébergement Docker) ; par défaut, la racine du dépôt.
+OUT_DIR = Path(os.environ.get("VEILLE_OUT_DIR") or ROOT)
+DATA_PATH = OUT_DIR / "data" / "veille.json"
+OUT_PATH = OUT_DIR / "index.html"
 
 NOW = datetime.now(timezone.utc)
 NEWS_WINDOW_DAYS = 30      # actualités plus anciennes ignorées
@@ -1208,9 +1210,13 @@ def main() -> int:
             ),
         },
     }
-    DATA_PATH.parent.mkdir(exist_ok=True)
-    DATA_PATH.write_text(json.dumps({**payload, "history": history}, ensure_ascii=False, indent=1), encoding="utf-8")
-    OUT_PATH.write_text(render(payload), encoding="utf-8")
+    DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
+    # Écriture atomique : le serveur web ne sert jamais un fichier à moitié écrit.
+    for path, text in ((DATA_PATH, json.dumps({**payload, "history": history}, ensure_ascii=False, indent=1)),
+                       (OUT_PATH, render(payload))):
+        tmp = path.with_name(path.name + ".tmp")
+        tmp.write_text(text, encoding="utf-8")
+        os.replace(tmp, path)
     log(f"OK : {payload['stats']}")
     return 0
 

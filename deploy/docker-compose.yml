@@ -1,0 +1,29 @@
+# Veille IT autohébergée : générateur (toutes les 30 min) + serveur web.
+#   cp .env.example .env    # puis renseigner GITHUB_TOKEN (et NVD_API_KEY)
+#   docker compose up -d --build
+services:
+  veille:
+    build: .
+    container_name: veille-generateur
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - repo:/repo
+      - site:/srv/veille
+
+  web:
+    image: nginx:1.27-alpine
+    container_name: veille-web
+    restart: unless-stopped
+    depends_on: [veille]
+    ports:
+      - "${VEILLE_PORT:-8080}:80"
+    volumes:
+      - site:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+
+volumes:
+  repo:
+  site:
