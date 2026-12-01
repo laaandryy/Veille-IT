@@ -1,6 +1,7 @@
 # Veille IT autohébergée : générateur (toutes les 30 min) + serveur web.
 #   cp .env.example .env    # puis renseigner GITHUB_TOKEN (et NVD_API_KEY)
-#   docker compose up -d --build
+#   docker compose up -d --build                    # site sur http://<ip>:8080
+#   docker compose --profile https up -d --build    # + HTTPS sur $VEILLE_DOMAIN (ports 80/443)
 services:
   veille:
     build: .
@@ -24,6 +25,26 @@ services:
       - site:/usr/share/nginx/html:ro
       - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
 
+  # HTTPS automatique (Let's Encrypt) pour VEILLE_DOMAIN. Activé avec --profile https.
+  caddy:
+    image: caddy:2.10-alpine
+    container_name: veille-caddy
+    restart: unless-stopped
+    profiles: [https]
+    depends_on: [web]
+    environment:
+      VEILLE_DOMAIN: ${VEILLE_DOMAIN:-it.ldoriot.fr}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
 volumes:
   repo:
   site:
+  caddy_data:
+  caddy_config:

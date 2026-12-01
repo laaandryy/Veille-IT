@@ -1,0 +1,6 @@
+# Certificat Let's Encrypt obtenu et renouvelé automatiquement pour VEILLE_DOMAIN.
+# Prérequis : le domaine pointe sur l'IP publique et les ports 80/443 arrivent sur cette machine.
+{$VEILLE_DOMAIN} {
+	encode zstd gzip
+	reverse_proxy web:80
+}

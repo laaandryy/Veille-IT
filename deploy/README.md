@@ -8,30 +8,51 @@ conteneurs tournent sur ta machine :
 |---------------------|--------------------------------------------------------------------------------------------------------|
 | `veille-generateur` | Télécharge la dernière version du dépôt, lance `scripts/veille.py`, recommence à :00 et :30.           |
 | `veille-web`        | nginx, sert `index.html` et `data/veille.json` sur le port 8080.                                       |
+| `veille-caddy`      | (profil `https`) HTTPS automatique pour `it.ldoriot.fr`, ports 80/443.                                 |
+
+Cible : un conteneur LXC Debian sur Proxmox, servi en HTTPS sur `it.ldoriot.fr`.
 
 Les données (site généré, historique « déjà vu ») vivent dans le volume Docker `site` : rien n'est
 commité. Une modification de `technologies.csv` ou `sources.json` poussée sur GitHub est prise en
 compte au passage suivant, sans reconstruire l'image.
 
-## Prérequis
+## 1. Créer le conteneur LXC sur Proxmox
 
-- Une machine allumée en permanence avec Docker et le plugin Compose (VM ou LXC Proxmox, VPS,
-  Raspberry Pi…). 512 Mo de RAM et 1 Go de disque suffisent.
-- Un accès sortant HTTPS vers Internet (GitHub, Google News, NVD, flux RSS…).
-
-## Installation
+Dans le shell du nœud Proxmox (*Datacenter → nœud → Shell*), en root. Adapte l'ID (`120`), le
+stockage (`local-lvm`) et l'adresse IP : une **IP fixe** est nécessaire pour la redirection de ports.
 
 ```bash
-git clone https://github.com/laaandryy/Veille-IT.git
-cd Veille-IT/deploy
+pveam update
+TPL=$(pveam available --section system | awk '/debian-13-standard/ {print $2}' | sort -V | tail -1)
+pveam download local "$TPL"
+
+pct create 120 "local:vztmpl/$TPL" \
+  --hostname veille --unprivileged 1 --features nesting=1,keyctl=1 \
+  --cores 1 --memory 1024 --swap 512 --rootfs local-lvm:8 \
+  --net0 name=eth0,bridge=vmbr0,ip=192.168.1.50/24,gw=192.168.1.1 \
+  --nameserver 1.1.1.1 --onboot 1 --start 1
+pct enter 120
+```
+
+`nesting=1,keyctl=1` permet à Docker de tourner dans un LXC non privilégié. Une VM Debian fait
+aussi l'affaire si tu préfères (mêmes étapes à partir de la section 2).
+
+## 2. Installer Docker et la veille (dans le conteneur)
+
+```bash
+apt update && apt install -y curl git ca-certificates
+curl -fsSL https://get.docker.com | sh
+
+git clone https://github.com/laaandryy/Veille-IT.git /opt/veille
+cd /opt/veille/deploy
 cp .env.example .env
 nano .env                      # renseigner GITHUB_TOKEN (et si possible NVD_API_KEY)
 docker compose up -d --build
-docker compose logs -f veille  # suivre le premier passage (2 à 5 min)
+docker compose logs -f veille  # suivre le premier passage (2 à 5 min), Ctrl+C pour quitter
 ```
 
-Le site est ensuite disponible sur `http://<ip-de-la-machine>:8080`. Au tout premier démarrage, la
-dernière version publiée par GitHub Actions est servie le temps que le premier passage se termine.
+Vérifie le site depuis ton réseau local : `http://192.168.1.50:8080`. Au tout premier démarrage,
+la dernière version publiée par GitHub Actions est servie le temps que le premier passage se termine.
 
 ### Jeton GitHub (indispensable à 30 min)
 
@@ -45,43 +66,55 @@ quarantaine (releases + infos de chaque dépôt suivi). Crée un jeton sur
 Gratuite sur <https://nvd.nist.gov/developers/request-an-api-key>. Sans clé, la collecte des CVE
 prend ≈ 3 min par passage (limite de débit de la NVD) ; avec, ≈ 30 s.
 
-## Exploitation
+## 3. Basculer it.ldoriot.fr sur le serveur (HTTPS)
+
+Le domaine pointe aujourd'hui sur GitHub Pages ; le service `caddy` (profil `https`) obtient et
+renouvelle seul le certificat Let's Encrypt. L'ordre compte : la bascule DNS avant Caddy, sinon le
+certificat ne peut pas être délivré.
+
+1. **Ports** : sur pfSense (*Firewall → NAT → Port Forward*) ou sur la box, redirige les ports
+   **TCP 80 et 443** (et UDP 443 pour HTTP/3, facultatif) de l'IP publique vers `192.168.1.50`.
+   Si un autre reverse proxy occupe déjà 80/443 (Nginx Proxy Manager, Traefik…), saute les
+   étapes 1 et 3 et ajoute plutôt un hôte `it.ldoriot.fr → http://192.168.1.50:8080` dans ce proxy.
+2. **DNS** : chez ton registraire, remplace l'enregistrement actuel de `it` (CNAME vers `laaandryy.github.io` ou A vers les IP
+   `185.199.x.x` de GitHub) par
+   un enregistrement **A** `it → <ton IP publique>` (TTL court, 300 s). Vérifie avec
+   `dig +short it.ldoriot.fr` qu'il renvoie bien ton IP (quelques minutes).
+   IP publique qui change ? Mets en place un DNS dynamique chez le registraire (ou le client DDNS
+   de pfSense, *Services → Dynamic DNS*).
+3. **HTTPS** : dans le conteneur,
+
+   ```bash
+   cd /opt/veille/deploy
+   docker compose --profile https up -d
+   docker compose logs -f caddy   # attendre « certificate obtained successfully »
+   ```
+
+4. **Vérifier** : `https://it.ldoriot.fr` affiche « Mis à jour le … » avec une heure de moins de
+   30 min.
+5. **GitHub Pages** : dans *Settings → Pages* du dépôt, vide le champ *Custom domain* (et
+   supprime le fichier `CNAME` du dépôt) pour que GitHub cesse de réclamer le domaine. Le site
+   reste disponible en secours sur `https://laaandryy.github.io/Veille-IT/`.
+
+**Pas d'IP publique ou pas envie d'ouvrir de ports ?** Un
+[Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/)
+vers `http://192.168.1.50:8080` remplace les étapes 1 à 3 (le domaine doit alors être géré par
+Cloudflare).
+
+## 4. Exploitation
 
 | Action                                   | Commande                                                     |
 |------------------------------------------|--------------------------------------------------------------|
 | Voir les journaux                        | `docker compose logs -f veille`                              |
 | Forcer un passage immédiat               | `docker compose restart veille`                              |
-| Mettre à jour les fichiers de déploiement| `git pull && docker compose up -d --build`                   |
+| Mettre à jour les fichiers de déploiement| `cd /opt/veille && git pull && cd deploy && docker compose --profile https up -d --build` |
 | Changer l'intervalle                     | `VEILLE_INTERVAL_MINUTES` dans `.env`, puis `docker compose up -d` |
-| Arrêter                                  | `docker compose down` (les données restent dans le volume)   |
+| Arrêter                                  | `docker compose --profile https down` (les données restent)  |
 | Tout effacer, historique compris         | `docker compose down -v`                                     |
 
 Un passage ne chevauche jamais le suivant : s'il dépasse l'intervalle moins une minute, il est
 interrompu et la version précédente du site reste en ligne (les fichiers sont remplacés de façon
 atomique, jamais à moitié écrits).
-
-## Exposer le site sur le domaine it.ldoriot.fr
-
-Le domaine pointe aujourd'hui sur GitHub Pages. Pour servir la version autohébergée :
-
-1. **Reverse proxy avec HTTPS** : si tu as déjà Nginx Proxy Manager, Traefik ou Caddy, ajoute un
-   hôte `it.ldoriot.fr` → `http://<ip-de-la-machine>:8080`. Avec Caddy, le bloc suffit :
-
-   ```
-   it.ldoriot.fr {
-       reverse_proxy 127.0.0.1:8080
-   }
-   ```
-
-2. **DNS** : remplace l'enregistrement CNAME `it.ldoriot.fr → laaandryy.github.io` par un
-   enregistrement A vers l'IP publique de la machine (et redirige les ports 80/443 sur la box ou
-   le pfSense vers le reverse proxy). Sans IP publique fixe ni ouverture de port, un
-   [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/)
-   vers `http://veille-web:80` fait la même chose.
-3. Une fois le DNS basculé, retire le domaine personnalisé dans *Settings → Pages* du dépôt pour
-   éviter les avertissements de GitHub.
-
-Pour un usage purement local (LAN ou via WireGuard/Tailscale), l'étape 1 suffit, voire aucune.
 
 ## Et GitHub Actions ?
 
