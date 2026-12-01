@@ -1,7 +1,8 @@
 # Veille technologique
 
 Site vitrine (`index.html`) mis à jour chaque jour par la tâche planifiée **veille**
-(GitHub Actions, `.github/workflows/veille.yml`).
+(GitHub Actions, `.github/workflows/veille.yml`), ou toutes les 30 minutes en version autohébergée
+(Docker) : voir [`deploy/README.md`](deploy/README.md).
 
 ## Fonctionnement
 
@@ -62,6 +63,9 @@ et les revendications de rançongiciels (RansomLook + ransomware.live) sont auss
 ```bash
 python3 scripts/veille.py   # Python 3.10+, aucune dépendance
 ```
+
+Variable `VEILLE_OUT_DIR` : dossier où écrire `index.html` et `data/veille.json` (par défaut la
+racine du dépôt). L'autohébergement Docker l'utilise pour ne jamais modifier le dépôt.
 
 ## Version installée
 
