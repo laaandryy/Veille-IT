@@ -1,11 +1,12 @@
 # Veille technologique
 
-Site vitrine (`index.html`) mis à jour chaque jour par la tâche planifiée **veille**
-(GitHub Actions, `.github/workflows/veille.yml`).
+Site vitrine (`index.html`) mis à jour toutes les 30 minutes par la tâche planifiée **veille**
+(GitHub Actions, `.github/workflows/veille.yml`). Une version autohébergée (Docker, Proxmox) est
+aussi disponible : voir [`deploy/README.md`](deploy/README.md).
 
 ## Fonctionnement
 
-1. Chaque jour à 04:17 UTC (avec un passage de rattrapage à 09:43 UTC), le workflow lit `technologies.csv`.
+1. Toutes les 30 minutes (à :07 et :37, GitHub pouvant retarder un passage de quelques minutes), le workflow lit `technologies.csv`.
 2. Pour chaque technologie, `scripts/veille.py` collecte :
    - la dernière version publiée (GitHub Releases ; kernel.org pour le noyau) ;
    - les billets récents des flux officiels (RSS/Atom) ;
@@ -62,6 +63,9 @@ et les revendications de rançongiciels (RansomLook + ransomware.live) sont auss
 ```bash
 python3 scripts/veille.py   # Python 3.10+, aucune dépendance
 ```
+
+Variable `VEILLE_OUT_DIR` : dossier où écrire `index.html` et `data/veille.json` (par défaut la
+racine du dépôt). L'autohébergement Docker l'utilise pour ne jamais modifier le dépôt.
 
 ## Version installée
 
