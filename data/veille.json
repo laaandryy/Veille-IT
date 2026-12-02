@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-02T08:41:04Z",
+ "generated_at": "2026-12-02T09:36:27Z",
  "threats": {
   "posts": [
+   {
+    "title": "Laser Mechanisms",
+    "group": "qilin",
+    "date": "2026-12-02T10:23:33Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=e80f5b9d-a890-40a2-aae9-4b9dc698274e",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Kramer Ausenco",
+    "group": "qilin",
+    "date": "2026-12-02T10:23:32Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=50b607ed-fb9f-4706-b476-94653144bb47",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Tech+IP Advisory",
+    "group": "qilin",
+    "date": "2026-12-02T10:23:31Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=4228a851-2cd1-4985-8ec7-30d46e3ab9fa",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Trueway Insurance",
+    "group": "qilin",
+    "date": "2026-12-02T10:23:30Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=009c1129-3e34-4ea3-a959-333ae04d15a3",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "ozBeanz Pty Ltd",
     "group": "the gentlemen",
@@ -261,51 +301,11 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Montfrisa",
-    "group": "the gentlemen",
-    "date": "2026-12-02T07:24:25Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Avis Mexico",
-    "group": "the gentlemen",
-    "date": "2026-12-02T07:24:24Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Praxis Stutz",
-    "group": "the gentlemen",
-    "date": "2026-12-02T07:24:23Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "PROTEKO",
-    "group": "the gentlemen",
-    "date": "2026-12-02T07:24:22Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 163,
+  "week_total": 167,
   "week_capped": true,
-  "sample": 163,
+  "sample": 167,
   "groups": [
    {
     "name": "n0n",
@@ -318,6 +318,10 @@
    {
     "name": "vortex",
     "count": 15
+   },
+   {
+    "name": "qilin",
+    "count": 6
    },
    {
     "name": "incransom",
@@ -334,10 +338,6 @@
    {
     "name": "play",
     "count": 5
-   },
-   {
-    "name": "silentransomgroup",
-    "count": 4
    }
   ],
   "france": [
@@ -727,36 +727,12 @@
    "releases": [],
    "news": [
     {
-     "title": "«On doit parler aux jeunes avec leur code» : l’Armée de Terre se lance sur Discord pour recruter",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVzkwOWh0V2IzSjJaOEVlU21GM3VGWk9wQ1d5X0VGem5wWHZaOVJLeHJ1RW5aZDNGT0FmUlloYVVudEpxamdTSEtnUjdnWUl6czBJOEZSc2c3VWNUbm16QXJzQndPbl8yaU5EbVQwUFdqMFpTM3ZBQzV1b1ViRDZaRFE0MFBZRWlhWjhxeERXOGhLX1ViWkF3ckpaMGJ4R0RjMUpyaUl3a05pRmRHWk1vRFljNHMwY1JwaWfSAb8BQVVfeXFMT1Y2UWRrcXk4Ukp6dDNLbWluLWFOd1d0QVFKeE5aYWJ2TXEtLUtackdneXRQQ0lyaWpWRExzbUR0WlNZckVfX2FSSDRtNXQ5ZmdvLTk2X19acjNDcUo4RHQ5dlBVYk00WjJBa3JkSUdQREltTVc4dE9qdXM0V2JBbS04cXRNbm1VdW9MdDd2STVhQWR6c3ZrSS0tZEkxR0lWTXNqM1ZITmZjZ3h0ejdzOGhteWdaWEg1Mng0bWhNQzQ?oc=5",
-     "date": "2026-11-26T06:17:05Z",
-     "source": "CNews",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "McDonald's débarque sur Discord pour livrer des burgers aux joueurs en pleine partie",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFNITHY1MmpOZmViR1c2ZGRVUmRVam9XV0NmOWhvVzBuWDlBUXRac3VsRnRSY0xlWDZrTzYxbVltbnFwQTI2TnJRQ1ZoOVNFZEFwa2dzSEhlS1MxMzlXX1Axa3U1QmhldjRfWk55OGJyWGpEUzhDVmtNaUl1OVVFX1A4NHhzWThqaXQyM2xDczJkbWdKQ3oxR3prbGNoVXdNM3czTFo3S1NFanhHelJPaGFvM1ZxQQ?oc=5",
      "date": "2026-11-21T08:00:00Z",
-     "source": "French Breaches",
+     "source": "FrenchBreaches",
      "summary": "",
      "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "L’aventure commence dans World of Warcraft: Forever, gardez le contact sur Discord et voyez Taldramir prendre forme dans le résumé hebdomadaire de World of Warcraft",
-     "url": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxPZG00RUl3NWlKNWtWSWhheEY5ajZFMWtxNGRPOFIxV2lNeGtuUkJuMDVuc05hcDZRQjhxQWxEa2tIeV9jZXJYT1lWVkNFLTdubkhZVzFnZDFlM3hEcXUyazJiaDVhZkx6aTNYbHFuUDNNSE5RWU5ySDdxeFB5ekdPd0FlVmRrR3hRdGM2UWpEUWxVRUZnMFFwQkVBWUV4X0JESWZqallRTEpUV2JEQVdBcS1lMktlb3UtTGtfd0tDUm9pb1JPSU1lY3hSZVh3dW1RaHBWUkxIbEZnOUt4TzFOX0RBR1VqVmpzNmVtREpxbWRuMWtvdGc1M0otSzUyc242WlUtcV9ENWlWUWthYzIzV3ZCWTZJRmxhMDJfaTlWVW5MTGU3MVZTc19ZRGpkX21oQmpWdjVjMndQUEtrZk5GRzNsWDdiSmJMRmh6RG9vVU9tVmxxeTVocE03aVRNbkZRbVdfSjAxU2hyY3ZGSDhUQ1MyZFhZc29NcUJBazBKaDV3YUM3c1pndkREM1BBeWdscm5WZjY5TzVzeV9LMkM0TnNBQ3BpTVNkOUgwSlBpbW5YcEptMzl1b3FwN0JscGVnYVJIZlA2QXh6MGZYbm5mQUU2Ry1qaHNVRUpzZnlaVEVFT3RVLXpScnl0SmNmX3RxWnBnaEhvcXprSDRubllMXzNtQlY5V01YUHc2SWRZYnBhcTd2NnFQbEtlekNMZGs2UHNHRkZ2S0xHQ05YRlN6S3YxaVdFakJ4aWF0akh5MHM3dU1zaEFfd0UxQ3FjRDdhaklNQXdBbUhndTUwNm9ZUm92OC1YYm0wNm1KbUJhOWM5SmI3dVlJ?oc=5",
-     "date": "2026-11-06T18:10:00Z",
-     "source": "World of Warcraft",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "World of Warcraft",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ29QNDhuampZWEhiTkRfM2M1SlBuamRzZ212SEprQ2RKcUtOcmZNd2FGdFhrZE4tSzRidkc2dWQtR3JqQnNSYXlFMUpIcFY0WGxhV0oxNk5ZLWFXLTl6aHNwbmttSmo2U1hRWm4zRDh4Rzk4ekZvV09BQjV4djA5OW9HZFJaMjZCOHkyeWRXLVdTOEQ1VExYdUdoQVJrb2wzZzBQcVQtYUczYjVnMUE?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -777,9 +753,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Gardez le contact sur World of Warcraft avec Discord - WoW",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ29QNDhuampZWEhiTkRfM2M1SlBuamRzZ212SEprQ2RKcUtOcmZNd2FGdFhrZE4tSzRidkc2dWQtR3JqQnNSYXlFMUpIcFY0WGxhV0oxNk5ZLWFXLTl6aHNwbmttSmo2U1hRWm4zRDh4Rzk4ekZvV09BQjV4djA5OW9HZFJaMjZCOHkyeWRXLVdTOEQ1VExYdUdoQVJrb2wzZzBQcVQtYUczYjVnMUE?oc=5",
+     "date": "2026-11-04T08:00:00Z",
+     "source": "World of Warcraft",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -819,7 +804,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 23834,
+    "stars": 23837,
     "pushed": "2026-12-02T08:32:59Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1042,7 +1027,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 188806,
+    "stars": 188809,
     "pushed": "2026-12-02T07:55:53Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1128,7 +1113,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157061,
+    "stars": 157064,
     "pushed": "2026-12-02T03:02:24Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1429,6 +1414,14 @@
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdUhjakV2TUdOUXJmTzFrOEFJTkZZQUYxNjN5M3pDVEo0YXcyemZ5eWlMT0N2dWV2SWRWNWpBSUtUTGFOOUNhaDE0cXVWUGYzQUJHb1I3T2E0cFROS0RPQkpEYXhKOFNCcTB0dVdlWHFOa1hxd1V2VEM1d3VuUlc5WFl2bUpBWXU0M3RfbnRfT3pTT29UZHduRGdsWElaaE9vRDZxc19aNA?oc=5"
       },
       {
+       "source": "GBHackers News",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1veXFsLVlWWDltdjVMRkJZODNZaC1GNFBQVWZsb3A0QlhySjZLVVVPQjRkdlg4MGUtLWxxVUJ2SFpyNnJWU2dDdjRhVlNHRUNxZmxSMmlsdjdxZmlLX3Z4NHY1aUhHN21oLU1rQ2xzdjPSAXBBVV95cUxNb3lxbC1ZVlg5bXY1TEZCWTgzWWgtRjRQUFVmbG9wNEJYcko2S1VVT0I0ZHZYODBlLS1scVVCdkhacjZyVlNnQ3Y0YVZTR0VDcWZsUjJpbHY3cWZpS192eDR2NWlIRzdtaC1Na0Nsc3Yz?oc=5"
+      },
+      {
+       "source": "Meteora Web",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQV9RcWtVM0Q3ZUVjNXpFRUk0VGRuMjZodVFxMXRmNkppX1lZWll6RG85VUl3Um1KT3dYNmdWeW1NOF83QnRaT3p1SEZENGNpaF9tYVExcDNpVDRiUHFNcGk2MWV0YnM5WXprbUlILWw3S0s5cGs1d1NFOU5jUUxJbHh5SE44ZDB3a1VmX3UwMnVLMWNZdTdSYVRhbko2c1haWldWRWhOTQ?oc=5"
+      },
+      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaS1lTm5sM0d1R2czeFFmVkpLcGZoNFRjZkNTQmJSNUNUR2R2bUt2Vml1TGl6NHhEN3JuNUNLbkhtYzl2RU1pMWdSLXhnOTRERlFYdEhMdVJkM2JDdFZkTmdBME8wQ2diVFgtS1NGUzFLWWdPVm9vbmpsUGt5LURHLWhOdTQ1M3pnUVhCWFBwQ1FiT1h5eVE?oc=5"
       },
@@ -1443,8 +1436,21 @@
       {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90YkZtMkJ6VE95Q2dDamw0RGgxZ3YxWXJYWXAtWVpDNTZvdWUtMUFvSGRUVEV1b3M1R3pYbWRaQ2hzVU9nLUxBMEVnZEFtUWtacVNOVmFHSW9lS2lMcWdxRDNmR01POFMweEZnRVNPNkZzTExHTGtlQUFaSQ?oc=5"
+      },
+      {
+       "source": "Cyber Press",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VcHVhS1VqYVY0M0F3YWVUZ0ZGdjZmTXFEMU9MVDlYYm1NbGNNdDFoZ1l3bjVQcGt5cXMyU2JJRC1nNWphNW5Kd1FUbTBISENqSGJiMVBwOHp4cGZleWpDdlNNOGQxUdIBZkFVX3lxTE5VcHVhS1VqYVY0M0F3YWVUZ0ZGdjZmTXFEMU9MVDlYYm1NbGNNdDFoZ1l3bjVQcGt5cXMyU2JJRC1nNWphNW5Kd1FUbTBISENqSGJiMVBwOHp4cGZleWpDdlNNOGQxUQ?oc=5"
       }
      ],
+     "new": true
+    },
+    {
+     "title": "Linux Kernel: PCIe Patch Speeds Up Initialization by 20%",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEx5YlJ3d1dsWWpyelhQY0JDYVQyQVl1WU9jemx2bE02QU5fUi1nbFlWc0JHTFFaT1A4eU8wcElkTEI1eDItOXFrNExhLTJQOTM2dWZXZHNJbG81UDRVeXphdnFWV3d0YnNxVzVTWXlTeGY0ZFlrOWRmeF9JeHFoYVVKd290VjM4b2c?oc=5",
+     "date": "2026-12-02T05:00:00Z",
+     "source": "igor´sLAB",
+     "summary": "",
+     "lang": "en",
      "new": true
     },
     {
@@ -1464,26 +1470,16 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
-     "url": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
-     "date": "2026-11-30T15:38:19Z",
-     "source": "IT-Connect",
-     "summary": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux promet…",
-     "reference": true,
-     "ref_kind": "it",
-     "new": false
     }
    ],
-   "news_count": 32,
+   "news_count": 33,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [
     {
      "status": "cna",
@@ -1689,8 +1685,8 @@
      "official": true,
      "also": [
       {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYlVNbWRBdVlvQm9tTEtEaF9SdTVEOTFIN2dmMFNUdUU1XzZzc0MwNGc0a1ZqZFhqMHNlVHAxODZYTWttYzBGRVh4UEJFSjh2Y1JnZE9sMkx4Q3g3YXp5M2FNaERzc2MtMkx4bFpCOWpST1R4c1NJOVF0MWxobmthbzNrQjJ2UnpRVmgw?oc=5"
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOTJtQlliQjNEdC1FVXdRNmxkc1p2WGtHY1FqMk1IYjdOTUFfRVhxcUtoMm1kS1J1cjA5ZDhVeVo5T2ZPYWNrUUVnNEVTUEZJNERiZEZQVWdCV2ZMT09qUFNJVk04cTBQSmk1dDFJdUlqTFdvQmZDaXpRb09xb1QwbU5oN3dQT0FNM1VhQzBLZw?oc=5"
       },
       {
        "source": "9to5Linux",
@@ -1848,6 +1844,18 @@
      "lang": "fr",
      "also": [
       {
+       "source": "Foro3D",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmZfTGNxOUNkX0RQMTVlUHJXT25QQU9ScGlsbEY3dHhuakJGc2JTSWF1YWVGdk5vR1pXNGtIaGwtakRSUTFPS1ZKN3FBNWp6ZzFRRERrWnVjRDdLc29pX3ZiTmJSWnBkcFZCaFVZamFDV3A5RFFXSmI5ZXg3V1NPb3Z0Q29pS0t4eV91UUFFQm9od1pHZm53alExcHhaclpMNWd6el9ZT0xsQjhnV3JUczZ3?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYXZDVHE3UThDWUhSWm1qNkE3aHVTZlBYeXZzeUhqWHdZeU1TekZYR21pOXdyYVI4STVid3QxRlktdkQ3bW9hMENLcWhwSWk0VFFZcnFLOU16bERkNm1kWlZTaXhSeU9iTFMzVmhtRnk4ZHN0V3F6b1o3dG94cXNRWGE3eTg0WEttOUIxNG13?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
+      },
+      {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzJyVnpldFNzUmZVWWFXS0VUNWJpRnJDNDJQeV9JT0p2dkFjN29Xb28yS19PUHBTdmJweW01U05sWk1oTTdFNk9XWWgzcHNtTGdmOG9DaEZiTEljUmkxcXZEaDNQdkZyR21LY1BfX1R1TDJibm9UUmZkeEJuaEhRUWJHQWFzSkEwcURZc3FxVU4wWEloN3ZxUl9n?oc=5"
       },
@@ -1897,10 +1905,6 @@
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYjMtRHhocFRzSmlDeTlpcUl0NWQyX1FpRG5RNmVwY0Y0eXB0TlJ6Wk1mekRraWhEc2VPTzFmcnI1bUpfVHhMRUl3S1MtRWlzWGdGcGJqcUtjbklHdHJQU3o1WEp1SnNaRGljWTZSWkNiR0Rfa0VUaTM4aG1xUjNnXzg0Q3p1TWR6ZlRsUFlpalRJUkFSSlhDWk5PYmRXZmY1aTdv?oc=5"
       },
       {
-       "source": "SQ Magazine",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LNmRUNjBISUdidV9oVi1tSDBhSmRQRS1URXRfQ1YwQnViQTVwNi1qdVMydlpMbkR3Rk04NW9wY0pJNEEzVnB5WXR5a0dnUElZNTh1OHFnby1XN0FQVFBoTEdNWnFlWXczTGc5YUxMVDhlZkI0Rm1SSA?oc=5"
-      },
-      {
        "source": "Rescana",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYU1pWWI0a2R1dEdJUUN6QmVtSFlvd002a2VWcmVjMUJXUWxBM252bHhlZHhZQjZ6ZzlvYktTWTVRRjVtQXhQTUk2Vl9XRUxEOHM1aFZsbVFYVERMeFUwOERSUkk3VzVtRGZOcjlfR0FBYzd1TzdMQVhYaVNQeEtpT0tmOEYwUF9uZkJQQzdVbW5BZUtjUHdR?oc=5"
       },
@@ -1918,32 +1922,10 @@
      "source": "ubuntu.com",
      "summary": "Fixes for the CVE-2026-98432 Linux kernel vulnerability are available for Ubuntu.",
      "official": true,
-     "also": [
-      {
-       "source": "Buttondown",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYzZNQ05UbEFhWEhhNW84QTRkeDFwOV8teHN0TWN0ZUw4OXo0RjNRZUd4clExa1Z2bnUxYXJ1QjB4cVZrZWZKeV80QzZHZnlVVjByVUQzRDl5bUlELW11MU1wV08wT2x1RjFFSGlZUEM0ZjJtWEpydTJZdUFQb3VMZVZValdBS0kyUFJUUG9meTNYNEU?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeFJrZnFjLWF2OVR5WDM3WmFPZ0RQRDZqODVVS1dBcXIyaFZnYXZRa3d1M3I5Q28tTV9QMWhfd0FVUUhpaU1Ga1pkM2FZNDZLUFJKeFlVUW9aaVNzRF9XanFWRmxucVJUbmh0VFhwQW51N3BTYk51Nk9KdDV1MUFDU0lIeTItaC1LOU5pNWZlRlNrdkE?oc=5"
-      },
-      {
-       "source": "Meteora Web",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM3hReXdaN2tNQkF6VlNBWTRqbElKOERMdzJzd3p0RXdZT2wxcFpWNEV0elZCdkktdkF6b0xrOUh4QUI1SFlQN2kyYmJXYVhRYS1HWm9iQ0UtWjZqY2t6VDRjZGFLZDFsVFNSMFpaUzAwMEp2UUxYbEZiQ3FiaHVaUnhJSmRfeWdIMWxqYkZudGhzWEJ6WThxZXQ0ZnVTeXlVYm1zV0RjeXE?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcHlObmxZbWMtSnZHR0p0QUVWWmM2ejBlWm5nMTY2bkZqcWNNaU4tYllXeFlDX01ETVQ0YnM4TWh6dzhLWV9YU3BXQ1J2S0h1WHE1RkxxekFRLTZEN0o0aHBMRTlDVkJNaXZycTF6elJfTmljVjdjX2hObVZIOVZzUg?oc=5"
-      },
-      {
-       "source": "How-To Geek",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ2Q4WVBwNmlwNERFR1o2R2pFcWoyNkYwUEVUTUwwUDc0UVlsd2dMclBYbExDN0xnZjNmdEhzLUN4eFowT01CdmNfczU1VDZfME1INFp0d29pRjRrNEQxeVBSR1NBaEVVdlE2ZXprSmRNTmRPTVE2MFA4Wk45VFRJcGdxcmF1blNfczVmSDVBYW92cXNBUzlKR0VXRnRNeEpRVEdLOUE4dzZhdnlN?oc=5"
-      }
-     ],
      "new": false
     }
    ],
-   "news_count": 36,
+   "news_count": 32,
    "links": [
     {
      "label": "Site officiel",
@@ -2016,16 +1998,16 @@
        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd0hUTmJBWF9JWjJMZC00NVVnOFpIUnFJeVJITE5Xcnd0QU9sWEdOZjRtd1hUc3dWSFFPSjlxbndoQjBuYTg2YURCbkdXc19pWXZ4bVpWeTd0RHBTSnp1VzBWZldLUktBVWRtclFydVJuOE9KcFhWdzN3OHc3SmVtVEg1b2VQU29yaGY1YXpOUTF0MEIwQzNLOUFzQm1Za1ZObk15bFV2V0t1YS03VDVLbEV4Y01EQQ?oc=5"
       },
       {
-       "source": "Step Security",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGV3cnZrQjdkSGJpTXU5aWtibUpBdWNDM3dPT2JpSjdiMWpFcEpEQ0hKaXNJNmsyYUJMOFMxRGgzQkxZSl9OR3FKR2dRVEliMGtPRVJIdThXU3p3elJiOENFTC1vUUNUa2JxVkJLVFdJeDJub0RMY1JMdnZURTdjVExpR1BGM191QzFzZmlR?oc=5"
-      },
-      {
        "source": "ITdaily.",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEdfVVpFNmZxdVBDNHhMZ2pHSFI5YXViYmtjNVBWNEhXXzZVS29qM1JxVV9SV3dGdTIxd0RaZ0xnSUJ0dC1iZ1E4UkgtX0FUaHN2X3VtUmI4LVZYcGt2TWJqRFNGQ3pIaXpNUkpCRm1Ia2NSOUpEb1plZUduNC1tanpzOGNiS3FJTjI0TA?oc=5"
       },
       {
        "source": "next.ink",
        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWVotOGxQcUZuYjJHYTVhdTQ3SGplUm11TjF2c1UwSFdUQlR6WmRXbzBremVXYzZSWG9zZ1l2YkM5UERnRGhNMnhrYzRoMFI5YTBXN0U4ck9rX3ViYWF4eGE2enFMT2ZYMWdRUU04LVoyVTFhVUk5aFlrbjd1Z1BYZHllOU1WUUVtRG5SdVFvY3BpT1RsRl9BOWRSUTB4MkU1QTJpMzNTZDFoMDg?oc=5"
+      },
+      {
+       "source": "StepSecurity",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGV3cnZrQjdkSGJpTXU5aWtibUpBdWNDM3dPT2JpSjdiMWpFcEpEQ0hKaXNJNmsyYUJMOFMxRGgzQkxZSl9OR3FKR2dRVEliMGtPRVJIdThXU3p3elJiOENFTC1vUUNUa2JxVkJLVFdJeDJub0RMY1JMdnZURTdjVExpR1BGM191QzFzZmlR?oc=5"
       },
       {
        "source": "ShiftDelete.Net",
@@ -2500,6 +2482,15 @@
    "releases": [],
    "news": [
     {
+     "title": "Romanoff Renovations cuts IT costs with Hyper-V migration",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjhOcG1YT3NnTmZzTTRhNS1LTjM1bm5CeXVHZVU1TnMwcGd2bzBoMDdHQW40SmpzMlVucWpiV214NXFLUERYRHFFajRWTjBTWWpUdDJkd2M5bmhXY1VEZk9hYl94OVJoaXVEZTZ3MS1NaGROQXVxb3RDYkVtX1l1aU05bUxXT3lrZ1BIa2JKdlRWRUFOcnln?oc=5",
+     "date": "2026-12-01T10:44:31Z",
+     "source": "Traders Union",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "unkernel - 4 vrais usages pour un Linux en WebAssembly",
      "url": "https://korben.info/unkernel-linux-webassembly.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
      "date": "2026-11-30T06:56:01Z",
@@ -2510,14 +2501,14 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "confirmed",
@@ -2728,7 +2719,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27651,
+    "stars": 27652,
     "pushed": "2026-12-02T07:43:22Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -2859,8 +2850,8 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46329,
-    "pushed": "2026-12-02T04:52:28Z",
+    "stars": 46331,
+    "pushed": "2026-12-02T09:27:20Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
    },
@@ -2913,7 +2904,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40057,
+    "stars": 40059,
     "pushed": "2026-12-02T06:11:12Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3158,8 +3149,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24366,
-    "pushed": "2026-12-02T04:04:05Z",
+    "stars": 24367,
+    "pushed": "2026-12-02T09:11:06Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3278,8 +3269,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7835,
-    "pushed": "2026-12-02T06:57:27Z",
+    "stars": 7836,
+    "pushed": "2026-12-02T09:24:38Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3361,7 +3352,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 4446,
+    "stars": 4447,
     "pushed": "2026-11-22T21:14:19Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3476,7 +3467,7 @@
      "new": false
     }
    ],
-   "news_count": 10,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
@@ -3559,8 +3550,8 @@
   "exploited": 4,
   "cves_critical": 15,
   "news": 73,
-  "new": 8,
-  "releases_week": 6
+  "new": 10,
+  "releases_week": 5
  },
  "history": {
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tOFNBWFhYQXZqOXgybnhfa2FTU1h2aU5XdEVjX25wTkdEVTA1R3ZOWk1UNmFVSkNETlEtWkhzNUVtTFRaQnBLLUc1TzY2N2JvSENXVzhHMkVldw?oc=5": "2026-11-04",
@@ -4287,6 +4278,8 @@
   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJlV2kwWDlSc0hwNjlYcFNYQXQ3cGFHMlE0dktYVWFfZW0ySi1LZ0daMXpyVlZLbVJjM2N3MzF1YmZXTlVXTFBBUUd1NDg1R0tLUkJCYjRZX2pSbmhXWTlqdEtjNnlCTldkcTF2b19xWl8xX1ZPZWl6NTBBNDJYOFNocVRsRGtFZkgxVlQ4Zmd6Z0lCcm9tSjNHYWN4dGQxR3JrMENhZTFWbTFqRi1uY0Z4TGZGdU5QMy1qVGgtdmhsWmhQWF9VaXNmOE9ic0FhNUZMRGR4bw?oc=5": "2026-12-02",
   "https://github.com/brave/brave-browser/releases/tag/v1.102.57": "2026-12-02",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tYzlhZ0ZWSUxtVHNTSlBDNEd6UXloQ24wbURobXBzVTFGZDN3Rk9oRGhEd1FlWnBFbGkzSjFMSjFvbWwwa25Rd1FxbWNBM0hxcGJXQjlndmRjM1pZUm10UjhOMHNNUXktQ1UxWFB5R1pJTHU2NHFFb0FsSlM?oc=5": "2026-12-02",
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0c1dUFTSGhVRTd5amNKaHVxVHRVMnRJMmxjMXROVmZvMlRmMXBIMTBWdlY5ODFIOEJ6V2NBSlFEUjM0SnhNb0FMajVNXzlJejNFSFRWME15cm94clJGZ0pHQjVlMGxZc3FhMktoczVsdXhkSF9TeUJSbW5uRW1wRmUydl9Uc29sVUtZTlVhUlBqaGctNlNyeTlJakJ4dVU5NU13dUtsVlIzQ201TnhN?oc=5": "2026-12-02"
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0c1dUFTSGhVRTd5amNKaHVxVHRVMnRJMmxjMXROVmZvMlRmMXBIMTBWdlY5ODFIOEJ6V2NBSlFEUjM0SnhNb0FMajVNXzlJejNFSFRWME15cm94clJGZ0pHQjVlMGxZc3FhMktoczVsdXhkSF9TeUJSbW5uRW1wRmUydl9Uc29sVUtZTlVhUlBqaGctNlNyeTlJakJ4dVU5NU13dUtsVlIzQ201TnhN?oc=5": "2026-12-02",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEx5YlJ3d1dsWWpyelhQY0JDYVQyQVl1WU9jemx2bE02QU5fUi1nbFlWc0JHTFFaT1A4eU8wcElkTEI1eDItOXFrNExhLTJQOTM2dWZXZHNJbG81UDRVeXphdnFWV3d0YnNxVzVTWXlTeGY0ZFlrOWRmeF9JeHFoYVVKd290VjM4b2c?oc=5": "2026-12-02",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjhOcG1YT3NnTmZzTTRhNS1LTjM1bm5CeXVHZVU1TnMwcGd2bzBoMDdHQW40SmpzMlVucWpiV214NXFLUERYRHFFajRWTjBTWWpUdDJkd2M5bmhXY1VEZk9hYl94OVJoaXVEZTZ3MS1NaGROQXVxb3RDYkVtX1l1aU05bUxXT3lrZ1BIa2JKdlRWRUFOcnln?oc=5": "2026-12-02"
  }
 }
