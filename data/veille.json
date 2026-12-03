@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T08:24:22Z",
+ "generated_at": "2026-12-03T09:57:35Z",
  "threats": {
   "posts": [
    {
@@ -43,14 +43,59 @@
     "source": "RansomLook"
    },
    {
+    "title": "prairielube.ca",
+    "group": "Aoqin",
+    "date": "2026-12-03T04:50:34Z",
+    "country": "CA",
+    "sector": "Manufacturing",
+    "domain": "prairielube.ca",
+    "url": "https://www.ransomware.live/id/cHJhaXJpZWx1YmUuY2FAQW9xaW4=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "University of Rochester Medical Center",
+    "group": "Redwire",
+    "date": "2026-12-03T04:46:11Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "urmc.rochester.edu",
+    "url": "https://www.ransomware.live/id/VW5pdmVyc2l0eSBvZiBSb2NoZXN0ZXIgTWVkaWNhbCBDZW50ZXJAUmVkd2lyZQ==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "UChicago Medicine",
+    "group": "Redwire",
+    "date": "2026-12-03T04:45:35Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "uchicagomedicine.org",
+    "url": "https://www.ransomware.live/id/VUNoaWNhZ28gTWVkaWNpbmVAUmVkd2lyZQ==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Liberty Mutual",
+    "group": "Redwire",
+    "date": "2026-12-03T04:45:00Z",
+    "country": "US",
+    "sector": "Financial Services",
+    "domain": "libertymutual.com",
+    "url": "https://www.ransomware.live/id/TGliZXJ0eSBNdXR1YWxAUmVkd2lyZQ==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
     "title": "Saia Transportation/logistics",
     "group": "emperador",
-    "date": "2026-12-03T03:59:00Z",
-    "country": null,
-    "sector": null,
-    "url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/saia-transportationlogistics/",
+    "date": "2026-12-03T04:21:32Z",
+    "country": "US",
+    "sector": "Transportation",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/U2FpYSBUcmFuc3BvcnRhdGlvbi9sb2dpc3RpY3NAZW1wZXJhZG9y",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Delta Air Lines, Inc.",
@@ -277,58 +322,15 @@
     "url": "https://www.ransomware.live/id/T01MQVcuQ09NQGNsb3A=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Pan Brothers Associates Inc",
-    "group": "qilin",
-    "date": "2026-12-02T14:59:56Z",
-    "country": "PH",
-    "sector": "Professional Services",
-    "domain": "www.panbrothers.com",
-    "url": "https://www.ransomware.live/id/UGFuIEJyb3RoZXJzIEFzc29jaWF0ZXMgSW5jQHFpbGlu",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Palestine Ministry of Transportation",
-    "group": "qilin",
-    "date": "2026-12-02T14:59:16Z",
-    "country": "PS",
-    "sector": "Transportation",
-    "domain": "www.mot.gov.ps",
-    "url": "https://www.ransomware.live/id/UGFsZXN0aW5lIE1pbmlzdHJ5IG9mIFRyYW5zcG9ydGF0aW9uQHFpbGlu",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Jan Girouard & Associates LLC",
-    "group": "qilin",
-    "date": "2026-12-02T14:58:35Z",
-    "country": "US",
-    "sector": "Professional Services",
-    "domain": "jangirouard.com",
-    "url": "https://www.ransomware.live/id/SmFuIEdpcm91YXJkICYgQXNzb2NpYXRlcyBMTENAcWlsaW4=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Zimmer + Rohde",
-    "group": "ransomhouse",
-    "date": "2026-12-02T14:16:19Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/r/ea538f3aa62e08a7791bc9ebcfbd0407c79180bf",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 174,
+  "week_total": 173,
   "week_capped": true,
-  "sample": 174,
+  "sample": 173,
   "groups": [
    {
     "name": "n0n",
-    "count": 53
+    "count": 52
    },
    {
     "name": "the gentlemen",
@@ -355,8 +357,8 @@
     "count": 5
    },
    {
-    "name": "play",
-    "count": 5
+    "name": "aoqin leaks",
+    "count": 4
    }
   ],
   "france": [],
@@ -810,8 +812,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 23851,
-    "pushed": "2026-12-03T06:42:56Z",
+    "stars": 23852,
+    "pushed": "2026-12-03T09:30:10Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -866,12 +868,6 @@
      "summary": "Les skills de Steph Ango deviennent un plugin officiel d'Obsidian pour Claude, ChatGPT ou Cursor. Votre agent apprend wikiliens, Bases et Canvas, et pilote l'app via la CLI depuis un agent local. Ce qu'il faut, ce…",
      "reference": true,
      "ref_kind": "it",
-     "also": [
-      {
-       "source": "Korben",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tUEpQYVlIbzBzSTE2bFdUZlM2bUdhWXdGblctRFR4UkIwUG1mOXF4OEMxRVJBSTZncUZHS2k1QlhnbnBkSVp4dXVTcmQwZFdVdmpEYnloQzh3Y3FpOFhTQllDSEJkY2ZNX240TlRJQk0?oc=5"
-      }
-     ],
      "new": false
     }
    ],
@@ -1033,7 +1029,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 188951,
+    "stars": 188960,
     "pushed": "2026-12-03T05:22:29Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1101,7 +1097,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157076,
+    "stars": 157079,
     "pushed": "2026-12-03T05:32:19Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1288,16 +1284,6 @@
      "source": "docker.com",
      "summary": "Docker publishes fixed images for both Java4Shell and the NGINX HTTP/2 in the Docker Hardened Images (DHI) catalog.",
      "official": true,
-     "also": [
-      {
-       "source": "SC Media",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbFBBc0plZS0wTDBXZkdkYmUzNGpKTm1uLURyQVRYaFVVenFVMzdUaTZta3dRNlhVMEQybXNNUWNpVV9yajFlck95VUZraDV2aTZvY3hLWjJmWmoxU1R3VEFUeTRNUGE5ZFpXNEt1REZIV3FqVFpwUTk3VzBwNzBzVTRZb0hxWTVTMGhOTDhhZHpfXzNJNFdBRlk5QktpdXpWVDdxX2hNRG5IT3VlNm9tWjFNZVY3MTJmVERv?oc=5"
-      },
-      {
-       "source": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOam9QQzZiS2NBTG9IcVhwVTlSZnRwV3JZbVhtd3FQNXA4U3RVbzVoZjh3azl6ZE5uQ2w3czBnWlZuX3ZMRnRLVTFpSmdORk5mOTl3VkJQcjd1X1NYcWxMQWgwVWRNNHdmSG5MOHdRbTlDRlRXZ18xZk44MXlRSHBrV20wc1dqS2ozSERlSVNteFhURGY1RGJB?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -1328,7 +1314,7 @@
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -1468,6 +1454,10 @@
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdUhjakV2TUdOUXJmTzFrOEFJTkZZQUYxNjN5M3pDVEo0YXcyemZ5eWlMT0N2dWV2SWRWNWpBSUtUTGFOOUNhaDE0cXVWUGYzQUJHb1I3T2E0cFROS0RPQkpEYXhKOFNCcTB0dVdlWHFOa1hxd1V2VEM1d3VuUlc5WFl2bUpBWXU0M3RfbnRfT3pTT29UZHduRGdsWElaaE9vRDZxc19aNA?oc=5"
       },
       {
+       "source": "GBHackers News",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1veXFsLVlWWDltdjVMRkJZODNZaC1GNFBQVWZsb3A0QlhySjZLVVVPQjRkdlg4MGUtLWxxVUJ2SFpyNnJWU2dDdjRhVlNHRUNxZmxSMmlsdjdxZmlLX3Z4NHY1aUhHN21oLU1rQ2xzdjPSAXBBVV95cUxNb3lxbC1ZVlg5bXY1TEZCWTgzWWgtRjRQUFVmbG9wNEJYcko2S1VVT0I0ZHZYODBlLS1scVVCdkhacjZyVlNnQ3Y0YVZTR0VDcWZsUjJpbHY3cWZpS192eDR2NWlIRzdtaC1Na0Nsc3Yz?oc=5"
+      },
+      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaS1lTm5sM0d1R2czeFFmVkpLcGZoNFRjZkNTQmJSNUNUR2R2bUt2Vml1TGl6NHhEN3JuNUNLbkhtYzl2RU1pMWdSLXhnOTRERlFYdEhMdVJkM2JDdFZkTmdBME8wQ2diVFgtS1NGUzFLWWdPVm9vbmpsUGt5LURHLWhOdTQ1M3pnUVhCWFBwQ1FiT1h5eVE?oc=5"
       },
@@ -1476,8 +1466,16 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSy1nVVFoY0NzcUYxNzZPVlF4LWoxQW92YUVPNzdCMGpQdHZiYlNRVnkwdEtXYnRIcnhESEw0bnFTdU1EcjcxR0k5TkdMS2dLa242dl9OT1JGTTRNUVVocG5HbDdPR0RCdHI4eVd5bEhKM2hVRzRWU1FVV09ZVDJzaUl1c1NmTm9IcERWeWRDRkxVeUpvVDhEUWV4ZU1DOFZSYjN0SUVOMldUSWhvRHotWVRR?oc=5"
       },
       {
+       "source": "TOKENPOST",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NazRZSmlmUDdGaHNIbEx2NFpVQjNMVlFJOU9EbWdCNHFGNFE1cGhUbHlZSF9ZU1UtYmZjRFV1WnVySE5mbFpFb2pHYS1uQWUwcDluSVlseHI0VEE?oc=5"
+      },
+      {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90YkZtMkJ6VE95Q2dDamw0RGgxZ3YxWXJYWXAtWVpDNTZvdWUtMUFvSGRUVEV1b3M1R3pYbWRaQ2hzVU9nLUxBMEVnZEFtUWtacVNOVmFHSW9lS2lMcWdxRDNmR01POFMweEZnRVNPNkZzTExHTGtlQUFaSQ?oc=5"
+      },
+      {
+       "source": "Cyber Press",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VcHVhS1VqYVY0M0F3YWVUZ0ZGdjZmTXFEMU9MVDlYYm1NbGNNdDFoZ1l3bjVQcGt5cXMyU2JJRC1nNWphNW5Kd1FUbTBISENqSGJiMVBwOHp4cGZleWpDdlNNOGQxUdIBZkFVX3lxTE5VcHVhS1VqYVY0M0F3YWVUZ0ZGdjZmTXFEMU9MVDlYYm1NbGNNdDFoZ1l3bjVQcGt5cXMyU2JJRC1nNWphNW5Kd1FUbTBISENqSGJiMVBwOHp4cGZleWpDdlNNOGQxUQ?oc=5"
       }
      ],
      "new": false
@@ -1508,19 +1506,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
-     "url": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
-     "date": "2026-11-30T15:38:19Z",
-     "source": "IT-Connect",
-     "summary": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux promet…",
-     "reference": true,
-     "ref_kind": "it",
-     "new": false
     }
    ],
-   "news_count": 34,
+   "news_count": 32,
    "links": [
     {
      "label": "Site officiel",
@@ -1758,7 +1746,7 @@
      "new": false
     }
    ],
-   "news_count": 11,
+   "news_count": 10,
    "links": [
     {
      "label": "Site officiel",
@@ -1855,29 +1843,24 @@
    ],
    "news": [
     {
-     "title": "Snap your robot’s ROS 2 Lyrical apps on core26",
-     "url": "https://ubuntu.com//blog/snap-your-robots-ros-2-lyrical-apps-on-core26",
-     "date": "2026-12-02T18:44:11Z",
+     "title": "When the clock is ticking: how vendor-backed OpenStack support put a cloud modernization effort back on track",
+     "url": "https://ubuntu.com//blog/openstack-support-cloud-modernization",
+     "date": "2026-12-03T08:00:00Z",
      "source": "ubuntu.com",
-     "summary": "ROS 2 Lyrical Luth, Ubuntu 26.04 LTS and Ubuntu Core 26 establish a new foundation for long-term robotics deployments. Learn how to package Lyrical applications on core26, choose between bundled and content-shared ROS…",
-     "official": true,
-     "new": true
-    },
-    {
-     "title": "Install Ubuntu on NVIDIA RTX Spark",
-     "url": "https://ubuntu.com//blog/ubuntu-on-nvidia-rtx-spark",
-     "date": "2026-12-01T09:59:16Z",
-     "source": "ubuntu.com",
-     "summary": "Canonical has released an Ubuntu concept image for developers to run Linux on NVIDIA RTX Spark – NVIDIA’s new Superchip designed for laptops and compact desktops. Last year, NVIDIA DGX Spark brought large-model…",
+     "summary": "In mission-critical enterprise IT, migrations rarely fail because of the core technology – they stall when unexpected edge-cases hit under tight deadlines. Adopting open source gives enterprises independence, cost…",
      "official": true,
      "also": [
+      {
+       "source": "ubuntu.com",
+       "url": "https://ubuntu.com//blog/ubuntu-on-nvidia-rtx-spark"
+      },
       {
        "source": "igor´sLAB",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHZkNXBRcElVMWN2V0pOVTE1VjdtUkNQRU1FVXgzcWRFTU9TeHhodlVoZ1VyOGlIWUJINXdES0o0QnNLYWdaZThMbUo0X2g5bmpQTExBUndHNU9adWZua2N6MXVWeGo2cmhRZE5Zd3R4RXVTa2pnd0wxbDAxVFJZakpGZ2F2U2VacGZRSGowNjFEcW5HbEc1OWVRWXJYNEZycC1wMkZBU0lBWUNHbXloQ1RR?oc=5"
       },
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzJyVnpldFNzUmZVWWFXS0VUNWJpRnJDNDJQeV9JT0p2dkFjN29Xb28yS19PUHBTdmJweW01U05sWk1oTTdFNk9XWWgzcHNtTGdmOG9DaEZiTEljUmkxcXZEaDNQdkZyR21LY1BfX1R1TDJibm9UUmZkeEJuaEhRUWJHQWFzSkEwcURZc3FxVU4wWEloN3ZxUl9n?oc=5"
       },
       {
        "source": "pro-gamer.fr",
@@ -1892,11 +1875,28 @@
        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDNFVDBnNXRiUV9oNXhwSWs2RkFDLWNVWGpDQkd5T1R1dWxnaGppbHFlR2IybUFfTG5YaVdkcGgxcVNzeGZvYWN6SDRoQ2hMMWlXeW9PbFB5OWRrcG1lT1VTYUlMSjY0bFdKTUJIb3RqX0kxeVd1QzRBcFJQY0NsSg?oc=5"
       },
       {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1VvNjVSZXZhZ1Iwc0N5cm9QVExpeHFMRHJWQmVRSmpLamZrMWdDbGNBdWtwTGhZSEpaNnJadXhzN3pWRGFIcGxCZnpDLWJaemtqLU5FVzJTbmotcFNFSXhFVkY5NnZUeWNjVTk5LUV2Z19wa1FjcS1FYW4zbkdFbTJtOE56RVNPWjhqOTNuZ3dlcEFXVGtZSnlIbU5Sdzg?oc=5"
+      },
+      {
        "source": "Next.ink",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSTBJMnk2MWVxSldNY3pzZlJ3aFhzbGg3MnZZOTIxOW5CR0c1UHhiNDRQanhCNTVVbS1TUVFFOWdkUjhOUllwSkVfaW1XVjBBN1p2RVZFc3o1ZXoycDRRa1JXNnpPcDRmcHlNQ0RBQ2Zlc1VXUThBaV9senlfODZMZDUzVG55Z04zLVE?oc=5"
       }
      ],
-     "new": false
+     "new": true
+    },
+    {
+     "title": "Snap your robot’s ROS 2 Lyrical apps on core26",
+     "url": "https://ubuntu.com//blog/snap-your-robots-ros-2-lyrical-apps-on-core26",
+     "date": "2026-12-02T18:44:11Z",
+     "source": "ubuntu.com",
+     "summary": "ROS 2 Lyrical Luth, Ubuntu 26.04 LTS and Ubuntu Core 26 establish a new foundation for long-term robotics deployments. Learn how to package Lyrical applications on core26, choose between bundled and content-shared ROS…",
+     "official": true,
+     "new": true
     },
     {
      "title": "Test du mini PC VZMORE iX9 Max sous Ubuntu Server",
@@ -1939,8 +1939,12 @@
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYjMtRHhocFRzSmlDeTlpcUl0NWQyX1FpRG5RNmVwY0Y0eXB0TlJ6Wk1mekRraWhEc2VPTzFmcnI1bUpfVHhMRUl3S1MtRWlzWGdGcGJqcUtjbklHdHJQU3o1WEp1SnNaRGljWTZSWkNiR0Rfa0VUaTM4aG1xUjNnXzg0Q3p1TWR6ZlRsUFlpalRJUkFSSlhDWk5PYmRXZmY1aTdv?oc=5"
       },
       {
-       "source": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY1A0ZVFRcWtSU1R2NFM0WlEzOHJnNVdLeDZFaDB0bWZBTGxYSGh5cnpRcnc0bXY5aHlGaFVfU09vRkhja2FWc2x0eXA4VG5jeE9IckNsSzRKUDRaUDZ6c3Rha0dYVW85R2xTc1ZURXJRaktJZ2VyRkdKNEg0eDQxckIxMTFyZkNRSlNqaWJxSnZsVFJRdGtyajJtejA2d3g1?oc=5"
+       "source": "SQ Magazine",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LNmRUNjBISUdidV9oVi1tSDBhSmRQRS1URXRfQ1YwQnViQTVwNi1qdVMydlpMbkR3Rk04NW9wY0pJNEEzVnB5WXR5a0dnUElZNTh1OHFnby1XN0FQVFBoTEdNWnFlWXczTGc5YUxMVDhlZkI0Rm1SSA?oc=5"
+      },
+      {
+       "source": "CSO Online",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2pWOXBJX1lGV1RxNWp6NV81Yjd6dGpJUDJsQ2JoNk9NcHczdDN2VjRHVGRXQ3FaemtxV09nY2poODBvSXNzcFJ1cTZrTTc3OW52cXQxZkpMdzNlQmZRU2ZKb3p3LXYtdVFVa3dIYldsdzVFdTFNcXkzczNIZXFjWGlRalhEcHF1aVZpYS15bG83dDVka200ZFNGREd2Vjludm1RclE4Yjl4QQ?oc=5"
       },
       {
        "source": "Rescana",
@@ -1954,14 +1958,14 @@
      "new": false
     }
    ],
-   "news_count": 34,
+   "news_count": 31,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://ubuntu.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2674,7 +2678,7 @@
     {
      "title": "WireGuard Maintainer Plans WireGuard v2 for a Post Quantum Era",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVBkb29uOE5aRnAzU2RfTEcxRk5PNF9DWmZnS1V4d0ZxXzcybnJzTVlPRWpMYlc0TDdrbmd3bWhKaGVlV2VLZ2U5RHpheGpFaWZ3U1lCRGlIa1hEU2JKbVZfTzgxTURna0pjME9feklMaUQzMjkyc0FseTdRcW53bHQzcWNzOXJvYWROdFJtUzRUemt4X3ZaWmpRWHk?oc=5",
-     "date": "2026-12-03T03:01:58Z",
+     "date": "2026-12-03T03:03:12Z",
      "source": "App Developer Magazine",
      "summary": "",
      "lang": "en",
@@ -2772,8 +2776,8 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27663,
-    "pushed": "2026-12-03T07:20:07Z",
+    "stars": 27662,
+    "pushed": "2026-12-03T08:51:47Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
    },
@@ -2903,8 +2907,8 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46369,
-    "pushed": "2026-12-03T05:46:11Z",
+    "stars": 46374,
+    "pushed": "2026-12-03T09:32:57Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
    },
@@ -2957,8 +2961,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40146,
-    "pushed": "2026-12-03T06:03:48Z",
+    "stars": 40158,
+    "pushed": "2026-12-03T08:53:03Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3202,7 +3206,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24380,
+    "stars": 24382,
     "pushed": "2026-12-03T07:17:33Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3290,7 +3294,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7835,
-    "pushed": "2026-12-03T08:11:21Z",
+    "pushed": "2026-12-03T09:57:51Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3372,7 +3376,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 4451,
+    "stars": 4452,
     "pushed": "2026-11-22T21:14:19Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3415,21 +3419,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Fortnite : une bêta Linux, mais le Steam Deck reste non pris en charge",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNU12OHVZbW9NZ1JTQmJHR2t1T0w0UUhiNHZSckJkUlhpRkMySE8xUzZqNjFPNldTaFJJVjAzREdGbzY3NTVNWUwxa3BwRVR6S0RGZGVlS0NOb1JmSUlmR2Eybl9sRlRLbW0wQjYzQ1Ezbl9rYVo5Z25PenRYNFBBeDd5dHJtYlJCaHZIRE1JNDVKZUdWTVNoWmtNYW5rbmM?oc=5",
-     "date": "2026-12-02T19:33:07Z",
-     "source": "games.gg",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "jeu.video",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NeENXN3NCZ2lTcTVqUEVGRzFpMkl1MUV1S25LeGY0Wnc0T3pwN0pPRDljcDQ0UFZwNmR6OUxEYWJCdm9EMk1Rc0kzVVg0TE1OYTBxejBaMUZUSVpPbWtIRkdRSQ?oc=5"
-      }
-     ],
-     "new": true
-    },
-    {
      "title": "Steam Frame : la mise à jour SteamOS 0.5 apporte 48 améliorations au casque VR de Valve",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTlhZSXVFM0pfSWNWbDlCZHlNNzVHSlJ5eDJ1YUEzQ3JGMTNEMDk5bDVUVUJrUmp5S0FjMmxrY1NrdEhkVHh1a0c5cnFIZ1BJOC01eEdVLVVjV2I1aTFWQUdrM3pPZ09pQ0NYVU0zWTlMUWczTmllbmVwTXlLZlRRdVZEVFJnTWlkSDkxU0ZHMng?oc=5",
      "date": "2026-12-02T15:51:34Z",
@@ -3440,81 +3429,24 @@
       {
        "source": "SpiritGamer",
        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tYzlhZ0ZWSUxtVHNTSlBDNEd6UXloQ24wbURobXBzVTFGZDN3Rk9oRGhEd1FlWnBFbGkzSjFMSjFvbWwwa25Rd1FxbWNBM0hxcGJXQjlndmRjM1pZUm10UjhOMHNNUXktQ1UxWFB5R1pJTHU2NHFFb0FsSlM?oc=5"
-      },
-      {
-       "source": "realite-virtuelle.com",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ0dzYXRoQno0MkNwMmxRR0xZNDAtMVJONHBRVjlPUERlRTZkUE5iNjMtUjRjRHlaT3UzWWlqMWRja0JleFdBTTFhOEZmbXNvWjRvNzNwQkMyRm4zSXRNbWZzQTNXdU9pSEtKelM2c2ZWeVFZZ1hZTWR5NFEtU2NRM1hpakRPNUpabnZqWFRzX1hBTjU1ejdlTUpDQnJYWGxEQ0VrRzJn?oc=5"
-      },
-      {
-       "source": "jeu.video",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51Z2hvQ3IyUkZRY1JGcHpPWGxrZkxZTmc5cWN5cTlxRGtTZDdPRVZjM3Q2VkR4SzUtTkxXb29BZXNEclZPMWxJal9UYi13ZFF0ZVFPUktGa1UtR1dsVExmdXV1UnB0UQ?oc=5"
-      },
-      {
-       "source": "RealiteVirtuelle.com",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qSHd4cWZlT0hJMm1ueXNsaUFzYUlscUN0azJKMjRjcG5rUWVMWlp2eFFKdWdvZHdoNEp1c3NhR0dWTEozT0Mxc2lpQjBpVVk3d2RBeEVDX3k3bWVF?oc=5"
-      },
-      {
-       "source": "games.gg",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdWIwRlJfa19jTUhSb1BvNEo0NzJBalp4bXNYM0twaVNBWTB3Z2pGZXhWTGQ1cjFLUGp0OUF2NWhobVd1em1jcDB6bmUwSTA2Q1NMUzdHQXcyZ2FrQkhLUHYydnZNczRQT3NqNmFzRnlUZHhWTWJ6eVNvTUs4SVFmbDUwM1lEdF9kXzRYSFdIQ3pEMDNfdkdaeHFFNF9mazluMVFBWA?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYk5tQnpMNGVKd2JKZTMydnlvZm5BYXNXX18xbW5uOVNMamo0WUI2cW52YWxIRzZsLWhhNlgxcUxFMUFRVFhPYkJRNWlNaDRNOTZ2UXYyMzhwdHhYbi1NNWtkV3BRNUNnUE9CaTE5eVJidUo2cFVCZFBYdi1ERkUyZjloUkVxZDhSTWc?oc=5"
-      },
-      {
-       "source": "jeu.video",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0taERzaWw2SE0yLTJKOFRXQk1SQWNUN0MtLS1GN2dOdXU0dWhMTXdldEloUVdLUXZzQkE0UjRaM3NhN25fRjRDVmVzNkRheHktRzJBMzFFTjJodmxhbkZHTHRXZw?oc=5"
-      },
-      {
-       "source": "Notebookcheck.fr",
-       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUURpcTVzR09kYWNITmgzM0NrOTM4amQ5dGRNeFB6Z1MwRy1IdXlXWVpiZ21VLU9KTU4zdjRveGtBNkxkcGIxOTN6V0ZOaVliWUhOaUtzYnB2MnR0Q0pSU25OQXBWejlWMFZhRmtXa1lnUnQxc0hKemNUVlNFcVFSX1dzZU94S0hwemdRYUFyUmoxWGdZcWlDNGVjOG1QZVd4U2hwQXpTNElTejBXQVhtTnR0ckZtT3Y2VkU5a2FVSGkyNDZEZVdoY2h2YmtJWGZSOVNFQ1B6eE1uS0FNcGZ5bDNtNm1MaDhDYmoxZ0FzSQ?oc=5"
-      },
-      {
-       "source": "games.gg",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS3lLYXp6TThMLVByeFNXeGs4NEx5NTYwbnliVmltWExUQjdHb05xTnJPRVAzdk0zVkJZNkpUd3JkVDVuQVR5OGcxcngwNnZDZ2hzY3NERzUxZTBkZEpReE1aZngzenU2Qm9DMEJxSnAzSDdpa0hIX2tfNjBEdE1QZ01NMXNZaWhlbms1Mk1INWVrVEVHUUlmeDFiOG1sRjRzN0w4LVlmVk5qdw?oc=5"
-      },
-      {
-       "source": "big-n.fr",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0FZRXpTb0RSbUxVZ01udDY2NWU4clZBd1YyQzIya3hxTTY0NDBJRUhNUDl5cjJRWUdtZE41UGdBa0JOeGdqdkRkQWRZRi14aUZ5ZkpteTg5dGF5T3RoN3FzZlZfZHdwaVNBQzJKYl9VVk5UdGxkUEVKMHV3UW9JMGl4YmcwbjgxTmtITzA3c0M?oc=5"
-      },
-      {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObFlCWFRFNEdhUFVCcFUyUnVoU2RwU01EUlNXZkxXMEJfUE5qMWFCQmZ6Ylh5OXNIRUFSekliZGpLQU9wYzdsUHczTEp5YXZLSGNjWHJ5NTZuSlpENlhFajNiOVdPYWFWMGs2M0dmeGZxQS1uSURfM1BYTjlrV2pvaUVZNG5TelQxM21PdW16blVZZTJka1hVWktQZHV5aUw0NHJtUV9LZ0hIRnZrZV9xQ0Zn?oc=5"
-      },
-      {
-       "source": "RealiteVirtuelle.com",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR3ZnbkNmNkhtc0ExYXFOMzcyRmw1TDFPQVhJSVV5dmN0Vm1GS0lkZ19hNG1Dc2ZZNGNsLWE4YTN5OWp2ckZJZUZsY25xY1cxM1lQZldDaW4yaENpSlNxcG5ZTUdGVnUyb2lpdXg1SEFKbWk3X29iY2VDbkRvWEJZdFItQzhJT1ByeG82TXJ1b0RUSmxtYnE4QnVzSlYzRVhlUFdwNzFUX1BsOUxOZXJ5UVFGY3ZUS1ZhTTBCc3lUTXFnbkttR3YxZw?oc=5"
-      },
-      {
-       "source": "big-n.fr",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQblF0eFFBVWJBWTAyWkstS2hmVThxcWJGYXhfY0NJYW1KQmE2V0lTUncwOUNxZEJlQVJ0clNIUk9GZVpESTFLdjlGdGFiLXNQT3dHTFp5QnJUM1R0YXkxbVlXN2ZRZzliX3k1Vk96WWxtbmFTRG50NFRHN2xNM2JtZ1FVUFZnVE53dlJ5UVpLTkc1S1RONklZSw?oc=5"
       }
      ],
      "new": false
     },
     {
-     "title": "Les développeurs ont sorti 5 253 jeux sur Steam en novembre, un record absolu, dont 53 % ont indiqué avoir utilisé l’IA",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMlkwckkyZlBqUnBWQWVjSEdHZ0FxRW5vclBWWS1HVjZqYlU3Rk8wNXV0LTVoZHBFX1lRWkxPZmpRM3otcDNkY1hCMlV4NUNtTmFZeTBLcGJKV0hoNnRvLU9WWFVNNzdwRkNQVWNSRkhSUkRkUmU5Ukpsc0JFd09pdUg2Znd6b0NfY0wxNXppb1pqa0pmcjlNTm93ZGVyLWFjbVQ3bVdWZ3dNX0p2MkJYRDFEeUlmS0FQU2I0YTBpaDRBWWpzMndvVzltMkRzM19Hck40U0xjX1NxMmxmbE15bA?oc=5",
-     "date": "2026-12-01T21:22:40Z",
-     "source": "news.lavx.hu",
+     "title": "Valve Announces Average Framerate Data for Steam Pages, Giving Shoppers a Way to Spot Rough Games Among 24,299 Releases",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tb25wN2pWUTZzNThSdWJZTzdnamVzb0hRcFlFdEJQVXNiMHgzUEFoMTBHSVJCUXQ4ZEhtVGxQVEhHb1VHR0xNS2Z5N25ad1R3UzY2Nm92b2VwZVhYbTNIRnN2MU94cEU?oc=5",
+     "date": "2026-11-28T01:32:58Z",
+     "source": "IMDb",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "new": false
     },
     {
-     "title": "Le procès de Denuvo ne parvient pas à trouver voices38, tandis qu’un hacker fustige Valve pour avoir partagé des comptes Steam",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNUhOX0ZCNTdhSzF4clpxMFVkRWo5Ul9yenZpN1hCei1udk9LWlJfOG9OLXZyOFZmclE4TWJZQ0V5T3hoWVM3S3ZuaVJteEg5QVJqc0tpc0NodWFodnpMVm02MVRSbEJac1hOellvaGNkdG1aUlgzcWhfYXNPSWNzWDN2Nm9jTTJaZ3M3YTNScHRjVWd0YkRlLW9UT21fZTIzUkxrVzIwaU9sVVlEWld3VWpmc2NhelNtTXk1MVo1QUJFR19uYVVfUXFfN0V3ZE9rQVVEbGliNnp0YlZ0UnBnVWhEVFNIZ0tNSUZTenVwc1N5Rklndml4bjZKS09xOG8?oc=5",
-     "date": "2026-11-27T23:47:00Z",
-     "source": "Notebookcheck.fr",
-     "summary": "",
-     "lang": "fr",
-     "new": true
-    },
-    {
-     "title": "Steam Machine : à fond dans la disponibilité mais pas trop",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFRMRDdXZFZsWEF4NEppWEFZMlQ1WklTVFJ1QlN1QkVFQnVfbUlTUjZxdmdhY0ZSRVVHZzhucFBSN1Y1bUhlUVEyN0JvNkRpV2VXd0ZyN1pOTW9CNGRyelhXdEVIRWV3dGdkdDNSejBDWFNEZ1pYRWVCTVBRbDBRcEp2MFRjSFBCRGo2dlg5M2J1QkRZS3hGallpS0kzVXg5UFE1ZzZWSHQ?oc=5",
-     "date": "2026-11-25T03:34:00Z",
-     "source": "Factornews",
+     "title": "Steam Deck : SteamOS 3.9.7 corrige le rétroéclairage en bêta",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NeENXN3NCZ2lTcTVqUEVGRzFpMkl1MUV1S25LeGY0Wnc0T3pwN0pPRDljcDQ0UFZwNmR6OUxEYWJCdm9EMk1Rc0kzVVg0TE1OYTBxejBaMUZUSVpPbWtIRkdRSQ?oc=5",
+     "date": "2026-11-27T07:28:15Z",
+     "source": "jeu.video",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -3527,16 +3459,52 @@
      "summary": "",
      "lang": "fr",
      "new": true
+    },
+    {
+     "title": "SteamOS 3.10.1 Preview : certains jeux Forza Horizon peuvent à nouveau se lancer",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tbnhVbW5nc1oxWlNDandmeFdSai1Ib05xUktLSGttUE9uN2t0YWNTMXB4SFBxLXBLcTdmdm43eDVlQmNvN29HZVlNNmZUaEJVMl9UckpWZ0dBVzJjRkY5d1VRZEhUN3Qt?oc=5",
+     "date": "2026-11-17T08:00:00Z",
+     "source": "jeu.video",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Casques VR : cette mise à jour Steam Link rend vos jeux plus beaux que jamais",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ0dzYXRoQno0MkNwMmxRR0xZNDAtMVJONHBRVjlPUERlRTZkUE5iNjMtUjRjRHlaT3UzWWlqMWRja0JleFdBTTFhOEZmbXNvWjRvNzNwQkMyRm4zSXRNbWZzQTNXdU9pSEtKelM2c2ZWeVFZZ1hZTWR5NFEtU2NRM1hpakRPNUpabnZqWFRzX1hBTjU1ejdlTUpDQnJYWGxEQ0VrRzJn?oc=5",
+     "date": "2026-11-06T08:00:00Z",
+     "source": "realite-virtuelle.com",
+     "summary": "",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "RealiteVirtuelle.com",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qSHd4cWZlT0hJMm1ueXNsaUFzYUlscUN0azJKMjRjcG5rUWVMWlp2eFFKdWdvZHdoNEp1c3NhR0dWTEozT0Mxc2lpQjBpVVk3d2RBeEVDX3k3bWVF?oc=5"
+      },
+      {
+       "source": "games.gg",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdWIwRlJfa19jTUhSb1BvNEo0NzJBalp4bXNYM0twaVNBWTB3Z2pGZXhWTGQ1cjFLUGp0OUF2NWhobVd1em1jcDB6bmUwSTA2Q1NMUzdHQXcyZ2FrQkhLUHYydnZNczRQT3NqNmFzRnlUZHhWTWJ6eVNvTUs4SVFmbDUwM1lEdF9kXzRYSFdIQ3pEMDNfdkdaeHFFNF9mazluMVFBWA?oc=5"
+      },
+      {
+       "source": "RealiteVirtuelle.com",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR3ZnbkNmNkhtc0ExYXFOMzcyRmw1TDFPQVhJSVV5dmN0Vm1GS0lkZ19hNG1Dc2ZZNGNsLWE4YTN5OWp2ckZJZUZsY25xY1cxM1lQZldDaW4yaENpSlNxcG5ZTUdGVnUyb2lpdXg1SEFKbWk3X29iY2VDbkRvWEJZdFItQzhJT1ByeG82TXJ1b0RUSmxtYnE4QnVzSlYzRVhlUFdwNzFUX1BsOUxOZXJ5UVFGY3ZUS1ZhTTBCc3lUTXFnbkttR3YxZw?oc=5"
+      },
+      {
+       "source": "big-n.fr",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQblF0eFFBVWJBWTAyWkstS2hmVThxcWJGYXhfY0NJYW1KQmE2V0lTUncwOUNxZEJlQVJ0clNIUk9GZVpESTFLdjlGdGFiLXNQT3dHTFp5QnJUM1R0YXkxbVlXN2ZRZzliX3k1Vk96WWxtbmFTRG50NFRHN2xNM2JtZ1FVUFZnVE53dlJ5UVpLTkc1S1RONklZSw?oc=5"
+      }
+     ],
+     "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://store.steampowered.com/news/collection/steam"
     }
    ],
-   "new_count": 3,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3611,8 +3579,8 @@
   "cves_affecting": 1,
   "exploited": 4,
   "cves_critical": 18,
-  "news": 72,
-  "new": 11,
+  "news": 71,
+  "new": 10,
   "releases_week": 7
  },
  "history": {
@@ -4361,6 +4329,7 @@
   "https://github.com/brave/brave-browser/releases/tag/v1.100.62": "2026-12-03",
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNU12OHVZbW9NZ1JTQmJHR2t1T0w0UUhiNHZSckJkUlhpRkMySE8xUzZqNjFPNldTaFJJVjAzREdGbzY3NTVNWUwxa3BwRVR6S0RGZGVlS0NOb1JmSUlmR2Eybl9sRlRLbW0wQjYzQ1Ezbl9rYVo5Z25PenRYNFBBeDd5dHJtYlJCaHZIRE1JNDVKZUdWTVNoWmtNYW5rbmM?oc=5": "2026-12-03",
   "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNUhOX0ZCNTdhSzF4clpxMFVkRWo5Ul9yenZpN1hCei1udk9LWlJfOG9OLXZyOFZmclE4TWJZQ0V5T3hoWVM3S3ZuaVJteEg5QVJqc0tpc0NodWFodnpMVm02MVRSbEJac1hOellvaGNkdG1aUlgzcWhfYXNPSWNzWDN2Nm9jTTJaZ3M3YTNScHRjVWd0YkRlLW9UT21fZTIzUkxrVzIwaU9sVVlEWld3VWpmc2NhelNtTXk1MVo1QUJFR19uYVVfUXFfN0V3ZE9rQVVEbGliNnp0YlZ0UnBnVWhEVFNIZ0tNSUZTenVwc1N5Rklndml4bjZKS09xOG8?oc=5": "2026-12-03",
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFhkNkw1WThBTHhJblFrQ21UTHhkYTUxVUNmNHBLaDE2ZF9uNUo5SXhkdDdxSzFLTTNsMG0yMlVBTzh4cllkZHhHVzNLLTQ3Z0hYeEhsRzlrd1VwMkRYN2RmdUI2djQ3eWQ4SzRabVZoaXVGMEZGZ2RzbUhtTnVOOVl2QV9jVFliWjEwc2pBTnJTaEpfekRhd0t1TTduTHF6M0Z1c1ZLN1M?oc=5": "2026-12-03"
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFhkNkw1WThBTHhJblFrQ21UTHhkYTUxVUNmNHBLaDE2ZF9uNUo5SXhkdDdxSzFLTTNsMG0yMlVBTzh4cllkZHhHVzNLLTQ3Z0hYeEhsRzlrd1VwMkRYN2RmdUI2djQ3eWQ4SzRabVZoaXVGMEZGZ2RzbUhtTnVOOVl2QV9jVFliWjEwc2pBTnJTaEpfekRhd0t1TTduTHF6M0Z1c1ZLN1M?oc=5": "2026-12-03",
+  "https://ubuntu.com//blog/openstack-support-cloud-modernization": "2026-12-03"
  }
 }
