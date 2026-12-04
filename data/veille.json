@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:34:50Z",
+ "generated_at": "2026-12-04T09:55:16Z",
  "threats": {
   "posts": [
    {
@@ -1062,8 +1062,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 189064,
-    "pushed": "2026-12-04T04:24:54Z",
+    "stars": 189067,
+    "pushed": "2026-12-04T09:48:48Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1101,6 +1101,15 @@
      "new": false
     },
     {
+     "title": "Coder avec une IA locale gratuite : Qwen, Ollama et OpenCode peuvent-ils remplacer Claude Code",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUNQTi1yQmFnX083b3lNTHZzTUhoeE9jSWFHY25WVzBpYXkxS2prSGd4ckxrTUNHR1ljVjBaYVk5aWdVY05GX3VVNWlTX1RmTmIxN3ZLU2w4dUtjOXhIMGRTNThPUWdXckdRbllqamVhOXVoeTZyLU9teWJ3NXh0T19VTUxnN3FPQmVaNlp0Y055NE5rd0JmOTc0ZTZLd2VNa3gwNGZlSkVBc3Z4RndSa3VYVGxtc1YxME9SSnFoOWxIWng0UlVQdU5ja2c?oc=5",
+     "date": "2026-11-24T08:00:00Z",
+     "source": "ZDNET",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Prefix Caching for Agents: Together AI + Ollama Guide",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbUJ5c2tIeURFaHdzS2ZGdEtPbGIwZzFmOXhwZDBRMFpEV3VXUXhsTFktdVBWbm5YSW5FWnl2WUlwWDhHMFIxSDdDS25YVjR6UkllNlAzX2FyUi03ZGY5TDFyalg5SmpoZ3RFUnJOb1ZLSmFOMFIxaTkxMTA5WU5SbXBGWE1COXZX?oc=5",
      "date": "2026-11-16T08:00:00Z",
@@ -1119,7 +1128,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -1148,7 +1157,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157096,
+    "stars": 157099,
     "pushed": "2026-12-04T03:39:38Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1500,6 +1509,21 @@
    ],
    "news": [
     {
+     "title": "Linux kernel patch proposes L2 cache isolation",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XVWtQTWtaRGFSSEtseTdRcm0wVy1WXzhGOHU0NVMxRGJKX3A5R3Y0cVd6OTEzRkpLTFU1TkR1V3RnbmJRSmdaZ3F0RkxaLUhkVDFtZ3JsMnZkS0M2b01SZjFwYUw3cF82b2lLQldVUXhlQUQtM1Zrd3FDM2I?oc=5",
+     "date": "2026-12-04T09:38:27Z",
+     "source": "NeoTeo",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNzI3WVltM01QalVrZWRwcDNTNDJxaGF6LW9rbW52REkzNnJRbm5samNKLWVJbGkxNnBpNEdnSmdNS2dHQllzdUxOZldIMWdaVEVsT2pkWWFKSDdXWmtmMmM5Y21vdjJTcm4zaHlPYXFXM1dxVGdpRlVUenNOeV9jT2JFT3BhRk5jOU1vanNwWFU?oc=5"
+      }
+     ],
+     "new": true
+    },
+    {
      "title": "OpenZFS 2.4.5 Released with Linux Kernel 7.3 Support",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96YXhLOTN1MmVSQ1FsWUMwU0pHVDNjM2J6SmFST0RhVkFiM3BQZ3dPYThkS2pCQ1Q5NDBOMEFvcVlRZVNORElROWxmM2w4eDdmQUR4N2xrWGxxZHB6QTZBZ1BHcUxFXzRiZFRnaExsZWgteFJLdzFULTBEWk90Q28?oc=5",
      "date": "2026-12-03T22:27:22Z",
@@ -1542,6 +1566,10 @@
       {
        "source": "IT-Connect",
        "url": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/"
+      },
+      {
+       "source": "Meteora Web",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeEh3dXUzNENWMnhfa1NIejJEalA5S1RDVGQwbkxwUnFfd0paVTVSWmd1VTdLd1Q3dEJscjhBSUJjdDJ3d3pIb1RVX1dreGhRNGFESm1SbklKOUhEUE4xblJlZG1ld05qS0RTc2pSRDBtYXVNVDl1MFZ6XzI4SWhTOE9aaGxCTUd6LWlVd0lmeGZqU0FyZHdmM0RuaGlMSWpBZU5N?oc=5"
       },
       {
        "source": "SC Media",
@@ -1587,26 +1615,16 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
-     "url": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
-     "date": "2026-11-30T15:38:19Z",
-     "source": "IT-Connect",
-     "summary": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux promet…",
-     "reference": true,
-     "ref_kind": "it",
-     "new": false
     }
    ],
-   "news_count": 32,
+   "news_count": 31,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [
     {
      "status": "cna",
@@ -1954,12 +1972,20 @@
        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR09pRG1kXzNnOVduSERhNFpKRmg1TTBUc1EzU0ZHMnJLWFFjeVoyWjNyTG41eTF1aWVYNkxqRjlIU0hFb0MwOElfeEZQcEpIQ3lnT2FRYjRfd1JkRUN3ck1CMU41SDJ5UmFGVHBHaExHOFVzdExrQTVyNmwwREdvaWlCRHJaSzlGWGtqUlpBc0h6bzd5QzZLSm9sX1dfRE5U?oc=5"
       },
       {
+       "source": "Meteora Web",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUTBGd1JzODJ3a3VqSGNlUTRUUHpsRzhpSmQtaXhKQV9YWl9ObFdYb1EtRVhPZVNPYkdPZktTcWtvUGctZGcwT1dJejhzRmljXzNSdV9oQ25nWTFRcW1zaTljN1ZTNzhER2xGcC1ER1lmLUJVZmQ2aW5GdlNwVDVkb3FaeXVZRk1h?oc=5"
+      },
+      {
        "source": "igor´sLAB",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHZkNXBRcElVMWN2V0pOVTE1VjdtUkNQRU1FVXgzcWRFTU9TeHhodlVoZ1VyOGlIWUJINXdES0o0QnNLYWdaZThMbUo0X2g5bmpQTExBUndHNU9adWZua2N6MXVWeGo2cmhRZE5Zd3R4RXVTa2pnd0wxbDAxVFJZakpGZ2F2U2VacGZRSGowNjFEcW5HbEc1OWVRWXJYNEZycC1wMkZBU0lBWUNHbXloQ1RR?oc=5"
       },
       {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaEFEVWJmOTVVTEgxQXFlSng1Y01heUs3eHZFOGNxT0hwSXNMVXBKT0FlWmFvWmEzSFpHSnFpd202TGpiVXhmRDVXX05EXzNWZV82VXo5OS1zdC1oVjUxMFZjWm14YTl0M285RTJ0dm5uWTdjUkF4UU5ScENDYkJYVE9aalYxek9sTjZyWVRKTkRXdkIxM19NYUlLTjdjdV80M0JMN3FLTnY0bFJUTVY5d2R3?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
       },
       {
        "source": "pro-gamer.fr",
@@ -1976,6 +2002,10 @@
       {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDNFVDBnNXRiUV9oNXhwSWs2RkFDLWNVWGpDQkd5T1R1dWxnaGppbHFlR2IybUFfTG5YaVdkcGgxcVNzeGZvYWN6SDRoQ2hMMWlXeW9PbFB5OWRrcG1lT1VTYUlMSjY0bFdKTUJIb3RqX0kxeVd1QzRBcFJQY0NsSg?oc=5"
+      },
+      {
+       "source": "OMG! Ubuntu",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LekkzRWp0MXN3NmNDMWFsb0RDUEpvSzVXcm85cDlQNklod3BSQmRFdXpJS0REcGd4Si1ONEhpbWdVQXM5TnpnX3Z5UnRyNkxHbVFFQVVuQ2F3RXNRUmc2SldwY3duVUwtTl9laDdiZ09BSGtVOUHSAXtBVV95cUxQZXFMVDE5cGRHWkVxWTNYNkotdHNqV1dIR0dLY0F3QmZzYzkxWWFPeHdqU0lyMFVzSlVyU25IdlpxeVNVTW5sTEh1ZjVFdUE4NUFyZVpXV1FTLXRsVUMxTDNsTzl3QUFpRWNSRnlDYzVxb0oyaG9XRFh5ejg?oc=5"
       },
       {
        "source": "next.ink",
@@ -2033,18 +2063,14 @@
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYjMtRHhocFRzSmlDeTlpcUl0NWQyX1FpRG5RNmVwY0Y0eXB0TlJ6Wk1mekRraWhEc2VPTzFmcnI1bUpfVHhMRUl3S1MtRWlzWGdGcGJqcUtjbklHdHJQU3o1WEp1SnNaRGljWTZSWkNiR0Rfa0VUaTM4aG1xUjNnXzg0Q3p1TWR6ZlRsUFlpalRJUkFSSlhDWk5PYmRXZmY1aTdv?oc=5"
       },
       {
-       "source": "SQ Magazine",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LNmRUNjBISUdidV9oVi1tSDBhSmRQRS1URXRfQ1YwQnViQTVwNi1qdVMydlpMbkR3Rk04NW9wY0pJNEEzVnB5WXR5a0dnUElZNTh1OHFnby1XN0FQVFBoTEdNWnFlWXczTGc5YUxMVDhlZkI0Rm1SSA?oc=5"
-      },
-      {
-       "source": "CSO Online",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2pWOXBJX1lGV1RxNWp6NV81Yjd6dGpJUDJsQ2JoNk9NcHczdDN2VjRHVGRXQ3FaemtxV09nY2poODBvSXNzcFJ1cTZrTTc3OW52cXQxZkpMdzNlQmZRU2ZKb3p3LXYtdVFVa3dIYldsdzVFdTFNcXkzczNIZXFjWGlRalhEcHF1aVZpYS15bG83dDVka200ZFNGREd2Vjludm1RclE4Yjl4QQ?oc=5"
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY1A0ZVFRcWtSU1R2NFM0WlEzOHJnNVdLeDZFaDB0bWZBTGxYSGh5cnpRcnc0bXY5aHlGaFVfU09vRkhja2FWc2x0eXA4VG5jeE9IckNsSzRKUDRaUDZ6c3Rha0dYVW85R2xTc1ZURXJRaktJZ2VyRkdKNEg0eDQxckIxMTFyZkNRSlNqaWJxSnZsVFJRdGtyajJtejA2d3g1?oc=5"
       }
      ],
      "new": false
     }
    ],
-   "news_count": 33,
+   "news_count": 30,
    "links": [
     {
      "label": "Site officiel",
@@ -2106,6 +2132,15 @@
      "summary": "Alpine 3.25.0 released",
      "official": true,
      "new": true
+    },
+    {
+     "title": "Alpine Linux a réinstallé son serveur GitLab après avoir frôlé la catastrophe, ce que vous devriez vérifier au plus vite",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa3FRajRLc2NmQkRDbXIweUpqcGxqbWdvQjROM0l1MFNLSXRITTA0UEFhSHJYcTVZSkMwR3V3STNrSlYyYTgwTTlHUWQtUlNkcm5mSTl0X2oxNVA5aHpPcjhkdTd4VHlfVkZuUnRuOXFsdkFfQ3VEcUZWUUZiYkY4R1VJel9RUTU1VTR3bTJud1N3eDZUU0lEeGFyWGxsVmVGNGtDbEpYUjJOYkNCaUxqZkE2aENVYjJZalFUMzlUaU84bDdqZDBrcFNZZDFFVHVOQnhGbFdKa1lRbmZnenpXSEtSbXcwWndQRXgtUDNnQ2czVHJs?oc=5",
+     "date": "2026-11-06T08:00:00Z",
+     "source": "ZDNET",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     },
     {
      "title": "It’s Alpine Linux, On A Kindle Paperwhite 3",
@@ -2170,10 +2205,6 @@
       },
       {
        "source": "BigGo Finance",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xWXk4bXR4bGduOVEzdDNhdnV1MHZsUXlER2ZuU1JDeVBPX2xaTnVlMWJtcDhtcUpwQTk5ck50N0llVTI0SkJkV1U1X1VoaHVadnYzUDZleTBEWnVnSHE0YUs0R2d4VWJvdTZTS0pST3I5eElua2c?oc=5"
-      },
-      {
-       "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51dWNmX1NqZ3I2d3QxV085M2tmX2VTSEROdG55ZGNBV2RrTVVIVGNWc1NZNXNpVVdxVTJSTWRHaGQ1emdnVlk2T2diQzVjZkF4STFFOTRxZmU0VEhkaE1YcVlkTnNnTGhVUUdVeU5RTC05RE9HaXc?oc=5"
       },
       {
@@ -2191,10 +2222,6 @@
       {
        "source": "2-Spyware",
        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NSXpYNFhlejhMREFaTEgwazZwOVl1TjBRVHNYNTR5UU1RdmtwZFhicXhOVmJrUnpwcnJkajJraW5zX0FMWDN5VTZDdzdvTVFzMk9QM1ZhY1RYYTc1TjJqaE1VUFMzRHlmNHFOVGd0X05ZaHZwZVF1ZlMtZmtpYlU?oc=5"
-      },
-      {
-       "source": "ZDNET",
-       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa3FRajRLc2NmQkRDbXIweUpqcGxqbWdvQjROM0l1MFNLSXRITTA0UEFhSHJYcTVZSkMwR3V3STNrSlYyYTgwTTlHUWQtUlNkcm5mSTl0X2oxNVA5aHpPcjhkdTd4VHlfVkZuUnRuOXFsdkFfQ3VEcUZWUUZiYkY4R1VJel9RUTU1VTR3bTJud1N3eDZUU0lEeGFyWGxsVmVGNGtDbEpYUjJOYkNCaUxqZkE2aENVYjJZalFUMzlUaU84bDdqZDBrcFNZZDFFVHVOQnhGbFdKa1lRbmZnenpXSEtSbXcwWndQRXgtUDNnQ2czVHJs?oc=5"
       },
       {
        "source": "SQ Magazine",
@@ -2241,7 +2268,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2800,6 +2827,10 @@
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5"
       },
       {
+       "source": "SC Media",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1JHQ1d3WlkwV205UmNtRVJfNXhCZktTVFdKQjU0MW9JZ0t4ZWZhZU1jWUVLbWpzWG5PMklYZ3Q5YmdSQXNmZFFmUjB6NTVfelBXak5lNlJMTGZXaVp4dVRVN3Q4bk9Ia203N0FmaXJ0U2ZqZkVVWVc5cTNBLXlYX1hFYXRDbFpWbDNSRUFuVVJEZTNhYi1Z?oc=5"
+      },
+      {
        "source": "VPNCompare",
        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQNmtRUlo4bjlQb2pCVEZnX29DRWFTUWE3RXJrbVVScXdQTDRHQ1hibDcwblNLZHFPVnQ4WElBbmRQTTNGdXM5UDhLUkd5cjRIQXZ2c2doSnBLTkVWaGN3dVptRkUxUTViTEw1NHp4VFAtelpRZDQ3WVB3?oc=5"
       },
@@ -3085,8 +3116,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40235,
-    "pushed": "2026-12-04T09:25:51Z",
+    "stars": 40236,
+    "pushed": "2026-12-04T09:54:12Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3340,7 +3371,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24394,
+    "stars": 24396,
     "pushed": "2026-12-04T04:04:04Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3404,7 +3435,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7838,
-    "pushed": "2026-12-04T09:09:53Z",
+    "pushed": "2026-12-04T09:50:17Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3486,7 +3517,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 4488,
+    "stars": 4490,
     "pushed": "2026-12-04T09:32:09Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3549,72 +3580,12 @@
        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNm1mS3F3NUo2NWpqNGJ4cktuMXFodTh4Wm1tak14R3dkb0NqU1E1aDJqT3FGLU4tWWQtZTAtcS1ra0hpbF9Od3hVblpkNkdaQTZTSjJ0REZYN281U29LcEFwRWcxTUFYOUpwM1hTbkZMX2R4a3hSWUt5TFZPNHN2YjQ5Z0FFWGY3SzBPd1RfME1aWXJmZzlWb3NtR3RZTXFQNnQ4RGh2NlNMdw?oc=5"
       },
       {
-       "source": "Martin Cid Magazine",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0JCNmpIS2dmWFVYMjVtaFhWdGMtcldfWm1JYjgySl9hWmlpeTU0NVRUYXVSZDN3U0w1cmpOcl9PZ2NwRjVSWUNxNV9Ib3dlb29NbzNMbktIYVBqdlZkN21Kdi1hNmlDOGZBRUM2dkJKVlZ4M3pYRUV2azYyYUFHWFNlQXNtcmYtNktWc25YeFQtUFJHdFpmajFmeDV5NDlyVlpqZ1laM1JYdzZLaTNUQWxR?oc=5"
-      },
-      {
        "source": "GameLuster",
        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CdVZDdEJoaWtBUDdsXzI0ZXRyTGJqNHF0eUdmb1kwNlZuYXJxRE1hX3ZkaUV0QnFveEwzNzhQanF6ZV92dHQ2SkJNWEIwWUpVdzdNYU9xU1FCQUdnYV9DWTVvZG9uQ1cyLWx2TDBtTUJZZEVhSjdTZFBB?oc=5"
       },
       {
-       "source": "games.gg",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNU12OHVZbW9NZ1JTQmJHR2t1T0w0UUhiNHZSckJkUlhpRkMySE8xUzZqNjFPNldTaFJJVjAzREdGbzY3NTVNWUwxa3BwRVR6S0RGZGVlS0NOb1JmSUlmR2Eybl9sRlRLbW0wQjYzQ1Ezbl9rYVo5Z25PenRYNFBBeDd5dHJtYlJCaHZIRE1JNDVKZUdWTVNoWmtNYW5rbmM?oc=5"
-      },
-      {
-       "source": "realite-virtuelle.com",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ0dzYXRoQno0MkNwMmxRR0xZNDAtMVJONHBRVjlPUERlRTZkUE5iNjMtUjRjRHlaT3UzWWlqMWRja0JleFdBTTFhOEZmbXNvWjRvNzNwQkMyRm4zSXRNbWZzQTNXdU9pSEtKelM2c2ZWeVFZZ1hZTWR5NFEtU2NRM1hpakRPNUpabnZqWFRzX1hBTjU1ejdlTUpDQnJYWGxEQ0VrRzJn?oc=5"
-      },
-      {
-       "source": "Notebookcheck.fr",
-       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNUhOX0ZCNTdhSzF4clpxMFVkRWo5Ul9yenZpN1hCei1udk9LWlJfOG9OLXZyOFZmclE4TWJZQ0V5T3hoWVM3S3ZuaVJteEg5QVJqc0tpc0NodWFodnpMVm02MVRSbEJac1hOellvaGNkdG1aUlgzcWhfYXNPSWNzWDN2Nm9jTTJaZ3M3YTNScHRjVWd0YkRlLW9UT21fZTIzUkxrVzIwaU9sVVlEWld3VWpmc2NhelNtTXk1MVo1QUJFR19uYVVfUXFfN0V3ZE9rQVVEbGliNnp0YlZ0UnBnVWhEVFNIZ0tNSUZTenVwc1N5Rklndml4bjZKS09xOG8?oc=5"
-      },
-      {
        "source": "jeu.video",
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NeENXN3NCZ2lTcTVqUEVGRzFpMkl1MUV1S25LeGY0Wnc0T3pwN0pPRDljcDQ0UFZwNmR6OUxEYWJCdm9EMk1Rc0kzVVg0TE1OYTBxejBaMUZUSVpPbWtIRkdRSQ?oc=5"
-      },
-      {
-       "source": "Factornews",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFRMRDdXZFZsWEF4NEppWEFZMlQ1WklTVFJ1QlN1QkVFQnVfbUlTUjZxdmdhY0ZSRVVHZzhucFBSN1Y1bUhlUVEyN0JvNkRpV2VXd0ZyN1pOTW9CNGRyelhXdEVIRWV3dGdkdDNSejBDWFNEZ1pYRWVCTVBRbDBRcEp2MFRjSFBCRGo2dlg5M2J1QkRZS3hGallpS0kzVXg5UFE1ZzZWSHQ?oc=5"
-      },
-      {
-       "source": "jeu.video",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51Z2hvQ3IyUkZRY1JGcHpPWGxrZkxZTmc5cWN5cTlxRGtTZDdPRVZjM3Q2VkR4SzUtTkxXb29BZXNEclZPMWxJal9UYi13ZFF0ZVFPUktGa1UtR1dsVExmdXV1UnB0UQ?oc=5"
-      },
-      {
-       "source": "RealiteVirtuelle.com",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qSHd4cWZlT0hJMm1ueXNsaUFzYUlscUN0azJKMjRjcG5rUWVMWlp2eFFKdWdvZHdoNEp1c3NhR0dWTEozT0Mxc2lpQjBpVVk3d2RBeEVDX3k3bWVF?oc=5"
-      },
-      {
-       "source": "games.gg",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdWIwRlJfa19jTUhSb1BvNEo0NzJBalp4bXNYM0twaVNBWTB3Z2pGZXhWTGQ1cjFLUGp0OUF2NWhobVd1em1jcDB6bmUwSTA2Q1NMUzdHQXcyZ2FrQkhLUHYydnZNczRQT3NqNmFzRnlUZHhWTWJ6eVNvTUs4SVFmbDUwM1lEdF9kXzRYSFdIQ3pEMDNfdkdaeHFFNF9mazluMVFBWA?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYk5tQnpMNGVKd2JKZTMydnlvZm5BYXNXX18xbW5uOVNMamo0WUI2cW52YWxIRzZsLWhhNlgxcUxFMUFRVFhPYkJRNWlNaDRNOTZ2UXYyMzhwdHhYbi1NNWtkV3BRNUNnUE9CaTE5eVJidUo2cFVCZFBYdi1ERkUyZjloUkVxZDhSTWc?oc=5"
-      },
-      {
-       "source": "jeu.video",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0taERzaWw2SE0yLTJKOFRXQk1SQWNUN0MtLS1GN2dOdXU0dWhMTXdldEloUVdLUXZzQkE0UjRaM3NhN25fRjRDVmVzNkRheHktRzJBMzFFTjJodmxhbkZHTHRXZw?oc=5"
-      },
-      {
-       "source": "Notebookcheck.fr",
-       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUURpcTVzR09kYWNITmgzM0NrOTM4amQ5dGRNeFB6Z1MwRy1IdXlXWVpiZ21VLU9KTU4zdjRveGtBNkxkcGIxOTN6V0ZOaVliWUhOaUtzYnB2MnR0Q0pSU25OQXBWejlWMFZhRmtXa1lnUnQxc0hKemNUVlNFcVFSX1dzZU94S0hwemdRYUFyUmoxWGdZcWlDNGVjOG1QZVd4U2hwQXpTNElTejBXQVhtTnR0ckZtT3Y2VkU5a2FVSGkyNDZEZVdoY2h2YmtJWGZSOVNFQ1B6eE1uS0FNcGZ5bDNtNm1MaDhDYmoxZ0FzSQ?oc=5"
-      },
-      {
-       "source": "games.gg",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS3lLYXp6TThMLVByeFNXeGs4NEx5NTYwbnliVmltWExUQjdHb05xTnJPRVAzdk0zVkJZNkpUd3JkVDVuQVR5OGcxcngwNnZDZ2hzY3NERzUxZTBkZEpReE1aZngzenU2Qm9DMEJxSnAzSDdpa0hIX2tfNjBEdE1QZ01NMXNZaWhlbms1Mk1INWVrVEVHUUlmeDFiOG1sRjRzN0w4LVlmVk5qdw?oc=5"
-      },
-      {
-       "source": "big-n.fr",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0FZRXpTb0RSbUxVZ01udDY2NWU4clZBd1YyQzIya3hxTTY0NDBJRUhNUDl5cjJRWUdtZE41UGdBa0JOeGdqdkRkQWRZRi14aUZ5ZkpteTg5dGF5T3RoN3FzZlZfZHdwaVNBQzJKYl9VVk5UdGxkUEVKMHV3UW9JMGl4YmcwbjgxTmtITzA3c0M?oc=5"
-      },
-      {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObFlCWFRFNEdhUFVCcFUyUnVoU2RwU01EUlNXZkxXMEJfUE5qMWFCQmZ6Ylh5OXNIRUFSekliZGpLQU9wYzdsUHczTEp5YXZLSGNjWHJ5NTZuSlpENlhFajNiOVdPYWFWMGs2M0dmeGZxQS1uSURfM1BYTjlrV2pvaUVZNG5TelQxM21PdW16blVZZTJka1hVWktQZHV5aUw0NHJtUV9LZ0hIRnZrZV9xQ0Zn?oc=5"
-      },
-      {
-       "source": "RealiteVirtuelle.com",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR3ZnbkNmNkhtc0ExYXFOMzcyRmw1TDFPQVhJSVV5dmN0Vm1GS0lkZ19hNG1Dc2ZZNGNsLWE4YTN5OWp2ckZJZUZsY25xY1cxM1lQZldDaW4yaENpSlNxcG5ZTUdGVnUyb2lpdXg1SEFKbWk3X29iY2VDbkRvWEJZdFItQzhJT1ByeG82TXJ1b0RUSmxtYnE4QnVzSlYzRVhlUFdwNzFUX1BsOUxOZXJ5UVFGY3ZUS1ZhTTBCc3lUTXFnbkttR3YxZw?oc=5"
       }
      ],
      "new": true
@@ -3635,39 +3606,6 @@
      "new": false
     },
     {
-     "title": "Steam Néo Fest de février 2027 annulé : dates et options",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0c1dUFTSGhVRTd5amNKaHVxVHRVMnRJMmxjMXROVmZvMlRmMXBIMTBWdlY5ODFIOEJ6V2NBSlFEUjM0SnhNb0FMajVNXzlJejNFSFRWME15cm94clJGZ0pHQjVlMGxZc3FhMktoczVsdXhkSF9TeUJSbW5uRW1wRmUydl9Uc29sVUtZTlVhUlBqaGctNlNyeTlJakJ4dVU5NU13dUtsVlIzQ201TnhN?oc=5",
-     "date": "2026-12-02T00:06:34Z",
-     "source": "games.gg",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Les développeurs ont sorti 5 253 jeux sur Steam en novembre, un record absolu, dont 53 % ont indiqué avoir utilisé l’IA",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMlkwckkyZlBqUnBWQWVjSEdHZ0FxRW5vclBWWS1HVjZqYlU3Rk8wNXV0LTVoZHBFX1lRWkxPZmpRM3otcDNkY1hCMlV4NUNtTmFZeTBLcGJKV0hoNnRvLU9WWFVNNzdwRkNQVWNSRkhSUkRkUmU5Ukpsc0JFd09pdUg2Znd6b0NfY0wxNXppb1pqa0pmcjlNTm93ZGVyLWFjbVQ3bVdWZ3dNX0p2MkJYRDFEeUlmS0FQU2I0YTBpaDRBWWpzMndvVzltMkRzM19Hck40U0xjX1NxMmxmbE15bA?oc=5",
-     "date": "2026-12-01T21:22:40Z",
-     "source": "news.lavx.hu",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Valve ferme la liste d’attente de la Steam Machine de 2 To",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxeFJQa3BEWF9aVTVqTUZvMTNvREhqc1pUXzhYaUp5OUl6b2kyYkZTNk9ZQldwbXdSSjJfVFliZFVrcXlkeFU3ajB6d1NYcXRTcEhsWTN2Vmx1UWlCM3dZWk5KTGtJa0kyT3NHN2RCdVI5VnJNM3AzYQ?oc=5",
-     "date": "2026-11-21T08:00:00Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "Meteora Web",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRUh1NldPLXRTRVVQUmlTM09GY0p4Y2RjNGg5NlNaOEpwck54dmFjUWtMUl9CTGFqMi12OUpiQkRVNHd3MFhEaTlRdkN6ZzZDSHN1NHJLcTRyb2tGTGk3dXJOTWtScjF4SElSVVY0bFVyUEoxMGw2RWF1OW81bEF2b0p2ZGhwUjZLYWNaRlVSUmhnWmNQ?oc=5"
-      }
-     ],
-     "new": true
-    },
-    {
      "title": "Black Mesa : la mise à jour Anomalous Improvements apporte le support Steam Deck et des optimisations majeures",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFhkNkw1WThBTHhJblFrQ21UTHhkYTUxVUNmNHBLaDE2ZF9uNUo5SXhkdDdxSzFLTTNsMG0yMlVBTzh4cllkZHhHVzNLLTQ3Z0hYeEhsRzlrd1VwMkRYN2RmdUI2djQ3eWQ4SzRabVZoaXVGMEZGZ2RzbUhtTnVOOVl2QV9jVFliWjEwc2pBTnJTaEpfekRhd0t1TTduTHF6M0Z1c1ZLN1M?oc=5",
      "date": "2026-11-17T18:00:16Z",
@@ -3675,16 +3613,53 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "SteamOS 3.10.1 Preview : certains jeux Forza Horizon peuvent à nouveau se lancer",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tbnhVbW5nc1oxWlNDandmeFdSai1Ib05xUktLSGttUE9uN2t0YWNTMXB4SFBxLXBLcTdmdm43eDVlQmNvN29HZVlNNmZUaEJVMl9UckpWZ0dBVzJjRkY5d1VRZEhUN3Qt?oc=5",
+     "date": "2026-11-17T08:00:00Z",
+     "source": "jeu.video",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Le client Steam pour Linux est désormais 64 bits",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc1JpWjlaVHRwSFZRcmRyaTByMFhKeGRPaEF5OHlkR0dqamlaRnpwY29OLWFxUEpraElsb29iaFJBdnZUNS1GT0pkUk1iRHYzaGFVcnRNQ3U5T3lOaVdLY1AzWmNsYkNhY0xocU43T1I3YzJBNWJwM0NDLWNLSUp2OHlLQVY4aVk?oc=5",
+     "date": "2026-11-13T08:00:00Z",
+     "source": "next.ink",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Casques VR : cette mise à jour Steam Link rend vos jeux plus beaux que jamais",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ0dzYXRoQno0MkNwMmxRR0xZNDAtMVJONHBRVjlPUERlRTZkUE5iNjMtUjRjRHlaT3UzWWlqMWRja0JleFdBTTFhOEZmbXNvWjRvNzNwQkMyRm4zSXRNbWZzQTNXdU9pSEtKelM2c2ZWeVFZZ1hZTWR5NFEtU2NRM1hpakRPNUpabnZqWFRzX1hBTjU1ejdlTUpDQnJYWGxEQ0VrRzJn?oc=5",
+     "date": "2026-11-06T08:00:00Z",
+     "source": "realite-virtuelle.com",
+     "summary": "",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "RealiteVirtuelle.com",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qSHd4cWZlT0hJMm1ueXNsaUFzYUlscUN0azJKMjRjcG5rUWVMWlp2eFFKdWdvZHdoNEp1c3NhR0dWTEozT0Mxc2lpQjBpVVk3d2RBeEVDX3k3bWVF?oc=5"
+      },
+      {
+       "source": "RealiteVirtuelle.com",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR3ZnbkNmNkhtc0ExYXFOMzcyRmw1TDFPQVhJSVV5dmN0Vm1GS0lkZ19hNG1Dc2ZZNGNsLWE4YTN5OWp2ckZJZUZsY25xY1cxM1lQZldDaW4yaENpSlNxcG5ZTUdGVnUyb2lpdXg1SEFKbWk3X29iY2VDbkRvWEJZdFItQzhJT1ByeG82TXJ1b0RUSmxtYnE4QnVzSlYzRVhlUFdwNzFUX1BsOUxOZXJ5UVFGY3ZUS1ZhTTBCc3lUTXFnbkttR3YxZw?oc=5"
+      }
+     ],
+     "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://store.steampowered.com/news/collection/steam"
     }
    ],
-   "new_count": 2,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3759,7 +3734,7 @@
   "cves_affecting": 1,
   "exploited": 4,
   "cves_critical": 19,
-  "news": 77,
+  "news": 79,
   "new": 14,
   "releases_week": 8
  },
@@ -4531,6 +4506,7 @@
   "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5": "2026-12-04",
   "https://github.com/tailscale/tailscale/releases/tag/v1.106.4": "2026-12-04",
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQmhwdmhHajMybGdTLVNSNGE3OC1nNFdnZGNWTmwyTzV3VDQteXVTdUdyMnBtWENDOFhzcnVDZnozM1Z6Mml0R2gyS0tmd2FHWGxhUkhwQ2JfQkN5eXF5N2tVeEIyMVMxcjdCVFpXQi1DaGlicGdSQUtWUHBxR2VrLUE0UklPcWdUcWZFeS1Lb05BWEN0WGhnaHFEcmRNdjYtUzY5ZnV3?oc=5": "2026-12-04",
-  "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxeFJQa3BEWF9aVTVqTUZvMTNvREhqc1pUXzhYaUp5OUl6b2kyYkZTNk9ZQldwbXdSSjJfVFliZFVrcXlkeFU3ajB6d1NYcXRTcEhsWTN2Vmx1UWlCM3dZWk5KTGtJa0kyT3NHN2RCdVI5VnJNM3AzYQ?oc=5": "2026-12-04"
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxeFJQa3BEWF9aVTVqTUZvMTNvREhqc1pUXzhYaUp5OUl6b2kyYkZTNk9ZQldwbXdSSjJfVFliZFVrcXlkeFU3ajB6d1NYcXRTcEhsWTN2Vmx1UWlCM3dZWk5KTGtJa0kyT3NHN2RCdVI5VnJNM3AzYQ?oc=5": "2026-12-04",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XVWtQTWtaRGFSSEtseTdRcm0wVy1WXzhGOHU0NVMxRGJKX3A5R3Y0cVd6OTEzRkpLTFU1TkR1V3RnbmJRSmdaZ3F0RkxaLUhkVDFtZ3JsMnZkS0M2b01SZjFwYUw3cF82b2lLQldVUXhlQUQtM1Zrd3FDM2I?oc=5": "2026-12-04"
  }
 }
