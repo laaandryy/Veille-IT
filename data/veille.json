@@ -1,7 +1,29 @@
 {
- "generated_at": "2026-12-06T00:54:02Z",
+ "generated_at": "2026-12-06T08:43:57Z",
  "threats": {
   "posts": [
+   {
+    "title": "Mount Sinai Health System",
+    "group": "Redwire",
+    "date": "2026-12-06T04:30:59Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "mountsinai.org",
+    "url": "https://www.ransomware.live/id/TW91bnQgU2luYWkgSGVhbHRoIFN5c3RlbUBSZWR3aXJl",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Estes Express Lines",
+    "group": "emperador",
+    "date": "2026-12-06T01:51:22Z",
+    "country": "US",
+    "sector": "Transportation",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/RXN0ZXMgRXhwcmVzcyBMaW5lc0BlbXBlcmFkb3I=",
+    "france": false,
+    "source": "ransomware.live"
+   },
    {
     "title": "Mudajaya Group Berhad",
     "group": "lamashtu",
@@ -300,56 +322,34 @@
     "url": "https://www.ransomware.live/id/SmFzcGVyIENvdW50eSBSZW1jQHBsYXk=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "The Best 3C",
-    "group": "thegentlemen",
-    "date": "2026-12-04T19:25:12Z",
-    "country": "PT",
-    "sector": "Not Found",
-    "domain": "thebest3c.pt",
-    "url": "https://www.ransomware.live/id/VGhlIEJlc3QgM0NAdGhlZ2VudGxlbWVu",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Jacobi Group",
-    "group": "thegentlemen",
-    "date": "2026-12-04T19:24:51Z",
-    "country": null,
-    "sector": "Manufacturing",
-    "domain": "jacobi.net",
-    "url": "https://www.ransomware.live/id/SmFjb2JpIEdyb3VwQHRoZWdlbnRsZW1lbg==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 138,
+  "week_total": 137,
   "week_capped": true,
-  "sample": 138,
+  "sample": 137,
   "groups": [
    {
     "name": "n0n",
     "count": 44
    },
    {
-    "name": "m3rx",
-    "count": 18
+    "name": "alduin",
+    "count": 16
    },
    {
-    "name": "alduin",
-    "count": 17
+    "name": "m3rx",
+    "count": 16
    },
    {
     "name": "h4x0r laab",
     "count": 9
    },
    {
-    "name": "qilin",
-    "count": 5
+    "name": "redwire",
+    "count": 6
    },
    {
-    "name": "redwire",
+    "name": "qilin",
     "count": 5
    },
    {
@@ -794,24 +794,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Discord passe à Rust : une refonte majeure pour réduire la mémoire et accélérer le lancement",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MQ0E0eTZIaDg2dDVWVzR6bHZkOEZDdlZIYkY2b0V2bnUxZFMySlBXUUl6Wjdza2RrRGktUzUwYmlnSExaLTJVS0JMVFo0ZnBqbWg3TTFZSkNEWW1zTHNWN2oxblYzTDRPTjA2VXRKd3hBOHdfMVpUWEhWOEd0UQ?oc=5",
-     "date": "2026-11-06T08:00:00Z",
-     "source": "big-n.fr",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "games.gg",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHIxd1oxd1k4VHZyMlNHTGE4bElZYTVzWlAzSXFQQ29YYTNnZTRMZ1hKS0g3dWdCLUUwNHFjVTFuTk81SHJiNG01Nm8zNV94RWlWS0ZUY0pib1IwWThmTFcyX2MwSlFWN3pPQjlkWjJ2WmVsOXd1TkVSSG9CdmU5bVdCNUluZzFmdmh1QmZiaGdYMGc5dllWa3diV3gyT2hhVkE0?oc=5"
-      }
-     ],
-     "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -851,8 +836,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 23920,
-    "pushed": "2026-12-06T00:15:29Z",
+    "stars": 23922,
+    "pushed": "2026-12-06T07:21:09Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -972,7 +957,7 @@
    "category": "Outils",
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
-    "stars": 920,
+    "stars": 921,
     "pushed": "2026-12-05T16:29:02Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
@@ -1026,7 +1011,7 @@
    "category": "IA locale",
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
-    "stars": 5464,
+    "stars": 5465,
     "pushed": "2026-12-03T15:49:37Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
@@ -1097,7 +1082,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 189271,
+    "stars": 189303,
     "pushed": "2026-12-05T03:00:09Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1145,6 +1130,15 @@
      "new": false
     },
     {
+     "title": "Inkling 2 Mini Ollama Setup: Mac Requirements and PC Options",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wVy14UUw1RVVadHFrVVhSNHY2Tm1CcHFwU3lFam0zYVM4Z3hJNnRZZ3ZIbFhzZTF5YVBsR0RoLXRMOTBlUTctcF9aTktFeXNCQ21EdWx0UWJUd0ZzQmxKWjhzNWhITW1qRVNzT0o1dw?oc=5",
+     "date": "2026-11-22T08:00:00Z",
+     "source": "GitHub",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "Prefix Caching for Agents: Together AI + Ollama Guide",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbUJ5c2tIeURFaHdzS2ZGdEtPbGIwZzFmOXhwZDBRMFpEV3VXUXhsTFktdVBWbm5YSW5FWnl2WUlwWDhHMFIxSDdDS25YVjR6UkllNlAzX2FyUi03ZGY5TDFyalg5SmpoZ3RFUnJOb1ZLSmFOMFIxaTkxMTA5WU5SbXBGWE1COXZX?oc=5",
      "date": "2026-11-16T08:00:00Z",
@@ -1154,7 +1148,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -1165,7 +1159,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1183,8 +1177,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157113,
-    "pushed": "2026-12-06T00:26:28Z",
+    "stars": 157117,
+    "pushed": "2026-12-06T02:58:18Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1326,7 +1320,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72352,
+    "stars": 72354,
     "pushed": "2026-12-04T09:21:47Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1427,7 +1421,7 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -1533,25 +1527,25 @@
    "repo_meta": null,
    "releases": [
     {
-     "version": "5.15.227 (longterm)",
-     "tag": "5.15.227",
-     "date": "2026-12-01T06:45:37Z",
-     "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.15.227",
-     "new": false
+     "version": "7.3.8 (stable)",
+     "tag": "7.3.8",
+     "date": "2026-12-06T00:24:24Z",
+     "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.8",
+     "new": true
     },
     {
-     "version": "5.10.276 (longterm)",
-     "tag": "5.10.276",
-     "date": "2026-12-01T06:43:30Z",
-     "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.10.276",
-     "new": false
+     "version": "6.18.67 (longterm)",
+     "tag": "6.18.67",
+     "date": "2026-12-06T00:17:32Z",
+     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.67",
+     "new": true
     },
     {
-     "version": "7.3.7 (stable)",
-     "tag": "7.3.7",
-     "date": "2026-11-30T11:57:18Z",
-     "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.7",
-     "new": false
+     "version": "6.12.121 (longterm)",
+     "tag": "6.12.121",
+     "date": "2026-12-06T00:07:57Z",
+     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.121",
+     "new": true
     }
    ],
    "news": [
@@ -1681,7 +1675,7 @@
       },
       {
        "source": "Business Upturn",
-       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeUx3bDAycEpzb2MwYkJwdnhfaE84RXF3S3YzRW9KclVlamRvVk5kdFZmNS1QcVpDeWVTOTFMaVROcGFkOXZobEs5OFVKUGw4ZXl5NkY4Y256MlVJa0Y2TnJKLWpoZlphU1dpSGEyVEMyRE9LdFZFZVliZU1fbTNxbWFoaFlaTlM4NUEwczBlaFhuWndjTmxMRW44LWxOeWdsWlExamI0S0E3d21VRU9QQ1VLOWNnNWRyTGM4QkZxOEJZdTd3TEFKQU5ESU5jcDBBaWFFT0NWeVlZUWFLRi16X2tRb0lyTkN5ZVRYZTRFcw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNWp1dkF3dXlxaVNQNVU4eVZYR3o5b3puNjJnVFRDcHc0Q0JaZE1VamxtZnNaemg1QWxaMTdJam1YOUhlM0FocjJRdDNZNFpTS2gzVFNzbzk0U0R4cEt5VnlQUDRWQzJFX0wtdnRybk1UWkxmVU5ielFBUmZyWDdUUWZJWldxQ3RmYmFmT1BtS0FBSjZROE5kaFRUVlU5Z1hYVVVKQ2hfeVdDV21kTEtKa29CQzVBU3R2WEVLb2I1RThMbjZpaVE2NklQbGVsRmtpLURXQ1RrcU5MeWdwOVN2U1FWX0pXaFlZUVdpVUxKY0FXRndh?oc=5"
       },
       {
        "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
@@ -1725,7 +1719,7 @@
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 0,
+   "new_count": 3,
    "cves": [
     {
      "status": "cna",
@@ -2188,30 +2182,19 @@
      "source": "infoq.com",
      "summary": "",
      "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Attackers Exploit OpenSSH Password Bypass Affecting Alpine Linux",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CY0MwWEFuTkNBanVzSXFBWHpGb05kWGdRNU1fa3U5anAyd2ZHNkNYSmE5cmFoeVBrd3IzUTl3T2VsV2hlZnJBTWh2bjY4MHFfcWZpY19RV29rVU0?oc=5",
+     "date": "2026-11-10T21:20:45Z",
+     "source": "TOKENPOST",
+     "summary": "",
+     "lang": "en",
      "also": [
-      {
-       "source": "TOKENPOST",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CY0MwWEFuTkNBanVzSXFBWHpGb05kWGdRNU1fa3U5anAyd2ZHNkNYSmE5cmFoeVBrd3IzUTl3T2VsV2hlZnJBTWh2bjY4MHFfcWZpY19RV29rVU0?oc=5"
-      },
       {
        "source": "ZDNET",
        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd0hUTmJBWF9JWjJMZC00NVVnOFpIUnFJeVJITE5Xcnd0QU9sWEdOZjRtd1hUc3dWSFFPSjlxbndoQjBuYTg2YURCbkdXc19pWXZ4bVpWeTd0RHBTSnp1VzBWZldLUktBVWRtclFydVJuOE9KcFhWdzN3OHc3SmVtVEg1b2VQU29yaGY1YXpOUTF0MEIwQzNLOUFzQm1Za1ZObk15bFV2V0t1YS03VDVLbEV4Y01EQQ?oc=5"
-      },
-      {
-       "source": "next.ink",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWVotOGxQcUZuYjJHYTVhdTQ3SGplUm11TjF2c1UwSFdUQlR6WmRXbzBremVXYzZSWG9zZ1l2YkM5UERnRGhNMnhrYzRoMFI5YTBXN0U4ck9rX3ViYWF4eGE2enFMT2ZYMWdRUU04LVoyVTFhVUk5aFlrbjd1Z1BYZHllOU1WUUVtRG5SdVFvY3BpT1RsRl9BOWRSUTB4MkU1QTJpMzNTZDFoMDg?oc=5"
-      },
-      {
-       "source": "ITdaily.",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEdfVVpFNmZxdVBDNHhMZ2pHSFI5YXViYmtjNVBWNEhXXzZVS29qM1JxVV9SV3dGdTIxd0RaZ0xnSUJ0dC1iZ1E4UkgtX0FUaHN2X3VtUmI4LVZYcGt2TWJqRFNGQ3pIaXpNUkpCRm1Ia2NSOUpEb1plZUduNC1tanpzOGNiS3FJTjI0TA?oc=5"
-      },
-      {
-       "source": "StepSecurity",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGV3cnZrQjdkSGJpTXU5aWtibUpBdWNDM3dPT2JpSjdiMWpFcEpEQ0hKaXNJNmsyYUJMOFMxRGgzQkxZSl9OR3FKR2dRVEliMGtPRVJIdThXU3p3elJiOENFTC1vUUNUa2JxVkJLVFdJeDJub0RMY1JMdnZURTdjVExpR1BGM191QzFzZmlR?oc=5"
-      },
-      {
-       "source": "ShiftDelete.Net",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByUXcwM1RrT0FNY3ZXQm14WE45OHVaRDVoemQyZXJkZDgxZl9xNE1WMWNtTXR6N2t3Tm1MMWhOWHhKeDluTTBHM1FNZDlXQi1PM3lDVEMzQnVVdWM?oc=5"
       },
       {
        "source": "Foro3D",
@@ -2228,18 +2211,6 @@
       {
        "source": "2-Spyware",
        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NSXpYNFhlejhMREFaTEgwazZwOVl1TjBRVHNYNTR5UU1RdmtwZFhicXhOVmJrUnpwcnJkajJraW5zX0FMWDN5VTZDdzdvTVFzMk9QM1ZhY1RYYTc1TjJqaE1VUFMzRHlmNHFOVGd0X05ZaHZwZVF1ZlMtZmtpYlU?oc=5"
-      },
-      {
-       "source": "SQ Magazine",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjR2cwRXdkOTloOENRWjh4ZGFSdThDZGtabE1jOWFmRTQtMzEteERHVFg5WXJ3VVJWdjNjMGhMWTA0YkpFYXg5VnBUTUMxSXk3SXVrMUJ4ZjhiMmI0V1VYUmlQeGp3XzIxZ2N4RDhYUnVNWkZOVlNaVzhxWQ?oc=5"
-      },
-      {
-       "source": "Hardware Busters",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTEpnRlJQRG8xQkMydTQwMnp3ek9ZNU1XZmR2NjN4dU4wdFpQcjVZQlBGR0VRWTl1aHBmM2hBT0Z2QklfQ3RHNEw0YlZ1SFNwcFJrZUVMd09ocmxfS0FIcVZGbEFyLUpmVElwMzdwYlNvNmRGNFpBTmVraWw1SnlhUkJVa3NNLXRCck5NbUVvUkdpZ0VEeEd4QWdBZlBJMDJNWVF1MG5kV2VmSW9vVTJz?oc=5"
-      },
-      {
-       "source": "SOCRadar",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZUnAwWVhKLV9LU1YxSFZhek50V0o5M2pLSV9lcEhWeFhqa0E4N3JlemlvMDFjdFR6Z2dDNDloUFc1a3VWMXkxbWMyQV9pTElZMEY0cWVIeFlsYTJDVGQ0cVYwbHNlaF9Hcmh2ay15N2Q?oc=5"
       }
      ],
      "new": false
@@ -2252,27 +2223,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Alpine Linux a réinstallé son serveur GitLab après avoir frôlé la catastrophe, ce que vous devriez vérifier au plus vite",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa3FRajRLc2NmQkRDbXIweUpqcGxqbWdvQjROM0l1MFNLSXRITTA0UEFhSHJYcTVZSkMwR3V3STNrSlYyYTgwTTlHUWQtUlNkcm5mSTl0X2oxNVA5aHpPcjhkdTd4VHlfVkZuUnRuOXFsdkFfQ3VEcUZWUUZiYkY4R1VJel9RUTU1VTR3bTJud1N3eDZUU0lEeGFyWGxsVmVGNGtDbEpYUjJOYkNCaUxqZkE2aENVYjJZalFUMzlUaU84bDdqZDBrcFNZZDFFVHVOQnhGbFdKa1lRbmZnenpXSEtSbXcwWndQRXgtUDNnQ2czVHJs?oc=5",
-     "date": "2026-11-06T08:00:00Z",
-     "source": "ZDNET",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "It’s Alpine Linux, On A Kindle Paperwhite 3",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yS0xVQWZKYUx6OTdzS2VfSy1ZcHFMYnBKa3p5TzEwWWFGak1VX3JralVhZFBxa1NMOFZIWWRkWlRNbE4xY1M2emlrWWpzbk5ORVZxTlBWZUVoMkR4aHAtdDBNbGJzR3dDZ2I0Z21HaTFwQjlJdTJqM1E2OWd4OTg?oc=5",
-     "date": "2026-11-06T08:00:00Z",
-     "source": "Hackaday",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -2355,6 +2308,15 @@
    "releases": [],
    "news": [
     {
+     "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
+     "date": "2026-12-06T08:30:32Z",
+     "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "Critical Telnet Flaw Lets Hackers Gain Root Access to Ubuntu and Kali Linux Without Passwords",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fNEZyeVQ4aHlnTE40Q1pncGVvNkVfRktMZGY3b24xOFhJNktyRFdtQ1FheVJCOHlpTmlNVTNvM0swbDBvQ3g1bkJnTFdIcjJRYmpLTVcyUTRaU0lXcDNzRG40RkltY3QzZjZkenAwQdIBb0FVX3lxTE9fNEZyeVQ4aHlnTE40Q1pncGVvNkVfRktMZGY3b24xOFhJNktyRFdtQ1FheVJCOHlpTmlNVTNvM0swbDBvQ3g1bkJnTFdIcjJRYmpLTVcyUTRaU0lXcDNzRG40RkltY3QzZjZkenAwQQ?oc=5",
      "date": "2026-12-03T04:04:44Z",
@@ -2373,14 +2335,14 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2425,7 +2387,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9550,
+    "stars": 9551,
     "pushed": "2026-12-04T12:09:39Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -2573,12 +2535,6 @@
      "source": "Pasquale Pillitteri",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "StorageReview.com",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQTVWa2lMRkFJb0hfb3FCalJ5UnJQeG1SZkduUUJwT0RYZk93ckZzcm9jc1JoaEJoTlh1ZnFXbW12NUc2QnZOSVl3ZVF0aTdwRjB1WkFfYzFFOFE1SkdvNjZ2a1FlV3o5STIwRnVGSUMwVUxVeC04N0Y5QURORkpuYzd2Sm5SNENsb0tnd2lJSjJtTkZ6MGVIaEd30gGfAUFVX3lxTE84QTZFeThDQ1B1aHhWdm1PNVNhRE1qQzRRTF92SVgxaHhrYmt0OFl1a3NsNFhkR3ZEbDJYSjl1cXhQZGdDR2RPal9mSzRib2hXcVluVzdYc1Y4SXVuMVhyOFRLQ09GemhndThWWTlkRVVVMDU2RU1XcmVpd1Mzb0REQmViT1FvZkNKc2FDWGVZQy1IeG1wcHV1dFFoZjJuZw?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -2896,7 +2852,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27683,
+    "stars": 27684,
     "pushed": "2026-12-04T07:25:32Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -2950,7 +2906,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11840,
+    "stars": 11842,
     "pushed": "2026-12-05T12:38:22Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3027,8 +2983,8 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46491,
-    "pushed": "2026-12-05T05:47:58Z",
+    "stars": 46505,
+    "pushed": "2026-12-06T06:21:23Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
    },
@@ -3081,8 +3037,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40339,
-    "pushed": "2026-12-05T23:17:12Z",
+    "stars": 40369,
+    "pushed": "2026-12-06T05:21:40Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3342,6 +3298,21 @@
    ],
    "news": [
     {
+     "title": "Brave update removes hidden identifiers from Facebook and Instagram photos",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc0VPbm1yR2VlcVVpdjdNZTF2MUc5aVVKOGFVSU44aEhGZlFSbFZabzYtRVEyUXdJN1VLS1I2Rl9rN0g4akp2WHRmbE9aWTFpMk9xQ2dPendKUnY0RkIybDZUTktWSHM0SjhrS2lwSDBwQVZNRlY1N2dqODd4cC10cVM1cFQzTkxvckI2TTByRk4wT1o2ekpJbWtXcGg3UFlKMk9FMGVxZDN3bHVXSl9VVGdNZlRSaTBfbUpNWkhDT1pJSDlvTHc?oc=5",
+     "date": "2026-11-14T08:00:00Z",
+     "source": "The Daily Star",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Brave",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TWkhLbnh2SldULWN4ZWhqWmt0MjVVOVZ5NDlrOVU1M2J1ZmtKdENucVB3LTF2Mk5ReWg5MV9GRXdLMEtGVzI2a284Qy1qSktDd0dxZWwwWG5tbzRNdVJHX3pHczZhVGEzNWFOam5YSQ?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Brendan Eich: Brave CEO and JavaScript Creator",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UOEpiNnM2bUxUZzJDT3BzcGFtSGZRckowRmxSSVBUUnBZT2dlMUxPWjdpa25EYWpiNnZtWm56M0pnVVgwUjNqd1RSVWE4Y1dGSDN2WnBUbw?oc=5",
      "date": "2026-11-13T08:00:00Z",
@@ -3351,8 +3322,8 @@
      "new": false
     },
     {
-     "title": "Brave removes tracking metadata from Instagram and Facebook photos",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TWkhLbnh2SldULWN4ZWhqWmt0MjVVOVZ5NDlrOVU1M2J1ZmtKdENucVB3LTF2Mk5ReWg5MV9GRXdLMEtGVzI2a284Qy1qSktDd0dxZWwwWG5tbzRNdVJHX3pHczZhVGEzNWFOam5YSQ?oc=5",
+     "title": "The Brave Search API now accepts agentic payments via the x402 protocol",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JaFl6VFY1eUVIaEl0VXR1OXFZSmVDMmp4X2lZZHp6SWtwYWZRcER4TnkxV3RzMjFKNzhNX2lvTjNPcTk3ZWdSUUlrTU9mY0dJZ2phRDBRLUJpc2RoRmEzUg?oc=5",
      "date": "2026-11-12T08:00:00Z",
      "source": "Brave",
      "summary": "",
@@ -3389,8 +3360,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7843,
-    "pushed": "2026-12-05T22:59:07Z",
+    "stars": 7844,
+    "pushed": "2026-12-06T05:35:11Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3497,8 +3468,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 4660,
-    "pushed": "2026-12-05T03:09:58Z",
+    "stars": 4729,
+    "pushed": "2026-12-06T02:31:41Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
@@ -3556,7 +3527,7 @@
        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tYzlhZ0ZWSUxtVHNTSlBDNEd6UXloQ24wbURobXBzVTFGZDN3Rk9oRGhEd1FlWnBFbGkzSjFMSjFvbWwwa25Rd1FxbWNBM0hxcGJXQjlndmRjM1pZUm10UjhOMHNNUXktQ1UxWFB5R1pJTHU2NHFFb0FsSlM?oc=5"
       },
       {
-       "source": "gamewave",
+       "source": "Gamewave",
        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNm1mS3F3NUo2NWpqNGJ4cktuMXFodTh4Wm1tak14R3dkb0NqU1E1aDJqT3FGLU4tWWQtZTAtcS1ra0hpbF9Od3hVblpkNkdaQTZTSjJ0REZYN281U29LcEFwRWcxTUFYOUpwM1hTbkZMX2R4a3hSWUt5TFZPNHN2YjQ5Z0FFWGY3SzBPd1RfME1aWXJmZzlWb3NtR3RZTXFQNnQ4RGh2NlNMdw?oc=5"
       },
       {
@@ -3566,10 +3537,6 @@
       {
        "source": "GameLuster",
        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CdVZDdEJoaWtBUDdsXzI0ZXRyTGJqNHF0eUdmb1kwNlZuYXJxRE1hX3ZkaUV0QnFveEwzNzhQanF6ZV92dHQ2SkJNWEIwWUpVdzdNYU9xU1FCQUdnYV9DWTVvZG9uQ1cyLWx2TDBtTUJZZEVhSjdTZFBB?oc=5"
-      },
-      {
-       "source": "www.fpsnews.net",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeW5mblpvYXZfaTJfSXBLV3Y5NTRVc3hFWnd3ZVpfNG4yVktSYkxnRFJQLWg2aUV6Mk0ybVZRWEF3Qy1lM2xiR2JRWm5LRk80d3JRVHJhQWZsVWpOTDBqVDlBMzdFMEwxVGtFanlxS25qS2xJTkpJX3UzbFhyYU82ZHBJcTRCWGF5VEVyWk1IelM?oc=5"
       },
       {
        "source": "overclocking.com",
@@ -3666,7 +3633,7 @@
      "new": false
     }
    ],
-   "news_count": 11,
+   "news_count": 10,
    "links": [
     {
      "label": "Site officiel",
@@ -3748,8 +3715,8 @@
   "cves_affecting": 1,
   "exploited": 4,
   "cves_critical": 20,
-  "news": 76,
-  "new": 1,
+  "news": 77,
+  "new": 6,
   "releases_week": 9
  },
  "history": {
@@ -4535,6 +4502,11 @@
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWlzc0IyenY4OV9IdWRaLWxGaTRFd0FUNFhDYVFKQzNsTjF6a3BrRlVxeWxGTVFIVmFEckNuUl9jakwxazBTUkl4eE9fQTlMX0ktVXJmVDF4RVEyRWVraldIVGtxM1BxNTdSZkcySlJJbXBHbXFrNU5xdGtBTndYTUlpU2xTcUtKTTNJOVJPQ3BOZVBHYjIzMA?oc=5": "2026-12-05",
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGQy1PbW1xLUxielRCMVo1X3o0MWhIMHhXTHdjRHk4S3N2Q2dUdVVFei1YSXFzaVhvTDVYLWZlQ0dBRWVkT2J0Unp0c1JZeGZ0eS1vM2xn?oc=5": "2026-12-05",
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaG9GZWlOQWY4YUxxeDZhc2ltZkY4czdXRjhoYWw0Y1pWYXBZdlUzY3RlRVRtV2VnYTNIbzNoTEd3OXhzZTVIQlFPaGo1ckQ5V1FfZnYwVzJQYVRzSm9taVV4alZyUHVYSHA3ZHFBTGdVMjlRdV93cTI1WjctNUs3aHFHOTBFTzNYSFlqb3NuUGplU3BCdHhROTd2OEcwczRZRXJV?oc=5": "2026-12-05",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcG1Ma054Sk9xMV9DVTk3b3RXM3lmZHZDQTZVaW1pZXBjMElxSEdjdGRQcTBnQ19Xd2tSYVUxY0tjY2JLczZORFFCc2NJaXpXRXRXSnB4XzNLekNsdU5TcklEQWtRd29aQTBPLXdIWUgtWTV5N05wYi13VGhnZ1dENkF6ZnlYMVpFWWpiRjZER3N5UWpxNXZwY3RPUC02Y2plcmNfSGdJSktDaWZfdnh2RGln?oc=5": "2026-12-06"
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcG1Ma054Sk9xMV9DVTk3b3RXM3lmZHZDQTZVaW1pZXBjMElxSEdjdGRQcTBnQ19Xd2tSYVUxY0tjY2JLczZORFFCc2NJaXpXRXRXSnB4XzNLekNsdU5TcklEQWtRd29aQTBPLXdIWUgtWTV5N05wYi13VGhnZ1dENkF6ZnlYMVpFWWpiRjZER3N5UWpxNXZwY3RPUC02Y2plcmNfSGdJSktDaWZfdnh2RGln?oc=5": "2026-12-06",
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wVy14UUw1RVVadHFrVVhSNHY2Tm1CcHFwU3lFam0zYVM4Z3hJNnRZZ3ZIbFhzZTF5YVBsR0RoLXRMOTBlUTctcF9aTktFeXNCQ21EdWx0UWJUd0ZzQmxKWjhzNWhITW1qRVNzT0o1dw?oc=5": "2026-12-06",
+  "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.8": "2026-12-06",
+  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.67": "2026-12-06",
+  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.121": "2026-12-06",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5": "2026-12-06"
  }
 }
