@@ -1,7 +1,18 @@
 {
- "generated_at": "2026-12-05T18:54:10Z",
+ "generated_at": "2026-12-06T00:54:02Z",
  "threats": {
   "posts": [
+   {
+    "title": "Mudajaya Group Berhad",
+    "group": "lamashtu",
+    "date": "2026-12-05T19:40:31Z",
+    "country": "MY",
+    "sector": "Manufacturing",
+    "domain": "mudajaya.com",
+    "url": "https://www.ransomware.live/id/TXVkYWpheWEgR3JvdXAgQmVyaGFkQGxhbWFzaHR1",
+    "france": false,
+    "source": "ransomware.live"
+   },
    {
     "title": "Cleveland Independent School District",
     "group": "interlock",
@@ -23,24 +34,37 @@
     "source": "RansomLook"
    },
    {
-    "title": "iDocket",
-    "group": "wallstreet",
-    "date": "2026-12-05T17:18:31Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/wallstreet",
+    "title": "UNKNOWN - United States",
+    "group": "Vexy Ransomware",
+    "date": "2026-12-05T16:56:20Z",
+    "country": "US",
+    "sector": "Not Found",
+    "domain": "None",
+    "url": "https://www.ransomware.live/id/VU5LTk9XTiAtIFVuaXRlZCBTdGF0ZXNAVmV4eSBSYW5zb213YXJl",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Hunza Group",
     "group": "lamashtu",
-    "date": "2026-12-05T17:18:08Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/post/64e43e348070317fe8312b083f3aed4c",
+    "date": "2026-12-05T16:36:21Z",
+    "country": "PK",
+    "sector": "Other",
+    "domain": "hunzagroup.com",
+    "url": "https://www.ransomware.live/id/SHVuemEgR3JvdXBAbGFtYXNodHU=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
+   },
+   {
+    "title": "iDocket",
+    "group": "Wallstreet",
+    "date": "2026-12-05T15:29:09Z",
+    "country": "US",
+    "sector": "Professional Services",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/aURvY2tldEBXYWxsc3RyZWV0",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Enteracloud",
@@ -298,33 +322,11 @@
     "url": "https://www.ransomware.live/id/SmFjb2JpIEdyb3VwQHRoZWdlbnRsZW1lbg==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Banco de San Juan",
-    "group": "thegentlemen",
-    "date": "2026-12-04T19:24:31Z",
-    "country": "AR",
-    "sector": "Financial Services",
-    "domain": "bancosanjuan.com",
-    "url": "https://www.ransomware.live/id/QmFuY28gZGUgU2FuIEp1YW5AdGhlZ2VudGxlbWVu",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Jure Law Firm",
-    "group": "thegentlemen",
-    "date": "2026-12-04T19:24:10Z",
-    "country": "GR",
-    "sector": "Professional Services",
-    "domain": "jure.gr",
-    "url": "https://www.ransomware.live/id/SnVyZSBMYXcgRmlybUB0aGVnZW50bGVtZW4=",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 141,
+  "week_total": 138,
   "week_capped": true,
-  "sample": 141,
+  "sample": 138,
   "groups": [
    {
     "name": "n0n",
@@ -332,11 +334,11 @@
    },
    {
     "name": "m3rx",
-    "count": 22
+    "count": 18
    },
    {
     "name": "alduin",
-    "count": 18
+    "count": 17
    },
    {
     "name": "h4x0r laab",
@@ -776,13 +778,13 @@
    "releases": [],
    "news": [
     {
-     "title": "McDonald's débarque sur Discord pour livrer des burgers aux joueurs en pleine partie",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFNITHY1MmpOZmViR1c2ZGRVUmRVam9XV0NmOWhvVzBuWDlBUXRac3VsRnRSY0xlWDZrTzYxbVltbnFwQTI2TnJRQ1ZoOVNFZEFwa2dzSEhlS1MxMzlXX1Axa3U1QmhldjRfWk55OGJyWGpEUzhDVmtNaUl1OVVFX1A4NHhzWThqaXQyM2xDczJkbWdKQ3oxR3prbGNoVXdNM3czTFo3S1NFanhHelJPaGFvM1ZxQQ?oc=5",
-     "date": "2026-11-21T08:00:00Z",
-     "source": "FrenchBreaches",
+     "title": "Après la mort d’une ado, Discord pourra reprendre ses directs",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcG1Ma054Sk9xMV9DVTk3b3RXM3lmZHZDQTZVaW1pZXBjMElxSEdjdGRQcTBnQ19Xd2tSYVUxY0tjY2JLczZORFFCc2NJaXpXRXRXSnB4XzNLekNsdU5TcklEQWtRd29aQTBPLXdIWUgtWTV5N05wYi13VGhnZ1dENkF6ZnlYMVpFWWpiRjZER3N5UWpxNXZwY3RPUC02Y2plcmNfSGdJSktDaWZfdnh2RGln?oc=5",
+     "date": "2026-12-05T14:48:01Z",
+     "source": "L'essentiel",
      "summary": "",
      "lang": "fr",
-     "new": false
+     "new": true
     },
     {
      "title": "Discord abandonne Electron et reconstruit son application en Rust avec GPUI",
@@ -816,7 +818,7 @@
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -849,8 +851,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 23909,
-    "pushed": "2026-12-05T18:21:57Z",
+    "stars": 23920,
+    "pushed": "2026-12-06T00:15:29Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1024,7 +1026,7 @@
    "category": "IA locale",
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
-    "stars": 5463,
+    "stars": 5464,
     "pushed": "2026-12-03T15:49:37Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
@@ -1095,7 +1097,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 189241,
+    "stars": 189271,
     "pushed": "2026-12-05T03:00:09Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1131,7 +1133,7 @@
      "source": "Brief IA",
      "summary": "",
      "lang": "fr",
-     "new": true
+     "new": false
     },
     {
      "title": "Coder avec une IA locale gratuite : Qwen, Ollama et OpenCode peuvent-ils remplacer Claude Code",
@@ -1163,7 +1165,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1181,8 +1183,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157112,
-    "pushed": "2026-12-05T08:02:03Z",
+    "stars": 157113,
+    "pushed": "2026-12-06T00:26:28Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1425,7 +1427,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 12,
    "links": [
     {
      "label": "Site officiel",
@@ -1448,7 +1450,7 @@
      "score": 7.1,
      "exploited": false,
      "summary": "Sysbox special-volume synchronization did not sufficiently confine image-controlled paths or resolve symlinks within the container's root filesystem. A malicious system-container image or a root process inside a system container could redirect privileged…",
-     "new": true,
+     "new": false,
      "epss": 0.00277,
      "percentile": 0.21487
     },
@@ -1462,7 +1464,7 @@
      "score": 6.0,
      "exploited": false,
      "summary": "Sysbox-fs remount authorization could be bypassed by spoofing the mount(2) filesystem-type argument, incorrectly exempting read-only procfs/sysfs bind submounts based on their real filesystem type, combining MS_REMOUNT with move or propagation flags that…",
-     "new": true,
+     "new": false,
      "epss": 0.00193,
      "percentile": 0.09449
     },
@@ -1682,18 +1684,6 @@
        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeUx3bDAycEpzb2MwYkJwdnhfaE84RXF3S3YzRW9KclVlamRvVk5kdFZmNS1QcVpDeWVTOTFMaVROcGFkOXZobEs5OFVKUGw4ZXl5NkY4Y256MlVJa0Y2TnJKLWpoZlphU1dpSGEyVEMyRE9LdFZFZVliZU1fbTNxbWFoaFlaTlM4NUEwczBlaFhuWndjTmxMRW44LWxOeWdsWlExamI0S0E3d21VRU9QQ1VLOWNnNWRyTGM4QkZxOEJZdTd3TEFKQU5ESU5jcDBBaWFFT0NWeVlZUWFLRi16X2tRb0lyTkN5ZVRYZTRFcw?oc=5"
       },
       {
-       "source": "IT-Connect",
-       "url": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/"
-      },
-      {
-       "source": "Korben",
-       "url": "https://korben.info/unkernel-linux-webassembly.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnBQREFfeDViTS1RWU5tN3ZpbURiaTBtYkRpWmRkMjc2bExYQlRWNnhKbVYtaVpFQUZkR0VfVGJVNHpjVUJBM3QzU1hKV3BvQlFSdUxESUJ0dGt5cHd3c0JJdWJ1bU1McmF6RENibFdIWEhqQXluNVk0aElCU0I0eVJaSDFjcjBYTVRudQ?oc=5"
-      },
-      {
        "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmRZTU1fYTBIdXYxbE1XWnFYV24yYWtPeWt0clotd3FoYVEyVzlPYzlsLVVjYUl1Q0VObFk3UGt4ZmdIMTA4Rms0M1E3T1NOdDRyVVFyWC1JNkkzd19IOFVSeUxjc21ZLVJiN2tNenVYS01ROU9TVU04Q2xMQXJWTlM5OEZISGMxdXhjbmpla3dwQ185cXdj?oc=5"
       },
@@ -1704,22 +1694,6 @@
       {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODRhYmg4SEF2d3JPaldyRFpURDZZZVBUamxFZ0N0VjhlY0ZtcEVOUVdsSW1FaVhEYVE3bHdhM3ZreG45ZXllbmxJOXBMelhmWVJWMUcxS2VQTGpMX1VuN1U4bUhlLVF1eEd6clM0QmVHV29RZjlyUDNweXFiUmVtSlRwUUsyRGRxRWx3RmRn?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdFE5UFdVdGNjUFlPUU9QZExwbnRqdU9vdzBoMkJWMWpDdkhLUklCRTZFSVlGSHQ4aFRyazhURDVZb2NwUHRVU3E2eWpWcktFLWlvM2p6aF9YY2t1aXNNbk1LUjNjdmJ1T1dQVnA3cndDSzlSUFFtZk9lVmtWSHhxLUpGMTNkN3F0TjFkN3pTc3o?oc=5"
-      },
-      {
-       "source": "GIGAZINE",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6aFF4UlBoN2pXdnF2N2pUUlBrZUJ0RjdHdV9jbzNweDUzV0JEN1RranU4RUpGLUZqeW95Zms5MG90UGRFMzlUYmhnUGFFOFJEWXhxQUlWTjBqN3JwdDcyUA?oc=5"
-      },
-      {
-       "source": "GoodTechInfo",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OZ0Q0dnd4VHVSYS1rUXZmN2wyTzJ0YVJYNTBJdmFvbEw2cnp5QnFyWmRwQ1pWenJmR21LdDVzV1J5WjIzU0lZUDFXUldWcU56emllX2dRZndmeGpmcUhLME1IRE9HSTRnbnBEeTBXcXhiVnpxNldBSFlB?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaE5rQUowalBJeG5fU3d2TlpyRFRvUFNZbzFudW9ubkJpYTg1aFpydVctSVhUSnB1U1NDVXZYNjUyY2k2em1FOTA5cGhwOThrbHgwbEZjWEVvdHQ1azVvbzlWc1NyMGo0UlJHeFBXZWV6UXJZeHpHUGZ5ckFobGZUUHVNTks4RUZPMTVVdTV5XzI4ZUMyWGJWOWdGTXE0djEzSGZsLUlZOThmazVOU2N2YVNB?oc=5"
       }
      ],
      "new": false
@@ -1734,25 +1708,17 @@
      "new": false
     },
     {
-     "title": "Linux : comment connaître la version du noyau",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2ltQkNLTUZOMHVtbUZOcUNvX2UxSGVsN3ZOSG9EYUpIdnUtYktuOXJ3c1dWMEdkUWp6dXJfT0hKRVU0NS1KTzRCOElQbFBzY2xMdW43NFUzR05nbEZ3Nl9oVGtJLXhrb2thTVdXS1dkbmE2YWNlLUZYWDI5Nk9UMw?oc=5",
-     "date": "2026-12-01T11:36:56Z",
-     "source": "JustGeek",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Linus Torvalds s'emporte à propos d'un « correctif » de 41 000 li ...",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUi16akhUVkNuMEVMenVaVTc5MjNDMlIzeS1RY3FWVkVpR2pfc1hoSVEtTU02ODhIczNIYjluaHdzWFNmR19Ma1d6RWYtVEdTc2JVTm1EVmhFWHJyMGE5RXIwOGZiRTJzQ083LW1iQm9Fc3o2S1dyNzRYNXZzWEhnVDhoUm5GZ1M3VktoYnlCSDJfNlQxVHkzd2tUamJ1NGFhM0xpWFhGandlUE1HZTJnaVE2Qzh6ejhJOFpmcWN5ZVFUV0YyeTBPNGRtWE96cm9Za25pN19NQTNtVTExTnZFUVk3emdTclBlUEd0TQ?oc=5",
-     "date": "2026-11-30T17:18:25Z",
-     "source": "ZDNET",
-     "summary": "",
-     "lang": "fr",
+     "title": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
+     "url": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
+     "date": "2026-11-30T15:38:19Z",
+     "source": "IT-Connect",
+     "summary": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post nvdriver : ce pilote NVIDIA open source pour Linux promet…",
+     "reference": true,
+     "ref_kind": "it",
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -1792,6 +1758,20 @@
     {
      "status": "cna",
      "affects": null,
+     "id": "CVE-2026-142972",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142972",
+     "date": "2026-12-03T10:17:20Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: drm/amdgpu: fix the error handling of amdgpu_vm_init_entities() When initializing the immediate entity fails, amdgpu_vm_init_entities() destroys that entity which was never set up, and when…",
+     "new": false,
+     "epss": 0.00168,
+     "percentile": 0.06394
+    },
+    {
+     "status": "cna",
+     "affects": null,
      "id": "CVE-2026-142964",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142964",
      "date": "2026-12-03T10:17:19Z",
@@ -1813,20 +1793,6 @@
      "score": null,
      "exploited": false,
      "summary": "In the Linux kernel, the following vulnerability has been resolved: USB: serial: io_edgeport: fix potential fifo corruption The device buffer size is determined during open() and the driver allocates a TX FIFO of corresponding size. Add the missing sanity…",
-     "new": false,
-     "epss": 0.00173,
-     "percentile": 0.07005
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-142966",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142966",
-     "date": "2026-12-03T10:17:19Z",
-     "severity": null,
-     "score": null,
-     "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: USB: serial: io_edgeport: fix potential NULL-deref at open Do not mark the port as open until after the write FIFO has been allocated and initialised to prevent a racing interrupt completion…",
      "new": false,
      "epss": 0.00173,
      "percentile": 0.07005
@@ -1984,7 +1950,7 @@
      "new": false
     }
    ],
-   "news_count": 11,
+   "news_count": 12,
    "links": [
     {
      "label": "Site officiel",
@@ -2079,7 +2045,7 @@
        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tcVl0WGlmVUtRUldSYUZYbGFtbzFaZzZsc20xY1AxRzdkRGxlNENmU2NGN0VvVG9BZGdDVXdpWUpWVlQ2VGdsQWxlZU5lZGZWOTZEbU1rYw?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)",
@@ -2120,10 +2086,6 @@
        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTkZ6YXBPYVg4Q3NSRGw0NVdpNXdUVDRibjVnbzhpTG56dHQ3S2J2ZGJOZnluZEpxaV9wWHZpZ19IS2FmejJTZHdDNFJ1eTlDRFZ3UEh4RlcySG1PeW1nTzJJUmQwMXQ2bXpsLVZyY3pXUGVRN0tQVVF3WHhUOHlpdTZLN0tub0Qzd1hjQ3JxTQ?oc=5"
       },
       {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LMzgtT2dtRXRlNDkteXl0azF4Ym9RMGFUTV9LWVFwbURjVkViLWszSHRjQm1IWk10SDJFQ2g2ZTZ4VFJURERkZVZHMzFiRm1sTi1hbld0eXBfMkxOMTAxMkctZTdhQjNmRjJDZjFOcDRVbWdYaW5MTkRxeHpvQQ?oc=5"
-      },
-      {
        "source": "OMG! Ubuntu",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LekkzRWp0MXN3NmNDMWFsb0RDUEpvSzVXcm85cDlQNklod3BSQmRFdXpJS0REcGd4Si1ONEhpbWdVQXM5TnpnX3Z5UnRyNkxHbVFFQVVuQ2F3RXNRUmc2SldwY3duVUwtTl9laDdiZ09BSGtVOUHSAXtBVV95cUxQZXFMVDE5cGRHWkVxWTNYNkotdHNqV1dIR0dLY0F3QmZzYzkxWWFPeHdqU0lyMFVzSlVyU25IdlpxeVNVTW5sTEh1ZjVFdUE4NUFyZVpXV1FTLXRsVUMxTDNsTzl3QUFpRWNSRnlDYzVxb0oyaG9XRFh5ejg?oc=5"
       },
@@ -2162,14 +2124,14 @@
      "new": false
     }
    ],
-   "news_count": 29,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://ubuntu.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2208,7 +2170,7 @@
      "source": "9to5Linux",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "Alpine 3.25.0 released",
@@ -2317,7 +2279,7 @@
      "url": "https://alpinelinux.org/posts/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2571,7 +2533,7 @@
      "also": [
       {
        "source": "StorageReview.com",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU2EzUzNiQzRkaVduVFladk5Nb21RZmVkTTVmZkN3SGVjQUJ0OHRqUkJTMGplczNQOWVGX0wzV3F1MEx3VXpRSXp2OXpXaXh2ekpDNkRzNTRvU2Z6b2RUZ25DbTBHYktTMUlxemdSbXFmUVR3ZHpsUUh4VmRaby1wSmw1Rl81RmRrX3EyRkJuUEZfQmtVdElwTmZYOHNmVTdXbUFxVVhuX1JvVkxnMGZaQmJR0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5"
       }
      ],
      "new": false
@@ -2988,7 +2950,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11839,
+    "stars": 11840,
     "pushed": "2026-12-05T12:38:22Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3065,7 +3027,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46480,
+    "stars": 46491,
     "pushed": "2026-12-05T05:47:58Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3119,8 +3081,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40331,
-    "pushed": "2026-12-05T14:28:55Z",
+    "stars": 40339,
+    "pushed": "2026-12-05T23:17:12Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3225,7 +3187,7 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 10,
    "links": [
     {
      "label": "Site officiel",
@@ -3364,7 +3326,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24405,
+    "stars": 24407,
     "pushed": "2026-12-04T22:34:06Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3427,8 +3389,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7841,
-    "pushed": "2026-12-05T16:32:24Z",
+    "stars": 7843,
+    "pushed": "2026-12-05T22:59:07Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3535,7 +3497,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 4600,
+    "stars": 4660,
     "pushed": "2026-12-05T03:09:58Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3632,10 +3594,6 @@
       {
        "source": "jeu.video",
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NeENXN3NCZ2lTcTVqUEVGRzFpMkl1MUV1S25LeGY0Wnc0T3pwN0pPRDljcDQ0UFZwNmR6OUxEYWJCdm9EMk1Rc0kzVVg0TE1OYTBxejBaMUZUSVpPbWtIRkdRSQ?oc=5"
-      },
-      {
-       "source": "Factornews",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFRMRDdXZFZsWEF4NEppWEFZMlQ1WklTVFJ1QlN1QkVFQnVfbUlTUjZxdmdhY0ZSRVVHZzhucFBSN1Y1bUhlUVEyN0JvNkRpV2VXd0ZyN1pOTW9CNGRyelhXdEVIRWV3dGdkdDNSejBDWFNEZ1pYRWVCTVBRbDBRcEp2MFRjSFBCRGo2dlg5M2J1QkRZS3hGallpS0kzVXg5UFE1ZzZWSHQ?oc=5"
       },
       {
        "source": "jeu.video",
@@ -3790,8 +3748,8 @@
   "cves_affecting": 1,
   "exploited": 4,
   "cves_critical": 20,
-  "news": 77,
-  "new": 3,
+  "news": 76,
+  "new": 1,
   "releases_week": 9
  },
  "history": {
@@ -4576,6 +4534,7 @@
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXdXQXZXS2JfaUExMXpvWmZVSFVZOUdFa1MwOFRBdVhSdnlJOTIxdlVNUl8xdTBfalNGam1mVV9va3NEbzlOVjZpb1ZtLTFYYmRESk9ucnZsWjcyajhnMXhRMXp6emJpdDRLWmVWVW5TTVpBWE8xZTFrZW5vQjMwdkI1OF8yUkVLb3R6UnNfdExuRTdSNnJjRXNKVi0zVms1ZklNTkFSNkZ6R1FRcHc?oc=5": "2026-12-05",
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWlzc0IyenY4OV9IdWRaLWxGaTRFd0FUNFhDYVFKQzNsTjF6a3BrRlVxeWxGTVFIVmFEckNuUl9jakwxazBTUkl4eE9fQTlMX0ktVXJmVDF4RVEyRWVraldIVGtxM1BxNTdSZkcySlJJbXBHbXFrNU5xdGtBTndYTUlpU2xTcUtKTTNJOVJPQ3BOZVBHYjIzMA?oc=5": "2026-12-05",
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGQy1PbW1xLUxielRCMVo1X3o0MWhIMHhXTHdjRHk4S3N2Q2dUdVVFei1YSXFzaVhvTDVYLWZlQ0dBRWVkT2J0Unp0c1JZeGZ0eS1vM2xn?oc=5": "2026-12-05",
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaG9GZWlOQWY4YUxxeDZhc2ltZkY4czdXRjhoYWw0Y1pWYXBZdlUzY3RlRVRtV2VnYTNIbzNoTEd3OXhzZTVIQlFPaGo1ckQ5V1FfZnYwVzJQYVRzSm9taVV4alZyUHVYSHA3ZHFBTGdVMjlRdV93cTI1WjctNUs3aHFHOTBFTzNYSFlqb3NuUGplU3BCdHhROTd2OEcwczRZRXJV?oc=5": "2026-12-05"
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaG9GZWlOQWY4YUxxeDZhc2ltZkY4czdXRjhoYWw0Y1pWYXBZdlUzY3RlRVRtV2VnYTNIbzNoTEd3OXhzZTVIQlFPaGo1ckQ5V1FfZnYwVzJQYVRzSm9taVV4alZyUHVYSHA3ZHFBTGdVMjlRdV93cTI1WjctNUs3aHFHOTBFTzNYSFlqb3NuUGplU3BCdHhROTd2OEcwczRZRXJV?oc=5": "2026-12-05",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcG1Ma054Sk9xMV9DVTk3b3RXM3lmZHZDQTZVaW1pZXBjMElxSEdjdGRQcTBnQ19Xd2tSYVUxY0tjY2JLczZORFFCc2NJaXpXRXRXSnB4XzNLekNsdU5TcklEQWtRd29aQTBPLXdIWUgtWTV5N05wYi13VGhnZ1dENkF6ZnlYMVpFWWpiRjZER3N5UWpxNXZwY3RPUC02Y2plcmNfSGdJSktDaWZfdnh2RGln?oc=5": "2026-12-06"
  }
 }
