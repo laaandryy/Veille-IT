@@ -6,7 +6,7 @@ aussi disponible : voir [`deploy/README.md`](deploy/README.md).
 
 ## Fonctionnement
 
-1. Toutes les 30 minutes (à :07 et :37, GitHub pouvant retarder un passage de quelques minutes), le workflow lit `technologies.csv`.
+1. Toutes les 30 minutes (à :07 et :37), le workflow lit `technologies.csv`. Chaque passage relance lui-même le suivant, car le cron de GitHub est trop peu fiable (retards de plusieurs heures) ; le cron reste en filet de sécurité. Pour arrêter la chaîne : onglet **Actions** → **veille** → **Disable workflow**.
 2. Pour chaque technologie, `scripts/veille.py` collecte :
    - la dernière version publiée (GitHub Releases ; kernel.org pour le noyau) ;
    - les billets récents des flux officiels (RSS/Atom) ;
