@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-12T22:58:06Z",
+ "generated_at": "2026-12-13T01:29:21Z",
  "threats": {
   "posts": [
+   {
+    "title": "marchofdimes.org",
+    "group": "scarlettgroup",
+    "date": "2026-12-13T01:15:37Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/breaches#ae5b2c6f49a355097f",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Arthrex",
+    "group": "inception",
+    "date": "2026-12-13T00:14:25Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/inception",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Carvana Co.",
+    "group": "inception",
+    "date": "2026-12-13T00:14:24Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/inception",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Valmet Oyj",
     "group": "falcon",
@@ -33,24 +63,37 @@
     "source": "RansomLook"
    },
    {
-    "title": "The Recreational Group",
-    "group": "qilin",
-    "date": "2026-12-12T20:16:34Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=3711ad68-7d74-49cc-8f0b-3e08dad5535c",
-    "france": false,
-    "source": "RansomLook"
+    "title": "Charlie Crane Paris",
+    "group": "Alduin",
+    "date": "2026-12-12T20:50:09Z",
+    "country": "FR",
+    "sector": "Retail & E-Commerce",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Q2hhcmxpZSBDcmFuZSBQYXJpc0BBbGR1aW4=",
+    "france": true,
+    "source": "ransomware.live"
    },
    {
     "title": "Process Technology Solutions",
-    "group": "orova",
-    "date": "2026-12-12T20:16:32Z",
-    "country": null,
-    "sector": null,
-    "url": "http://maa2yprc5pldyr5hjn246hw7i66wdhglnostqgqkcbuh4vyyeos4xxyd.onion/mjgsyayibogmhktphg",
+    "group": "Orova",
+    "date": "2026-12-12T19:52:47Z",
+    "country": "MX",
+    "sector": "Manufacturing",
+    "domain": "www.ptsglobal.com.mx",
+    "url": "https://www.ransomware.live/id/UHJvY2VzcyBUZWNobm9sb2d5IFNvbHV0aW9uc0BPcm92YQ==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
+   },
+   {
+    "title": "The Recreational Group",
+    "group": "qilin",
+    "date": "2026-12-12T19:38:53Z",
+    "country": "US",
+    "sector": "Hospitality",
+    "domain": "www.recreationalgroup.com",
+    "url": "https://www.ransomware.live/id/VGhlIFJlY3JlYXRpb25hbCBHcm91cEBxaWxpbg==",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "State of Alberta (Canada)",
@@ -279,54 +322,11 @@
     "url": "https://www.ransomware.live/id/YWFmYXEuYWVAbG9ja2JpdDU=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Hunton Andrews Kurth",
-    "group": "SilentRansomGroup",
-    "date": "2026-12-12T08:00:22Z",
-    "country": "US",
-    "sector": "Professional Services",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/SHVudG9uIEFuZHJld3MgS3VydGhAU2lsZW50UmFuc29tR3JvdXA=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "First Stop Health",
-    "group": "Redwire",
-    "date": "2026-12-12T07:59:58Z",
-    "country": "US",
-    "sector": "Healthcare",
-    "domain": "firststophealth.com",
-    "url": "https://www.ransomware.live/id/Rmlyc3QgU3RvcCBIZWFsdGhAUmVkd2lyZQ==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Wellnite",
-    "group": "Redwire",
-    "date": "2026-12-12T07:59:21Z",
-    "country": "US",
-    "sector": "Healthcare",
-    "domain": "wellnite.com",
-    "url": "https://www.ransomware.live/id/V2VsbG5pdGVAUmVkd2lyZQ==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Green Circle Growers",
-    "group": "majinahanashi",
-    "date": "2026-12-12T07:15:00Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/majinahanashi",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 147,
+  "week_total": 148,
   "week_capped": true,
-  "sample": 147,
+  "sample": 148,
   "groups": [
    {
     "name": "the gentlemen",
@@ -363,6 +363,17 @@
   ],
   "france": [
    {
+    "title": "Charlie Crane Paris",
+    "group": "Alduin",
+    "date": "2026-12-12T20:50:09Z",
+    "country": "FR",
+    "sector": "Retail & E-Commerce",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Q2hhcmxpZSBDcmFuZSBQYXJpc0BBbGR1aW4=",
+    "france": true,
+    "source": "ransomware.live"
+   },
+   {
     "title": "cegedim.com",
     "group": "Scarlettgroup",
     "date": "2026-12-12T00:34:44Z",
@@ -375,6 +386,10 @@
    }
   ],
   "france_sectors": [
+   [
+    "Retail & E-Commerce",
+    1
+   ],
    [
     "Healthcare",
     1
@@ -754,7 +769,7 @@
      "source": "fr.qz.com",
      "summary": "",
      "lang": "fr",
-     "new": true
+     "new": false
     },
     {
      "title": "Discord Checkpoint 2026 est disponible : le guide pour retrouver votre bilan et vos statistiques",
@@ -782,7 +797,7 @@
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -829,8 +844,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24138,
-    "pushed": "2026-12-12T22:22:34Z",
+    "stars": 24140,
+    "pushed": "2026-12-13T01:28:28Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1016,7 +1031,7 @@
    "category": "IA locale",
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
-    "stars": 5488,
+    "stars": 5489,
     "pushed": "2026-12-03T15:49:37Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
@@ -1142,7 +1157,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 189992,
+    "stars": 190001,
     "pushed": "2026-12-12T18:45:36Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1182,6 +1197,15 @@
      "new": false
     },
     {
+     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
+     "date": "2026-12-10T18:50:37Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
      "date": "2026-12-10T15:10:57Z",
@@ -1215,7 +1239,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1245,7 +1269,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157245,
-    "pushed": "2026-12-12T21:16:08Z",
+    "pushed": "2026-12-13T00:30:54Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1377,7 +1401,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72373,
+    "stars": 72375,
     "pushed": "2026-12-12T18:18:03Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1406,15 +1430,6 @@
     }
    ],
    "news": [
-    {
-     "title": "La faille de Docker (CVE-2026-34040) permet de contourner les contrôles de sécurité et de prendre le contrôle des hôtes",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd0l4bHlpUUlJT20xdTRqc3dBeGZaQmxuMldKTlgwd202Z3JycHo5VlVBRUo4SnpQU0lCSV8xOUVqWk9mSzJIZkRCbzV3Y1FUWjQ4azlGZGN3RWdkWXZBX2VYd1ItbXJPRlZ0YTNUQlFYd3ZPQ0V5WXd6aXR5SmRaUVo1dlJDWmV3cllPSzZGc05PVHJYVFFoQVJ3cURoVW9JUXBoaHV4VHo3S3dPNFpOX2VGSHBROUxhS25BUTJQLWdqNWxJUDZzM0lFX0ZkWDFJVXNlLWpVR1VYbjdBeHVJRlQ3V2MwRGw0TFhmeUU0ZGJMNDA?oc=5",
-     "date": "2026-12-10T08:00:00Z",
-     "source": "eSecurity Planet",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
     {
      "title": "Ito.ai is Joining Docker",
      "url": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
@@ -1454,6 +1469,15 @@
      "new": false
     },
     {
+     "title": "Announcing Docker VMM GA",
+     "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
+     "date": "2026-12-01T14:07:23Z",
+     "source": "docker.com",
+     "summary": "Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.",
+     "official": true,
+     "new": false
+    },
+    {
      "title": "Docker patches Java4Shell and the NGINX HTTP/2 with Docker Hardened Images",
      "url": "https://www.docker.com/blog/docker-patches-java4shell-and-the-nginx-http-2-with-docker-hardened-images/",
      "date": "2026-11-19T17:38:08Z",
@@ -1463,7 +1487,7 @@
      "new": false
     }
    ],
-   "news_count": 21,
+   "news_count": 20,
    "links": [
     {
      "label": "Site officiel",
@@ -1592,13 +1616,22 @@
    ],
    "news": [
     {
-     "title": "Linux 7.4 remplace le pilote Android Binder par une version en Rust pour des milliards d’appareils",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWEw2T21WbVlxSHhxdHlGd2Zid3FydDFHcW16VTVHT0ZuOWNQMlNHbnpTcGY1LU5QVklxMTNEWDdIeEJGR2pWZ2VzVlA5WjJCVnFQM2NPVW94UE5lN0xSRi01emdIZWhMNHF4dnVmZnIwc0dXS0xWaDZPUy1mR1hST0FVZ0YzRUhzTGhlXzhCcHg3bldOUnVGSmtidWNuNElWNEhTTWRSZFNVZEhDQ2xWRU1RLXlycUZYbThxbHJwaEh2QWw4dWF5OGNn?oc=5",
-     "date": "2026-12-12T09:08:08Z",
-     "source": "news.lavx.hu",
+     "title": "Agents IA pour le noyau Linux : les cinq compétences",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMGprYVRhX0JJMGlDRjU0NXlnY3YzZGhMMnpJbjFOVEdlU0ZMcWpvY3JCVXN5bmgyTkNJTGFzVmxNeU11blJJUjlrMjA2MzVxbHpxOEEwbkZuZHBnMG5lbGo1WE9Ea3RObU1fMjA0NnVxSXBTYnR4LVFKV3phZG5JR3dkRG5jcDhhb2xPVA?oc=5",
+     "date": "2026-12-11T18:21:35Z",
+     "source": "NeoTeo",
      "summary": "",
      "lang": "fr",
-     "new": true
+     "new": false
+    },
+    {
+     "title": "Linux Kernel I/O Performance Improvements Stand Out For 2026",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xZ2Z4SmJ5T3lGQUZIWjQtaHhldzJxTWsxZjBWbjQ4RXNtSk9YSl90VU9NUFRhSms0RDlpeWItT3h1Wm1IY21ob1hpSld0SnFmRzk0NkNpRTA?oc=5",
+     "date": "2026-12-11T15:32:00Z",
+     "source": "Phoronix",
+     "summary": "",
+     "lang": "en",
+     "new": false
     },
     {
      "title": "Linux 7.5 To Land More Patches For Speeding Up The Kernel Build Process",
@@ -1649,8 +1682,16 @@
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zSjBVeXg5d2lxRTJhVUxTNVlJeGZ3eXcxMnRCRVdJcERIZ3F2M2JtUG5xRVJNNmJIanIyN0ZvdkFDb2h2ZGtpbkwyMFNfMWpkRFNpZnVyNXNzQl9YM3NoVV9EQmJjdTd00gFoQVVfeXFMTzNKMFV5eDl3aXFFMmFVTFM1WUl4Znd5dzEydEJFV0lwREhncXYzYm1QbnFFUk02YkhqcjI3Rm92QUNvaHZka2luTDIwU18xamREU2lmdXI1c3NCX1gzc2hVX0RCYmN1N3Q?oc=5"
       },
       {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObXZBb2tFcmphdHRWZGFNTGFOTkQxTmpqYjY5WWs0eHllcFVnZE5BTVlwa2VSSUIzWlE5RjJfbGY2OGtndjN2amI1MUhOYldaTGdTaUhTSmMwbUlJdFpvTFM5NjA1NTQ2aG1Ub3ZsTVNGVVE3S3R2QS0xenVJUlp3N1BGUUZ6Y3BBTVhhVmRsUGt2cVFEN1Eycy00aWNBRUpGSjJOOTJSZmlnb3pQb0dwY3hzY0wwR1VEdkcwT2xqeE5QNGFhVTVrNDZ6UTl2cDRiSVQ3Tjg3TkpTNkNRTmNIcHhBNDNnM2U2dURjbVo2NE5lYTIxNHFKbnB5NFlNb2pDVVRmSjIyZS1rdUE?oc=5"
+      },
+      {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRC1yUGZ2SHAydXo1eGRCSGhPalFOZ2QxNzJ5cVl3NnJLUUhWdFNLR0FJdUhXaVhRZDVhTzU0d0l5UEU2M0YxSlB1VXRid2Mxa2NteTRLbkREZjJOWUpIZTJtOUJRSGZaMFBWbE9peFN3UE1KQUE5ZE9lT1Q3azNCa1B5bm1sTllYQ0RGdWJJQXFHWG0zQkREVXlXVkl1Zw?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tVnl4cjh3YnF5eXA0c2xBcHZzOC1Edmw2Y3d5dHZJZm1rLUhrY3Z5bGFxU1cxUURUUVluM2tJWDF0NHNHNFpHZUtqbkNiQXo5OGRmRG5rWjlPU3FYMi1rMzhUay00MHZNUHVRTTdMSTFZUE5iX0ZrOVBYSnJNbWM?oc=5"
       },
       {
        "source": "Phoronix",
@@ -1708,15 +1749,6 @@
      "new": false
     },
     {
-     "title": "Linux Kernel Fixes 9.8 CVSS Tunnel Flaw CVE-2026-143522 in New Batch of Critical CVEs",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHlFYU9jOTE1X044ZWliM1RJek1OSGw3eF9QbHA4SFlQRXpfMTFuR2VqZHFLQzRncnR2X3FIT2NhOGdpUnlUR2lObU5wTzFKYVplVkRDaFpEUWRKNDJ2LXFnMnk4ejR2NTc5bWc2eXlOZFk0M2tBWnAzaHNPOHNURl93ckJEdTZtTGhkSQ?oc=5",
-     "date": "2026-12-07T18:36:23Z",
-     "source": "cyberkendra.com",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Fortnite débarque sur Linux grâce à une version d’Easy Anti-Cheat sans pilote noyau",
      "url": "https://www.it-connect.fr/fortnite-linux-easy-anti-cheat-v2/",
      "date": "2026-12-07T09:01:11Z",
@@ -1742,14 +1774,14 @@
      "new": false
     }
    ],
-   "news_count": 23,
+   "news_count": 22,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1970,7 +2002,7 @@
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Updated Debian 13: 13.8 released",
@@ -2004,7 +2036,7 @@
      "url": "https://www.debian.org/News/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -2082,7 +2114,7 @@
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUZtRE9vWnRBNE5qN2tFQTNkNWtpSmZWZHpuenp0MHNSSldDWTN3emY1Qkw4XzRVa1FjdE1iN3FWaEFDMVJrcW9TM3hEdjNaclNuNWZ4RDRSVzdmTXBfTjBkalJXb1ZwQWRGaEsxRzBvaHVYOVpkaWtzajdxMk9SRTU5MXBfWU9BQjdkNg?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
@@ -2129,7 +2161,7 @@
      "url": "https://ubuntu.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2806,7 +2838,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27740,
+    "stars": 27742,
     "pushed": "2026-12-10T12:17:15Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -2860,7 +2892,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11866,
+    "stars": 11865,
     "pushed": "2026-12-12T10:54:25Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -2896,7 +2928,7 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
-     "new": true
+     "new": false
     },
     {
      "title": "Your Pi-hole might be ignoring all the IPv6 devices on your network, so do a quick sanity check now",
@@ -2919,7 +2951,7 @@
      "url": "https://github.com/pi-hole/docker-pi-hole"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -2952,7 +2984,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46807,
+    "stars": 46808,
     "pushed": "2026-12-12T06:32:30Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3006,8 +3038,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40727,
-    "pushed": "2026-12-12T22:34:09Z",
+    "stars": 40730,
+    "pushed": "2026-12-13T01:29:26Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3017,7 +3049,7 @@
      "tag": "v1.106.5",
      "date": "2026-12-11T23:34:34Z",
      "url": "https://github.com/tailscale/tailscale/releases/tag/v1.106.5",
-     "new": true
+     "new": false
     },
     {
      "version": "v1.106.4",
@@ -3042,7 +3074,7 @@
      "source": "How-To Geek",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "Tailscale 1.106: A window into windows on Windows",
@@ -3113,7 +3145,7 @@
      "url": "https://github.com/tailscale/tailscale"
     }
    ],
-   "new_count": 2,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3278,7 +3310,7 @@
        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Brave Rewards Card Waitlist Surpasses 320,000 Sign-Ups",
@@ -3287,7 +3319,16 @@
      "source": "www.tokenpost.com",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
+    },
+    {
+     "title": "Brave update removes hidden identifiers from Facebook and Instagram photos",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc0VPbm1yR2VlcVVpdjdNZTF2MUc5aVVKOGFVSU44aEhGZlFSbFZabzYtRVEyUXdJN1VLS1I2Rl9rN0g4akp2WHRmbE9aWTFpMk9xQ2dPendKUnY0RkIybDZUTktWSHM0SjhrS2lwSDBwQVZNRlY1N2dqODd4cC10cVM1cFQzTkxvckI2TTByRk4wT1o2ekpJbWtXcGg3UFlKMk9FMGVxZDN3bHVXSl9VVGdNZlRSaTBfbUpNWkhDT1pJSDlvTHc?oc=5",
+     "date": "2026-11-14T08:00:00Z",
+     "source": "The Daily Star",
+     "summary": "",
+     "lang": "en",
+     "new": false
     },
     {
      "title": "Brendan Eich: Brave CEO and JavaScript Creator",
@@ -3299,7 +3340,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3310,7 +3351,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 2,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3445,7 +3486,7 @@
      "tag": "v0.38.0",
      "date": "2026-12-12T05:01:33Z",
      "url": "https://github.com/donutbrowser/donutbrowser/releases/tag/v0.38.0",
-     "new": true
+     "new": false
     },
     {
      "version": "Donut Browser v0.37.3",
@@ -3470,7 +3511,7 @@
      "url": "https://github.com/donutbrowser/donutbrowser"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3531,7 +3572,7 @@
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NeENXN3NCZ2lTcTVqUEVGRzFpMkl1MUV1S25LeGY0Wnc0T3pwN0pPRDljcDQ0UFZwNmR6OUxEYWJCdm9EMk1Rc0kzVVg0TE1OYTBxejBaMUZUSVpPbWtIRkdRSQ?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Alors que l’espoir d’avoir des nouvelles de Half-Life 3 s’amenuise, la collection The Orange Box est mise à jour dans le backend de Steam",
@@ -3570,14 +3611,14 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://store.steampowered.com/news/collection/steam"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3652,8 +3693,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 69,
-  "new": 11,
+  "news": 71,
+  "new": 0,
   "releases_week": 6
  },
  "history": {
