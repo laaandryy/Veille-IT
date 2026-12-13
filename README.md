@@ -61,8 +61,12 @@ et les revendications de rançongiciels (RansomLook + ransomware.live) sont auss
 ## En local
 
 ```bash
-python3 scripts/veille.py   # Python 3.10+, aucune dépendance
+python3 scripts/veille.py   # une collecte, Python 3.10+, aucune dépendance
 ```
+
+Pour une installation locale qui collecte **toutes les 30 minutes**, voir
+[`deploy/README.md`](deploy/README.md) : Docker (`docker compose up -d`) ou, sans Docker,
+`sudo sh deploy/install-local.sh` (minuteur systemd).
 
 Variable `VEILLE_OUT_DIR` : dossier où écrire `index.html` et `data/veille.json` (par défaut la
 racine du dépôt). L'autohébergement Docker l'utilise pour ne jamais modifier le dépôt.

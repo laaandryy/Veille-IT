@@ -37,6 +37,34 @@ pct enter 120
 `nesting=1,keyctl=1` permet à Docker de tourner dans un LXC non privilégié. Une VM Debian fait
 aussi l'affaire si tu préfères (mêmes étapes à partir de la section 2).
 
+## 2 bis. Variante sans Docker (script d'installation locale)
+
+Si tu préfères ne pas installer Docker, `install-local.sh` installe tout directement dans le
+conteneur LXC (Debian 12/13 ou Ubuntu) : le dépôt dans `/opt/veille-it`, un **minuteur systemd qui
+lance une collecte toutes les 30 minutes** (à :07 et :37, rattrapage au démarrage si la machine
+était éteinte) et nginx sur le port 8080.
+
+```bash
+apt update && apt install -y curl
+curl -fsSL https://raw.githubusercontent.com/laaandryy/Veille-IT/main/deploy/install-local.sh -o install-local.sh
+sh install-local.sh
+nano /etc/veille-it.env          # renseigner GITHUB_TOKEN (et si possible NVD_API_KEY)
+systemctl start veille-it        # collecte immédiate avec les clés
+```
+
+| Action                       | Commande                                          |
+|------------------------------|---------------------------------------------------|
+| Prochaines collectes         | `systemctl list-timers veille-it.timer`           |
+| Journal                      | `journalctl -u veille-it -f`                      |
+| Collecte immédiate           | `systemctl start veille-it`                       |
+| Changer l'intervalle         | `VEILLE_INTERVAL_MINUTES=15 sh install-local.sh`  |
+| Mettre à jour l'installation | `sh install-local.sh` (relançable sans risque)    |
+| Désinstaller                 | `sh install-local.sh --desinstaller`              |
+
+Le site généré est dans `/var/www/veille-it`. Pour le domaine, la section 3 s'applique telle quelle
+en pointant le reverse proxy vers le port 8080 (Caddy installé à part, ou `--sans-web` si tu sers
+déjà ce dossier avec ton propre serveur web).
+
 ## 2. Installer Docker et la veille (dans le conteneur)
 
 ```bash
