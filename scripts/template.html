@@ -283,7 +283,7 @@
 
 <footer class="wrap"><div class="glass">
   Généré automatiquement par la tâche planifiée <b>veille</b> à partir de <a href="technologies.csv">technologies.csv</a>.
-  Sources : GitHub Releases, kernel.org, flux officiels, Google News, IT-Connect, Korben, Cyberattaque.org, Zataz, CERT-FR, ransomware.live, RansomLook, CISA KEV, FIRST EPSS, NVD (NIST), CVE.org, endoflife.date.
+  Sources : GitHub Releases, kernel.org, flux officiels, Google News, IT-Connect, Korben, Cyberattaque.org, Zataz, CERT-FR, Hackers-Arise, ransomware.live, RansomLook, CISA KEV, FIRST EPSS, NVD (NIST), CVE.org, endoflife.date.
 </div></footer>
 
 <script>
@@ -364,7 +364,7 @@ const DATA = /*__DATA__*/null;
         <div class="t">${esc(n.title)}</div>
         <div class="meta"><span class="off">${esc(n.source)}</span>${n.date ? `<span>· ${esc(ago(n.date))}</span>` : ""}</div></a></li>`;
     return `<div class="grid">
-      <article class="card"><div class="card-head"><div><h2>Cyberattaques et alertes</h2><div class="cat">Cyberattaque.org · Zataz · CERT-FR</div></div></div>
+      <article class="card"><div class="card-head"><div><h2>Cyberattaques et alertes</h2><div class="cat">Cyberattaque.org · Zataz · CERT-FR · Hackers-Arise</div></div></div>
         ${(T.news || []).length ? `<ul class="news">${T.news.map(news).join("")}</ul>` : '<p class="empty">Aucune alerte récente collectée.</p>'}</article>
       ${(T.kev || []).length ? `<article class="card"><div class="card-head"><div><h2>Failles activement exploitées</h2><div class="cat">Derniers ajouts au catalogue CISA KEV</div></div></div>
         <ul class="cves">${T.kev.map((k) => kevItem(k, true)).join("")}</ul>
