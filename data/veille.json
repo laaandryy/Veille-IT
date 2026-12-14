@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:37:08Z",
+ "generated_at": "2026-12-14T23:07:10Z",
  "threats": {
   "posts": [
    {
@@ -111,6 +111,17 @@
     "url": "https://www.ransomlook.io/leak/smbtrials/",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Nelson Mullins Riley & Scarborough",
+    "group": "Syntax",
+    "date": "2026-12-14T18:35:32Z",
+    "country": "US",
+    "sector": "Professional Services",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/TmVsc29uIE11bGxpbnMgUmlsZXkgJiBTY2FyYm9yb3VnaEBTeW50YXg=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "zacco.com",
@@ -305,21 +316,11 @@
     "url": "https://www.ransomlook.io/group/gargona",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "etrann.com",
-    "group": "gargona",
-    "date": "2026-12-14T17:48:36Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/gargona",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 148,
+  "week_total": 149,
   "week_capped": true,
-  "sample": 148,
+  "sample": 149,
   "groups": [
    {
     "name": "2027 dataleaks",
@@ -1214,8 +1215,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190173,
-    "pushed": "2026-12-14T22:34:01Z",
+    "stars": 190166,
+    "pushed": "2026-12-14T22:58:39Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1449,7 +1450,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72381,
+    "stars": 72382,
     "pushed": "2026-12-14T17:49:37Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1505,6 +1506,12 @@
      "summary": "Ce tutoriel explique comment effectuer l'installation de Nextcloud avec Docker et Docker Compose pour auto-héberger cette solution collaborative open source. Le post Installer Nextcloud avec Docker : le guide pas à pas…",
      "reference": true,
      "ref_kind": "it",
+     "also": [
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXl4RUpPeTdZLWk1UWdEb1hocW16djFGcU5LZEplRlkxVU90Y3c5YVRuZTJMNW5QOEJsODdDcXppM3AxZzc2U2c4Y2Z3X0N3SnVBdEw1VENVZEJyVWxfTUJOWHA1dkwxUXNoT1VySzNMZXVFaXRUbzUtdmtydHEzWFFSUzkyMFB3QjNPT1VzcHFyWTNoRmhOSXFGdXYxdEpqWDJVQWx2cEZpVzVYZ3Y4?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -1664,17 +1671,13 @@
    ],
    "news": [
     {
-     "title": "Wildcat Lake-R emerges in Linux kernel patches",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2Qzd3Vsc0ZuOWJYQk1jUFREaTNFdVBvZmZJOUVLcUMzbnRCT3ZGdXNwM3U1WWlTbHdCb3FncGtTdTZ1ajE1WTdKUUpQU1hvdTJnWklYQW42NE4xNGNFelpGT3BoNkp2ZEM2SHBwVzV5c0hfWF9DUHB4bE5pd0V5M3ZNX1dPMDFLQUhLR2ltRnViUkR3WE9iaWwwTVVNUQ?oc=5",
-     "date": "2026-12-11T08:00:00Z",
-     "source": "Foro3D",
+     "title": "Linux 7.5 To Land More Patches For Speeding Up The Kernel Build Process",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5",
+     "date": "2026-12-10T12:59:00Z",
+     "source": "Phoronix",
      "summary": "",
      "lang": "en",
      "also": [
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5"
-      },
       {
        "source": "Rescana",
        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU3B4QXdkd3lLWEJFRDA0MldUMDdoR0Z3QzB6R29lYW8teVJKZWJjV21JVGRFUVlUREFERi1RclFFX3NhM1dXVmU2VlluSHRZR2t0WTRMc1lmMlVudVJxelBpUkl2ejVzN25zc3NpTHY0bGtYM0U4NUpWRWVyZmc2clhxcmg4TnhNQ3Q2WG9DVHRmd202WVNFN1hjcGhBM0lmZVJ6c25zSHFPTWpHZF9HS1dQdmJFTHBMZWx3MFM0YmVjTHFDNnNRWFZn?oc=5"
@@ -1768,7 +1771,7 @@
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90YkZtMkJ6VE95Q2dDamw0RGgxZ3YxWXJYWXAtWVpDNTZvdWUtMUFvSGRUVEV1b3M1R3pYbWRaQ2hzVU9nLUxBMEVnZEFtUWtacVNOVmFHSW9lS2lMcWdxRDNmR01POFMweEZnRVNPNkZzTExHTGtlQUFaSQ?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Linux kernel patch proposes L2 cache isolation",
@@ -1820,7 +1823,7 @@
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 5,
+   "new_count": 4,
    "cves": [
     {
      "status": "cna",
@@ -2364,6 +2367,21 @@
      "new": false
     },
     {
+     "title": "Shelly 3.4.2 Arch Linux Package Manager Expands TUI Mouse Support",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5",
+     "date": "2026-11-26T08:00:00Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGpZZWtxWGxEaFFzd2hiTEF2bXRETnh3LUFrdENGc0pFY05UNmtnaWVNYUx1cDVqX3RLN3luMUNoM0RPS2J2VlI3R2g4Z2VVNjhFZnRnakpPZ0g3UWFoXzUxVF9zeVZQTjR5UU5kTVRpY2VxSHNZdzJJb1pxV3NMaTlfRHdCSG1XbzBfVnJ0bUkwSG4zZlNJamtDXzk?oc=5"
+      }
+     ],
+     "new": true
+    },
+    {
      "title": "Shelly 3.4 GUI Package Manager for Arch Linux Introduces Firmware Updates",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzhiSFRvdGRqeHplbXlUYjJiREtYLXJaTGxFa2VXVHpuLVdvM1Riby1XM2NwOU5melBCRUZMZE91U2dLREZ1dVpvNVpzejBEb29Dd25CamRkZE41UnBtWU5YcUlWdDZfdDNkblJ5dkoyQmxqc0s3RG81c1ZtUVJMUjFJLWU4OWdlaEF2SXdGM1YtVDZRYk5Wd2VvVQ?oc=5",
      "date": "2026-11-19T08:00:00Z",
@@ -2398,7 +2416,7 @@
      "url": "https://archlinux.org/news/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2570,8 +2588,8 @@
     },
     {
      "title": "Catalogic DPX 4.17 ajoute la sauvegarde Nutanix AHV, la restauration instantanée Proxmox et un serveur MCP en lecture seule.",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObHlmdTBRejN2QUJHZFJvaE5vamdocUxEQVp5QlNVRzlLRWVKbzk2UnRRZG43V1pYbjNCOE9raGNObGstVC1faDBQWnhybENyR1p1Nmtsd3RSU3Ffc1AyNDUwM0htVXdIaWJVWWRhSEp1SWlaQ1E1NnVIX09jVldVQlVDRjJSU09tekI5R2d4a1hUSkptcWRFaDFoNGpSemhEQzNZWFdR0gGrAUFVX3lxTE8xZkU2ZlJURHlveTFaZDQwazZscVlSaDhyYlI5bXhsY3JOLWZQZG53S2dOV3RzRGV0NDJjcXhyM1U0N2k0OHNJN0pveFFHRS1SOG1QVERkUnVpaGNwRkZPX19FamJhX0l0aFo1MnQ1dW5oNEc0cHpXRmlPUmdlT2ZGclVJQTdadEY0VWZud2hRMVNfT1JnSk1fNGNzdkZxdzV4eDRhTzR4NUU3MA?oc=5",
-     "date": "2026-12-11T04:41:02Z",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMWZFNmZSVER5b3kxWmQ0MGs2bHFZUmg4cmJSOW14bGNyTi1mUGRud0tnTld0c0RldDQyY3F4cjNVNDdpNDhzSTdKb3hRR0UtUjhtUFREZFJ1aWhjcEZGT19fRWpiYV9JdGhaNTJ0NXVuaDRHNHB6V0ZpT1JnZU9mRnJVSUE3WnRGNFVmbndoUTFTX09SZ0pNXzRjc3ZGcXc1eHg0YU80eDVFNzDSAasBQVVfeXFMTzFmRTZmUlREeW95MVpkNDBrNmxxWVJoOHJiUjlteGxjck4tZlBkbndLZ05XdHNEZXQ0MmNxeHIzVTQ3aTQ4c0k3Sm94UUdFLVI4bVBURGRSdWloY3BGRk9fX0VqYmFfSXRoWjUydDV1bmg0RzRweldGaU9SZ2VPZkZyVUlBN1p0RjRVZm53aFExU19PUmdKTV80Y3N2RnF3NXh4NGFPNHg1RTcw?oc=5",
+     "date": "2026-12-10T20:08:08Z",
      "source": "StorageReview.com",
      "summary": "",
      "lang": "fr",
@@ -2919,7 +2937,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27752,
+    "stars": 27753,
     "pushed": "2026-12-14T07:32:46Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -2973,7 +2991,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11866,
+    "stars": 11865,
     "pushed": "2026-12-12T10:54:25Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3065,7 +3083,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46874,
+    "stars": 46875,
     "pushed": "2026-12-14T14:47:02Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3119,8 +3137,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40792,
-    "pushed": "2026-12-14T22:29:06Z",
+    "stars": 40787,
+    "pushed": "2026-12-14T23:06:17Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3354,7 +3372,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24478,
+    "stars": 24479,
     "pushed": "2026-12-14T17:44:53Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3625,6 +3643,10 @@
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYUpoRHdYR2tZaGktZHlUZGc3Q1g5WnNFSnh2LTVlcDlwdWE2Z3pPSVAzVmlhaWtCZXFfYVhGc01hZ0czYi13TThnWkJnbk5LS3g0Vm80aU9tVVhxV0pDZEszeDhnUTBmZm9QRWROaG5MaldJNDlLaEt4eTBCQ2dEUVFnTEQtSjg?oc=5"
       },
       {
+       "source": "big-n.fr",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TZDZ3SWV2RFZVMU5UUGtWaGE3N2NmTXJWZDNPOTFZNVVZQ1JtR0lpTzN4blJLUllBWVIyR2FLZWtKVm9sWmZ3MFVqV1FWWUtfS1MxYWViYTJSLUxXLW9sQ09DR014U0N4aG1rSENORDg?oc=5"
+      },
+      {
        "source": "mobidevices.com",
        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
       },
@@ -3688,7 +3710,7 @@
      "new": false
     }
    ],
-   "news_count": 11,
+   "news_count": 10,
    "links": [
     {
      "label": "Site officiel",
@@ -3770,7 +3792,7 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 72,
+  "news": 73,
   "new": 16,
   "releases_week": 5
  },
