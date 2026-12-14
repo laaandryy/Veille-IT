@@ -1,26 +1,36 @@
-# Veille IT autohébergée (actualisation toutes les 30 min)
+# Veille IT autohébergée : Docker + tunnel Cloudflare
 
-GitHub Actions ne convient pas à une actualisation toutes les 30 minutes : les tâches planifiées y
-sont souvent retardées, et chaque passage ajouterait un commit sur `main` (48 par jour). Ici, deux
-conteneurs tournent sur ta machine :
+Installation recommandée : la veille tourne dans Docker sur ton serveur (conteneur LXC Proxmox),
+collecte les données **toutes les 30 minutes** et est publiée sur `https://it.ldoriot.fr` par un
+**tunnel Cloudflare**. Le tunnel est une connexion sortante : aucun port n'est ouvert sur la
+Livebox, ton IP publique n'apparaît nulle part, et le site reste public, sans authentification.
 
-| Conteneur           | Rôle                                                                                                   |
-|---------------------|--------------------------------------------------------------------------------------------------------|
-| `veille-generateur` | Télécharge la dernière version du dépôt, lance `scripts/veille.py`, recommence à :00 et :30.           |
-| `veille-web`        | nginx, sert `index.html` et `data/veille.json` sur le port 8080.                                       |
-| `veille-caddy`      | (profil `https`) HTTPS automatique pour `it.ldoriot.fr`, ports 80/443.                                 |
-| `veille-tunnel`     | (profil `tunnel`) tunnel Cloudflare : publication sans aucun port ouvert sur la box.                   |
+```
+ Internet ──HTTPS──▶ Cloudflare ◀──tunnel sortant── veille-tunnel ──▶ veille-web (nginx)
+                                                                          ▲
+                                         veille-generateur (toutes les 30 min) ┘ volume « site »
+```
 
-Cible : un conteneur LXC Debian sur Proxmox, servi en HTTPS sur `it.ldoriot.fr`.
+| Conteneur           | Rôle                                                                                     |
+|---------------------|------------------------------------------------------------------------------------------|
+| `veille-generateur` | Télécharge la dernière version du dépôt, lance `scripts/veille.py` à :00 et :30.         |
+| `veille-web`        | nginx, sert le site (et sur le réseau local : `http://<ip-du-serveur>:8080`).             |
+| `veille-tunnel`     | `cloudflared`, relie `it.ldoriot.fr` à `veille-web` sans port ouvert.                    |
 
 Les données (site généré, historique « déjà vu ») vivent dans le volume Docker `site` : rien n'est
 commité. Une modification de `technologies.csv` ou `sources.json` poussée sur GitHub est prise en
 compte au passage suivant, sans reconstruire l'image.
 
-## 1. Créer le conteneur LXC sur Proxmox
+**Il te faut :** un compte GitHub (jeton en lecture), un compte Cloudflare gratuit et l'accès au
+registraire de `ldoriot.fr` (pour changer ses serveurs de noms).
+
+---
+
+## Étape 1. Créer le conteneur LXC sur Proxmox
 
 Dans le shell du nœud Proxmox (*Datacenter → nœud → Shell*), en root. Adapte l'ID (`120`), le
-stockage (`local-lvm`) et l'adresse IP : une **IP fixe** est nécessaire pour la redirection de ports.
+stockage (`local-lvm`) et le réseau. Avec le tunnel, une IP fixe n'est pas obligatoire, mais elle
+est pratique pour consulter le site en local.
 
 ```bash
 pveam update
@@ -36,160 +46,168 @@ pct enter 120
 ```
 
 `nesting=1,keyctl=1` permet à Docker de tourner dans un LXC non privilégié. Une VM Debian fait
-aussi l'affaire si tu préfères (mêmes étapes à partir de la section 2).
+aussi l'affaire (mêmes étapes à partir de l'étape 2).
 
-## 2. Installer Docker et la veille (dans le conteneur)
+## Étape 2. Installer Docker et récupérer la veille
+
+Dans le conteneur :
 
 ```bash
-apt update && apt install -y curl git ca-certificates
+apt update && apt install -y curl git ca-certificates nano
 curl -fsSL https://get.docker.com | sh
 
 git clone https://github.com/laaandryy/Veille-IT.git /opt/veille
 cd /opt/veille/deploy
 cp .env.example .env
-nano .env                      # renseigner GITHUB_TOKEN (et si possible NVD_API_KEY)
-docker compose up -d --build
-docker compose logs -f veille  # suivre le premier passage (2 à 5 min), Ctrl+C pour quitter
 ```
 
-Vérifie le site depuis ton réseau local : `http://192.168.1.50:8080`. Au tout premier démarrage,
-la dernière version publiée par GitHub Actions est servie le temps que le premier passage se termine.
+## Étape 3. Préparer les clés d'API
 
-### Jeton GitHub (indispensable à 30 min)
+Ouvre `nano .env` et renseigne :
 
-Sans jeton, l'API GitHub limite à 60 requêtes par heure, et un passage en consomme une
-quarantaine (releases + infos de chaque dépôt suivi). Crée un jeton sur
-<https://github.com/settings/personal-access-tokens/new> : type *Fine-grained*, accès
-« Public repositories (read-only) », aucune permission à cocher. Colle-le dans `GITHUB_TOKEN`.
+- **`GITHUB_TOKEN`** (indispensable à 30 min) : sans jeton, l'API GitHub limite à 60 requêtes par
+  heure, et un passage en consomme une quarantaine. Crée-le sur
+  <https://github.com/settings/personal-access-tokens/new> : type *Fine-grained*, accès
+  « Public repositories (read-only) », aucune permission à cocher.
+- **`NVD_API_KEY`** (conseillée) : gratuite sur <https://nvd.nist.gov/developers/request-an-api-key>.
+  Sans clé, la collecte des CVE prend ≈ 3 min par passage ; avec, ≈ 30 s.
 
-### Clé NVD (conseillée)
+Laisse `CLOUDFLARE_TUNNEL_TOKEN` vide pour l'instant (étape 5).
 
-Gratuite sur <https://nvd.nist.gov/developers/request-an-api-key>. Sans clé, la collecte des CVE
-prend ≈ 3 min par passage (limite de débit de la NVD) ; avec, ≈ 30 s.
+## Étape 4. Mettre ldoriot.fr sur Cloudflare (une seule fois)
 
-## 2 bis. Variante sans Docker (script d'installation locale)
+1. Crée un compte sur <https://dash.cloudflare.com>, puis *Add a domain* → `ldoriot.fr` →
+   offre **Free**.
+2. Cloudflare importe les enregistrements DNS existants. Vérifie-les, surtout les **MX** si tu
+   reçois des e-mails sur ce domaine : un enregistrement oublié ici cessera de fonctionner.
+3. Chez ton registraire, remplace les serveurs de noms de `ldoriot.fr` par les deux que Cloudflare
+   indique. La bascule prend de quelques minutes à quelques heures ; Cloudflare envoie un e-mail
+   quand le domaine est actif.
 
-Si tu préfères ne pas installer Docker, `install-local.sh` installe tout directement dans le
-conteneur LXC (Debian 12/13 ou Ubuntu) : le dépôt dans `/opt/veille-it`, un **minuteur systemd qui
-lance une collecte toutes les 30 minutes** (à :07 et :37, rattrapage au démarrage si la machine
-était éteinte) et nginx sur le port 8080.
+## Étape 5. Créer le tunnel Cloudflare
+
+1. *Zero Trust → Networks → Tunnels → Create a tunnel* → type **Cloudflared** → nom `veille`.
+2. À l'étape d'installation, Cloudflare affiche une commande du type
+   `sudo cloudflared service install eyJhIjoi…`. **N'exécute pas cette commande** : copie
+   seulement le jeton (la longue chaîne qui commence par `eyJ`).
+3. Colle-le dans `.env`, et active le profil du tunnel pour que toutes les commandes `docker compose`
+   l'incluent :
+
+   ```bash
+   CLOUDFLARE_TUNNEL_TOKEN=eyJhIjoi…
+   COMPOSE_PROFILES=tunnel
+   ```
+
+4. Onglet suivant de l'assistant, **Public hostname** :
+
+   | Champ      | Valeur          |
+   |------------|-----------------|
+   | Subdomain  | `it`            |
+   | Domain     | `ldoriot.fr`    |
+   | Type       | `HTTP`          |
+   | URL        | `web:80`        |
+
+   `web` est le nom du conteneur nginx dans le réseau Docker : c'est `veille-tunnel` qui le
+   contacte, pas Cloudflare. L'enregistrement DNS `it` est créé automatiquement ; s'il en existait
+   déjà un (CNAME vers GitHub Pages), supprime-le d'abord dans *DNS → Records*.
+
+Aucune règle *Access* n'est nécessaire : sans elle, le site est public.
+
+## Étape 6. Démarrer
 
 ```bash
-apt update && apt install -y curl
-curl -fsSL https://raw.githubusercontent.com/laaandryy/Veille-IT/main/deploy/install-local.sh -o install-local.sh
-sh install-local.sh
-nano /etc/veille-it.env          # renseigner GITHUB_TOKEN (et si possible NVD_API_KEY)
-systemctl start veille-it        # collecte immédiate avec les clés
+cd /opt/veille/deploy
+docker compose up -d --build
+docker compose ps                      # 3 conteneurs « running » : generateur, web, tunnel
+docker compose logs -f cloudflared     # attendre « Registered tunnel connection », Ctrl+C
+docker compose logs -f veille          # premier passage (2 à 5 min), Ctrl+C
 ```
 
-| Action                       | Commande                                          |
-|------------------------------|---------------------------------------------------|
-| Prochaines collectes         | `systemctl list-timers veille-it.timer`           |
-| Journal                      | `journalctl -u veille-it -f`                      |
-| Collecte immédiate           | `systemctl start veille-it`                       |
-| Changer l'intervalle         | `VEILLE_INTERVAL_MINUTES=15 sh install-local.sh`  |
-| Mettre à jour l'installation | `sh install-local.sh` (relançable sans risque)    |
-| Ajouter le tunnel Cloudflare | `sh install-local.sh --tunnel="eyJ…"` (section 3 bis) |
-| Désinstaller                 | `sh install-local.sh --desinstaller`              |
+Au tout premier démarrage, la dernière version publiée sur GitHub est servie le temps que le
+premier passage se termine.
 
-Le site généré est dans `/var/www/veille-it`. Pour le domaine, la section 3 s'applique telle quelle
-en pointant le reverse proxy vers le port 8080 (Caddy installé à part, ou `--sans-web` si tu sers
-déjà ce dossier avec ton propre serveur web).
+## Étape 7. Vérifier et finaliser
 
-## 3. Basculer it.ldoriot.fr sur le serveur (HTTPS)
+1. *Zero Trust → Networks → Tunnels* : le tunnel `veille` est **Healthy**.
+2. `https://it.ldoriot.fr` affiche « Mis à jour le … » avec une heure de moins de 30 minutes.
+3. Dans *Settings → Pages* du dépôt GitHub, vide le champ *Custom domain* (et supprime le fichier
+   `CNAME` du dépôt) pour que GitHub cesse de réclamer le domaine. Le site reste disponible en
+   secours sur `https://laaandryy.github.io/Veille-IT/`.
 
-Deux façons : ouvrir les ports 80/443 de la box (ci-dessous), ou **sans rien ouvrir** avec un
-tunnel Cloudflare (section 3 bis, conseillé avec une Livebox).
+---
 
-Le domaine pointe aujourd'hui sur GitHub Pages ; le service `caddy` (profil `https`) obtient et
-renouvelle seul le certificat Let's Encrypt. L'ordre compte : la bascule DNS avant Caddy, sinon le
-certificat ne peut pas être délivré.
+## Exploitation
 
-1. **Ports** : sur pfSense (*Firewall → NAT → Port Forward*) ou sur la box, redirige les ports
-   **TCP 80 et 443** (et UDP 443 pour HTTP/3, facultatif) de l'IP publique vers `192.168.1.50`.
-   Si un autre reverse proxy occupe déjà 80/443 (Nginx Proxy Manager, Traefik…), saute les
-   étapes 1 et 3 et ajoute plutôt un hôte `it.ldoriot.fr → http://192.168.1.50:8080` dans ce proxy.
-2. **DNS** : chez ton registraire, remplace l'enregistrement actuel de `it` (CNAME vers `laaandryy.github.io` ou A vers les IP
-   `185.199.x.x` de GitHub) par
-   un enregistrement **A** `it → <ton IP publique>` (TTL court, 300 s). Vérifie avec
-   `dig +short it.ldoriot.fr` qu'il renvoie bien ton IP (quelques minutes).
-   IP publique qui change ? Mets en place un DNS dynamique chez le registraire (ou le client DDNS
-   de pfSense, *Services → Dynamic DNS*).
-3. **HTTPS** : dans le conteneur,
+Toutes les commandes se lancent dans `/opt/veille/deploy`. Grâce à `COMPOSE_PROFILES=tunnel`
+dans `.env`, le tunnel est inclus partout.
 
-   ```bash
-   cd /opt/veille/deploy
-   docker compose --profile https up -d
-   docker compose logs -f caddy   # attendre « certificate obtained successfully »
-   ```
-
-4. **Vérifier** : `https://it.ldoriot.fr` affiche « Mis à jour le … » avec une heure de moins de
-   30 min.
-5. **GitHub Pages** : dans *Settings → Pages* du dépôt, vide le champ *Custom domain* (et
-   supprime le fichier `CNAME` du dépôt) pour que GitHub cesse de réclamer le domaine. Le site
-   reste disponible en secours sur `https://laaandryy.github.io/Veille-IT/`.
-
-## 3 bis. Publier via un tunnel Cloudflare (aucun port ouvert sur la Livebox)
-
-Alternative à la section 3 : `cloudflared` ouvre une connexion **sortante** vers Cloudflare, qui
-sert `it.ldoriot.fr` en HTTPS. Aucun port n'est redirigé sur la box et ton IP publique n'apparaît
-nulle part. Sans règle Cloudflare Access, le site reste public, sans authentification.
-
-1. **Domaine sur Cloudflare** (une fois) : crée un compte sur <https://dash.cloudflare.com>,
-   *Add a domain* → `ldoriot.fr` → offre *Free*. Cloudflare importe les enregistrements existants :
-   vérifie-les (surtout les **MX** si tu reçois des e-mails sur ce domaine), puis remplace chez ton
-   registraire les serveurs de noms par les deux que Cloudflare indique. Compte quelques heures.
-2. **Créer le tunnel** : *Zero Trust → Networks → Tunnels → Create a tunnel* → type
-   *Cloudflared* → nom `veille`. À l'étape d'installation, copie la commande affichée
-   (`sudo cloudflared service install eyJ…`) : seul le jeton `eyJ…` sert.
-3. **Public hostname** (onglet suivant du même assistant) : sous-domaine `it`, domaine
-   `ldoriot.fr`, service **HTTP** et URL :
-   - installation sans Docker (`install-local.sh`) : `localhost:8080` ;
-   - installation Docker : `web:80`.
-
-   L'enregistrement DNS `it` est créé automatiquement. S'il en existait déjà un (CNAME vers
-   GitHub Pages), supprime-le d'abord dans *DNS → Records*.
-4. **Lancer le tunnel** sur le serveur :
-
-   ```bash
-   # sans Docker : guillemets obligatoires si tu colles la commande entière
-   sh install-local.sh --tunnel="eyJ…"
-   journalctl -u veille-it-tunnel -f          # attendre « Registered tunnel connection »
-
-   # avec Docker : CLOUDFLARE_TUNNEL_TOKEN=eyJ… dans .env, puis
-   docker compose --profile tunnel up -d
-   docker compose logs -f cloudflared
-   ```
-
-5. **Vérifier** : *Zero Trust → Tunnels* affiche le tunnel *Healthy* et `https://it.ldoriot.fr`
-   répond. Pense à retirer le domaine personnalisé dans *Settings → Pages* du dépôt (voir
-   section 3, étape 5).
-
-Le jeton est conservé dans `/etc/veille-it-tunnel.env` (lisible par root seulement) ; une
-réinstallation sans `--tunnel` garde le tunnel, `--sans-tunnel` le retire. Pour changer de jeton
-(tunnel recréé ou jeton régénéré), relance `install-local.sh --tunnel="eyJ…"`.
-
-Avec le tunnel, Caddy (profil `https`) et les redirections de ports sont inutiles. Tu peux aussi
-limiter nginx au réseau local en le laissant tel quel : le port 8080 n'est pas exposé sur Internet
-tant que la box ne le redirige pas.
-
-## 4. Exploitation
-
-| Action                                   | Commande                                                     |
-|------------------------------------------|--------------------------------------------------------------|
-| Voir les journaux                        | `docker compose logs -f veille`                              |
-| Forcer un passage immédiat               | `docker compose restart veille`                              |
-| Mettre à jour les fichiers de déploiement| `cd /opt/veille && git pull && cd deploy && docker compose --profile https up -d --build` |
-| Changer l'intervalle                     | `VEILLE_INTERVAL_MINUTES` dans `.env`, puis `docker compose up -d` |
-| Arrêter                                  | `docker compose --profile https down` (les données restent)  |
-| Tout effacer, historique compris         | `docker compose down -v`                                     |
+| Action                                 | Commande                                                         |
+|----------------------------------------|------------------------------------------------------------------|
+| État des conteneurs                    | `docker compose ps`                                              |
+| Journal de la collecte                 | `docker compose logs -f veille`                                  |
+| Journal du tunnel                      | `docker compose logs -f cloudflared`                             |
+| Forcer une collecte immédiate          | `docker compose restart veille`                                  |
+| Mettre à jour l'installation           | `git -C /opt/veille pull && docker compose up -d --build`        |
+| Changer le jeton du tunnel             | modifier `CLOUDFLARE_TUNNEL_TOKEN` dans `.env`, puis `docker compose up -d` |
+| Changer l'intervalle                   | `VEILLE_INTERVAL_MINUTES` dans `.env`, puis `docker compose up -d` |
+| Arrêter (les données restent)          | `docker compose down`                                            |
+| Tout effacer, historique compris       | `docker compose down -v`                                         |
 
 Un passage ne chevauche jamais le suivant : s'il dépasse l'intervalle moins une minute, il est
 interrompu et la version précédente du site reste en ligne (les fichiers sont remplacés de façon
 atomique, jamais à moitié écrits).
 
+### Dépannage
+
+| Symptôme                                         | Piste                                                                                          |
+|--------------------------------------------------|------------------------------------------------------------------------------------------------|
+| `veille-tunnel` redémarre en boucle              | Jeton absent ou incomplet dans `.env` : `docker compose logs cloudflared`.                     |
+| Tunnel *Healthy* mais erreur 502 sur le site     | URL du *Public hostname* : `web:80` en HTTP (pas `localhost`, pas HTTPS).                       |
+| Erreur 1033 / DNS introuvable                    | Le domaine n'est pas encore actif sur Cloudflare, ou l'ancien enregistrement `it` existe encore. |
+| Le site ne se met pas à jour                     | `docker compose logs veille` ; sans `GITHUB_TOKEN`, la limite de l'API GitHub est vite atteinte. |
+| Docker refuse de démarrer dans le LXC            | Options `nesting=1,keyctl=1` du conteneur (étape 1), puis redémarrer le LXC.                    |
+
+---
+
+## Autres façons d'installer
+
+### Sans Docker (script d'installation locale)
+
+`install-local.sh` installe tout directement dans le LXC (Debian 12/13 ou Ubuntu) : le dépôt dans
+`/opt/veille-it`, un minuteur systemd qui collecte toutes les 30 minutes (à :07 et :37), nginx sur
+le port 8080 et, en option, le tunnel Cloudflare. Étapes 4 et 5 identiques, avec l'URL
+`localhost:8080` dans le *Public hostname*.
+
+```bash
+apt update && apt install -y curl
+curl -fsSL https://raw.githubusercontent.com/laaandryy/Veille-IT/main/deploy/install-local.sh -o install-local.sh
+sh install-local.sh --tunnel="eyJ…"   # guillemets obligatoires si tu colles la commande entière
+nano /etc/veille-it.env               # GITHUB_TOKEN (et NVD_API_KEY)
+systemctl start veille-it             # collecte immédiate avec les clés
+```
+
+| Action                       | Commande                                          |
+|------------------------------|---------------------------------------------------|
+| Prochaines collectes         | `systemctl list-timers veille-it.timer`           |
+| Journaux                     | `journalctl -u veille-it -f` / `journalctl -u veille-it-tunnel -f` |
+| Collecte immédiate           | `systemctl start veille-it`                       |
+| Mettre à jour                | `sh install-local.sh` (garde le tunnel)           |
+| Retirer le tunnel            | `sh install-local.sh --sans-tunnel`               |
+| Désinstaller                 | `sh install-local.sh --desinstaller`              |
+
+### Sans Cloudflare : ports ouverts et HTTPS par Caddy
+
+Si tu préfères ne pas passer par Cloudflare, le profil `https` lance Caddy, qui obtient seul un
+certificat Let's Encrypt. Il faut alors exposer le serveur :
+
+1. Sur la box (ou pfSense), rediriger les ports **TCP 80 et 443** vers l'IP du LXC.
+2. Chez le registraire, remplacer l'enregistrement `it` par un enregistrement **A** vers ton IP
+   publique (DNS dynamique si elle change).
+3. `COMPOSE_PROFILES=https` dans `.env` (à la place de `tunnel`), puis `docker compose up -d` et
+   `docker compose logs -f caddy` jusqu'à « certificate obtained successfully ».
+
 ## Et GitHub Actions ?
 
-Le workflow quotidien peut rester actif : il garde une copie à jour sur GitHub Pages (secours si
-la machine est éteinte) et dans le dépôt, qui sert d'amorce au premier démarrage. Tu peux aussi
-le désactiver depuis l'onglet *Actions* si tu n'en veux plus.
+Le workflow du dépôt peut rester actif : il garde une copie à jour sur GitHub Pages (secours si le
+serveur est éteint) et dans le dépôt, qui sert d'amorce au premier démarrage. Tu peux aussi le
+désactiver depuis l'onglet *Actions* si tu n'en veux plus.
