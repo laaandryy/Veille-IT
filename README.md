@@ -6,7 +6,7 @@ aussi disponible : voir [`deploy/README.md`](deploy/README.md).
 
 ## Fonctionnement
 
-1. Toutes les 30 minutes (à :07 et :37, GitHub pouvant retarder un passage de quelques minutes), le workflow lit `technologies.csv`.
+1. Toutes les 30 minutes (à :07 et :37), le workflow lit `technologies.csv`. Chaque passage relance lui-même le suivant, car le cron de GitHub est trop peu fiable (retards de plusieurs heures) ; le cron reste en filet de sécurité. Pour arrêter la chaîne : onglet **Actions** → **veille** → **Disable workflow**.
 2. Pour chaque technologie, `scripts/veille.py` collecte :
    - la dernière version publiée (GitHub Releases ; kernel.org pour le noyau) ;
    - les billets récents des flux officiels (RSS/Atom) ;
@@ -61,8 +61,12 @@ et les revendications de rançongiciels (RansomLook + ransomware.live) sont auss
 ## En local
 
 ```bash
-python3 scripts/veille.py   # Python 3.10+, aucune dépendance
+python3 scripts/veille.py   # une collecte, Python 3.10+, aucune dépendance
 ```
+
+Pour une installation locale qui collecte **toutes les 30 minutes**, voir
+[`deploy/README.md`](deploy/README.md) : Docker (`docker compose up -d`) ou, sans Docker,
+`sudo sh deploy/install-local.sh` (minuteur systemd).
 
 Variable `VEILLE_OUT_DIR` : dossier où écrire `index.html` et `data/veille.json` (par défaut la
 racine du dépôt). L'autohébergement Docker l'utilise pour ne jamais modifier le dépôt.

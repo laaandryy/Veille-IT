@@ -2,6 +2,7 @@
 #   cp .env.example .env    # puis renseigner GITHUB_TOKEN (et NVD_API_KEY)
 #   docker compose up -d --build                    # site sur http://<ip>:8080
 #   docker compose --profile https up -d --build    # + HTTPS sur $VEILLE_DOMAIN (ports 80/443)
+#   docker compose --profile tunnel up -d --build   # + tunnel Cloudflare (aucun port ouvert sur la box)
 services:
   veille:
     build: .
@@ -42,6 +43,19 @@ services:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - caddy_data:/data
       - caddy_config:/config
+
+  # Tunnel Cloudflare : publie le site sans ouvrir de port (connexion sortante uniquement).
+  # Activé avec --profile tunnel ; jeton CLOUDFLARE_TUNNEL_TOKEN dans .env.
+  # Dans le tableau de bord, le « Public hostname » doit pointer vers http://web:80.
+  cloudflared:
+    image: cloudflare/cloudflared:2026.11.2
+    container_name: veille-tunnel
+    restart: unless-stopped
+    profiles: [tunnel]
+    depends_on: [web]
+    command: ["tunnel", "--no-autoupdate", "run"]
+    environment:
+      TUNNEL_TOKEN: ${CLOUDFLARE_TUNNEL_TOKEN:-}
 
 volumes:
   repo:

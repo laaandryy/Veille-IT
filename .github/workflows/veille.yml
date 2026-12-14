@@ -1,13 +1,17 @@
 name: veille
 
-# Tâche planifiée « veille » : collecte toutes les 30 minutes des nouveautés pour chaque
+# Tâche « veille » : collecte toutes les 30 minutes des nouveautés pour chaque
 # technologie de technologies.csv, puis régénère index.html et le pousse sur main.
+#
+# La planification GitHub (cron) est peu fiable sur ce dépôt : passages retardés de
+# plusieurs heures, voire jamais lancés. Chaque passage relance donc lui-même le suivant
+# (workflow_dispatch) au prochain créneau :07 / :37. Le cron ne sert plus que de filet
+# de sécurité pour redémarrer la chaîne si elle s'interrompt. Le groupe de concurrence
+# garde au plus un passage en cours et un en attente : la chaîne ne peut pas se dédoubler.
 on:
   schedule:
-    # GitHub retarde ou saute parfois les tâches calées sur l'heure pile :
-    # minutes décalées (:07 et :37) pour limiter les retards.
-    - cron: "7,37 * * * *"
-  workflow_dispatch: {}         # lancement manuel depuis l'onglet Actions
+    - cron: "7,37 * * * *"      # filet de sécurité
+  workflow_dispatch: {}         # relance automatique, ou lancement manuel (onglet Actions)
   push:
     branches: [main]
     paths:                      # régénère aussitôt quand la liste ou le script change
@@ -21,15 +25,17 @@ on:
 
 permissions:
   contents: write
+  actions: write                # pour relancer le passage suivant
 
 concurrency:
-  group: veille
+  # Les PR ont leur propre groupe pour ne jamais annuler un passage de la chaîne.
+  group: ${{ github.event_name == 'pull_request' && format('veille-pr-{0}', github.ref) || 'veille' }}
   cancel-in-progress: false
 
 jobs:
   veille:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -65,3 +71,16 @@ jobs:
             git pull --rebase origin main && git push origin HEAD:main && break
             sleep $((i * 5))
           done
+
+      - name: Relancer au prochain créneau (:07 / :37)
+        if: always() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          now=$(date -u +%s)
+          # prochain créneau à au moins 2 min d'ici : minute 7 ou 37 de l'heure
+          next=$(( (now / 1800) * 1800 + 420 ))
+          while [ "$next" -lt $((now + 120)) ]; do next=$((next + 1800)); done
+          echo "Prochain passage : $(date -u -d @"$next" +%H:%M) UTC"
+          sleep $((next - now))
+          gh workflow run veille.yml --repo "$GITHUB_REPOSITORY" --ref main
