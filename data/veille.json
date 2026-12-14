@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:37:13Z",
+ "generated_at": "2026-12-14T16:07:14Z",
  "threats": {
   "posts": [
    {
@@ -103,16 +103,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "Alameda County Community Food Bank",
-    "group": "shiba",
-    "date": "2026-12-14T13:15:17Z",
-    "country": null,
-    "sector": null,
-    "url": "http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/?company=127b2104-4495-428a-b460-a9d4416cb65a",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "Relias.com / Nurse.com",
     "group": "azur group",
     "date": "2026-12-14T12:14:06Z",
@@ -121,6 +111,17 @@
     "url": "https://www.ransomlook.io/group/azur%20group",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Alameda County Community Food Bank",
+    "group": "Shiba",
+    "date": "2026-12-14T11:40:13Z",
+    "country": "US",
+    "sector": "Agriculture and Food Production",
+    "domain": "www.accfb.org",
+    "url": "https://www.ransomware.live/id/QWxhbWVkYSBDb3VudHkgQ29tbXVuaXR5IEZvb2QgQmFua0BTaGliYQ==",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Relias.com / Nurse.com",
@@ -316,9 +317,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 141,
+  "week_total": 140,
   "week_capped": true,
-  "sample": 141,
+  "sample": 140,
   "groups": [
    {
     "name": "shard",
@@ -1198,7 +1199,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190202,
+    "stars": 190208,
     "pushed": "2026-12-13T19:51:45Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1238,25 +1239,31 @@
      "new": false
     },
     {
+     "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
+     "date": "2026-12-10T15:10:57Z",
+     "source": "KDnuggets",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "LLM local sur MacBook Pro : installer Ollama pas à pas",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5",
      "date": "2026-12-07T12:59:35Z",
      "source": "NeoTeo",
      "summary": "",
      "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Ollama et llama.cpp accueillent les modèles décisionnels",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSUxTcThPbjNWbDBXTGVJMlRBdXhOREFmdXFvNldkd3h0cWRZdGtndnlJWWZvOHIxNlY4OG9WVFloMWtLOThaTHI0bkZWRUhuWEszVGVOeTJZbHhHVVVVLU9XdHZLY2tYeXFaYllJUFNUeGEtOTQ2aHVTa3d5WEtJMWJSWXlFODNjWUNxSWNwZXg?oc=5",
-     "date": "2026-11-20T08:00:00Z",
-     "source": "Brief IA",
-     "summary": "",
-     "lang": "fr",
+     "also": [
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLUtVTzNsT1hjemdUQnZyRVhvaG9xUnFMR1JtTlA2YlZ6TU9RcUNGUGF1NHJkaVBSQmVpSDNKVUJxaXVQYkp4WUR0WVdyTFl0bXUtR1NpbmkydVVmVHl2VXlUU1dXaDZ4VU9jRnNSX25tUVNUUGJDY2FMY2NUSjhSY1hWUQ?oc=5"
+      }
+     ],
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -1286,7 +1293,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157276,
-    "pushed": "2026-12-14T12:37:18Z",
+    "pushed": "2026-12-14T15:57:40Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -2524,8 +2531,8 @@
    "news": [
     {
      "title": "Catalogic DPX 4.17 ajoute la sauvegarde Nutanix AHV, la restauration instantanée Proxmox et un serveur MCP en lecture seule.",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMWZFNmZSVER5b3kxWmQ0MGs2bHFZUmg4cmJSOW14bGNyTi1mUGRud0tnTld0c0RldDQyY3F4cjNVNDdpNDhzSTdKb3hRR0UtUjhtUFREZFJ1aWhjcEZGT19fRWpiYV9JdGhaNTJ0NXVuaDRHNHB6V0ZpT1JnZU9mRnJVSUE3WnRGNFVmbndoUTFTX09SZ0pNXzRjc3ZGcXc1eHg0YU80eDVFNzDSAasBQVVfeXFMTzFmRTZmUlREeW95MVpkNDBrNmxxWVJoOHJiUjlteGxjck4tZlBkbndLZ05XdHNEZXQ0MmNxeHIzVTQ3aTQ4c0k3Sm94UUdFLVI4bVBURGRSdWloY3BGRk9fX0VqYmFfSXRoWjUydDV1bmg0RzRweldGaU9SZ2VPZkZyVUlBN1p0RjRVZm53aFExU19PUmdKTV80Y3N2RnF3NXh4NGFPNHg1RTcw?oc=5",
-     "date": "2026-12-10T20:08:08Z",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObHlmdTBRejN2QUJHZFJvaE5vamdocUxEQVp5QlNVRzlLRWVKbzk2UnRRZG43V1pYbjNCOE9raGNObGstVC1faDBQWnhybENyR1p1Nmtsd3RSU3Ffc1AyNDUwM0htVXdIaWJVWWRhSEp1SWlaQ1E1NnVIX09jVldVQlVDRjJSU09tekI5R2d4a1hUSkptcWRFaDFoNGpSemhEQzNZWFdR0gGrAUFVX3lxTE8xZkU2ZlJURHlveTFaZDQwazZscVlSaDhyYlI5bXhsY3JOLWZQZG53S2dOV3RzRGV0NDJjcXhyM1U0N2k0OHNJN0pveFFHRS1SOG1QVERkUnVpaGNwRkZPX19FamJhX0l0aFo1MnQ1dW5oNEc0cHpXRmlPUmdlT2ZGclVJQTdadEY0VWZud2hRMVNfT1JnSk1fNGNzdkZxdzV4eDRhTzR4NUU3MA?oc=5",
+     "date": "2026-12-11T04:41:02Z",
      "source": "StorageReview.com",
      "summary": "",
      "lang": "fr",
@@ -3019,7 +3026,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46867,
+    "stars": 46869,
     "pushed": "2026-12-14T14:47:02Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3073,8 +3080,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40853,
-    "pushed": "2026-12-14T15:37:19Z",
+    "stars": 40854,
+    "pushed": "2026-12-14T16:07:08Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3301,19 +3308,26 @@
   {
    "name": "Brave",
    "installed": "lastest",
-   "latest_version": "v1.103.37",
+   "latest_version": "v1.103.38",
    "version_status": "latest",
-   "effective_version": "v1.103.37",
+   "effective_version": "v1.103.38",
    "eol": null,
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24473,
-    "pushed": "2026-12-14T12:34:21Z",
+    "pushed": "2026-12-14T16:04:00Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
    "releases": [
+    {
+     "version": "v1.103.38",
+     "tag": "v1.103.38",
+     "date": null,
+     "url": "https://github.com/brave/brave-browser/releases/tag/v1.103.38",
+     "new": true
+    },
     {
      "version": "v1.103.37",
      "tag": "v1.103.37",
@@ -3326,13 +3340,6 @@
      "tag": "v1.103.36",
      "date": null,
      "url": "https://github.com/brave/brave-browser/releases/tag/v1.103.36",
-     "new": true
-    },
-    {
-     "version": "v1.103.35",
-     "tag": "v1.103.35",
-     "date": null,
-     "url": "https://github.com/brave/brave-browser/releases/tag/v1.103.35",
      "new": true
     }
    ],
@@ -3391,8 +3398,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7879,
-    "pushed": "2026-12-14T15:37:25Z",
+    "stars": 7880,
+    "pushed": "2026-12-14T15:54:03Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3642,7 +3649,7 @@
      "new": false
     }
    ],
-   "news_count": 10,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
@@ -4627,6 +4634,7 @@
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnBQREFfeDViTS1RWU5tN3ZpbURiaTBtYkRpWmRkMjc2bExYQlRWNnhKbVYtaVpFQUZkR0VfVGJVNHpjVUJBM3QzU1hKV3BvQlFSdUxESUJ0dGt5cHd3c0JJdWJ1bU1McmF6RENibFdIWEhqQXluNVk0aElCU0I0eVJaSDFjcjBYTVRudQ?oc=5": "2026-12-14",
   "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.9": "2026-12-14",
   "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.68": "2026-12-14",
-  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.122": "2026-12-14"
+  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.122": "2026-12-14",
+  "https://github.com/brave/brave-browser/releases/tag/v1.103.38": "2026-12-14"
  }
 }
