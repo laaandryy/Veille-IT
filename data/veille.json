@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:37:11Z",
+ "generated_at": "2026-12-14T19:07:13Z",
  "threats": {
   "posts": [
    {
@@ -243,16 +243,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "Globecast",
-    "group": "qilin",
-    "date": "2026-12-14T16:14:43Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=42837ab8-9f33-4800-b622-612c768035da",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "MASTERPATH INC",
     "group": "booba team",
     "date": "2026-12-14T15:14:13Z",
@@ -271,6 +261,17 @@
     "url": "https://www.ransomlook.io/group/booba%20team",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Globecast",
+    "group": "qilin",
+    "date": "2026-12-14T15:01:08Z",
+    "country": "FR",
+    "sector": "Technology",
+    "domain": "www.globecast.com",
+    "url": "https://www.ransomware.live/id/R2xvYmVjYXN0QHFpbGlu",
+    "france": true,
+    "source": "ransomware.live"
    },
    {
     "title": "gr-groups.ru",
@@ -305,9 +306,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 149,
+  "week_total": 148,
   "week_capped": true,
-  "sample": 149,
+  "sample": 148,
   "groups": [
    {
     "name": "2027 dataleaks",
@@ -344,6 +345,17 @@
   ],
   "france": [
    {
+    "title": "Globecast",
+    "group": "qilin",
+    "date": "2026-12-14T15:01:08Z",
+    "country": "FR",
+    "sector": "Technology",
+    "domain": "www.globecast.com",
+    "url": "https://www.ransomware.live/id/R2xvYmVjYXN0QHFpbGlu",
+    "france": true,
+    "source": "ransomware.live"
+   },
+   {
     "title": "Atlantique Caisses Systèmes (ACS)",
     "group": "Alduin",
     "date": "2026-12-14T01:20:07Z",
@@ -378,6 +390,10 @@
    }
   ],
   "france_sectors": [
+   [
+    "Technology",
+    1
+   ],
    [
     "Financial Services",
     1
@@ -1187,8 +1203,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190228,
-    "pushed": "2026-12-13T19:51:45Z",
+    "stars": 190231,
+    "pushed": "2026-12-14T18:57:18Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1290,7 +1306,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157278,
-    "pushed": "2026-12-14T17:33:22Z",
+    "pushed": "2026-12-14T19:01:27Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1677,10 +1693,6 @@
        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iV0xhQTNyR1FXSzRpTjZ0aDhwRFlMaDNBcG9xOTF4WDQyaS1pV08za3FyOHRNNVFoX1NVUHFZcjFadjFqcXdvZUI4djJPTWJ6WmEzRFM3TWhTbUs5TnNqazFxLW1mZw?oc=5"
       },
       {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRC1yUGZ2SHAydXo1eGRCSGhPalFOZ2QxNzJ5cVl3NnJLUUhWdFNLR0FJdUhXaVhRZDVhTzU0d0l5UEU2M0YxSlB1VXRid2Mxa2NteTRLbkREZjJOWUpIZTJtOUJRSGZaMFBWbE9peFN3UE1KQUE5ZE9lT1Q3azNCa1B5bm1sTllYQ0RGdWJJQXFHWG0zQkREVXlXVkl1Zw?oc=5"
-      },
-      {
        "source": "Techzine Global",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSy1nVVFoY0NzcUYxNzZPVlF4LWoxQW92YUVPNzdCMGpQdHZiYlNRVnkwdEtXYnRIcnhESEw0bnFTdU1EcjcxR0k5TkdMS2dLa242dl9OT1JGTTRNUVVocG5HbDdPR0RCdHI4eVd5bEhKM2hVRzRWU1FVV09ZVDJzaUl1c1NmTm9IcERWeWRDRkxVeUpvVDhEUWV4ZU1DOFZSYjN0SUVOMldUSWhvRHotWVRR?oc=5"
       },
@@ -1691,6 +1703,10 @@
       {
        "source": "Aikido Security",
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ycWdBbTc5V0xveWxUdGRJR1ZDRUd5Yl84bWpiZ1I0cGtEMENkZHl0djRmQTBwNEhwMkt5MTJDR2pJTGRnTHprSmZwM2MwYjVuSXltVFgyaGllQnAzVHZVTDNWNA?oc=5"
+      },
+      {
+       "source": "Foro3D",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRC1yUGZ2SHAydXo1eGRCSGhPalFOZ2QxNzJ5cVl3NnJLUUhWdFNLR0FJdUhXaVhRZDVhTzU0d0l5UEU2M0YxSlB1VXRid2Mxa2NteTRLbkREZjJOWUpIZTJtOUJRSGZaMFBWbE9peFN3UE1KQUE5ZE9lT1Q3azNCa1B5bm1sTllYQ0RGdWJJQXFHWG0zQkREVXlXVkl1Zw?oc=5"
       },
       {
        "source": "NeoTeo",
@@ -1709,7 +1725,7 @@
        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSW5ZeTBBWWd6a01CNWxtWW1oY1VhbFA5Rkw4dEQtRGg5Q3lROWMxZnVaVDh5cm01UE5iU1RyNFRJM1Atc1lRMzBzT3lTeWt6VVJpdzZxVVZXaVlSM2JJcGJGLWRoeTZfelM5dE9tX2I3T0lNcnc4Z3c5Mm9DdklWaHRCZktjVlhrNzRaT3M1VFVoaS1mbmNCLV9iZVFFcnRZWXR2LVVpTDRHVi1DbFQtdmQ2SkRpOVBGZXdBSHFFOGtBVFBQX08wWUFJT2FBMzV5SzZleFQ1azBza1VhT2t3RjUtY21FVTNFdkt0UnZScWRYQkl2bl9ONVUtUXJQZ0pibVRZWmJRUDFOQnVVQTh5QzJqc1VOSFB5alZjR1U5Ni3SAaYCQVVfeXFMTXFUV2FKWmo0RjNwYkdFOENuVkJTelR1bUxsOE5NMDlhbUhMSFJ6NWN3ODdSQXlsS0xLUXBDcnJQWlZiMkJmTm9wdk5yNTVDdVZMQjdRTVlJTTlBdDV2ekRmWk5UbHB1R1pBLWZ0R1lteDhhSTg2U0JMXzFvc1ZIOTRieG9mU3liVjlqMUlqM3UyaXVtMVFVYjR4TWtFM2hlcjMxLUZGZ0llSThJTllvNE1oekdXZGtFdTVLRUJhMndTbHROZnRmWmczQ25CQXNUMDNSVXQ1amNJRU9JaVNhUWh3TXhaTV9NOXdrMzZJaUlVaGFzWmRLWWxtWEdJS0ZsUE5ZNmFYcDJqb1QzZlZ6SzJnYi1laFNTdTJRX25BdGx6dEJNUWln?oc=5"
       },
       {
-       "source": "Next.ink",
+       "source": "next.ink",
        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2NkNUZVLVVfZWJSajlIaC1RZzlhc05HQkpqbElrODRtdWNxNVQ0Z25ZbmFrMlFfVjVBMW5HaUI5NkJDYkNVc1RUQWV5NlktYkFaYjdZTmxYMUh4VC0wbkQ5b1BPaTVJa3I3WHhtVmtWZlVfWUxZclp6cy1IQmliTW1zdXVhRHNJdS03V1RPR0lkOEZjZFZZdkVHd1hqMDBHUzl3YnhrblhRTG9lUTJUVXdVYlluVGs?oc=5"
       },
       {
@@ -2185,7 +2201,7 @@
      "new": false
     }
    ],
-   "news_count": 29,
+   "news_count": 30,
    "links": [
     {
      "label": "Site officiel",
@@ -2231,31 +2247,6 @@
      "source": "Brief IA",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "Brief IA",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa3R4TTJTc1JPaXlyQWVoMjg2QlZJTW9IRUhmYzhORE91WFFxcUtFSDdIcmNOZDdwVU9Sb1pGUm1CdXRDRW96VVl2ZXVoWW5VVVJaSTRmWTA1QVVfUDg0SEJHNE4tQWRWX3RzanZqaEJpRjVja0pRdXAxSi0yMEZBZ0dSWWRVQQ?oc=5"
-      },
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "Alpine Linux 3.25 Lands with Kernel 7.3 LTS and Updated Desktops",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONnpHNG5aV3RZdDM3Skk2MFplMDl1VGpVS2tlRUZ1NTRvMWdyMkFSMVQtQVVsNzF1QlJSakx6YlVCY0hSMF9rbzdNN3YyNDlwWFVZY1ExVFVYVlRMbVBySmNNTkYtMndnQ0U1VFBXLURvLTMzVzZDaDNyZk1BQ0szek1ENGs2ZmRDR19JYTVsaw?oc=5",
-     "date": "2026-12-03T22:08:44Z",
-     "source": "Linuxiac",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Linux Journal",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTl9VcVlzcUtyYzJyb2o5aWFrVFNkbThZajNHc1pBa2xwTFNZTzE5SVpMazlfZGl1d1lZU0Z4WExWTDNjWGwtMkdiSWc2a3R6emJlX0Vua1ZSSE1FTHFBRnIxNGRNalBrSTlYSWNZdXlXTGVPR0xVQU5KM0F2SkJZZWhWSmVMZlE1T1BVWjc0dndXNHBoSmNMU2c5UXJtdnl1Z0lXbjFWWWFEb2wxbzhlYWRGUnYxdmN6eXdr?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -2266,18 +2257,9 @@
      "summary": "Alpine 3.25.0 released",
      "official": true,
      "new": false
-    },
-    {
-     "title": "Alpine Linux Users Urged to Patch OpenSSH Authentication Flaw",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xR2piTlB5VmRlc2EzeHhVUTlEdzJad1lBcVBMUlE3NGVkYUNfQVFrdm1YUDNBU0dvM3N1Z0x2SkNJdHFLei04LTd1bDYtakduWlNEelN4RGxib1czY2plTVcxbDBkcW9sbXg1YVBIZFhMZw?oc=5",
-     "date": "2026-11-16T08:00:00Z",
-     "source": "infoq.com",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -2726,7 +2708,7 @@
    "cve_total": 54,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 48,
+   "cves_cna": 47,
    "kev": []
   },
   {
@@ -2887,7 +2869,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27750,
+    "stars": 27752,
     "pushed": "2026-12-14T07:32:46Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3087,8 +3069,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40862,
-    "pushed": "2026-12-14T18:32:39Z",
+    "stars": 40865,
+    "pushed": "2026-12-14T19:04:38Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3322,7 +3304,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24476,
+    "stars": 24477,
     "pushed": "2026-12-14T17:44:53Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3738,7 +3720,7 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 72,
+  "news": 70,
   "new": 14,
   "releases_week": 5
  },
