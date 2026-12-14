@@ -1,8 +1,8 @@
-# Veille IT autohébergée : générateur (toutes les 30 min) + serveur web.
-#   cp .env.example .env    # puis renseigner GITHUB_TOKEN (et NVD_API_KEY)
-#   docker compose up -d --build                    # site sur http://<ip>:8080
-#   docker compose --profile https up -d --build    # + HTTPS sur $VEILLE_DOMAIN (ports 80/443)
-#   docker compose --profile tunnel up -d --build   # + tunnel Cloudflare (aucun port ouvert sur la box)
+# Veille IT autohébergée : générateur (toutes les 30 min) + serveur web + tunnel Cloudflare.
+# Procédure complète : deploy/README.md.
+#   cp .env.example .env     # GITHUB_TOKEN, NVD_API_KEY, CLOUDFLARE_TUNNEL_TOKEN, COMPOSE_PROFILES=tunnel
+#   docker compose up -d --build
+# Sans COMPOSE_PROFILES, seuls le générateur et nginx (http://<ip>:8080) démarrent.
 services:
   veille:
     build: .

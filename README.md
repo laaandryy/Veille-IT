@@ -1,8 +1,20 @@
 # Veille technologique
 
 Site vitrine (`index.html`) mis à jour toutes les 30 minutes par la tâche planifiée **veille**
-(GitHub Actions, `.github/workflows/veille.yml`). Une version autohébergée (Docker, Proxmox) est
-aussi disponible : voir [`deploy/README.md`](deploy/README.md).
+(GitHub Actions, `.github/workflows/veille.yml`).
+
+## Autohébergement (Docker + tunnel Cloudflare)
+
+Pour faire tourner la veille sur ton propre serveur (conteneur LXC Proxmox), avec une collecte
+toutes les 30 minutes et une publication sur `https://it.ldoriot.fr` par un tunnel Cloudflare
+(aucun port ouvert sur la box, site public sans authentification), suis la procédure pas à pas de
+[`deploy/README.md`](deploy/README.md). En résumé :
+
+```bash
+git clone https://github.com/laaandryy/Veille-IT.git /opt/veille && cd /opt/veille/deploy
+cp .env.example .env    # GITHUB_TOKEN, NVD_API_KEY, CLOUDFLARE_TUNNEL_TOKEN, COMPOSE_PROFILES=tunnel
+docker compose up -d --build
+```
 
 ## Fonctionnement
 
@@ -64,9 +76,9 @@ et les revendications de rançongiciels (RansomLook + ransomware.live) sont auss
 python3 scripts/veille.py   # une collecte, Python 3.10+, aucune dépendance
 ```
 
-Pour une installation locale qui collecte **toutes les 30 minutes**, voir
-[`deploy/README.md`](deploy/README.md) : Docker (`docker compose up -d`) ou, sans Docker,
-`sudo sh deploy/install-local.sh` (minuteur systemd).
+Pour une installation qui collecte **toutes les 30 minutes**, voir la section
+« Autohébergement » ci-dessus (Docker) ou, sans Docker, `sudo sh deploy/install-local.sh`
+(minuteur systemd, détails dans [`deploy/README.md`](deploy/README.md)).
 
 Variable `VEILLE_OUT_DIR` : dossier où écrire `index.html` et `data/veille.json` (par défaut la
 racine du dépôt). L'autohébergement Docker l'utilise pour ne jamais modifier le dépôt.
