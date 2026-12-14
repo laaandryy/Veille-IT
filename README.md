@@ -6,7 +6,7 @@ Site vitrine (`index.html`) mis à jour toutes les 30 minutes par la tâche plan
 ## Autohébergement (Docker + tunnel Cloudflare)
 
 Pour faire tourner la veille sur ton propre serveur (conteneur LXC Proxmox), avec une collecte
-toutes les 30 minutes et une publication sur `https://it.ldoriot.fr` par un tunnel Cloudflare
+toutes les 10 minutes et une publication sur `https://it.ldoriot.fr` par un tunnel Cloudflare
 (aucun port ouvert sur la box, site public sans authentification), suis la procédure pas à pas de
 [`deploy/README.md`](deploy/README.md). En résumé :
 
@@ -23,7 +23,7 @@ docker compose up -d --build
    - la dernière version publiée (GitHub Releases ; kernel.org pour le noyau) ;
    - les billets récents des flux officiels (RSS/Atom) ;
    - les actualités des 30 derniers jours (Google News, FR + EN).
-3. Il génère `index.html` et `data/veille.json` (instantané + historique pour repérer les nouveautés),
+3. Il génère `index.html`, `data/veille.json` et `data/version.json` (instantané + historique pour repérer les nouveautés),
    puis les pousse sur `main`.
 
 Lancement manuel : onglet **Actions** → **veille** → **Run workflow**.
@@ -76,7 +76,7 @@ et les revendications de rançongiciels (RansomLook + ransomware.live) sont auss
 python3 scripts/veille.py   # une collecte, Python 3.10+, aucune dépendance
 ```
 
-Pour une installation qui collecte **toutes les 30 minutes**, voir la section
+Pour une installation qui collecte **toutes les 10 minutes**, voir la section
 « Autohébergement » ci-dessus (Docker) ou, sans Docker, `sudo sh deploy/install-local.sh`
 (minuteur systemd, détails dans [`deploy/README.md`](deploy/README.md)).
 
@@ -109,3 +109,9 @@ déjà analysée qui vise un autre produit est écartée. Pour les CVE pas encor
 le script consulte [CVE.org](https://www.cve.org) (produits et versions déclarés par l'éditeur dès
 la publication, jusqu'à 150 CVE par technologie) ; à défaut, elles restent « À confirmer ». Les CVE touchant ta version installée sont affichées en priorité. Sans clé, la NVD limite le débit (≈ 3 min de collecte). Facultatif : créer
 un secret `NVD_API_KEY` (clé gratuite sur nvd.nist.gov) pour accélérer.
+
+## Rafraîchissement automatique de la page
+
+Chaque collecte publie `data/version.json` (date de génération). La page ouverte le consulte toutes
+les minutes, et dès que l'onglet redevient visible : si une nouvelle version a été publiée, elle se
+recharge d'elle-même. Aucune action n'est nécessaire côté navigateur.

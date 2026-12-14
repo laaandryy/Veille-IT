@@ -4,7 +4,7 @@ set -eu
 REPO_URL="${VEILLE_REPO_URL:-https://github.com/laaandryy/Veille-IT.git}"
 BRANCH="${VEILLE_BRANCH:-main}"
 PORT="${VEILLE_PORT:-8080}"
-INTERVAL="${VEILLE_INTERVAL_MINUTES:-30}"
+INTERVAL="${VEILLE_INTERVAL_MINUTES:-10}"
 APP=/opt/veille-it
 OUT=/var/www/veille-it
 ENV_FILE=/etc/veille-it.env
