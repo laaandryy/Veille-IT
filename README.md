@@ -12,7 +12,7 @@ toutes les 30 minutes et une publication sur `https://it.ldoriot.fr` par un tunn
 
 ```bash
 git clone https://github.com/laaandryy/Veille-IT.git /opt/veille && cd /opt/veille/deploy
-cp .env.example .env    # GITHUB_TOKEN, NVD_API_KEY, CLOUDFLARE_TUNNEL_TOKEN, COMPOSE_PROFILES=tunnel
+cp .env.example .env    # GITHUB_TOKEN, NVD_API_KEY, CLOUDFLARE_TUNNEL_TOKEN
 docker compose up -d --build
 ```
 

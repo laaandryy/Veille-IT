@@ -90,13 +90,14 @@ Laisse `CLOUDFLARE_TUNNEL_TOKEN` vide pour l'instant (étape 5).
 2. À l'étape d'installation, Cloudflare affiche une commande du type
    `sudo cloudflared service install eyJhIjoi…`. **N'exécute pas cette commande** : copie
    seulement le jeton (la longue chaîne qui commence par `eyJ`).
-3. Colle-le dans `.env`, et active le profil du tunnel pour que toutes les commandes `docker compose`
-   l'incluent :
+3. Colle-le dans `.env` :
 
    ```bash
    CLOUDFLARE_TUNNEL_TOKEN=eyJhIjoi…
-   COMPOSE_PROFILES=tunnel
    ```
+
+   Le tunnel fait partie des services lancés par défaut : aucune option à ajouter à
+   `docker compose`.
 
 4. Onglet suivant de l'assistant, **Public hostname** :
 
@@ -138,8 +139,7 @@ premier passage se termine.
 
 ## Exploitation
 
-Toutes les commandes se lancent dans `/opt/veille/deploy`. Grâce à `COMPOSE_PROFILES=tunnel`
-dans `.env`, le tunnel est inclus partout.
+Toutes les commandes se lancent dans `/opt/veille/deploy` et incluent le tunnel.
 
 | Action                                 | Commande                                                         |
 |----------------------------------------|------------------------------------------------------------------|
@@ -161,7 +161,7 @@ atomique, jamais à moitié écrits).
 
 | Symptôme                                         | Piste                                                                                          |
 |--------------------------------------------------|------------------------------------------------------------------------------------------------|
-| `veille-tunnel` redémarre en boucle              | Jeton absent ou incomplet dans `.env` : `docker compose logs cloudflared`.                     |
+| `veille-tunnel` redémarre en boucle              | Jeton absent ou incomplet dans `.env` : `docker compose logs cloudflared`, puis `docker compose up -d` après correction. |
 | Tunnel *Healthy* mais erreur 502 sur le site     | URL du *Public hostname* : `web:80` en HTTP (pas `localhost`, pas HTTPS).                       |
 | Erreur 1033 / DNS introuvable                    | Le domaine n'est pas encore actif sur Cloudflare, ou l'ancien enregistrement `it` existe encore. |
 | Le site ne se met pas à jour                     | `docker compose logs veille` ; sans `GITHUB_TOKEN`, la limite de l'API GitHub est vite atteinte. |
@@ -197,13 +197,13 @@ systemctl start veille-it             # collecte immédiate avec les clés
 
 ### Sans Cloudflare : ports ouverts et HTTPS par Caddy
 
-Si tu préfères ne pas passer par Cloudflare, le profil `https` lance Caddy, qui obtient seul un
+Si tu préfères ne pas passer par Cloudflare, le service `caddy` (profil `https`) lance Caddy, qui obtient seul un
 certificat Let's Encrypt. Il faut alors exposer le serveur :
 
 1. Sur la box (ou pfSense), rediriger les ports **TCP 80 et 443** vers l'IP du LXC.
 2. Chez le registraire, remplacer l'enregistrement `it` par un enregistrement **A** vers ton IP
    publique (DNS dynamique si elle change).
-3. `COMPOSE_PROFILES=https` dans `.env` (à la place de `tunnel`), puis `docker compose up -d` et
+3. Démarre sans le tunnel, avec Caddy : `docker compose up -d veille web caddy`, puis
    `docker compose logs -f caddy` jusqu'à « certificate obtained successfully ».
 
 ## Et GitHub Actions ?
