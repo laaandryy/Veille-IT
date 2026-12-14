@@ -1,8 +1,4 @@
 #!/bin/sh
-# Boucle de la veille autohébergée :
-#   1. télécharge la dernière version du dépôt dans /repo/src ;
-#   2. lance scripts/veille.py, qui écrit index.html et data/veille.json dans $VEILLE_OUT_DIR ;
-#   3. attend le prochain créneau (:00 / :30 avec l'intervalle par défaut) et recommence.
 set -u
 
 INTERVAL_MIN="${VEILLE_INTERVAL_MINUTES:-30}"
@@ -18,8 +14,6 @@ sync_repo() {
     python3 /usr/local/bin/veille-sync
 }
 
-# Premier démarrage : on reprend le dernier site publié et son historique
-# (« déjà vu », CVE de repli) pour que la page ne soit jamais vide.
 seed_output() {
     mkdir -p "$OUT/data"
     if [ ! -f "$OUT/data/veille.json" ] && [ -f "$SRC/data/veille.json" ]; then
@@ -35,7 +29,6 @@ while true; do
     if [ -f "$SRC/scripts/veille.py" ]; then
         seed_output
         start=$(date +%s)
-        # Un passage ne doit jamais chevaucher le suivant.
         timeout $((PERIOD - 60)) python3 "$SRC/scripts/veille.py"
         rc=$?
         log "Passage terminé (code $rc) en $(( $(date +%s) - start )) s"

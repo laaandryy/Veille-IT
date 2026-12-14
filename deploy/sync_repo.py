@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Télécharge la dernière version du dépôt (archive GitHub) dans /repo/src.
-
-Sans git ni paquet système : uniquement la bibliothèque standard Python.
-Avec GITHUB_TOKEN, l'API GitHub sert aussi les dépôts privés.
-Code de sortie 0 si /repo/src est à jour, 1 si le téléchargement a échoué
-(l'ancienne copie est alors conservée).
-"""
 import io
 import os
 import shutil
@@ -28,14 +21,14 @@ def main() -> int:
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=60) as r:
             data = r.read()
-    except Exception as e:  # noqa: BLE001
+    except Exception as e:
         print(f"Téléchargement de {REPO}@{BRANCH} impossible : {e}", file=sys.stderr)
         return 1
     shutil.rmtree(NEW, ignore_errors=True)
     NEW.mkdir(parents=True)
     with tarfile.open(fileobj=io.BytesIO(data), mode="r:gz") as tar:
         tar.extractall(NEW, filter="data")
-    (top,) = list(NEW.iterdir())  # l'archive contient un seul dossier « owner-repo-sha »
+    (top,) = list(NEW.iterdir())
     shutil.rmtree(OLD, ignore_errors=True)
     if DEST.exists():
         DEST.rename(OLD)

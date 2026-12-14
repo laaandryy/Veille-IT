@@ -1,15 +1,4 @@
 #!/usr/bin/env python3
-"""Veille technologique quotidienne.
-
-Lit technologies.csv, collecte pour chaque technologie :
-  - la dernière version publiée (GitHub Releases, ou kernel.org pour le noyau),
-  - les billets récents des flux officiels (RSS/Atom),
-  - les actualités récentes (Google News, en français puis en anglais),
-puis génère index.html (site vitrine statique, données embarquées)
-et data/veille.json (instantané + historique des éléments déjà vus).
-
-Uniquement la bibliothèque standard Python : aucune dépendance à installer.
-"""
 from __future__ import annotations
 
 import csv
@@ -33,23 +22,21 @@ ROOT = Path(__file__).resolve().parent.parent
 CSV_PATH = ROOT / "technologies.csv"
 SOURCES_PATH = ROOT / "scripts" / "sources.json"
 TEMPLATE_PATH = ROOT / "scripts" / "template.html"
-# VEILLE_OUT_DIR : dossier de sortie (autohébergement Docker) ; par défaut, la racine du dépôt.
 OUT_DIR = Path(os.environ.get("VEILLE_OUT_DIR") or ROOT)
 DATA_PATH = OUT_DIR / "data" / "veille.json"
 OUT_PATH = OUT_DIR / "index.html"
 
 NOW = datetime.now(timezone.utc)
-NEWS_WINDOW_DAYS = 30      # actualités plus anciennes ignorées
-MAX_NEWS = 6               # actualités affichées par technologie
+NEWS_WINDOW_DAYS = 30
+MAX_NEWS = 6
 MAX_RELEASES = 3
-HISTORY_DAYS = 120         # durée de conservation des liens « déjà vus »
-CVE_WINDOW_DAYS = 30       # CVE publiées sur les 30 derniers jours
-MAX_CVES = 5               # CVE affichées par technologie
+HISTORY_DAYS = 120
+CVE_WINDOW_DAYS = 30
+MAX_CVES = 5
 UA = "veille-bot/1.0 (+https://github.com/laaandryy/Veille)"
 TIMEOUT = 20
 
 
-# --------------------------------------------------------------------------- utils
 def log(msg: str) -> None:
     print(msg, file=sys.stderr, flush=True)
 
@@ -90,7 +77,6 @@ def clean_text(s: str | None, limit: int = 220) -> str:
     return s if len(s) <= limit else s[: limit - 1].rsplit(" ", 1)[0] + "…"
 
 
-# --------------------------------------------------------------------------- inputs
 def read_technologies() -> list[dict]:
     raw = CSV_PATH.read_bytes().decode("utf-8-sig", errors="replace")
     rows = list(csv.reader(raw.splitlines(), delimiter=";"))
@@ -99,16 +85,15 @@ def read_technologies() -> list[dict]:
         row = [c.strip() for c in row]
         if not row or not row[0]:
             continue
-        # Ligne saisie avec des virgules (« Steam,latest; ») : on la redécoupe.
         if "," in row[0] and not any(row[1:]):
             row = [c.strip() for c in row[0].split(",")]
         name = row[0]
         info = row[1] if len(row) > 1 else ""
         installed = row[2] if len(row) > 2 else ""
         if not installed and info and not info.startswith("http") and is_latest(info):
-            info, installed = "", info  # « Nom;latest » : version mise dans la 2e colonne
+            info, installed = "", info
         key = tech_key(name)
-        if key in by_key:  # doublon (« Pi Hole » / « Pi-Hole ») : on fusionne
+        if key in by_key:
             t = by_key[key]
             t["info"] = t["info"] or info
             t["installed"] = t["installed"] or installed
@@ -128,7 +113,6 @@ def is_latest(s: str | None) -> bool:
 
 
 def tech_key(name: str) -> str:
-    """Clé de comparaison : « Pi-Hole », « Pi Hole » et « pihole » -> « pihole »."""
     s = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "", s)
 
@@ -144,15 +128,12 @@ def load_sources() -> tuple[dict, dict]:
     return sources, data.get("_filtres", {})
 
 
-# --------------------------------------------------------------------------- filtres
 def norm(s: str) -> str:
-    """Minuscules, sans accents ni ponctuation, pour comparer des titres."""
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
     return " " + re.sub(r"[^a-z0-9.+]+", " ", s).strip() + " "
 
 
 class NewsFilter:
-    """Écarte les articles hors sujet ou commerciaux (pubs, promos, comparatifs…)."""
 
     def __init__(self, cfg: dict):
         self.title_re = re.compile("|".join(cfg.get("titres_exclus", [])) or r"(?!x)x", re.I)
@@ -166,7 +147,6 @@ class NewsFilter:
         src = norm(item.get("source") or "") + norm(urllib.parse.urlparse(item["url"]).netloc)
         if any(b in src for b in self.sources):
             return self._drop()
-        # Hors flux officiels : la technologie doit être nommée dans le titre.
         if not item.get("official") and terms and not any(t in norm(title) for t in terms):
             return self._drop()
         return True
@@ -178,9 +158,8 @@ class NewsFilter:
 
 NEWS_FILTER: NewsFilter | None = None
 NEWS_FILTER_CFG: dict = {}
-REFERENCE_ITEMS: list[dict] = []   # articles des sites de référence (IT-Connect, Korben…)
+REFERENCE_ITEMS: list[dict] = []
 
-# Mots qui rendent un article plus utile pour une veille IT (sécurité, versions).
 SIGNAL_RE = re.compile(
     r"\b(cve-\d{4}|faille|vuln\w*|patch\w*|correctif|mise à jour|update[sd]?|release[sd]?|version|"
     r"sortie|disponible|available|security|sécurité|exploit\w*|zero[- ]day|0day|ransomware|rançongiciel|"
@@ -188,7 +167,6 @@ SIGNAL_RE = re.compile(
 
 
 def fetch_references(refs: list[dict]) -> list[dict]:
-    """Flux des sites de référence, récupérés une seule fois pour toutes les technologies."""
     out = []
     cutoff = NOW - timedelta(days=NEWS_WINDOW_DAYS)
     seen: set[str] = set()
@@ -198,7 +176,7 @@ def fetch_references(refs: list[dict]) -> list[dict]:
             url = ref["url"] if page == 1 else f"{ref['url']}{'&' if '?' in ref['url'] else '?'}paged={page}"
             try:
                 items = parse_feed(fetch(url), ref["name"])
-            except Exception as e:  # noqa: BLE001
+            except Exception as e:
                 log(f"  ! référence {ref['name']} ({url}): {e}")
                 break
             for i in items:
@@ -216,7 +194,6 @@ def fetch_references(refs: list[dict]) -> list[dict]:
 
 
 def score_news(n: dict) -> int:
-    """Classement : officiel > référence > reste, bonus si l'article parle sécurité/version."""
     sc = 0
     if n.get("official"):
         sc += 4
@@ -232,8 +209,6 @@ def score_news(n: dict) -> int:
     return sc
 
 
-# --------------------------------------------------------------------------- doublons
-# Mots trop courants pour signer une information (FR/EN), comparés sur leurs 6 premières lettres.
 _GENERIC = set("""
 le la les un une des du de d l et ou en au aux a à sur pour par avec sans dans ce cet cette ces son sa ses
 leur leurs qui que quoi dont est sont plus moins tres tout tous toute votre vos notre nos vous nous il elle
@@ -246,17 +221,15 @@ _NUM_RE = re.compile(r"\b(?:cve-\d{4}-\d+|\d+(?:\.\d+)+|\d{3,})\b", re.I)
 
 
 def _story(n: dict, ignore: set[str]) -> dict:
-    """Empreinte d'un titre : mots signifiants (racines) et numéros (versions, CVE)."""
-    title = re.sub(r"\s+[-–|]\s+[^-–|]{2,40}$", "", n["title"])  # « Titre - Média »
+    title = re.sub(r"\s+[-–|]\s+[^-–|]{2,40}$", "", n["title"])
     txt = norm(title)
-    nums = {x.lower() for x in _NUM_RE.findall(txt) if not re.fullmatch(r"(19|20)\d\d", x)}  # sans les années
+    nums = {x.lower() for x in _NUM_RE.findall(txt) if not re.fullmatch(r"(19|20)\d\d", x)}
     words = {w[:6] for w in re.findall(r"[a-z][a-z0-9+]{2,}", txt)}
     words -= ignore
     return {"nums": nums, "all": words, "key": words - _GENERIC, "date": parse_date(n.get("date"))}
 
 
 def same_story(a: dict, b: dict) -> bool:
-    """Deux articles racontent-ils la même information ?"""
     gap = abs(a["date"] - b["date"]) if a["date"] and b["date"] else timedelta(days=3)
     cves_a = {x for x in a["nums"] if x.startswith("cve")}
     cves_b = {x for x in b["nums"] if x.startswith("cve")}
@@ -264,7 +237,7 @@ def same_story(a: dict, b: dict) -> bool:
         return bool(cves_a & cves_b)
     if a["nums"] & b["nums"]:
         return gap <= timedelta(days=7)
-    if a["nums"] and b["nums"]:  # versions différentes : informations différentes
+    if a["nums"] and b["nums"]:
         return False
     common = len(a["key"] & b["key"])
     union = a["all"] | b["all"]
@@ -274,8 +247,6 @@ def same_story(a: dict, b: dict) -> bool:
 
 
 def group_stories(items: list[dict], ignore_terms: list[str]) -> list[dict]:
-    """Regroupe les articles d'une même info (plusieurs médias, FR/EN) : le mieux classé est gardé,
-    les autres médias sont listés dans « also »."""
     ignore = {w[:6] for t in ignore_terms for w in norm(t).split()}
     ranked = sorted(items, key=lambda x: (score_news(x), x["date"] or ""), reverse=True)
     fps = [_story(n, ignore) for n in ranked]
@@ -290,10 +261,10 @@ def group_stories(items: list[dict], ignore_terms: list[str]) -> list[dict]:
     for i in range(len(ranked)):
         for j in range(i):
             if ranked[i].get("official") and ranked[j].get("official"):
-                continue  # deux billets officiels sont deux informations
+                continue
             if same_story(fps[i], fps[j]):
                 a, b = root(i), root(j)
-                parent[max(a, b)] = min(a, b)  # la tête reste l'article le mieux classé
+                parent[max(a, b)] = min(a, b)
     heads: dict[int, dict] = {}
     for i, n in enumerate(ranked):
         r = root(i)
@@ -310,7 +281,7 @@ FR_RE = re.compile(r"(\.fr\b|\bfrance\b|\bfrench\b)", re.I)
 def _ransomlook(cfg: dict) -> list[dict]:
     try:
         data = json.loads(fetch(cfg.get("api", "https://www.ransomlook.io/api/recent")))
-    except Exception as e:  # noqa: BLE001
+    except Exception as e:
         log(f"  ! ransomlook: {e}")
         return []
     posts = []
@@ -334,7 +305,7 @@ def _ransomlook(cfg: dict) -> list[dict]:
 def _ransomware_live(cfg: dict) -> list[dict]:
     try:
         data = json.loads(fetch(cfg.get("api", "https://api.ransomware.live/v2/recentvictims")))
-    except Exception as e:  # noqa: BLE001
+    except Exception as e:
         log(f"  ! ransomware.live: {e}")
         return []
     posts = []
@@ -355,12 +326,10 @@ def _ransomware_live(cfg: dict) -> list[dict]:
 
 
 def fetch_ransomware(cfg: dict) -> dict:
-    """Revendications récentes des groupes de rançongiciels (RansomLook + ransomware.live)."""
     if not cfg:
         return {}
     live = _ransomware_live(cfg.get("ransomware_live", {})) if cfg.get("ransomware_live", True) else []
     look = _ransomlook(cfg)
-    # Fusion : ransomware.live d'abord (pays et secteur renseignés), doublons écartés.
     seen, posts = set(), []
     for p in live + look:
         group = (p["group"] or "").lower()
@@ -389,8 +358,6 @@ def fetch_ransomware(cfg: dict) -> dict:
         if p.get("sector"):
             sectors[p["sector"]] = sectors.get(p["sector"], 0) + 1
     log(f"  rançongiciels : {len(posts)} revendications fusionnées, {len(week)} sur 7 jours, {len(france)} en France")
-    # Les API ne renvoient que les dernières revendications (~100 chacune) : si tout tient sur 7 jours,
-    # le total réel de la semaine est supérieur (affiché « N+ »).
     capped = len(week) == len(posts) and len(posts) >= 100
     return {"posts": posts[: int(cfg.get("max", 30))], "week_total": len(week), "week_capped": capped,
             "sample": len(week), "groups": [{"name": g, "count": c} for g, c in top],
@@ -403,7 +370,6 @@ def github_repo_from(url: str) -> str | None:
     return f"{m.group(1)}/{m.group(2).removesuffix('.git')}" if m else None
 
 
-# --------------------------------------------------------------------------- collectors
 PRERELEASE_RE = re.compile(r"\b(nightly|beta|alpha|dev|preview|canary|rc\d*|snapshot|insider)\b|-rc\.?\d", re.I)
 
 
@@ -427,19 +393,19 @@ def gh_releases(repo: str) -> tuple[list[dict], dict | None]:
             })
             if len(releases) >= MAX_RELEASES:
                 break
-        if not releases:  # dépôt sans releases : repli sur les tags
+        if not releases:
             tags = json.loads(fetch(f"https://api.github.com/repos/{repo}/tags?per_page=3", headers))
             releases = [{"version": t["name"], "tag": t["name"], "date": None,
                          "url": f"https://github.com/{repo}/releases/tag/{urllib.parse.quote(t['name'])}"}
                         for t in tags[:MAX_RELEASES]]
-    except Exception as e:  # noqa: BLE001
+    except Exception as e:
         log(f"  ! releases {repo}: {e}")
     repo_meta = None
     try:
         meta = json.loads(fetch(f"https://api.github.com/repos/{repo}", headers))
         repo_meta = {"stars": meta.get("stargazers_count"), "pushed": meta.get("pushed_at"),
                      "url": meta.get("html_url"), "description": meta.get("description")}
-    except Exception as e:  # noqa: BLE001
+    except Exception as e:
         log(f"  ! repo {repo}: {e}")
     return releases, repo_meta
 
@@ -447,7 +413,7 @@ def gh_releases(repo: str) -> tuple[list[dict], dict | None]:
 def kernel_releases() -> list[dict]:
     try:
         data = json.loads(fetch("https://www.kernel.org/releases.json"))
-    except Exception as e:  # noqa: BLE001
+    except Exception as e:
         log(f"  ! kernel.org: {e}")
         return []
     out = []
@@ -469,13 +435,11 @@ def parse_feed(xml_bytes: bytes, source_label: str | None = None) -> list[dict]:
     items = []
     root = ET.fromstring(xml_bytes)
     ns_atom = "{http://www.w3.org/2005/Atom}"
-    # RSS 2.0 / RDF
     for it in root.iter():
         tag = it.tag.split("}")[-1]
         if tag not in ("item", "entry"):
             continue
         def get(*names, _it=it):
-            # NB : un Element sans enfant est « falsy », d'où les tests explicites à None.
             for name in names:
                 for c in _it:
                     if c.tag.split("}")[-1] == name:
@@ -514,7 +478,7 @@ def official_feed(url: str) -> list[dict]:
     try:
         host = urllib.parse.urlparse(url).netloc.removeprefix("www.")
         return [dict(i, official=True) for i in parse_feed(fetch(url), host)]
-    except Exception as e:  # noqa: BLE001
+    except Exception as e:
         log(f"  ! flux {url}: {e}")
         return []
 
@@ -525,17 +489,12 @@ def google_news(query: str, lang: str, negative: str = "") -> list[dict]:
     url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q)}&{params}"
     try:
         return [dict(i, lang=lang) for i in parse_feed(fetch(url))]
-    except Exception as e:  # noqa: BLE001
+    except Exception as e:
         log(f"  ! news {lang} '{query}': {e}")
         return []
 
 
 def eol_cycles(product: str) -> list[dict]:
-    """Branches d'un produit sur endoflife.date, normalisées.
-
-    Chaque branche : {cycle, release, eol (date ISO, True/False), lts, latest, latest_date, link}.
-    Gère l'API v1 et, en repli, l'ancienne API /api/<produit>.json.
-    """
     def as_eol(v):
         return v if isinstance(v, (bool, str)) or v is None else None
     try:
@@ -550,20 +509,19 @@ def eol_cycles(product: str) -> list[dict]:
                         "latest_date": latest.get("date"), "link": latest.get("link")})
         if out:
             return out
-    except Exception as e:  # noqa: BLE001
+    except Exception as e:
         log(f"  ! endoflife v1 {product}: {e}")
     try:
         data = json.loads(fetch(f"https://endoflife.date/api/{product}.json"))
         return [{"cycle": str(r.get("cycle")), "codename": r.get("codename"), "release": r.get("releaseDate"), "eol": as_eol(r.get("eol")),
                  "lts": bool(r.get("lts")), "latest": r.get("latest"),
                  "latest_date": r.get("latestReleaseDate"), "link": r.get("link")} for r in data]
-    except Exception as e:  # noqa: BLE001
+    except Exception as e:
         log(f"  ! endoflife {product}: {e}")
         return []
 
 
 def eol_status(cycle: dict) -> tuple[bool, str | None]:
-    """(branche en fin de support ?, date de fin de support ISO ou None)."""
     eol = cycle.get("eol")
     if isinstance(eol, str):
         d = parse_date(eol + "T00:00:00Z") if len(eol) == 10 else parse_date(eol)
@@ -571,7 +529,7 @@ def eol_status(cycle: dict) -> tuple[bool, str | None]:
     return (bool(eol), None)
 
 
-CODENAMES = {  # repli si endoflife.date ne fournit pas les noms de code
+CODENAMES = {
     "buster": "10", "bullseye": "11", "bookworm": "12", "trixie": "13", "forky": "14", "duke": "15",
     "focal": "20.04", "jammy": "22.04", "noble": "24.04", "plucky": "25.04", "questing": "25.10",
     "resolute": "26.04",
@@ -579,7 +537,6 @@ CODENAMES = {  # repli si endoflife.date ne fournit pas les noms de code
 
 
 def eol_by_codename(cycles: list[dict], text: str) -> dict | None:
-    """Branche désignée par son nom de code (« Trixie » -> Debian 13)."""
     word = (text or "").strip().lower()
     if not word:
         return None
@@ -591,7 +548,6 @@ def eol_by_codename(cycles: list[dict], text: str) -> dict | None:
 
 
 def eol_match(cycles: list[dict], installed: tuple | None) -> dict | None:
-    """Branche correspondant à la version installée (préfixe le plus long : 6.1 pour 6.1.115)."""
     if not installed:
         return None
     best = None
@@ -603,7 +559,6 @@ def eol_match(cycles: list[dict], installed: tuple | None) -> dict | None:
 
 
 def parse_version(s: str | None) -> tuple[int, ...] | None:
-    """'v1.2.3', 'Release 1.2.3 (…)', '2.51.0.windows.1' -> (1, 2, 3)."""
     m = re.search(r"\d+(?:\.\d+)*", s or "")
     return tuple(int(x) for x in m.group(0).split(".")) if m else None
 
@@ -615,7 +570,6 @@ def vcmp(a: tuple, b: tuple) -> int:
 
 
 def cpe_affects(match: dict, version: tuple) -> bool:
-    """La version installée tombe-t-elle dans la plage vulnérable d'un cpeMatch NVD ?"""
     exact = match["criteria"].split(":")[5]
     if exact not in ("*", "-"):
         v = parse_version(exact)
@@ -631,13 +585,6 @@ def cpe_affects(match: dict, version: tuple) -> bool:
 
 
 def cpe_check(cve: dict, patterns: list[str], installed: tuple | None) -> tuple[str, bool | None]:
-    """Statut produit d'une CVE d'après ses configurations CPE.
-
-    'confirmed' : un CPE vulnérable correspond à la technologie ;
-    'pending'   : CVE pas encore analysée par la NVD (aucun CPE) ;
-    'other'     : analysée, mais concerne un autre produit (à écarter).
-    Second élément : la version installée est-elle concernée ? (None si inconnu)
-    """
     matches = [m for conf in cve.get("configurations", []) for node in conf.get("nodes", [])
                for m in node.get("cpeMatch", []) if m.get("vulnerable")]
     if not matches:
@@ -655,15 +602,6 @@ def cpe_check(cve: dict, patterns: list[str], installed: tuple | None) -> tuple[
 
 
 def nvd_cves(keyword: str, patterns: list[str] | None = None, installed: str = "") -> list[dict] | None:
-    """CVE récentes de la base NVD (NIST) dont la description contient `keyword`.
-
-    Si `patterns` (motifs 'éditeur:produit' des CPE) est fourni, les CVE déjà analysées
-    qui visent un autre produit sont écartées, et la version installée est comparée
-    aux plages vulnérables.
-
-    Renvoie None en cas d'échec (pour conserver les données de la veille précédente).
-    Sans clé API, la NVD autorise 5 requêtes / 30 s : l'appelant espace les appels.
-    """
     start = (NOW - timedelta(days=CVE_WINDOW_DAYS)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     end = NOW.strftime("%Y-%m-%dT%H:%M:%S.000Z")
     params = urllib.parse.urlencode({
@@ -678,7 +616,7 @@ def nvd_cves(keyword: str, patterns: list[str] | None = None, installed: str = "
         try:
             data = json.loads(fetch(url, headers))
             break
-        except Exception as e:  # noqa: BLE001
+        except Exception as e:
             log(f"  ! nvd '{keyword}' (essai {attempt + 1}): {e}")
             time.sleep(12 * (attempt + 1))
     if data is None:
@@ -721,7 +659,7 @@ def nvd_cves(keyword: str, patterns: list[str] | None = None, installed: str = "
     return out
 
 
-CVEORG_MAX_PER_TECH = 150  # CVE non analysées par la NVD vérifiées sur CVE.org, par techno
+CVEORG_MAX_PER_TECH = 150
 
 
 def _slug(s: str) -> str:
@@ -729,7 +667,6 @@ def _slug(s: str) -> str:
 
 
 def _le_wild(v: tuple, bound: str) -> bool:
-    """v <= bound, où bound peut finir par '*' (ex. '6.1.*' = toute la branche 6.1)."""
     if bound.strip() == "*":
         return True
     if bound.endswith("*"):
@@ -740,7 +677,6 @@ def _le_wild(v: tuple, bound: str) -> bool:
 
 
 def cna_affects(entry: dict, installed: tuple) -> bool | None:
-    """Statut d'une version d'après un bloc 'affected' du format CVE 5 (CVE.org)."""
     hits = []
     for ver in entry.get("versions", []):
         if ver.get("versionType") == "git":
@@ -772,13 +708,9 @@ def cna_affects(entry: dict, installed: tuple) -> bool | None:
 
 
 def cveorg_check(cve_id: str, patterns: list[str], name: str, installed: tuple | None):
-    """Interroge CVE.org (données de l'organisme qui publie la CVE, disponibles dès sa publication).
-
-    Renvoie (statut, version installée concernée ?) ou None si l'API ne répond pas.
-    """
     try:
         rec = json.loads(fetch(f"https://cveawg.mitre.org/api/cve/{cve_id}"))
-    except Exception as e:  # noqa: BLE001
+    except Exception as e:
         log(f"  ! cve.org {cve_id}: {e}")
         return None
     cont = rec.get("containers", {})
@@ -801,15 +733,14 @@ def cveorg_check(cve_id: str, patterns: list[str], name: str, installed: tuple |
 
 
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
-KEV_WINDOW_DAYS = 90       # ajouts récents au catalogue KEV affichés par technologie
+KEV_WINDOW_DAYS = 90
 EPSS_URL = "https://api.first.org/data/v1/epss"
 
 
 def fetch_kev() -> list[dict]:
-    """Catalogue CISA KEV : vulnérabilités exploitées dans la nature."""
     try:
         data = json.loads(fetch(KEV_URL))
-    except Exception as e:  # noqa: BLE001
+    except Exception as e:
         log(f"  ! CISA KEV: {e}")
         return []
     out = []
@@ -827,7 +758,6 @@ def fetch_kev() -> list[dict]:
 
 
 def kev_for(kev: list[dict], terms: list[str]) -> list[dict]:
-    """Entrées KEV récentes qui concernent une technologie (nom cité dans produit/titre/description)."""
     limit = (NOW - timedelta(days=KEV_WINDOW_DAYS)).strftime("%Y-%m-%d")
     out = []
     for k in kev:
@@ -840,14 +770,13 @@ def kev_for(kev: list[dict], terms: list[str]) -> list[dict]:
 
 
 def fetch_epss(ids: list[str]) -> dict[str, dict]:
-    """Scores EPSS (FIRST) : probabilité d'exploitation dans les 30 jours."""
     scores: dict[str, dict] = {}
     ids = sorted({i for i in ids if i})
     for start in range(0, len(ids), 80):
         chunk = ids[start:start + 80]
         try:
             data = json.loads(fetch(f"{EPSS_URL}?cve={','.join(chunk)}"))
-        except Exception as e:  # noqa: BLE001
+        except Exception as e:
             log(f"  ! EPSS: {e}")
             continue
         for d in data.get("data", []):
@@ -860,7 +789,6 @@ def fetch_epss(ids: list[str]) -> dict[str, dict]:
 
 
 def enrich_exploitation(results: list[dict], kev: list[dict], sources: dict, threats: dict) -> None:
-    """Ajoute KEV (exploitée) et EPSS (probabilité) aux CVE, et les ajouts KEV récents par techno."""
     kev_ids = {k["id"] for k in kev}
     for r in results:
         cfg = sources.get(tech_key(r["name"]), {})
@@ -881,20 +809,18 @@ def enrich_exploitation(results: list[dict], kev: list[dict], sources: dict, thr
 
 
 def collect_cves(results: list[dict], sources: dict, previous: dict) -> None:
-    """Interroge la NVD séquentiellement (limite de débit) et remplit r['cves']."""
     prev = {r["name"]: r.get("cves", []) for r in previous.get("results", [])}
     pause = 0.8 if os.environ.get("NVD_API_KEY") else 6.5
     for i, r in enumerate(results):
         cfg = sources.get(tech_key(r["name"]), {})
         keyword = cfg.get("cve", r["name"])
-        if not keyword:  # "cve": "" dans sources.json pour désactiver
+        if not keyword:
             r["cves"], r["cve_total"] = [], 0
             continue
         if i:
             time.sleep(pause)
         found = nvd_cves(keyword, cfg.get("cpe"), r.get("effective_version") or "")
         if found and cfg.get("cpe"):
-            # CVE pas encore analysées par la NVD : on complète avec CVE.org.
             pending = [c for c in found if c["status"] == "pending"][:CVEORG_MAX_PER_TECH]
             iv = parse_version(r.get("effective_version") or "")
             with ThreadPoolExecutor(max_workers=8) as pool:
@@ -908,7 +834,6 @@ def collect_cves(results: list[dict], sources: dict, previous: dict) -> None:
             r["cve_total"] = len(r["cves"])
             r["cve_stale"] = True
         else:
-            # Les CVE qui touchent la version installée passent en priorité dans les 5 affichées.
             mine = [c for c in found if c.get("affects")]
             rest = [c for c in found if not c.get("affects")]
             r["cves"] = sorted(mine[:MAX_CVES] + rest[: max(0, MAX_CVES - len(mine))],
@@ -922,7 +847,6 @@ def collect_cves(results: list[dict], sources: dict, previous: dict) -> None:
             f"version installée {r.get('cves_affecting', 0)})")
 
 
-# --------------------------------------------------------------------------- pipeline
 def collect(tech: dict, cfg: dict) -> dict:
     name = tech["name"]
     log(f"- {name}")
@@ -941,11 +865,9 @@ def collect(tech: dict, cfg: dict) -> dict:
     negative = " ".join(f"-{w}" for w in NEWS_FILTER_CFG.get("mots_exclus_recherche", []))
     news += google_news(query, "fr", negative)
     news += google_news(query, "en", negative)
-    # Termes devant figurer dans le titre : "match" de sources.json, sinon le nom.
     terms = [" " + norm(t).strip() for t in cfg.get("match", [name])]
     extra = re.compile("|".join(cfg["exclure"]), re.I) if cfg.get("exclure") else None
     news = [n for n in news if NEWS_FILTER.ok(n, terms) and not (extra and extra.search(n["title"]))]
-    # Sites de référence : la techno peut être citée dans le titre ou le résumé.
     for n in REFERENCE_ITEMS:
         text = norm(n["title"] + " " + n.get("summary", ""))
         if any(t in text for t in terms) and not NEWS_FILTER.title_re.search(n["title"]) \
@@ -963,10 +885,7 @@ def collect(tech: dict, cfg: dict) -> dict:
             continue
         seen_urls.add(n["url"]); seen_titles.add(key_t)
         kept.append(n)
-    # Même information reprise par plusieurs médias (ou en FR et en EN) : un seul article.
     kept = group_stories(kept, cfg.get("match", []) + [name])
-    # Classement par pertinence (officiel, référence, sécurité/version, fraîcheur), puis par date.
-    # Au plus 2 articles par média, et 1 par média et par jour (évite les doublons FR/EN).
     kept.sort(key=lambda x: (score_news(x), x["date"] or ""), reverse=True)
     per_source: dict[str, int] = {}
     per_day: set[tuple] = set()
@@ -1004,15 +923,14 @@ def collect(tech: dict, cfg: dict) -> dict:
     latest, status = None, None
     track_latest = is_latest(installed)
     iv = None if track_latest else parse_version(installed)
-    effective = None  # version réellement comparée aux CVE
+    effective = None
 
-    # endoflife.date : branches, dernière version de chaque branche et fin de support.
     eol = None
     if cfg.get("eol"):
         cycles = eol_cycles(cfg["eol"])
         if cycles:
             current = cycles[0]
-            if not releases and current.get("latest"):  # pas de releases GitHub : on prend endoflife.date
+            if not releases and current.get("latest"):
                 releases = [{"version": f"{current['latest']}", "tag": current["latest"],
                              "date": iso(parse_date((current.get("latest_date") or "") + "T00:00:00Z"))
                              if current.get("latest_date") else None,
@@ -1022,7 +940,7 @@ def collect(tech: dict, cfg: dict) -> dict:
             elif iv:
                 mine = eol_match(cycles, iv)
             else:
-                mine = eol_by_codename(cycles, installed)  # ex. « Trixie »
+                mine = eol_by_codename(cycles, installed)
                 if mine and mine.get("latest"):
                     effective = mine["latest"]
             eol = {"product": cfg["eol"], "url": f"https://endoflife.date/{cfg['eol']}",
@@ -1031,15 +949,13 @@ def collect(tech: dict, cfg: dict) -> dict:
                 ended, until = eol_status(mine)
                 eol.update(cycle=mine["cycle"], ended=ended, until=until, lts=mine.get("lts"),
                            codename=mine.get("codename"), cycle_latest=mine.get("latest"))
-                if effective and not iv:  # nom de code : on suit la dernière version de la branche
+                if effective and not iv:
                     latest, status = mine["latest"], "branch"
                 elif iv and mine.get("latest") and parse_version(mine["latest"]):
-                    # mise à jour comparée dans la branche installée (ex. 6.1.x, Debian 12.x)
                     latest = mine["latest"]
                     status = "update" if vcmp(iv, parse_version(latest)) < 0 else "ok"
 
     if track_latest:
-        # « latest » : on suit toujours la dernière version publiée.
         cands = [(parse_version(x["tag"] or x["version"]), x) for x in releases]
         cands = [(v, x) for v, x in cands if v]
         if cands:
@@ -1052,7 +968,7 @@ def collect(tech: dict, cfg: dict) -> dict:
     if iv and releases and status is None:
         cands = [(parse_version(x["tag"] or x["version"]), x) for x in releases]
         cands = [(v, x) for v, x in cands if v]
-        if cfg.get("kernel"):  # noyau : comparer dans la même branche (ex. 6.1.x LTS)
+        if cfg.get("kernel"):
             same = [(v, x) for v, x in cands if v[:2] == iv[:2]]
             cands = same or cands
         if cands:
@@ -1078,13 +994,10 @@ def collect(tech: dict, cfg: dict) -> dict:
 
 
 def dedupe_across(results: list[dict], sources: dict) -> None:
-    """Un article, une CVE ou une faille KEV n'apparaît qu'une fois sur tout le site."""
     def title_key(t: str) -> str:
         return re.sub(r"\W+", "", re.sub(r"\s+[-–|]\s+[^-–|]{2,40}$", "", t).lower())[:80]
 
     def where(r: dict, title: str) -> int:
-        """Position de la techno dans le titre (-1 si absente) : la plus à droite est la plus précise
-        (« noyau Linux de Debian » → Debian)."""
         cfg = sources.get(tech_key(r["name"]), {})
         t = norm(title)
         return max((t.rfind(" " + norm(m).strip()) for m in cfg.get("match", []) + [r["name"]]), default=-1)
@@ -1109,7 +1022,6 @@ def dedupe_across(results: list[dict], sources: dict) -> None:
                     continue
             keep.append(n)
         r["news"] = keep
-    # CVE : gardée là où elle touche la version installée, sinon dans la première techno.
     owner: dict[str, dict] = {}
     for r in results:
         for c in r.get("cves", []):
@@ -1121,7 +1033,6 @@ def dedupe_across(results: list[dict], sources: dict) -> None:
         before = len(r.get("cves", []))
         r["cves"] = [c for c in r.get("cves", []) if owner.get(c["id"]) is r]
         removed += before - len(r["cves"])
-    # KEV : inutile de répéter une CVE déjà affichée (elle porte déjà le badge « exploitée »).
     shown = set(owner)
     for r in results:
         before = len(r.get("kev", []))
@@ -1134,7 +1045,6 @@ def dedupe_across(results: list[dict], sources: dict) -> None:
 
 
 def mark_new(results: list[dict], history: dict) -> dict:
-    """Marque comme « nouveau » ce qui n'a jamais été vu lors des passages précédents."""
     today = NOW.strftime("%Y-%m-%d")
     first_run = not history
     for r in results:
@@ -1144,7 +1054,7 @@ def mark_new(results: list[dict], history: dict) -> dict:
                 continue
             first = history.setdefault(url, today)
             item["new"] = (first == today) and not first_run
-            if first_run:  # premier passage : ce qui date de < 48 h est « nouveau »
+            if first_run:
                 d = parse_date(item.get("date"))
                 item["new"] = bool(d and NOW - d < timedelta(hours=48))
         r["new_count"] = sum(1 for i in r["news"] + r["releases"] if i.get("new"))
@@ -1211,7 +1121,6 @@ def main() -> int:
         },
     }
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
-    # Écriture atomique : le serveur web ne sert jamais un fichier à moitié écrit.
     for path, text in ((DATA_PATH, json.dumps({**payload, "history": history}, ensure_ascii=False, indent=1)),
                        (OUT_PATH, render(payload))):
         tmp = path.with_name(path.name + ".tmp")

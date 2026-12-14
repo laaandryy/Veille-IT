@@ -1,5 +1,3 @@
-# Générateur de la veille IT : relance scripts/veille.py toutes les 30 minutes.
-# Tout repose sur la bibliothèque standard Python : aucun paquet à installer.
 FROM python:3.12-slim
 
 ENV PYTHONUNBUFFERED=1 \
