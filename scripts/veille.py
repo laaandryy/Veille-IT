@@ -25,6 +25,7 @@ TEMPLATE_PATH = ROOT / "scripts" / "template.html"
 OUT_DIR = Path(os.environ.get("VEILLE_OUT_DIR") or ROOT)
 DATA_PATH = OUT_DIR / "data" / "veille.json"
 OUT_PATH = OUT_DIR / "index.html"
+VERSION_PATH = OUT_DIR / "data" / "version.json"
 
 NOW = datetime.now(timezone.utc)
 NEWS_WINDOW_DAYS = 30
@@ -1122,7 +1123,8 @@ def main() -> int:
     }
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
     for path, text in ((DATA_PATH, json.dumps({**payload, "history": history}, ensure_ascii=False, indent=1)),
-                       (OUT_PATH, render(payload))):
+                       (OUT_PATH, render(payload)),
+                       (VERSION_PATH, json.dumps({"generated_at": payload["generated_at"]}))):
         tmp = path.with_name(path.name + ".tmp")
         tmp.write_text(text, encoding="utf-8")
         os.replace(tmp, path)

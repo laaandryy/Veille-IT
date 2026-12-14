@@ -1,21 +1,23 @@
 # Veille IT autohébergée : Docker + tunnel Cloudflare
 
 Installation recommandée : la veille tourne dans Docker sur ton serveur (conteneur LXC Proxmox),
-collecte les données **toutes les 30 minutes** et est publiée sur `https://it.ldoriot.fr` par un
+collecte les données **toutes les 10 minutes** et est publiée sur `https://it.ldoriot.fr` par un
 **tunnel Cloudflare**. Le tunnel est une connexion sortante : aucun port n'est ouvert sur la
 Livebox, ton IP publique n'apparaît nulle part, et le site reste public, sans authentification.
 
 ```
  Internet ──HTTPS──▶ Cloudflare ◀──tunnel sortant── veille-tunnel ──▶ veille-web (nginx)
                                                                           ▲
-                                         veille-generateur (toutes les 30 min) ┘ volume « site »
+                                         veille-generateur (toutes les 10 min) ┘ volume « site »
 ```
 
 | Conteneur           | Rôle                                                                                     |
 |---------------------|------------------------------------------------------------------------------------------|
-| `veille-generateur` | Télécharge la dernière version du dépôt, lance `scripts/veille.py` à :00 et :30.         |
+| `veille-generateur` | Télécharge la dernière version du dépôt, lance `scripts/veille.py` à :00, :10, :20…       |
 | `veille-web`        | nginx, sert le site (et sur le réseau local : `http://<ip-du-serveur>:8080`).             |
 | `veille-tunnel`     | `cloudflared`, relie `it.ldoriot.fr` à `veille-web` sans port ouvert.                    |
+
+La page ouverte dans un navigateur se recharge d'elle-même dès qu'une nouvelle collecte est publiée.
 
 Les données (site généré, historique « déjà vu ») vivent dans le volume Docker `site` : rien n'est
 commité. Une modification de `technologies.csv` ou `sources.json` poussée sur GitHub est prise en
@@ -65,7 +67,7 @@ cp .env.example .env
 
 Ouvre `nano .env` et renseigne :
 
-- **`GITHUB_TOKEN`** (indispensable à 30 min) : sans jeton, l'API GitHub limite à 60 requêtes par
+- **`GITHUB_TOKEN`** (indispensable à 10 min) : sans jeton, l'API GitHub limite à 60 requêtes par
   heure, et un passage en consomme une quarantaine. Crée-le sur
   <https://github.com/settings/personal-access-tokens/new> : type *Fine-grained*, accès
   « Public repositories (read-only) », aucune permission à cocher.
@@ -130,7 +132,7 @@ premier passage se termine.
 ## Étape 7. Vérifier et finaliser
 
 1. *Zero Trust → Networks → Tunnels* : le tunnel `veille` est **Healthy**.
-2. `https://it.ldoriot.fr` affiche « Mis à jour le … » avec une heure de moins de 30 minutes.
+2. `https://it.ldoriot.fr` affiche « Mis à jour le … » avec une heure de moins de 10 minutes.
 3. Dans *Settings → Pages* du dépôt GitHub, vide le champ *Custom domain* (et supprime le fichier
    `CNAME` du dépôt) pour que GitHub cesse de réclamer le domaine. Le site reste disponible en
    secours sur `https://laaandryy.github.io/Veille-IT/`.
@@ -174,7 +176,7 @@ atomique, jamais à moitié écrits).
 ### Sans Docker (script d'installation locale)
 
 `install-local.sh` installe tout directement dans le LXC (Debian 12/13 ou Ubuntu) : le dépôt dans
-`/opt/veille-it`, un minuteur systemd qui collecte toutes les 30 minutes (à :07 et :37), nginx sur
+`/opt/veille-it`, un minuteur systemd qui collecte toutes les 10 minutes (à :07, :17, :27…), nginx sur
 le port 8080 et, en option, le tunnel Cloudflare. Étapes 4 et 5 identiques, avec l'URL
 `localhost:8080` dans le *Public hostname*.
 

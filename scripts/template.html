@@ -496,6 +496,27 @@ const DATA = /*__DATA__*/null;
   $("sort").addEventListener("change", draw);
   setView(view);
 })();
+(function () {
+  const current = DATA && DATA.generated_at;
+  let reloading = false;
+  const check = async () => {
+    if (reloading || document.hidden) return;
+    try {
+      const r = await fetch("data/version.json?t=" + Date.now(), { cache: "no-store" });
+      if (!r.ok) return;
+      const v = await r.json();
+      if (!v.generated_at || v.generated_at === current) return;
+      let tried = null;
+      try { tried = sessionStorage.getItem("veille-reload"); } catch (e) {}
+      if (tried === v.generated_at) return;
+      try { sessionStorage.setItem("veille-reload", v.generated_at); } catch (e) {}
+      reloading = true;
+      location.reload();
+    } catch (e) {}
+  };
+  setInterval(check, 60000);
+  document.addEventListener("visibilitychange", check);
+})();
 </script>
 </body>
 </html>
