@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:37:10Z",
+ "generated_at": "2026-12-14T21:07:11Z",
  "threats": {
   "posts": [
    {
@@ -263,6 +263,28 @@
     "source": "RansomLook"
    },
    {
+    "title": "Troll Systems",
+    "group": "osiris",
+    "date": "2026-12-14T16:49:51Z",
+    "country": "US",
+    "sector": "Technology",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/VHJvbGwgU3lzdGVtc0Bvc2lyaXM=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "macefield ventures",
+    "group": "osiris",
+    "date": "2026-12-14T16:49:16Z",
+    "country": "RW",
+    "sector": "Other",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/bWFjZWZpZWxkIHZlbnR1cmVzQG9zaXJpcw==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
     "title": "FNZ Bank SE",
     "group": "2027 Dataleaks",
     "date": "2026-12-14T16:23:15Z",
@@ -281,28 +303,6 @@
     "sector": "Professional Services",
     "domain": "",
     "url": "https://www.ransomware.live/id/TGFyc29uIEdyb3NzQDIwMjcgRGF0YWxlYWtz",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Macpherson Kelley",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-14T16:21:31Z",
-    "country": null,
-    "sector": "Professional Services",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/TWFjcGhlcnNvbiBLZWxsZXlAMjAyNyBEYXRhbGVha3M=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "thf.cpa",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-14T16:20:40Z",
-    "country": "CU",
-    "sector": "Professional Services",
-    "domain": "thf.cpa",
-    "url": "https://www.ransomware.live/id/dGhmLmNwYUAyMDI3IERhdGFsZWFrcw==",
     "france": false,
     "source": "ransomware.live"
    }
@@ -414,6 +414,33 @@
   ],
   "news": [
    {
+    "title": "HAIX : le fournisseur de chaussures des forces de l’ordre victime d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/haix-le-fournisseur-de-chaussures-des-forces-de-lordre-victime-dune-cyberattaque/",
+    "date": "2026-12-14T20:54:07Z",
+    "source": "Cyberattaque.org",
+    "summary": "HAIX, fabricant allemand de chaussures professionnelles notamment destinées aux pompiers, aux policiers et aux militaires, confirme une intrusion... L’article HAIX : le fournisseur de chaussures des forces de l’ordre…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "COS Méditerranée : même les anciens bénéficiaires rattrapés par une cyberattaque",
+    "url": "https://www.cyberattaque.org/cos-mediterranee-meme-les-anciens-beneficiaires-rattrapes-par-une-cyberattaque/",
+    "date": "2026-12-14T20:46:04Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le COS Méditerranée, organisme d’action sociale accompagnant des centaines d’entreprises et de collectivités du sud de la France,... L’article COS Méditerranée : même les anciens bénéficiaires rattrapés par une…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Chamonix : deux cyberattaques menacent les données des skieurs du Mont-Blanc",
+    "url": "https://www.cyberattaque.org/chamonix-deux-cyberattaques-menacent-les-donnees-des-skieurs-du-mont-blanc/",
+    "date": "2026-12-14T20:37:20Z",
+    "source": "Cyberattaque.org",
+    "summary": "À quelques jours des vacances de Noël, Mont-Blanc Natural Resort alerte ses clients après deux incidents de cybersécurité... L’article Chamonix : deux cyberattaques menacent les données des skieurs du Mont-Blanc est…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Sushi Shop : un an de données de livraison dérobées lors d’une cyberattaque",
     "url": "https://www.cyberattaque.org/sushi-shop-un-an-de-donnees-de-livraison-derobees-lors-dune-cyberattaque/",
     "date": "2026-12-14T20:31:41Z",
@@ -518,33 +545,6 @@
     "date": "2026-12-14T13:18:49Z",
     "source": "Zataz",
     "summary": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans. Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Etherscan confirme une cyberattaque contre ses serveurs après l’exploitation de failles Microsoft",
-    "url": "https://www.cyberattaque.org/etherscan-confirme-une-cyberattaque-contre-ses-serveurs-apres-lexploitation-de-failles-microsoft/",
-    "date": "2026-12-14T12:07:39Z",
-    "source": "Cyberattaque.org",
-    "summary": "La vague de cyberattaques exploitant les récentes failles de sécurité de Microsoft s’étend désormais au secteur des cryptomonnaies.... L’article Etherscan confirme une cyberattaque contre ses serveurs après…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "iLovePDF piraté : les données personnelles de ses utilisateurs dérobées",
-    "url": "https://www.cyberattaque.org/ilovepdf-pirate-les-donnees-personnelles-de-ses-utilisateurs-derobees/",
-    "date": "2026-12-14T11:42:00Z",
-    "source": "Cyberattaque.org",
-    "summary": "iLovePDF, le célèbre service en ligne permettant de fusionner, de compresser ou de convertir des fichiers PDF, alerte... L’article iLovePDF piraté : les données personnelles de ses utilisateurs dérobées est apparu en…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Des jeux vidéo pour ralentir les cyberattaques par agent IA",
-    "url": "https://www.zataz.com/agent-ia-jeu-video/",
-    "date": "2026-12-14T11:14:17Z",
-    "source": "Zataz",
-    "summary": "Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin. Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1204,8 +1204,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190203,
-    "pushed": "2026-12-14T19:58:22Z",
+    "stars": 190174,
+    "pushed": "2026-12-14T20:44:51Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1307,7 +1307,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157280,
-    "pushed": "2026-12-14T20:35:31Z",
+    "pushed": "2026-12-14T21:06:02Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -3124,8 +3124,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40825,
-    "pushed": "2026-12-14T20:10:04Z",
+    "stars": 40792,
+    "pushed": "2026-12-14T21:01:10Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3443,7 +3443,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7881,
-    "pushed": "2026-12-14T19:45:23Z",
+    "pushed": "2026-12-14T20:49:54Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3719,7 +3719,7 @@
    "repo": "apache/guacamole-server",
    "repo_meta": {
     "stars": 4081,
-    "pushed": "2026-12-14T13:26:50Z",
+    "pushed": "2026-12-14T21:01:34Z",
     "url": "https://github.com/apache/guacamole-server",
     "description": "The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support."
    },
