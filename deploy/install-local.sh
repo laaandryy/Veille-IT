@@ -4,15 +4,19 @@
 # Installe :
 #   - le dépôt dans /opt/veille-it (mis à jour avant chaque collecte) ;
 #   - un minuteur systemd qui lance une collecte toutes les 30 minutes (:07 et :37) ;
-#   - nginx, qui sert le site sur le port 8080 (désactivable avec --sans-web).
+#   - nginx, qui sert le site sur le port 8080 (désactivable avec --sans-web) ;
+#   - en option, un tunnel Cloudflare (cloudflared) qui publie le site sans ouvrir aucun
+#     port sur la box : connexion sortante uniquement, IP publique jamais exposée.
 #
 # Usage (en root) :
-#   sh install-local.sh                 # installation ou mise à jour
-#   sh install-local.sh --sans-web      # sans nginx (tu sers /var/www/veille-it toi-même)
-#   sh install-local.sh --desinstaller  # retire le service, le minuteur et le site nginx
+#   sh install-local.sh                       # installation ou mise à jour
+#   sh install-local.sh --tunnel=<jeton>      # + tunnel Cloudflare (jeton du tableau de bord)
+#   sh install-local.sh --sans-tunnel         # retire le tunnel Cloudflare
+#   sh install-local.sh --sans-web            # sans nginx (tu sers /var/www/veille-it toi-même)
+#   sh install-local.sh --desinstaller        # retire services, minuteur, tunnel et site nginx
 #
 # Variables facultatives : VEILLE_PORT (8080), VEILLE_INTERVAL_MINUTES (30),
-# VEILLE_REPO_URL, VEILLE_BRANCH (main).
+# VEILLE_REPO_URL, VEILLE_BRANCH (main), CLOUDFLARE_TUNNEL_TOKEN (équivaut à --tunnel=).
 set -eu
 
 REPO_URL="${VEILLE_REPO_URL:-https://github.com/laaandryy/Veille-IT.git}"
@@ -24,18 +28,30 @@ OUT=/var/www/veille-it
 ENV_FILE=/etc/veille-it.env
 USER_NAME=veille
 UNIT_DIR=/etc/systemd/system
+TUNNEL_ENV=/etc/veille-it-tunnel.env
+TUNNEL_TOKEN="${CLOUDFLARE_TUNNEL_TOKEN:-}"
+TUNNEL_OFF=0
 WEB=1
+
+remove_tunnel() {
+    systemctl disable --now veille-it-tunnel.service 2>/dev/null || true
+    rm -f "$UNIT_DIR/veille-it-tunnel.service" "$TUNNEL_ENV"
+}
 
 for arg in "$@"; do
     case "$arg" in
         --sans-web) WEB=0 ;;
+        --tunnel=*) TUNNEL_TOKEN="${arg#--tunnel=}" ;;
+        --tunnel) echo "Donne le jeton ainsi : --tunnel=<jeton>" >&2; exit 2 ;;
+        --sans-tunnel) TUNNEL_OFF=1 ;;
         --desinstaller)
             systemctl disable --now veille-it.timer 2>/dev/null || true
+            remove_tunnel
             rm -f "$UNIT_DIR/veille-it.service" "$UNIT_DIR/veille-it.timer" \
                   /etc/nginx/sites-enabled/veille-it /etc/nginx/sites-available/veille-it
             systemctl daemon-reload
             systemctl reload nginx 2>/dev/null || true
-            echo "Désinstallé. Restent : $APP, $OUT et $ENV_FILE (à supprimer à la main si besoin)."
+            echo "Désinstallé. Restent : $APP, $OUT, $ENV_FILE et le paquet cloudflared (à supprimer à la main si besoin)."
             exit 0 ;;
         *) echo "Option inconnue : $arg" >&2; exit 2 ;;
     esac
@@ -46,12 +62,32 @@ case "$INTERVAL" in ''|*[!0-9]*) echo "VEILLE_INTERVAL_MINUTES doit être un nom
 [ "$INTERVAL" -ge 5 ] && [ "$INTERVAL" -le 60 ] && [ $((60 % INTERVAL)) -eq 0 ] \
     || { echo "VEILLE_INTERVAL_MINUTES doit diviser 60 (5, 10, 15, 20, 30 ou 60)." >&2; exit 2; }
 
+# Le jeton se copie depuis la commande proposée par Cloudflare : on accepte aussi la
+# commande entière (« sudo cloudflared service install eyJ… ») et on n'en garde que le jeton.
+TUNNEL_TOKEN=$(printf '%s' "$TUNNEL_TOKEN" | awk '{print $NF}')
+case "$TUNNEL_TOKEN" in
+    ''|eyJ*) ;;
+    *) echo "Jeton de tunnel inattendu (il commence par « eyJ »)." >&2; exit 2 ;;
+esac
+# Réinstallation sans jeton : un tunnel déjà configuré est conservé.
+[ -z "$TUNNEL_TOKEN" ] && [ "$TUNNEL_OFF" = 0 ] && [ -f "$TUNNEL_ENV" ] && TUNNEL_KEEP=1 || TUNNEL_KEEP=0
+
 echo "==> Paquets"
 PKGS="python3 git ca-certificates"
 [ "$WEB" = 1 ] && PKGS="$PKGS nginx"
+[ -n "$TUNNEL_TOKEN" ] && PKGS="$PKGS curl"
 if [ "${VEILLE_SKIP_APT:-0}" != 1 ]; then
     apt-get update -qq
     DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends $PKGS >/dev/null
+    if [ -n "$TUNNEL_TOKEN" ] && ! command -v cloudflared >/dev/null 2>&1; then
+        echo "==> cloudflared (dépôt officiel Cloudflare)"
+        mkdir -p --mode=0755 /usr/share/keyrings
+        curl -fsSL https://pkg.cloudflare.com/cloudflare-main.gpg -o /usr/share/keyrings/cloudflare-main.gpg
+        echo "deb [signed-by=/usr/share/keyrings/cloudflare-main.gpg] https://pkg.cloudflare.com/cloudflared any main" \
+            > /etc/apt/sources.list.d/cloudflared.list
+        apt-get update -qq
+        DEBIAN_FRONTEND=noninteractive apt-get install -y -qq cloudflared >/dev/null
+    fi
 fi
 python3 -c 'import sys; sys.exit(sys.version_info < (3, 10))' \
     || { echo "Python 3.10 ou plus récent est nécessaire." >&2; exit 1; }
@@ -163,8 +199,46 @@ NGXEOF
     systemctl reload nginx 2>/dev/null || systemctl restart nginx
 fi
 
+if [ -n "$TUNNEL_TOKEN" ]; then
+    echo "==> Tunnel Cloudflare"
+    umask 077
+    printf 'TUNNEL_TOKEN=%s\n' "$TUNNEL_TOKEN" > "$TUNNEL_ENV"
+    umask 022
+    chmod 600 "$TUNNEL_ENV"
+    cat > "$UNIT_DIR/veille-it-tunnel.service" <<UNITEOF
+[Unit]
+Description=Veille IT : tunnel Cloudflare (publication sans port ouvert)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+# Le jeton est lu dans l'environnement : il n'apparaît pas dans la liste des processus.
+EnvironmentFile=$TUNNEL_ENV
+ExecStart=$(command -v cloudflared || echo /usr/bin/cloudflared) --no-autoupdate tunnel run
+Restart=always
+RestartSec=10
+DynamicUser=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
+UNITEOF
+elif [ "$TUNNEL_OFF" = 1 ]; then
+    echo "==> Retrait du tunnel Cloudflare"
+    remove_tunnel
+fi
+
 systemctl daemon-reload
 systemctl enable --now --quiet veille-it.timer
+if [ -n "$TUNNEL_TOKEN" ]; then
+    systemctl enable --quiet veille-it-tunnel.service
+    systemctl restart veille-it-tunnel.service
+elif [ "$TUNNEL_KEEP" = 1 ]; then
+    systemctl restart veille-it-tunnel.service
+fi
 echo "==> Première collecte lancée en arrière-plan"
 systemctl start --no-block veille-it.service
 
@@ -176,5 +250,9 @@ Installation terminée.
   Collecte immédiate   : systemctl start veille-it
   Clés d'API           : $ENV_FILE (puis systemctl start veille-it)
 DONE
-[ "$WEB" = 1 ] && echo "  Site                 : http://$(hostname -I 2>/dev/null | awk '{print $1}'):$PORT"
+[ "$WEB" = 1 ] && echo "  Site (réseau local)  : http://$(hostname -I 2>/dev/null | awk '{print $1}'):$PORT"
+if [ -n "$TUNNEL_TOKEN" ] || [ "$TUNNEL_KEEP" = 1 ]; then
+    echo "  Tunnel Cloudflare    : journalctl -u veille-it-tunnel -f"
+    echo "    Dans le tableau de bord, le « Public hostname » doit pointer vers http://localhost:$PORT"
+fi
 exit 0
