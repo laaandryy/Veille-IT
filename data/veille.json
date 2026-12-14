@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-14T13:03:24Z",
+ "generated_at": "2026-12-14T13:37:12Z",
  "threats": {
   "posts": [
+   {
+    "title": "ProTitleUSA Inc.",
+    "group": "metaencryptor",
+    "date": "2026-12-14T14:14:51Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/company/ProTitleUSA%20Inc.",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Alameda County Community Food Bank",
     "group": "shiba",
@@ -310,17 +320,6 @@
     "url": "https://www.ransomlook.io/group/soul",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Mybat.ch",
-    "group": "ven0m",
-    "date": "2026-12-13T15:14:12Z",
-    "country": "CH",
-    "sector": "Technology",
-    "domain": "mybat.ch",
-    "url": "https://www.ransomware.live/id/TXliYXQuY2hAdmVuMG0=",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 136,
@@ -414,6 +413,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Réseaux sociaux avant 15 ans : le projet français relancé",
+    "url": "https://www.zataz.com/reseaux-sociaux-avant-15-ans-le-projet-francais-relance/",
+    "date": "2026-12-14T13:18:49Z",
+    "source": "Zataz",
+    "summary": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans. Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Etherscan confirme une cyberattaque contre ses serveurs après l’exploitation de failles Microsoft",
     "url": "https://www.cyberattaque.org/etherscan-confirme-une-cyberattaque-contre-ses-serveurs-apres-lexploitation-de-failles-microsoft/",
@@ -537,15 +545,6 @@
     "date": "2026-12-12T16:52:09Z",
     "source": "Hackers-Arise",
     "summary": "You can remove your personal information from data brokers and people-search sites using NullTrace. The post Privacy: How to Remove Your Personal Information From Data Brokers and People-Search Sites first appeared on…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Les données des adhérents du Cercle du Marais en fuite",
-    "url": "https://www.cyberattaque.org/les-donnees-des-adherents-du-cercle-du-marais-en-fuite/",
-    "date": "2026-12-12T16:24:28Z",
-    "source": "Cyberattaque.org",
-    "summary": "Les conséquences de la cyberattaque visant MonClub continuent de se préciser. Après le Paris Université Club et La... L’article Les données des adhérents du Cercle du Marais en fuite est apparu en premier sur…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -816,6 +815,12 @@
      "source": "French Breaches",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "French Breaches",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2NYaUxyTlo4dGxpbzlGcy0zaVIzSXF3MFMtMTF3dG9HWDVEM2drSWlCTmdKVjdiTnRPaThfZ0J1cU9CV2t6MlhFUktTeXlOUkpSZzJIaU4yX1RpQ3BUMVNsV2NyQUYtMEhLSkFQYkVZQ2I1VEtLNTVpVktTRWRVdlZucWdPdGRLcUtDeVJURUVmMkd4TDJETG1SQzhzbVdxUVE?oc=5"
+      }
+     ],
      "new": false
     }
    ],
@@ -873,7 +878,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24173,
+    "stars": 24174,
     "pushed": "2026-12-14T12:33:23Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1195,7 +1200,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190184,
+    "stars": 190188,
     "pushed": "2026-12-13T19:51:45Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1288,7 +1293,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157277,
+    "stars": 157276,
     "pushed": "2026-12-14T12:37:18Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1421,7 +1426,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72381,
+    "stars": 72380,
     "pushed": "2026-12-12T18:18:03Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1726,7 +1731,7 @@
        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSW5ZeTBBWWd6a01CNWxtWW1oY1VhbFA5Rkw4dEQtRGg5Q3lROWMxZnVaVDh5cm01UE5iU1RyNFRJM1Atc1lRMzBzT3lTeWt6VVJpdzZxVVZXaVlSM2JJcGJGLWRoeTZfelM5dE9tX2I3T0lNcnc4Z3c5Mm9DdklWaHRCZktjVlhrNzRaT3M1VFVoaS1mbmNCLV9iZVFFcnRZWXR2LVVpTDRHVi1DbFQtdmQ2SkRpOVBGZXdBSHFFOGtBVFBQX08wWUFJT2FBMzV5SzZleFQ1azBza1VhT2t3RjUtY21FVTNFdkt0UnZScWRYQkl2bl9ONVUtUXJQZ0pibVRZWmJRUDFOQnVVQTh5QzJqc1VOSFB5alZjR1U5Ni3SAaYCQVVfeXFMTXFUV2FKWmo0RjNwYkdFOENuVkJTelR1bUxsOE5NMDlhbUhMSFJ6NWN3ODdSQXlsS0xLUXBDcnJQWlZiMkJmTm9wdk5yNTVDdVZMQjdRTVlJTTlBdDV2ekRmWk5UbHB1R1pBLWZ0R1lteDhhSTg2U0JMXzFvc1ZIOTRieG9mU3liVjlqMUlqM3UyaXVtMVFVYjR4TWtFM2hlcjMxLUZGZ0llSThJTllvNE1oekdXZGtFdTVLRUJhMndTbHROZnRmWmczQ25CQXNUMDNSVXQ1amNJRU9JaVNhUWh3TXhaTV9NOXdrMzZJaUlVaGFzWmRLWWxtWEdJS0ZsUE5ZNmFYcDJqb1QzZlZ6SzJnYi1laFNTdTJRX25BdGx6dEJNUWln?oc=5"
       },
       {
-       "source": "next.ink",
+       "source": "Next.ink",
        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2NkNUZVLVVfZWJSajlIaC1RZzlhc05HQkpqbElrODRtdWNxNVQ0Z25ZbmFrMlFfVjVBMW5HaUI5NkJDYkNVc1RUQWV5NlktYkFaYjdZTmxYMUh4VC0wbkQ5b1BPaTVJa3I3WHhtVmtWZlVfWUxZclp6cy1IQmliTW1zdXVhRHNJdS03V1RPR0lkOEZjZFZZdkVHd1hqMDBHUzl3YnhrblhRTG9lUTJUVXdVYlluVGs?oc=5"
       },
       {
@@ -3022,7 +3027,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46859,
+    "stars": 46861,
     "pushed": "2026-12-14T06:36:03Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3076,7 +3081,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40847,
+    "stars": 40848,
     "pushed": "2026-12-14T12:29:30Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3311,7 +3316,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24472,
+    "stars": 24473,
     "pushed": "2026-12-14T12:34:21Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3381,7 +3386,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7879,
-    "pushed": "2026-12-14T12:40:38Z",
+    "pushed": "2026-12-14T13:34:53Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3657,7 +3662,7 @@
    "repo": "apache/guacamole-server",
    "repo_meta": {
     "stars": 4081,
-    "pushed": "2026-12-11T14:44:18Z",
+    "pushed": "2026-12-14T13:26:50Z",
     "url": "https://github.com/apache/guacamole-server",
     "description": "The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support."
    },
