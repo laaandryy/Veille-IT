@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-14T15:07:13Z",
+ "generated_at": "2026-12-14T15:37:13Z",
  "threats": {
   "posts": [
+   {
+    "title": "Globecast",
+    "group": "qilin",
+    "date": "2026-12-14T16:14:43Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=42837ab8-9f33-4800-b622-612c768035da",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "MASTERPATH INC",
     "group": "booba team",
@@ -304,16 +314,6 @@
     "url": "https://www.ransomware.live/id/SW50ZXJmYWl0aCBDb21tdW5pdHkgU2VydmljZXNAU2hhcmQ=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "MECA Therapies",
-    "group": "inc ransom",
-    "date": "2026-12-13T21:15:55Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/post/?id=b307e55f-4133-4fc0-bc01-ab2d34a26d61",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 141,
@@ -333,12 +333,12 @@
     "count": 9
    },
    {
-    "name": "akira",
+    "name": "qilin",
     "count": 8
    },
    {
-    "name": "qilin",
-    "count": 7
+    "name": "akira",
+    "count": 8
    },
    {
     "name": "alduin",
@@ -407,6 +407,24 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Cyberattaque des ministères sociaux : les données des Français les plus précaires compromises sur DomiFa",
+    "url": "https://www.cyberattaque.org/cyberattaque-des-ministeres-sociaux-les-donnees-des-francais-les-plus-precaires-compromises-sur-domifa/",
+    "date": "2026-12-14T15:18:57Z",
+    "source": "Cyberattaque.org",
+    "summary": "Situation professionnelle, instabilité du logement, difficultés sociales, documents justificatifs : des informations particulièrement sensibles concernant des personnes sans... L’article Cyberattaque des ministères…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Network Forensics: Detecting AI-Driven Intrusions with Agentic Attack Detection Rules",
+    "url": "https://hackers-arise.com/network-forensics-detecting-ai-driven-intrusions-with-agentic-attack-detection-rules/",
+    "date": "2026-12-14T15:14:42Z",
+    "source": "Hackers-Arise",
+    "summary": "Learn how to detect intrusions carried out using agentic AI frameworks (ARTEX, CyberStrikeAI, Hermes, etc.) and import detection rules into your security platform. The post Network Forensics: Detecting AI-Driven…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Alltricks : les achats des sportifs exposés après une cyberattaque chez son fournisseur",
     "url": "https://www.cyberattaque.org/alltricks-les-achats-des-sportifs-exposes-apres-une-cyberattaque-chez-son-fournisseur/",
@@ -521,24 +539,6 @@
     "date": "2026-12-13T18:06:29Z",
     "source": "Cyberattaque.org",
     "summary": "Un faux message WhatsApp vous demande de confirmer votre séjour Gîtes de France et de régler le solde... L’article Cyberattaque chez Gîtes de France : des vacanciers ciblés par de faux messages sur WhatsApp est apparu…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "L’office de tourisme d’Auxerre alerte 30 000 personnes après une cyberattaque",
-    "url": "https://www.cyberattaque.org/loffice-de-tourisme-dauxerre-alerte-30-000-personnes-apres-une-cyberattaque/",
-    "date": "2026-12-13T16:58:08Z",
-    "source": "Cyberattaque.org",
-    "summary": "Les pirates n’ont pas attendu pour exploiter les données dérobées. Dans l’Yonne, l’Office de tourisme de l’Auxerrois a... L’article L’office de tourisme d’Auxerre alerte 30 000 personnes après une cyberattaque est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "YouVape victime d’une cyberattaque : les coordonnées de ses clients en fuite",
-    "url": "https://www.cyberattaque.org/youvape-victime-dune-cyberattaque-les-coordonnees-de-ses-clients-en-fuite/",
-    "date": "2026-12-13T16:27:31Z",
-    "source": "Cyberattaque.org",
-    "summary": "YouVape, enseigne française spécialisée dans la vente de cigarettes électroniques et de produits de vapotage, informe ses clients... L’article YouVape victime d’une cyberattaque : les coordonnées de ses clients en…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -770,19 +770,23 @@
    "releases": [],
    "news": [
     {
-     "title": "Discord propose Discord Phoenix, une version plus rapide de son application dédiée aux abonnés Nitro",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWWxUSjJaRnpWbXNMTG1Hc3ZyV2xWdHZUV3dyTmJ2THRfcFV6Z3dlUjV5cWRZbktrV0FfTEZ1OXVHd1RmN0U2aENXRHlIbmM1ZHhneUFtYy1DeWgzbVZzU0FKcHFSNG1PeFlFdGZ6RzRiNzY4T29hRVpJTTliRkpFbnlKcUVLRGFLNEFVY0hta3dncHdnMGhTM1FkRmZuMGxlUV9RWHVYYW5wVTg3QlltZWxKUTRMRXJPRzJJTnJrU2xORF9Edkg3Y3JBb2NEZFBXWm5fa2tTcW1KaHhVV25US3I2UQ?oc=5",
-     "date": "2026-12-10T14:33:00Z",
-     "source": "Instant Gaming News",
+     "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
+     "date": "2026-12-14T11:08:06Z",
+     "source": "next.ink",
      "summary": "",
      "lang": "fr",
      "also": [
+      {
+       "source": "Instant Gaming News",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWWxUSjJaRnpWbXNMTG1Hc3ZyV2xWdHZUV3dyTmJ2THRfcFV6Z3dlUjV5cWRZbktrV0FfTEZ1OXVHd1RmN0U2aENXRHlIbmM1ZHhneUFtYy1DeWgzbVZzU0FKcHFSNG1PeFlFdGZ6RzRiNzY4T29hRVpJTTliRkpFbnlKcUVLRGFLNEFVY0hta3dncHdnMGhTM1FkRmZuMGxlUV9RWHVYYW5wVTg3QlltZWxKUTRMRXJPRzJJTnJrU2xORF9Edkg3Y3JBb2NEZFBXWm5fa2tTcW1KaHhVV25US3I2UQ?oc=5"
+      },
       {
        "source": "fr.qz.com",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5"
       }
      ],
-     "new": false
+     "new": true
     },
     {
      "title": "Discord Checkpoint 2026 est disponible : le guide pour retrouver votre bilan et vos statistiques",
@@ -825,7 +829,7 @@
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -872,8 +876,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24177,
-    "pushed": "2026-12-14T14:27:32Z",
+    "stars": 24178,
+    "pushed": "2026-12-14T15:25:49Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1194,7 +1198,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190203,
+    "stars": 190202,
     "pushed": "2026-12-13T19:51:45Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1234,31 +1238,25 @@
      "new": false
     },
     {
-     "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
-     "date": "2026-12-10T15:10:57Z",
-     "source": "KDnuggets",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "LLM local sur MacBook Pro : installer Ollama pas à pas",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5",
      "date": "2026-12-07T12:59:35Z",
      "source": "NeoTeo",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLUtVTzNsT1hjemdUQnZyRVhvaG9xUnFMR1JtTlA2YlZ6TU9RcUNGUGF1NHJkaVBSQmVpSDNKVUJxaXVQYkp4WUR0WVdyTFl0bXUtR1NpbmkydVVmVHl2VXlUU1dXaDZ4VU9jRnNSX25tUVNUUGJDY2FMY2NUSjhSY1hWUQ?oc=5"
-      }
-     ],
+     "new": false
+    },
+    {
+     "title": "Ollama et llama.cpp accueillent les modèles décisionnels",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSUxTcThPbjNWbDBXTGVJMlRBdXhOREFmdXFvNldkd3h0cWRZdGtndnlJWWZvOHIxNlY4OG9WVFloMWtLOThaTHI0bkZWRUhuWEszVGVOeTJZbHhHVVVVLU9XdHZLY2tYeXFaYllJUFNUeGEtOTQ2aHVTa3d5WEtJMWJSWXlFODNjWUNxSWNwZXg?oc=5",
+     "date": "2026-11-20T08:00:00Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -1287,7 +1285,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157277,
+    "stars": 157276,
     "pushed": "2026-12-14T12:37:18Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1612,25 +1610,25 @@
    "repo_meta": null,
    "releases": [
     {
-     "version": "7.4-rc7 (mainline)",
-     "tag": "7.4-rc7",
-     "date": "2026-12-13T22:02:06Z",
-     "url": "https://www.kernel.org",
-     "new": false
+     "version": "7.3.9 (stable)",
+     "tag": "7.3.9",
+     "date": "2026-12-14T10:19:44Z",
+     "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.9",
+     "new": true
     },
     {
-     "version": "7.3.8 (stable)",
-     "tag": "7.3.8",
-     "date": "2026-12-06T00:24:24Z",
-     "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.8",
-     "new": false
+     "version": "6.18.68 (longterm)",
+     "tag": "6.18.68",
+     "date": "2026-12-14T10:17:25Z",
+     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.68",
+     "new": true
     },
     {
-     "version": "6.18.67 (longterm)",
-     "tag": "6.18.67",
-     "date": "2026-12-06T00:17:32Z",
-     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.67",
-     "new": false
+     "version": "6.12.122 (longterm)",
+     "tag": "6.12.122",
+     "date": "2026-12-14T10:15:14Z",
+     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.122",
+     "new": true
     }
    ],
    "news": [
@@ -1641,15 +1639,6 @@
      "source": "NeoTeo",
      "summary": "",
      "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Linux Kernel I/O Performance Improvements Stand Out For 2026",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xZ2Z4SmJ5T3lGQUZIWjQtaHhldzJxTWsxZjBWbjQ4RXNtSk9YSl90VU9NUFRhSms0RDlpeWItT3h1Wm1IY21ob1hpSld0SnFmRzk0NkNpRTA?oc=5",
-     "date": "2026-12-11T15:32:00Z",
-     "source": "Phoronix",
-     "summary": "",
-     "lang": "en",
      "new": false
     },
     {
@@ -1778,6 +1767,15 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Manjaro-Based Mabox Linux 26.11 Released with Linux Kernel 7.3",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnBQREFfeDViTS1RWU5tN3ZpbURiaTBtYkRpWmRkMjc2bExYQlRWNnhKbVYtaVpFQUZkR0VfVGJVNHpjVUJBM3QzU1hKV3BvQlFSdUxESUJ0dGt5cHd3c0JJdWJ1bU1McmF6RENibFdIWEhqQXluNVk0aElCU0I0eVJaSDFjcjBYTVRudQ?oc=5",
+     "date": "2026-12-01T10:18:39Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "new": true
     }
    ],
    "news_count": 20,
@@ -1787,7 +1785,7 @@
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 0,
+   "new_count": 4,
    "cves": [
     {
      "status": "cna",
@@ -2526,8 +2524,8 @@
    "news": [
     {
      "title": "Catalogic DPX 4.17 ajoute la sauvegarde Nutanix AHV, la restauration instantanée Proxmox et un serveur MCP en lecture seule.",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObHlmdTBRejN2QUJHZFJvaE5vamdocUxEQVp5QlNVRzlLRWVKbzk2UnRRZG43V1pYbjNCOE9raGNObGstVC1faDBQWnhybENyR1p1Nmtsd3RSU3Ffc1AyNDUwM0htVXdIaWJVWWRhSEp1SWlaQ1E1NnVIX09jVldVQlVDRjJSU09tekI5R2d4a1hUSkptcWRFaDFoNGpSemhEQzNZWFdR0gGrAUFVX3lxTE8xZkU2ZlJURHlveTFaZDQwazZscVlSaDhyYlI5bXhsY3JOLWZQZG53S2dOV3RzRGV0NDJjcXhyM1U0N2k0OHNJN0pveFFHRS1SOG1QVERkUnVpaGNwRkZPX19FamJhX0l0aFo1MnQ1dW5oNEc0cHpXRmlPUmdlT2ZGclVJQTdadEY0VWZud2hRMVNfT1JnSk1fNGNzdkZxdzV4eDRhTzR4NUU3MA?oc=5",
-     "date": "2026-12-11T04:41:02Z",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMWZFNmZSVER5b3kxWmQ0MGs2bHFZUmg4cmJSOW14bGNyTi1mUGRud0tnTld0c0RldDQyY3F4cjNVNDdpNDhzSTdKb3hRR0UtUjhtUFREZFJ1aWhjcEZGT19fRWpiYV9JdGhaNTJ0NXVuaDRHNHB6V0ZpT1JnZU9mRnJVSUE3WnRGNFVmbndoUTFTX09SZ0pNXzRjc3ZGcXc1eHg0YU80eDVFNzDSAasBQVVfeXFMTzFmRTZmUlREeW95MVpkNDBrNmxxWVJoOHJiUjlteGxjck4tZlBkbndLZ05XdHNEZXQ0MmNxeHIzVTQ3aTQ4c0k3Sm94UUdFLVI4bVBURGRSdWloY3BGRk9fX0VqYmFfSXRoWjUydDV1bmg0RzRweldGaU9SZ2VPZkZyVUlBN1p0RjRVZm53aFExU19PUmdKTV80Y3N2RnF3NXh4NGFPNHg1RTcw?oc=5",
+     "date": "2026-12-10T20:08:08Z",
      "source": "StorageReview.com",
      "summary": "",
      "lang": "fr",
@@ -2875,7 +2873,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27747,
+    "stars": 27748,
     "pushed": "2026-12-14T07:32:46Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3021,7 +3019,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46865,
+    "stars": 46867,
     "pushed": "2026-12-14T14:47:02Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3076,7 +3074,7 @@
    "repo": "tailscale/tailscale",
    "repo_meta": {
     "stars": 40853,
-    "pushed": "2026-12-14T15:03:01Z",
+    "pushed": "2026-12-14T15:37:19Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3310,7 +3308,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24474,
+    "stars": 24473,
     "pushed": "2026-12-14T12:34:21Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3394,7 +3392,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7879,
-    "pushed": "2026-12-14T15:06:27Z",
+    "pushed": "2026-12-14T15:37:25Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3727,7 +3725,7 @@
   "exploited": 5,
   "cves_critical": 28,
   "news": 70,
-  "new": 8,
+  "new": 13,
   "releases_week": 5
  },
  "history": {
@@ -4624,6 +4622,11 @@
   "https://github.com/brave/brave-browser/releases/tag/v1.103.36": "2026-12-14",
   "https://github.com/brave/brave-browser/releases/tag/v1.103.35": "2026-12-14",
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTUduTUpmT2F1Tkt1ZHl5Qy1la2pTZl9kVDVhNGRfTHd2Q2pBXzY4TlZPVTF1YS01YUdvSHBtZVBoZkN2NEg2MUZiNEdnYnZ2R0RjaGxCQTJld09TR2d2dXYyb2hmVTVMS0dGUkFGcHpyeWZPTnhZSVp2MnU5NEh6bnB5QzVkM2NkWHV1YVlzMDFsclpCbzRYTHV6MGRQZnEy?oc=5": "2026-12-14",
-  "https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy": "2026-12-14"
+  "https://tailscale.com/blog/ai-agents-tailscale-identity-tags-policy": "2026-12-14",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5": "2026-12-14",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnBQREFfeDViTS1RWU5tN3ZpbURiaTBtYkRpWmRkMjc2bExYQlRWNnhKbVYtaVpFQUZkR0VfVGJVNHpjVUJBM3QzU1hKV3BvQlFSdUxESUJ0dGt5cHd3c0JJdWJ1bU1McmF6RENibFdIWEhqQXluNVk0aElCU0I0eVJaSDFjcjBYTVRudQ?oc=5": "2026-12-14",
+  "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.9": "2026-12-14",
+  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.68": "2026-12-14",
+  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.122": "2026-12-14"
  }
 }
