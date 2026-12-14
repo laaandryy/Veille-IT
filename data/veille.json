@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T23:07:10Z",
+ "generated_at": "2026-12-14T23:37:19Z",
  "threats": {
   "posts": [
    {
@@ -113,6 +113,17 @@
     "source": "RansomLook"
    },
    {
+    "title": "Grupo - JRC",
+    "group": "qilin",
+    "date": "2026-12-14T19:06:03Z",
+    "country": "PT",
+    "sector": "Other",
+    "domain": "grupojrc.pt/en",
+    "url": "https://www.ransomware.live/id/R3J1cG8gLSBKUkNAcWlsaW4=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
     "title": "Nelson Mullins Riley & Scarborough",
     "group": "Syntax",
     "date": "2026-12-14T18:35:32Z",
@@ -221,16 +232,6 @@
     "url": "https://www.ransomware.live/id/c3lubGFiLmNvbUAyMDI3IERhdGFsZWFrcw==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Grupo - JRC",
-    "group": "qilin",
-    "date": "2026-12-14T18:14:48Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=2fd4edf6-89b5-420f-8b21-9d5bc06deeac",
-    "france": false,
-    "source": "RansomLook"
    },
    {
     "title": "Events and Festivals",
@@ -425,119 +426,11 @@
   ],
   "news": [
    {
-    "title": "HAIX : le fournisseur de chaussures des forces de l’ordre victime d’une cyberattaque",
-    "url": "https://www.cyberattaque.org/haix-le-fournisseur-de-chaussures-des-forces-de-lordre-victime-dune-cyberattaque/",
-    "date": "2026-12-14T20:54:07Z",
-    "source": "Cyberattaque.org",
-    "summary": "HAIX, fabricant allemand de chaussures professionnelles notamment destinées aux pompiers, aux policiers et aux militaires, confirme une intrusion... L’article HAIX : le fournisseur de chaussures des forces de l’ordre…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "COS Méditerranée : même les anciens bénéficiaires rattrapés par une cyberattaque",
-    "url": "https://www.cyberattaque.org/cos-mediterranee-meme-les-anciens-beneficiaires-rattrapes-par-une-cyberattaque/",
-    "date": "2026-12-14T20:46:04Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le COS Méditerranée, organisme d’action sociale accompagnant des centaines d’entreprises et de collectivités du sud de la France,... L’article COS Méditerranée : même les anciens bénéficiaires rattrapés par une…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Chamonix : deux cyberattaques menacent les données des skieurs du Mont-Blanc",
-    "url": "https://www.cyberattaque.org/chamonix-deux-cyberattaques-menacent-les-donnees-des-skieurs-du-mont-blanc/",
-    "date": "2026-12-14T20:37:20Z",
-    "source": "Cyberattaque.org",
-    "summary": "À quelques jours des vacances de Noël, Mont-Blanc Natural Resort alerte ses clients après deux incidents de cybersécurité... L’article Chamonix : deux cyberattaques menacent les données des skieurs du Mont-Blanc est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Sushi Shop : un an de données de livraison dérobées lors d’une cyberattaque",
-    "url": "https://www.cyberattaque.org/sushi-shop-un-an-de-donnees-de-livraison-derobees-lors-dune-cyberattaque/",
-    "date": "2026-12-14T20:31:41Z",
-    "source": "Cyberattaque.org",
-    "summary": "Après les livreurs de Stuart, ce sont désormais les clients de Sushi Shop qui découvrent que leurs données... L’article Sushi Shop : un an de données de livraison dérobées lors d’une cyberattaque est apparu en premier…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "SNCF : les coordonnées bancaires des cheminots exposées après le piratage de leur logiciel de notes de frais",
-    "url": "https://www.cyberattaque.org/sncf-les-coordonnees-bancaires-des-cheminots-exposees-apres-le-piratage-de-leur-logiciel-de-notes-de-frais/",
-    "date": "2026-12-14T20:18:40Z",
-    "source": "Cyberattaque.org",
-    "summary": "La SNCF alerte ses salariés après une cyberattaque visant Medius, son prestataire informatique chargé de la gestion des... L’article SNCF : les coordonnées bancaires des cheminots exposées après le piratage de leur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Le fabricant de protections auditives Alpine victime d’une cyberattaque sur sa boutique en ligne",
-    "url": "https://www.cyberattaque.org/alpine-les-donnees-des-clients-de-sa-boutique-en-ligne-derobees-lors-dune-cyberattaque/",
-    "date": "2026-12-14T20:10:16Z",
-    "source": "Cyberattaque.org",
-    "summary": "Il n’était même pas nécessaire d’avoir effectué un achat pour être concerné. Alpine Hearing Protection, spécialiste des protections... L’article Le fabricant de protections auditives Alpine victime d’une cyberattaque…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Rançongiciel Akira, une opération vise ses hébergeurs",
     "url": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/",
     "date": "2026-12-14T17:44:50Z",
     "source": "Zataz",
     "summary": "L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis. Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Trezor : les commandes de 2021 refont surface dans une fuite qui touche 114 133 clients",
-    "url": "https://www.cyberattaque.org/trezor-les-commandes-de-2021-refont-surface-dans-une-fuite-qui-touche-114-133-clients/",
-    "date": "2026-12-14T17:40:34Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le nom de l’acheteur, son adresse de livraison et le modèle de portefeuille crypto qu’il a commandé. Ces... L’article Trezor : les commandes de 2021 refont surface dans une fuite qui touche 114 133 clients est apparu…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque de Cerballiance : plus de 2,1 millions de patients revendiqués par le hacker",
-    "url": "https://www.cyberattaque.org/cyberattaque-de-cerballiance-le-hacker-revendique-plus-de-21-millions-de-patients/",
-    "date": "2026-12-14T17:24:40Z",
-    "source": "Cyberattaque.org",
-    "summary": "Jamais deux sans trois. Le réseau de laboratoires d’analyses médicales Cerballiance confirme ce lundi 14 décembre 2026 une... L’article Cyberattaque de Cerballiance : plus de 2,1 millions de patients revendiqués par le…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Ordre de Malte : les dossiers de recrutement en fuite après une cyberattaque",
-    "url": "https://www.cyberattaque.org/ordre-de-malte-les-dossiers-de-recrutement-en-fuite-apres-une-cyberattaque/",
-    "date": "2026-12-14T17:05:15Z",
-    "source": "Cyberattaque.org",
-    "summary": "L’Ordre de Malte France alerte les personnes ayant postulé auprès de l’association ou de ses établissements après une... L’article Ordre de Malte : les dossiers de recrutement en fuite après une cyberattaque est apparu…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque des ministères sociaux : les données des Français les plus précaires compromises sur DomiFa",
-    "url": "https://www.cyberattaque.org/cyberattaque-des-ministeres-sociaux-les-donnees-des-francais-les-plus-precaires-compromises-sur-domifa/",
-    "date": "2026-12-14T15:18:57Z",
-    "source": "Cyberattaque.org",
-    "summary": "Situation professionnelle, instabilité du logement, difficultés sociales, documents justificatifs : des informations particulièrement sensibles concernant des personnes sans... L’article Cyberattaque des ministères…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Network Forensics: Detecting AI-Driven Intrusions with Agentic Attack Detection Rules",
-    "url": "https://hackers-arise.com/network-forensics-detecting-ai-driven-intrusions-with-agentic-attack-detection-rules/",
-    "date": "2026-12-14T15:14:42Z",
-    "source": "Hackers-Arise",
-    "summary": "Learn how to detect intrusions carried out using agentic AI frameworks (ARTEX, CyberStrikeAI, Hermes, etc.) and import detection rules into your security platform. The post Network Forensics: Detecting AI-Driven…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Alltricks : les achats des sportifs exposés après une cyberattaque chez son fournisseur",
-    "url": "https://www.cyberattaque.org/alltricks-les-achats-des-sportifs-exposes-apres-une-cyberattaque-chez-son-fournisseur/",
-    "date": "2026-12-14T14:07:18Z",
-    "source": "Cyberattaque.org",
-    "summary": "Vélos, équipements de cyclisme, chaussures de running : les informations relatives aux achats des clients d’Alltricks sont désormais... L’article Alltricks : les achats des sportifs exposés après une cyberattaque chez…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -556,6 +449,114 @@
     "date": "2026-12-14T13:18:49Z",
     "source": "Zataz",
     "summary": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans. Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Des jeux vidéo pour ralentir les cyberattaques par agent IA",
+    "url": "https://www.zataz.com/agent-ia-jeu-video/",
+    "date": "2026-12-14T11:14:17Z",
+    "source": "Zataz",
+    "summary": "Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin. Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Piratage de l’OM et du RN : le pirate était déjà en prison !",
+    "url": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/",
+    "date": "2026-12-14T09:27:11Z",
+    "source": "Zataz",
+    "summary": "Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées. Cet article Piratage de l’OM et du RN : le pirate était déjà en prison ! est apparu en premier sur…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "France / Algérie : un pirate revendique des vols de données",
+    "url": "https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/",
+    "date": "2026-12-14T08:47:54Z",
+    "source": "Zataz",
+    "summary": "Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud. Cet article France / Algérie : un pirate revendique des vols de données est apparu en premier…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+    "url": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+    "date": "2026-12-13T07:32:24Z",
+    "source": "Zataz",
+    "summary": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Agents de code IA : imposez une validation humaine avant chaque mise en production",
+    "url": "https://www.zataz.com/agents-de-code-ia-imposez-une-validation-humaine-avant-chaque-mise-en-production/",
+    "date": "2026-12-12T15:51:34Z",
+    "source": "Zataz",
+    "summary": "Les agents de code comme Claude Code, Codex ou OpenCode produisent désormais de vraies modifications. La difficulté n’est plus d’écrire le code. Elle consiste à répondre à quatre questions : qui a demandé la…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Agence de communication piratée, journalistes ciblés",
+    "url": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
+    "date": "2026-12-12T09:50:51Z",
+    "source": "Zataz",
+    "summary": "Le 8 décembre 2026, une agence de communication française piratée a servi de relais à un hameçonnage ciblant des journalistes. Cet article Agence de communication piratée, journalistes ciblés est apparu en premier sur…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Printemps et Le Five : des données personnelles en vente, par un pirate informatique ?",
+    "url": "https://www.zataz.com/printemps-et-le-five-des-donnees-personnelles-en-vente-par-un-pirate-informatique/",
+    "date": "2026-12-11T16:24:22Z",
+    "source": "Zataz",
+    "summary": "Printemps.com et LeFive.fr : un pirate informatique revendique la vente de centaines de milliers de données personnelles en France. Cet article Printemps et Le Five : des données personnelles en vente, par un pirate…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "RuView détecte les mouvements par Wi-Fi, sans caméra",
+    "url": "https://www.zataz.com/ruview-detecte-les-mouvements-par-wi-fi-sans-camera/",
+    "date": "2026-12-11T15:43:34Z",
+    "source": "Zataz",
+    "summary": "RuView détecte des mouvements par Wi-Fi sans caméra. Ce que montrent ses tests et ce que la domotique peut révéler. Cet article RuView détecte les mouvements par Wi-Fi, sans caméra est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Cyberattaques assistées par l’IA : la piste Artex",
+    "url": "https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/",
+    "date": "2026-12-11T15:18:45Z",
+    "source": "Zataz",
+    "summary": "De DoorDash au Cyber Command, ZATAZ revient sur les cyberattaques assistées par l’IA et vérifie la piste Artex. Cet article Cyberattaques assistées par l’IA : la piste Artex est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Fuites à la DGFiP : six mois pour répondre à la CNIL",
+    "url": "https://www.zataz.com/fuites-a-la-dgfip-six-mois-pour-repondre-a-la-cnil/",
+    "date": "2026-12-11T14:46:32Z",
+    "source": "Zataz",
+    "summary": "Fuites à la DGFiP : la CNIL impose six mois de mise en conformité. Décryptage des manquements et des priorités. Cet article Fuites à la DGFiP : six mois pour répondre à la CNIL est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -894,7 +895,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24186,
-    "pushed": "2026-12-14T22:24:01Z",
+    "pushed": "2026-12-14T23:23:13Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1215,8 +1216,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190166,
-    "pushed": "2026-12-14T22:58:39Z",
+    "stars": 190170,
+    "pushed": "2026-12-14T23:26:50Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1506,12 +1507,6 @@
      "summary": "Ce tutoriel explique comment effectuer l'installation de Nextcloud avec Docker et Docker Compose pour auto-héberger cette solution collaborative open source. Le post Installer Nextcloud avec Docker : le guide pas à pas…",
      "reference": true,
      "ref_kind": "it",
-     "also": [
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXl4RUpPeTdZLWk1UWdEb1hocW16djFGcU5LZEplRlkxVU90Y3c5YVRuZTJMNW5QOEJsODdDcXppM3AxZzc2U2c4Y2Z3X0N3SnVBdEw1VENVZEJyVWxfTUJOWHA1dkwxUXNoT1VySzNMZXVFaXRUbzUtdmtydHEzWFFSUzkyMFB3QjNPT1VzcHFyWTNoRmhOSXFGdXYxdEpqWDJVQWx2cEZpVzVYZ3Y4?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -1542,7 +1537,7 @@
      "new": false
     }
    ],
-   "news_count": 21,
+   "news_count": 20,
    "links": [
     {
      "label": "Site officiel",
@@ -1671,13 +1666,17 @@
    ],
    "news": [
     {
-     "title": "Linux 7.5 To Land More Patches For Speeding Up The Kernel Build Process",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5",
-     "date": "2026-12-10T12:59:00Z",
-     "source": "Phoronix",
+     "title": "Wildcat Lake-R emerges in Linux kernel patches",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2Qzd3Vsc0ZuOWJYQk1jUFREaTNFdVBvZmZJOUVLcUMzbnRCT3ZGdXNwM3U1WWlTbHdCb3FncGtTdTZ1ajE1WTdKUUpQU1hvdTJnWklYQW42NE4xNGNFelpGT3BoNkp2ZEM2SHBwVzV5c0hfWF9DUHB4bE5pd0V5M3ZNX1dPMDFLQUhLR2ltRnViUkR3WE9iaWwwTVVNUQ?oc=5",
+     "date": "2026-12-11T08:00:00Z",
+     "source": "Foro3D",
      "summary": "",
      "lang": "en",
      "also": [
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5"
+      },
       {
        "source": "Rescana",
        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU3B4QXdkd3lLWEJFRDA0MldUMDdoR0Z3QzB6R29lYW8teVJKZWJjV21JVGRFUVlUREFERi1RclFFX3NhM1dXVmU2VlluSHRZR2t0WTRMc1lmMlVudVJxelBpUkl2ejVzN25zc3NpTHY0bGtYM0U4NUpWRWVyZmc2clhxcmg4TnhNQ3Q2WG9DVHRmd202WVNFN1hjcGhBM0lmZVJ6c25zSHFPTWpHZF9HS1dQdmJFTHBMZWx3MFM0YmVjTHFDNnNRWFZn?oc=5"
@@ -1771,7 +1770,7 @@
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90YkZtMkJ6VE95Q2dDamw0RGgxZ3YxWXJYWXAtWVpDNTZvdWUtMUFvSGRUVEV1b3M1R3pYbWRaQ2hzVU9nLUxBMEVnZEFtUWtacVNOVmFHSW9lS2lMcWdxRDNmR01POFMweEZnRVNPNkZzTExHTGtlQUFaSQ?oc=5"
       }
      ],
-     "new": false
+     "new": true
     },
     {
      "title": "Linux kernel patch proposes L2 cache isolation",
@@ -1823,7 +1822,7 @@
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 4,
+   "new_count": 5,
    "cves": [
     {
      "status": "cna",
@@ -2259,16 +2258,6 @@
    ],
    "news": [
     {
-     "title": "Le fabricant de protections auditives Alpine victime d’une cyberattaque sur sa boutique en ligne",
-     "url": "https://www.cyberattaque.org/alpine-les-donnees-des-clients-de-sa-boutique-en-ligne-derobees-lors-dune-cyberattaque/",
-     "date": "2026-12-14T20:10:16Z",
-     "source": "Cyberattaque.org",
-     "summary": "Il n’était même pas nécessaire d’avoir effectué un achat pour être concerné. Alpine Hearing Protection, spécialiste des protections... L’article Le fabricant de protections auditives Alpine victime d’une cyberattaque…",
-     "reference": true,
-     "ref_kind": "cyber",
-     "new": true
-    },
-    {
      "title": "Alpine Linux autorise les contributions assistées par IA",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2JsZFpmYXUzMFBXM3VvN1RPYkd6dnd3QmxCaVhMMFV5Wng5SU5EM2VMREFIUVZyOGhfUUY4NG1TSTZVVF9DdTZnUTNLMDVlWlE2a3dCNUtIRzFvTmh4eU9QNGFtdGZ5aTdwcTJkdnJUZjA2RTVESUYta2M3T2xab0R3UkgyVjNSbmY0bUMyNFo?oc=5",
      "date": "2026-12-08T13:21:08Z",
@@ -2321,14 +2310,14 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://alpinelinux.org/posts/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3138,7 +3127,7 @@
    "repo": "tailscale/tailscale",
    "repo_meta": {
     "stars": 40787,
-    "pushed": "2026-12-14T23:06:17Z",
+    "pushed": "2026-12-14T23:34:07Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3372,7 +3361,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24479,
+    "stars": 24480,
     "pushed": "2026-12-14T17:44:53Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3455,7 +3444,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7881,
+    "stars": 7880,
     "pushed": "2026-12-14T22:07:18Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3643,10 +3632,6 @@
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYUpoRHdYR2tZaGktZHlUZGc3Q1g5WnNFSnh2LTVlcDlwdWE2Z3pPSVAzVmlhaWtCZXFfYVhGc01hZ0czYi13TThnWkJnbk5LS3g0Vm80aU9tVVhxV0pDZEszeDhnUTBmZm9QRWROaG5MaldJNDlLaEt4eTBCQ2dEUVFnTEQtSjg?oc=5"
       },
       {
-       "source": "big-n.fr",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TZDZ3SWV2RFZVMU5UUGtWaGE3N2NmTXJWZDNPOTFZNVVZQ1JtR0lpTzN4blJLUllBWVIyR2FLZWtKVm9sWmZ3MFVqV1FWWUtfS1MxYWViYTJSLUxXLW9sQ09DR014U0N4aG1rSENORDg?oc=5"
-      },
-      {
        "source": "mobidevices.com",
        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
       },
@@ -3710,7 +3695,7 @@
      "new": false
     }
    ],
-   "news_count": 10,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
@@ -3792,7 +3777,7 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 73,
+  "news": 72,
   "new": 16,
   "releases_week": 5
  },
