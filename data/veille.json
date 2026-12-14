@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:37:10Z",
+ "generated_at": "2026-12-14T18:07:09Z",
  "threats": {
   "posts": [
    {
@@ -302,7 +302,7 @@
     "title": "meg*********tel.ru",
     "group": "Gorgona",
     "date": "2026-12-14T13:21:56Z",
-    "country": null,
+    "country": "RU",
     "sector": "Technology",
     "domain": "",
     "url": "https://www.ransomware.live/id/bWVnKioqKioqKioqdGVsLnJ1QEdvcmdvbmE=",
@@ -401,6 +401,24 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Rançongiciel Akira, une opération vise ses hébergeurs",
+    "url": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/",
+    "date": "2026-12-14T17:44:50Z",
+    "source": "Zataz",
+    "summary": "L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis. Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Trezor : les commandes de 2021 refont surface dans une fuite qui touche 114 133 clients",
+    "url": "https://www.cyberattaque.org/trezor-les-commandes-de-2021-refont-surface-dans-une-fuite-qui-touche-114-133-clients/",
+    "date": "2026-12-14T17:40:34Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le nom de l’acheteur, son adresse de livraison et le modèle de portefeuille crypto qu’il a commandé. Ces... L’article Trezor : les commandes de 2021 refont surface dans une fuite qui touche 114 133 clients est apparu…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Cyberattaque de Cerballiance : plus de 2,1 millions de patients revendiqués par le hacker",
     "url": "https://www.cyberattaque.org/cyberattaque-de-cerballiance-le-hacker-revendique-plus-de-21-millions-de-patients/",
@@ -515,24 +533,6 @@
     "date": "2026-12-14T05:51:10Z",
     "source": "Cyberattaque.org",
     "summary": "Le président de Microsoft estime qu’une cyberattaque facilitée par l’intelligence artificielle pourrait perturber l’approvisionnement en eau, en nourriture... L’article Microsoft alerte sur le risque d’une cyberattaque…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Atlantique Caisses Systèmes : les données de 8 000 clients et prospects en fuite après une cyberattaque",
-    "url": "https://www.cyberattaque.org/atlantique-caisses-systemes-les-donnees-de-8-000-clients-et-prospects-en-fuite-apres-une-cyberattaque/",
-    "date": "2026-12-14T03:48:41Z",
-    "source": "Cyberattaque.org",
-    "summary": "Atlantique Caisses Systèmes (ACS), spécialiste français des solutions d’encaissement pour les commerçants, est visé par une revendication de... L’article Atlantique Caisses Systèmes : les données de 8 000 clients et…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
-    "date": "2026-12-14T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -870,7 +870,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24180,
+    "stars": 24181,
     "pushed": "2026-12-14T17:23:38Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1192,7 +1192,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190220,
+    "stars": 190223,
     "pushed": "2026-12-13T19:51:45Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1419,7 +1419,7 @@
    "repo": "moby/moby",
    "repo_meta": {
     "stars": 72381,
-    "pushed": "2026-12-14T16:58:46Z",
+    "pushed": "2026-12-14T17:49:37Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
    },
@@ -2780,13 +2780,17 @@
    "releases": [],
    "news": [
     {
-     "title": "WireGuard Enters the Post-Quantum Era, Begins Work on \"v2\" to Counter AI-Driven Codebreaking",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5",
-     "date": "2026-12-03T22:35:00Z",
-     "source": "BigGo Finance",
+     "title": "Le créateur de WireGuard explore un protocole VPN résistant aux ordinateurs quantiques",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5",
+     "date": "2026-12-04T08:00:00Z",
+     "source": "Notebookcheck.fr",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "also": [
+      {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
+      },
       {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3ktazhzUHR2YllSVFBjMDIteHA4U1VNT0Exd2dpamlSNnpIOVdpNFozVmhCMnRqN1lXMnRqd0RMc3d3a1VJYlFZOVh0X3lNWnVqd3dNQTByX0w3dVZsSkZHek9NVU9jUmM4WUhjTlRzMG9ReFhKWVktcnFWRWxQRFJua3k?oc=5"
@@ -2808,7 +2812,7 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmVFU0ZESndJQTFTYU43N3o5LUtybjJKSE8zdFQyQ0pleHd1RkVpRGR0YTZ3S0lYLXFaSVBwc00wRDNvOXZySDMzN0ZmcWdiNjZucDRIeTBWdGRWbG1Oa29tRGFzNHdnWVhUVncwN2w0bFVZbUlVMl9ycnBPeXpHOHZ6cVFRVU5KVE1oX0tZeEE5SmZqQ0RVZ1JIRzVMWUMzcVFrTUpZQ01DYU1ad3lHdXhB?oc=5"
       }
      ],
-     "new": true
+     "new": false
     }
    ],
    "news_count": 1,
@@ -2818,7 +2822,7 @@
      "url": "https://www.wireguard.com"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -2879,7 +2883,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27748,
+    "stars": 27749,
     "pushed": "2026-12-14T07:32:46Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3025,7 +3029,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46870,
+    "stars": 46872,
     "pushed": "2026-12-14T14:47:02Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3079,8 +3083,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40859,
-    "pushed": "2026-12-14T17:37:16Z",
+    "stars": 40860,
+    "pushed": "2026-12-14T18:04:32Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3307,19 +3311,26 @@
   {
    "name": "Brave",
    "installed": "lastest",
-   "latest_version": "v1.103.38",
+   "latest_version": "v1.103.39",
    "version_status": "latest",
-   "effective_version": "v1.103.38",
+   "effective_version": "v1.103.39",
    "eol": null,
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24475,
-    "pushed": "2026-12-14T16:04:00Z",
+    "stars": 24476,
+    "pushed": "2026-12-14T17:44:53Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
    "releases": [
+    {
+     "version": "v1.103.39",
+     "tag": "v1.103.39",
+     "date": null,
+     "url": "https://github.com/brave/brave-browser/releases/tag/v1.103.39",
+     "new": true
+    },
     {
      "version": "v1.103.38",
      "tag": "v1.103.38",
@@ -3332,13 +3343,6 @@
      "tag": "v1.103.37",
      "date": null,
      "url": "https://github.com/brave/brave-browser/releases/tag/v1.103.37",
-     "new": true
-    },
-    {
-     "version": "v1.103.36",
-     "tag": "v1.103.36",
-     "date": null,
-     "url": "https://github.com/brave/brave-browser/releases/tag/v1.103.36",
      "new": true
     }
    ],
@@ -3731,7 +3735,7 @@
   "exploited": 5,
   "cves_critical": 28,
   "news": 71,
-  "new": 15,
+  "new": 14,
   "releases_week": 5
  },
  "history": {
@@ -4636,6 +4640,7 @@
   "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.122": "2026-12-14",
   "https://github.com/brave/brave-browser/releases/tag/v1.103.38": "2026-12-14",
   "https://www.it-connect.fr/proxmox-modele-windows-server-cloudbase-init/": "2026-12-14",
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5": "2026-12-14"
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5": "2026-12-14",
+  "https://github.com/brave/brave-browser/releases/tag/v1.103.39": "2026-12-14"
  }
 }
