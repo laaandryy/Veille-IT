@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-15T20:07:18Z",
+ "generated_at": "2026-12-15T20:37:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "A la mode",
+    "group": "play",
+    "date": "2026-12-15T21:15:24Z",
+    "country": null,
+    "sector": null,
+    "url": "topic.php?id=8lnFfOWiEzPYWJ",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "DefineX",
     "group": "qilin",
@@ -243,16 +253,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "Bickery",
-    "group": "payload",
-    "date": "2026-12-15T18:16:03Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/posts/f0f3f0b4-cc5b-4160-a057-5842f121f3f0",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "aventon.com",
     "group": "lockbit5",
     "date": "2026-12-15T18:16:00Z",
@@ -325,7 +325,7 @@
    },
    {
     "name": "qilin",
-    "count": 7
+    "count": 6
    },
    {
     "name": "akira",
@@ -881,8 +881,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24200,
-    "pushed": "2026-12-15T19:21:26Z",
+    "stars": 24201,
+    "pushed": "2026-12-15T20:24:40Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1203,7 +1203,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190273,
+    "stars": 190276,
     "pushed": "2026-12-15T19:51:39Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1243,6 +1243,15 @@
      "new": false
     },
     {
+     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
+     "date": "2026-12-10T18:50:37Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
      "date": "2026-12-10T15:10:57Z",
@@ -1276,8 +1285,8 @@
      "new": false
     },
     {
-     "title": "Ollama GUI tutorial: How to set up and use Ollama with Open WebUI",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YQTNvMksza0pMaEJJN1kxRFRicGtNMjhEYXlpZU1ZNzZLVlF5ZVUwdUoxbkJrNFpRSjFJbDFtOUhvT3NReHJIRlBSTEVOT2RTbFJEUGtmcUpieXJBWE5ZWFk1RDJlbk9OSjdz?oc=5",
+     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOVE5OURGaVpZZjFsRElMN2k4SUQtV0VZVUVGdzF0NHZrYjZ4bFZseG51Zmt5UXlIWnNFNThQbjV6c3RBRlJkVTcwOWpwV3laNHRLVWR0b1VMYXA0aDFDRE40bmxTVjV1ZGV3?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -1285,13 +1294,13 @@
      "also": [
       {
        "source": "Hostinger",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05aTJXNmREVTVXLVAyZC1Sbko2ZmExWmFDYktjd1Y5TkJEdXlnYzBseVhRU0xCYmVGaXdPYjV3SWptcDVGVS1CcUJwRE13MnJVZnRfWUVpRlptbTE3azBaMFYxemIxb3RGYk9R?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40MVc3UzNMN2NxdUVJM21SSE1iMGppVVR1WG5TQzRCRHUwYldzRGNfWG1CWl9WWUY5LUt1T1N1ZGx3TW1Rc01saWZpX3JaOVlNTE9FUmFGcTNNUHFpWmlvTEE4eG5vai1BRjRN?oc=5"
       }
      ],
      "new": true
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1321,7 +1330,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157294,
-    "pushed": "2026-12-15T19:55:38Z",
+    "pushed": "2026-12-15T20:26:10Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1677,22 +1686,14 @@
     {
      "title": "Warning: Actively Exploited Vulnerability in Linux Kernel BPF Reuseport Mechanism, Patch Immediately!",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUNCUUZPRXpPYWVmbHJERjVkaTdwRVpCQVo2cTNEUG9fbU5ZRFNEVkxSVmp4MFF5RGg4MGRNWDlxV2Rra0JyVUJEbGUyVF9jV0xDMEQ1dkZZa1RjdXVlWm9sUVpVZTF5cDhUWnQxTmtURXN2T0sxaE5zN1Z6REprTFRmeEVTZmRlTUpIZkdUcnVGTnZjZzlJLUNDUDZwSWJLQ01oVFRuZmJMaWlzWDBWc0JZbDhtdTk1?oc=5",
-     "date": "2026-12-15T17:29:21Z",
+     "date": "2026-12-15T17:29:03Z",
      "source": "CCB Belgium",
      "summary": "",
      "lang": "en",
      "also": [
       {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2Qzd3Vsc0ZuOWJYQk1jUFREaTNFdVBvZmZJOUVLcUMzbnRCT3ZGdXNwM3U1WWlTbHdCb3FncGtTdTZ1ajE1WTdKUUpQU1hvdTJnWklYQW42NE4xNGNFelpGT3BoNkp2ZEM2SHBwVzV5c0hfWF9DUHB4bE5pd0V5M3ZNX1dPMDFLQUhLR2ltRnViUkR3WE9iaWwwTVVNUQ?oc=5"
-      },
-      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5"
-      },
-      {
-       "source": "Rescana",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU3B4QXdkd3lLWEJFRDA0MldUMDdoR0Z3QzB6R29lYW8teVJKZWJjV21JVGRFUVlUREFERi1RclFFX3NhM1dXVmU2VlluSHRZR2t0WTRMc1lmMlVudVJxelBpUkl2ejVzN25zc3NpTHY0bGtYM0U4NUpWRWVyZmc2clhxcmg4TnhNQ3Q2WG9DVHRmd202WVNFN1hjcGhBM0lmZVJ6c25zSHFPTWpHZF9HS1dQdmJFTHBMZWx3MFM0YmVjTHFDNnNRWFZn?oc=5"
       },
       {
        "source": "MLQ.ai",
@@ -1725,6 +1726,10 @@
       {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaS1lTm5sM0d1R2czeFFmVkpLcGZoNFRjZkNTQmJSNUNUR2R2bUt2Vml1TGl6NHhEN3JuNUNLbkhtYzl2RU1pMWdSLXhnOTRERlFYdEhMdVJkM2JDdFZkTmdBME8wQ2diVFgtS1NGUzFLWWdPVm9vbmpsUGt5LURHLWhOdTQ1M3pnUVhCWFBwQ1FiT1h5eVE?oc=5"
+      },
+      {
+       "source": "Aikido Security",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ycWdBbTc5V0xveWxUdGRJR1ZDRUd5Yl84bWpiZ1I0cGtEMENkZHl0djRmQTBwNEhwMkt5MTJDR2pJTGRnTHprSmZwM2MwYjVuSXltVFgyaGllQnAzVHZVTDNWNA?oc=5"
       },
       {
        "source": "Foro3D",
@@ -1774,21 +1779,18 @@
      "new": true
     },
     {
-     "title": "Linux 7.4 remplace le pilote Android Binder par une version en Rust pour des milliards d’appareils",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWEw2T21WbVlxSHhxdHlGd2Zid3FydDFHcW16VTVHT0ZuOWNQMlNHbnpTcGY1LU5QVklxMTNEWDdIeEJGR2pWZ2VzVlA5WjJCVnFQM2NPVW94UE5lN0xSRi01emdIZWhMNHF4dnVmZnIwc0dXS0xWaDZPUy1mR1hST0FVZ0YzRUhzTGhlXzhCcHg3bldOUnVGSmtidWNuNElWNEhTTWRSZFNVZEhDQ2xWRU1RLXlycUZYbThxbHJwaEh2QWw4dWF5OGNn?oc=5",
-     "date": "2026-12-12T09:08:08Z",
-     "source": "news.lavx.hu",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Linux kernel patch proposes L2 cache isolation",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XVWtQTWtaRGFSSEtseTdRcm0wVy1WXzhGOHU0NVMxRGJKX3A5R3Y0cVd6OTEzRkpLTFU1TkR1V3RnbmJRSmdaZ3F0RkxaLUhkVDFtZ3JsMnZkS0M2b01SZjFwYUw3cF82b2lLQldVUXhlQUQtM1Zrd3FDM2I?oc=5",
-     "date": "2026-12-04T08:00:00Z",
+     "date": "2026-12-04T09:38:27Z",
      "source": "NeoTeo",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNzI3WVltM01QalVrZWRwcDNTNDJxaGF6LW9rbW52REkzNnJRbm5samNKLWVJbGkxNnBpNEdnSmdNS2dHQllzdUxOZldIMWdaVEVsT2pkWWFKSDdXWmtmMmM5Y21vdjJTcm4zaHlPYXFXM1dxVGdpRlVUenNOeV9jT2JFT3BhRk5jOU1vanNwWFU?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -1822,9 +1824,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Linus Torvalds s'emporte à propos d'un « correctif » de 41 000 li ...",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUi16akhUVkNuMEVMenVaVTc5MjNDMlIzeS1RY3FWVkVpR2pfc1hoSVEtTU02ODhIczNIYjluaHdzWFNmR19Ma1d6RWYtVEdTc2JVTm1EVmhFWHJyMGE5RXIwOGZiRTJzQ083LW1iQm9Fc3o2S1dyNzRYNXZzWEhnVDhoUm5GZ1M3VktoYnlCSDJfNlQxVHkzd2tUamJ1NGFhM0xpWFhGandlUE1HZTJnaVE2Qzh6ejhJOFpmcWN5ZVFUV0YyeTBPNGRtWE96cm9Za25pN19NQTNtVTExTnZFUVk3emdTclBlUEd0TQ?oc=5",
+     "date": "2026-11-30T08:00:00Z",
+     "source": "ZDNET",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 21,
+   "news_count": 20,
    "links": [
     {
      "label": "Site officiel",
@@ -2173,17 +2184,13 @@
    ],
    "news": [
     {
-     "title": "Ubuntu Touch 24.04-2.3 Released With Better Power Management",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0NsWDJUaGxMZkx1OEl2ZXhHQklwMWdZY2lIZE0yS19Tc2xodkRHX2lnTjladWx2QUlrWHVQN2NmMHozNjNfcW5nYkxxQWNkTUZkMHlITEFJV092UWJaaVQybFRqMlJjUVpyX1Z5bzZJZUZXMkNwTmk0bUxDeFc1V19MLVVPOUhXT1E?oc=5",
-     "date": "2026-12-15T14:14:23Z",
-     "source": "Linuxiac",
+     "title": "Ubuntu Touch OTA 2.3 Based on Ubuntu 24.04 LTS Is Out with Improvements",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGp6WHJ6Y2dMZ090eW0wOUNLYTJmdlZKRzFwa2hCeWljb3ZybHAtZ2JqbXNvLURPcER1dTFWekZyQ0xFNU9BZFNPQkY3WnFiNE1FRURrc0g1NE53dGJqUVFhT01YNDVGX1kwakhyQ3hDUzVBU0YtanZKaDdvSGtHdDV6T1pIcHQycWRTRWZJUkpMUThrQ2dGaA?oc=5",
+     "date": "2026-12-15T14:13:43Z",
+     "source": "9to5Linux",
      "summary": "",
      "lang": "en",
      "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGp6WHJ6Y2dMZ090eW0wOUNLYTJmdlZKRzFwa2hCeWljb3ZybHAtZ2JqbXNvLURPcER1dTFWekZyQ0xFNU9BZFNPQkY3WnFiNE1FRURrc0g1NE53dGJqUVFhT01YNDVGX1kwakhyQ3hDUzVBU0YtanZKaDdvSGtHdDV6T1pIcHQycWRTRWZJUkpMUThrQ2dGaA?oc=5"
-      },
       {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2tPbkQwY2xubTAtSnMxczJlNDFrTlhGRVJVLXp5RFF3YmZMS3hDQzJObUNNR3YtNF9FYlVPTXJnX1Bxc09rOTlGZ1ktc3FaRXBXM3dMNlBfbW1VZ0xFRGM0UlVwRVVrQ0FxYzItZ0VEdm94RUJVREdfWnZHV0F4Yld3NC1lWDdfMllyVGRBU3FBSHlaMmhVV3BHUXNJNjJwb1VIVEZDcw?oc=5"
@@ -2322,10 +2329,6 @@
      "lang": "fr",
      "also": [
       {
-       "source": "Brief IA",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa3R4TTJTc1JPaXlyQWVoMjg2QlZJTW9IRUhmYzhORE91WFFxcUtFSDdIcmNOZDdwVU9Sb1pGUm1CdXRDRW96VVl2ZXVoWW5VVVJaSTRmWTA1QVVfUDg0SEJHNE4tQWRWX3RzanZqaEJpRjVja0pRdXAxSi0yMEZBZ0dSWWRVQQ?oc=5"
-      },
-      {
        "source": "The Register",
        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5"
       }
@@ -2409,6 +2412,21 @@
      "source": "Pasquale Pillitteri",
      "summary": "",
      "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Shelly 3.4.2 Arch Linux Package Manager Expands TUI Mouse Support",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5",
+     "date": "2026-11-26T08:00:00Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGpZZWtxWGxEaFFzd2hiTEF2bXRETnh3LUFrdENGc0pFY05UNmtnaWVNYUx1cDVqX3RLN3luMUNoM0RPS2J2VlI3R2g4Z2VVNjhFZnRnakpPZ0g3UWFoXzUxVF9zeVZQTjR5UU5kTVRpY2VxSHNZdzJJb1pxV3NMaTlfRHdCSG1XbzBfVnJ0bUkwSG4zZlNJamtDXzk?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -3208,8 +3226,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40841,
-    "pushed": "2026-12-15T20:00:14Z",
+    "stars": 40842,
+    "pushed": "2026-12-15T20:31:01Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3569,7 +3587,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7881,
-    "pushed": "2026-12-15T19:30:18Z",
+    "pushed": "2026-12-15T20:27:44Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3919,7 +3937,7 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 80,
+  "news": 82,
   "new": 21,
   "releases_week": 6
  },
