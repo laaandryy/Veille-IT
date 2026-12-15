@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:07:08Z",
+ "generated_at": "2026-12-15T08:37:10Z",
  "threats": {
   "posts": [
    {
@@ -870,8 +870,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24188,
-    "pushed": "2026-12-15T06:37:35Z",
+    "stars": 24189,
+    "pushed": "2026-12-15T08:29:42Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1192,7 +1192,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190198,
+    "stars": 190199,
     "pushed": "2026-12-15T04:13:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1241,19 +1241,19 @@
      "new": false
     },
     {
-     "title": "LLM local sur MacBook Pro : installer Ollama pas à pas",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5",
-     "date": "2026-12-07T12:59:35Z",
+     "title": "Local LLM on a MacBook Pro: Ollama setup guide",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLUtVTzNsT1hjemdUQnZyRVhvaG9xUnFMR1JtTlA2YlZ6TU9RcUNGUGF1NHJkaVBSQmVpSDNKVUJxaXVQYkp4WUR0WVdyTFl0bXUtR1NpbmkydVVmVHl2VXlUU1dXaDZ4VU9jRnNSX25tUVNUUGJDY2FMY2NUSjhSY1hWUQ?oc=5",
+     "date": "2026-12-07T12:59:34Z",
      "source": "NeoTeo",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "also": [
       {
        "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLUtVTzNsT1hjemdUQnZyRVhvaG9xUnFMR1JtTlA2YlZ6TU9RcUNGUGF1NHJkaVBSQmVpSDNKVUJxaXVQYkp4WUR0WVdyTFl0bXUtR1NpbmkydVVmVHl2VXlUU1dXaDZ4VU9jRnNSX25tUVNUUGJDY2FMY2NUSjhSY1hWUQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5"
       }
      ],
-     "new": false
+     "new": true
     },
     {
      "title": "Coder avec une IA locale gratuite : Qwen, Ollama et OpenCode peuvent-ils remplacer Claude Code",
@@ -1276,7 +1276,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1294,7 +1294,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157282,
+    "stars": 157284,
     "pushed": "2026-12-15T03:27:59Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1427,7 +1427,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72382,
+    "stars": 72383,
     "pushed": "2026-12-14T17:49:37Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1749,6 +1749,12 @@
      "source": "NeoTeo",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNzI3WVltM01QalVrZWRwcDNTNDJxaGF6LW9rbW52REkzNnJRbm5samNKLWVJbGkxNnBpNEdnSmdNS2dHQllzdUxOZldIMWdaVEVsT2pkWWFKSDdXWmtmMmM5Y21vdjJTcm4zaHlPYXFXM1dxVGdpRlVUenNOeV9jT2JFT3BhRk5jOU1vanNwWFU?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2610,6 +2616,10 @@
       {
        "source": "StorageReview.com",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHhUYkVRZTNwVkVpS3hfX3lGMjQtd3RXd1llNW1VRTJyS0FfOEtNRnZTUjYwUld1clVTUEJJOUlDeVFXaEppc1haNkFuWEtaS3Z6SnU5eVU4UDNlLVhfV1U5OGJYb3dPNVoydVhDVnZSZ0xvZlJxX2RXOXRwd0tFeXlqTGFLMFZkblZYbHdmeUprUWg0M2fSAZsBQVVfeXFMUHVKTXlhanZLampzWTVzTkNOeFRnNVpEdHBkQXM2c3Z2WWh3Y1FWU2pCeWNWWExtcm9KNDdPcDJQSDExOE1mdHd5VF9fSllMNkR5Q1d5emhkUFNweGV6UDB6cGpwYTNzYWJRT3hmS1U4NWZhQ1hzQ3Byck1VUkpMZjRqbHJfQUdhMWxtejB0WVhQdGtUVzlQX3N0QjQ?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTW5qSmItMmQ4YXBGMjJOVTFnRmhVV2tzVS1kTTUybzRVQUZtM1BYNUwzbGtScUVuUVZlYnFZSkV2WjBpYllJSVkzWTd5bk5vV1YxLWVKa3pELS1hQ1VZaEpJSWFqcTF0cURDZXRGRDRmLXZGR2tNclAzdktQSTF4X2dYTmluVnhoVWc?oc=5"
       }
      ],
      "new": false
@@ -2924,7 +2934,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27755,
+    "stars": 27757,
     "pushed": "2026-12-14T07:32:46Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3008,13 +3018,19 @@
    ],
    "news": [
     {
-     "title": "Coupler Pi-hole avec Unbound pour résoudre ses DNS sans intermédiaire",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZUVxSi00UFIxWmVuS29oU2dESzRpSEtqbkpLTGpKOTQyUS16MFFXaS1xYlNPZVVVNkxzeUVtR044djRYQ3o2Y1NoZlFGbk1FSjFpRERjUVMzZGJlVWRnV1pweXdVcC03VnpqZTEyLWl2c19tTmcxY1pTZjA3OFpXMjduY2tmUk1YbExHWHRzSkQ?oc=5",
-     "date": "2026-12-12T08:30:33Z",
-     "source": "Linformatique.org",
+     "title": "NextDNS, AdGuard Home ou Pi-hole pour filtrer ses requêtes DNS",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOajdkNUU5YXZxSFltc0JVbGYtcF9nbUctQ1VxMmtCMl93dGdmZFl0SHg2RWk2Zkd0dGt5d3NBVmIyMG1QZy04WDhMNDFOVGVSWVVvWGZyNkN1emdHUHNZV081UWd2MnJpcmJuakNxRkxidzBUYzBBb19hNEI5NnNqSm90VmZtMlpYTDNJ?oc=5",
+     "date": "2026-12-12T06:31:25Z",
+     "source": "linformatique.org",
      "summary": "",
      "lang": "fr",
-     "new": false
+     "also": [
+      {
+       "source": "linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzc3ODhsaUxBblpGdFp0SmdlSHRsQWN4MkV3QUdZNVp6a3JWcXF5aWR5Yko5Y1F5ekMyVzRSMnZxSjJ4RzlnX3UyWmV1eGFxNXB4c0JyangxNGFwN1VZS0luUGRadWtsemVZcVV1MmpJX2J0d1dsaVdRNXBvcEpuS1ZqSjVkTEN3c1FMNHZ3TmU1dURnVFRF?oc=5"
+      }
+     ],
+     "new": true
     },
     {
      "title": "Your Pi-hole might be ignoring all the IPv6 devices on your network, so do a quick sanity check now",
@@ -3026,7 +3042,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3037,7 +3053,7 @@
      "url": "https://github.com/pi-hole/docker-pi-hole"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3070,7 +3086,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46887,
+    "stars": 46890,
     "pushed": "2026-12-15T06:59:21Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3124,7 +3140,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40802,
+    "stars": 40806,
     "pushed": "2026-12-15T05:49:52Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3264,12 +3280,18 @@
    ],
    "news": [
     {
-     "title": "The Apparent End Of The Road For Oracle VirtualBox",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16aTFkVXdTMENBekdzbzVSeE1XdlJ2ZTQ4RUxUMnVnVGpZZ2dwV0VSdjhoUmxjSWJTejlBNjh3N3dmZkRuUGJzVUpmYmNMYW40TXlkbWxFMFAzVEV0NGJKQTAtWEtwQjJ6Y0c3eg?oc=5",
-     "date": "2026-12-15T01:37:00Z",
-     "source": "Phoronix",
+     "title": "Oracle VirtualBox Goes Quiet as Commits Collapse and Its Architect of 24 Years Leaves",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS0NYQXVjd2hLdlM2VVllaWRNWTViTWZiUHdRMzRGS1UtVGFwSEFKd0l2RW5VQXhrbzNWQ2xZY1pxYWJzV1ZzZFZsYW1FSGNWYV9zRkpWZ2NZSWZuTUN5V0prTXZDSkwwSGN5cWFJR3BXSjMyb3RieUd4Qm5XSjQ4YVpUTmllMDdTTmVrUDA1S1JYWHVucU5DX09ZU2o1OEZ2ckdwYmlaMWhCWFRmUWJwelFVMA?oc=5",
+     "date": "2026-12-15T07:07:51Z",
+     "source": "Hardware Busters",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16aTFkVXdTMENBekdzbzVSeE1XdlJ2ZTQ4RUxUMnVnVGpZZ2dwV0VSdjhoUmxjSWJTejlBNjh3N3dmZkRuUGJzVUpmYmNMYW40TXlkbWxFMFAzVEV0NGJKQTAtWEtwQjJ6Y0c3eg?oc=5"
+      }
+     ],
      "new": true
     }
    ],
@@ -3453,7 +3475,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7881,
-    "pushed": "2026-12-15T07:41:46Z",
+    "pushed": "2026-12-15T08:29:49Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3558,7 +3580,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5004,
+    "stars": 5006,
     "pushed": "2026-12-12T17:43:15Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3788,7 +3810,7 @@
   "exploited": 5,
   "cves_critical": 28,
   "news": 78,
-  "new": 6,
+  "new": 8,
   "releases_week": 6
  },
  "history": {
@@ -4703,6 +4725,9 @@
   "https://news.google.com/rss/articles/CBMibEFVX3lxTE16aTFkVXdTMENBekdzbzVSeE1XdlJ2ZTQ4RUxUMnVnVGpZZ2dwV0VSdjhoUmxjSWJTejlBNjh3N3dmZkRuUGJzVUpmYmNMYW40TXlkbWxFMFAzVEV0NGJKQTAtWEtwQjJ6Y0c3eg?oc=5": "2026-12-15",
   "https://github.com/tailscale/tailscale/releases/tag/v1.106.6": "2026-12-15",
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5": "2026-12-15",
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0VmpLZUZKSk1WYVMwR1FxMkVGSWdFMFVoenZMZFp0U1Q1VzdoV2t3RzNFS2N3cE41UTlZaEJNc051SVJUcVpiWERRNkFsdWJYX05EMXBzd3JrbmJfNG95aXJzQW53SnpTaGwxblF3QkRGc2VRdlJ5b0lNWHRfc2s?oc=5": "2026-12-15"
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0VmpLZUZKSk1WYVMwR1FxMkVGSWdFMFVoenZMZFp0U1Q1VzdoV2t3RzNFS2N3cE41UTlZaEJNc051SVJUcVpiWERRNkFsdWJYX05EMXBzd3JrbmJfNG95aXJzQW53SnpTaGwxblF3QkRGc2VRdlJ5b0lNWHRfc2s?oc=5": "2026-12-15",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLUtVTzNsT1hjemdUQnZyRVhvaG9xUnFMR1JtTlA2YlZ6TU9RcUNGUGF1NHJkaVBSQmVpSDNKVUJxaXVQYkp4WUR0WVdyTFl0bXUtR1NpbmkydVVmVHl2VXlUU1dXaDZ4VU9jRnNSX25tUVNUUGJDY2FMY2NUSjhSY1hWUQ?oc=5": "2026-12-15",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOajdkNUU5YXZxSFltc0JVbGYtcF9nbUctQ1VxMmtCMl93dGdmZFl0SHg2RWk2Zkd0dGt5d3NBVmIyMG1QZy04WDhMNDFOVGVSWVVvWGZyNkN1emdHUHNZV081UWd2MnJpcmJuakNxRkxidzBUYzBBb19hNEI5NnNqSm90VmZtMlpYTDNJ?oc=5": "2026-12-15",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS0NYQXVjd2hLdlM2VVllaWRNWTViTWZiUHdRMzRGS1UtVGFwSEFKd0l2RW5VQXhrbzNWQ2xZY1pxYWJzV1ZzZFZsYW1FSGNWYV9zRkpWZ2NZSWZuTUN5V0prTXZDSkwwSGN5cWFJR3BXSjMyb3RieUd4Qm5XSjQ4YVpUTmllMDdTTmVrUDA1S1JYWHVucU5DX09ZU2o1OEZ2ckdwYmlaMWhCWFRmUWJwelFVMA?oc=5": "2026-12-15"
  }
 }
