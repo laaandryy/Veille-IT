@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:37:10Z",
+ "generated_at": "2026-12-15T22:07:10Z",
  "threats": {
   "posts": [
    {
@@ -881,7 +881,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24202,
+    "stars": 24201,
     "pushed": "2026-12-15T21:23:46Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1555,7 +1555,7 @@
      "new": false
     }
    ],
-   "news_count": 21,
+   "news_count": 22,
    "links": [
     {
      "label": "Site officiel",
@@ -1685,8 +1685,8 @@
    "news": [
     {
      "title": "Warning: Actively Exploited Vulnerability in Linux Kernel BPF Reuseport Mechanism, Patch Immediately!",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUNCUUZPRXpPYWVmbHJERjVkaTdwRVpCQVo2cTNEUG9fbU5ZRFNEVkxSVmp4MFF5RGg4MGRNWDlxV2Rra0JyVUJEbGUyVF9jV0xDMEQ1dkZZa1RjdXVlWm9sUVpVZTF5cDhUWnQxTmtURXN2T0sxaE5zN1Z6REprTFRmeEVTZmRlTUpIZkdUcnVGTnZjZzlJLUNDUDZwSWJLQ01oVFRuZmJMaWlzWDBWc0JZbDhtdTk1?oc=5",
-     "date": "2026-12-15T17:29:03Z",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU3N5Zm5nQUMwNFBwRzJxMEU2Ml80ZGczaThTMV93YTdUZjh3UDJGTkNJZTZLcEo5WXFtcVY3QWlma3YtcE9fTHpybDJPaUJnNVhGVk5JX2phYXpQUTVuZ293T3FfZWVjdVNSdFpHQ01PclJVbmVhcUFZYWdESWdmZGNwSVJxM1BEb242MFNROHRVbll0cy1ZNWt3VXJ3UUMzWG9WSGM0Z21memFRQi1rNWhPTFVTTnNvaGNvaA?oc=5",
+     "date": "2026-12-15T20:11:41Z",
      "source": "CCB Belgium",
      "summary": "",
      "lang": "en",
@@ -2022,6 +2022,10 @@
       {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUpqZFlNZGRaSlR3N3RycFdKZ3FMVlFJcVJmQTMzdHdHcU1LR2o4X3NoQ3RkZTQ3WjFLVW04MUgwNzg0bmowamxIcWtuSkxJREJBak9GTlRBNDNiOEZTR2taUkdiVjRocGdXX1BLTEp2N24ycEQzWkJGWWtUcWg0dUtmSU5ncGc0R2xmdk1TSkI3enpfdENVaWZkY0JITzdhSmtz?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Kc2QtSGE3dVFBWWtxeVRCaHVDak9FYnFZRWpRay0tcVZRQ0pHR1dTMFJKb0NoVFZ2NkhTUExzVnhGZi0yaGNXYmlnSC1GWVZ2cjJhM2JFaUtBYVpVbS1QTGZ0eFQ?oc=5"
       }
      ],
      "new": true
@@ -2081,15 +2085,6 @@
      "new": false
     },
     {
-     "title": "Debian issues kernel update for critical Linux NFS server vulnerability",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdThPd3p5YVprOVI3MkU5V2phX29JQlBlQW1ubjZMUWU1Q3FqbVV2eWp0RnNEVGZHRXN0dlhEa3NPaENkak0wcElvNHRpSU1OeFFLRlNjTW04R0RIc2JieVIzaG9UZV9ad0VEOFBOUVZPVW8wUVdnWllsNl85LWQyaTlIN3ZoNlZiVEtPaEhBY0V5S2dXemNSa19GSlBGaENoZXBCTVdGMA?oc=5",
-     "date": "2026-11-28T08:00:00Z",
-     "source": "CXO Digitalpulse",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Updated Debian 13: 13.8 released",
      "url": "https://www.debian.org/News/2026/20261121",
      "date": "2026-11-21T00:00:00Z",
@@ -2107,9 +2102,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Debian's APT Removing Some Features Due To Advancements In AI Security Discoveries",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XRVhYNGNrMWFmSlFkbU9SRlcya1Q5OUFHQ1ZvSHVWWHl3MVhJeno5NVZFV2ZDRU1DcENGXzRlOU5OVFQwWVN3cld4dFlLWThHa2RLTEdSUElNLUl4ZjdCVWZ2U0xKR3JPWFE?oc=5",
+     "date": "2026-11-19T08:00:00Z",
+     "source": "Phoronix",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2178,17 +2182,13 @@
    ],
    "news": [
     {
-     "title": "Ubuntu Touch 24.04-2.3 Released With Better Power Management",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0NsWDJUaGxMZkx1OEl2ZXhHQklwMWdZY2lIZE0yS19Tc2xodkRHX2lnTjladWx2QUlrWHVQN2NmMHozNjNfcW5nYkxxQWNkTUZkMHlITEFJV092UWJaaVQybFRqMlJjUVpyX1Z5bzZJZUZXMkNwTmk0bUxDeFc1V19MLVVPOUhXT1E?oc=5",
-     "date": "2026-12-15T14:14:23Z",
-     "source": "Linuxiac",
+     "title": "Ubuntu Touch OTA 2.3 Based on Ubuntu 24.04 LTS Is Out with Improvements",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGp6WHJ6Y2dMZ090eW0wOUNLYTJmdlZKRzFwa2hCeWljb3ZybHAtZ2JqbXNvLURPcER1dTFWekZyQ0xFNU9BZFNPQkY3WnFiNE1FRURrc0g1NE53dGJqUVFhT01YNDVGX1kwakhyQ3hDUzVBU0YtanZKaDdvSGtHdDV6T1pIcHQycWRTRWZJUkpMUThrQ2dGaA?oc=5",
+     "date": "2026-12-15T14:13:43Z",
+     "source": "9to5Linux",
      "summary": "",
      "lang": "en",
      "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGp6WHJ6Y2dMZ090eW0wOUNLYTJmdlZKRzFwa2hCeWljb3ZybHAtZ2JqbXNvLURPcER1dTFWekZyQ0xFNU9BZFNPQkY3WnFiNE1FRURrc0g1NE53dGJqUVFhT01YNDVGX1kwakhyQ3hDUzVBU0YtanZKaDdvSGtHdDV6T1pIcHQycWRTRWZJUkpMUThrQ2dGaA?oc=5"
-      },
       {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2tPbkQwY2xubTAtSnMxczJlNDFrTlhGRVJVLXp5RFF3YmZMS3hDQzJObUNNR3YtNF9FYlVPTXJnX1Bxc09rOTlGZ1ktc3FaRXBXM3dMNlBfbW1VZ0xFRGM0UlVwRVVrQ0FxYzItZ0VEdm94RUJVREdfWnZHV0F4Yld3NC1lWDdfMllyVGRBU3FBSHlaMmhVV3BHUXNJNjJwb1VIVEZDcw?oc=5"
@@ -2437,6 +2437,15 @@
      "new": false
     },
     {
+     "title": "Shelly 3.3.1 Arch Linux Package Manager Improves AppImage Updates",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaFJOSEVzb0Q1TlRhcW9NTDg3dkpINUVjVGtSd0U3T1E2WG8wdGc2UjFtcGt6aENMV2JmUHluQS1rZWxwZk5rS05wUmxRUGxFQ2dkOXBXMTlpOVdTZkpjbFNucDhEbUVtc0lLTFdETkJLY0h0MWo5ZXo5WjU2ZHpxVGlISDN3eHB3SVRkdzdrZi0?oc=5",
+     "date": "2026-11-19T08:00:00Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Arch Linux-Inspired Devario OS Sees First Stable Release",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTGd6U3lZcGpIajc0VU1vRUpUUkdPekN1T0VfakV5OExEZ2NyS1psWHZ5Z20xUDgyY0JXVzdtNTN1eHNhVE56OUV5UUd1ZFMwQWkxQndYWjZ6ZDJGRUl4MFkxbF9JaXVXZDhSSnNMbEp5MVF2T2JUSERoUzZIZXNnUw?oc=5",
      "date": "2026-11-18T08:00:00Z",
@@ -2446,7 +2455,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2481,18 +2490,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Owl OS 1.0 : ce nouveau rival de Kali Linux embarque 275 outils maison sous licence propriétaire",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnVBOWMxUTNFaHRjNE04TVhna0Q4eVQzVC1PdEJuaUpPZG5sUjNmVGpKd0NsLVpIN0dsZk1CWlgtaWY1WFQyd3YtTktBcEw3WHdoMXNsaTVtN2FVanhUcVdrMzZFTFFLcHdZdmo4QkRCcTBhbG5Pc2FvQlV3b3J2bDNWaG5HcE5YNDB6WA?oc=5",
-     "date": "2026-11-24T08:00:00Z",
-     "source": "GoodTechInfo",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -3166,7 +3166,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46907,
+    "stars": 46908,
     "pushed": "2026-12-15T06:59:21Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3220,8 +3220,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40845,
-    "pushed": "2026-12-15T21:23:46Z",
+    "stars": 40846,
+    "pushed": "2026-12-15T22:00:39Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3580,7 +3580,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7881,
+    "stars": 7880,
     "pushed": "2026-12-15T20:27:44Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -4877,6 +4877,7 @@
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUNCUUZPRXpPYWVmbHJERjVkaTdwRVpCQVo2cTNEUG9fbU5ZRFNEVkxSVmp4MFF5RGg4MGRNWDlxV2Rra0JyVUJEbGUyVF9jV0xDMEQ1dkZZa1RjdXVlWm9sUVpVZTF5cDhUWnQxTmtURXN2T0sxaE5zN1Z6REprTFRmeEVTZmRlTUpIZkdUcnVGTnZjZzlJLUNDUDZwSWJLQ01oVFRuZmJMaWlzWDBWc0JZbDhtdTk1?oc=5": "2026-12-15",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YQTNvMksza0pMaEJJN1kxRFRicGtNMjhEYXlpZU1ZNzZLVlF5ZVUwdUoxbkJrNFpRSjFJbDFtOUhvT3NReHJIRlBSTEVOT2RTbFJEUGtmcUpieXJBWE5ZWFk1RDJlbk9OSjdz?oc=5": "2026-12-15",
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5": "2026-12-15",
-  "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OUElUSlYtQ1RwR2REUlM5YUEzWl9yc21nU1FhbEsycXVIeEtWb3NBcGV6OGhtV0FaUEZxdHBjY0RKcW15aDVqVURCNUZZZTZiSzQtWGJGRTNUWXR3cWlhNE5tZFpUNnB0UGc?oc=5": "2026-12-15"
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OUElUSlYtQ1RwR2REUlM5YUEzWl9yc21nU1FhbEsycXVIeEtWb3NBcGV6OGhtV0FaUEZxdHBjY0RKcW15aDVqVURCNUZZZTZiSzQtWGJGRTNUWXR3cWlhNE5tZFpUNnB0UGc?oc=5": "2026-12-15",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU3N5Zm5nQUMwNFBwRzJxMEU2Ml80ZGczaThTMV93YTdUZjh3UDJGTkNJZTZLcEo5WXFtcVY3QWlma3YtcE9fTHpybDJPaUJnNVhGVk5JX2phYXpQUTVuZ293T3FfZWVjdVNSdFpHQ01PclJVbmVhcUFZYWdESWdmZGNwSVJxM1BEb242MFNROHRVbll0cy1ZNWt3VXJ3UUMzWG9WSGM0Z21memFRQi1rNWhPTFVTTnNvaGNvaA?oc=5": "2026-12-15"
  }
 }
