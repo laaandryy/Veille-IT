@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T00:07:13Z",
+ "generated_at": "2026-12-15T00:37:11Z",
  "threats": {
   "posts": [
    {
@@ -871,7 +871,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24185,
-    "pushed": "2026-12-14T23:23:13Z",
+    "pushed": "2026-12-15T00:17:18Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1192,8 +1192,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190171,
-    "pushed": "2026-12-15T00:06:01Z",
+    "stars": 190173,
+    "pushed": "2026-12-15T00:35:25Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1294,8 +1294,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157281,
-    "pushed": "2026-12-14T23:44:05Z",
+    "stars": 157282,
+    "pushed": "2026-12-15T00:28:31Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1483,12 +1483,6 @@
      "summary": "Ce tutoriel explique comment effectuer l'installation de Nextcloud avec Docker et Docker Compose pour auto-héberger cette solution collaborative open source. Le post Installer Nextcloud avec Docker : le guide pas à pas…",
      "reference": true,
      "ref_kind": "it",
-     "also": [
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXl4RUpPeTdZLWk1UWdEb1hocW16djFGcU5LZEplRlkxVU90Y3c5YVRuZTJMNW5QOEJsODdDcXppM3AxZzc2U2c4Y2Z3X0N3SnVBdEw1VENVZEJyVWxfTUJOWHA1dkwxUXNoT1VySzNMZXVFaXRUbzUtdmtydHEzWFFSUzkyMFB3QjNPT1VzcHFyWTNoRmhOSXFGdXYxdEpqWDJVQWx2cEZpVzVYZ3Y4?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -2071,7 +2065,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2345,21 +2339,6 @@
      "source": "Pasquale Pillitteri",
      "summary": "",
      "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Shelly 3.4.2 Arch Linux Package Manager Expands TUI Mouse Support",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5",
-     "date": "2026-11-26T08:00:00Z",
-     "source": "Linuxiac",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGpZZWtxWGxEaFFzd2hiTEF2bXRETnh3LUFrdENGc0pFY05UNmtnaWVNYUx1cDVqX3RLN3luMUNoM0RPS2J2VlI3R2g4Z2VVNjhFZnRnakpPZ0g3UWFoXzUxVF9zeVZQTjR5UU5kTVRpY2VxSHNZdzJJb1pxV3NMaTlfRHdCSG1XbzBfVnJ0bUkwSG4zZlNJamtDXzk?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -3251,7 +3230,7 @@
     {
      "version": "7.2.22",
      "tag": "7.2.22",
-     "date": "2026-10-20T00:00:00Z",
+     "date": "2026-12-13T00:00:00Z",
      "url": "https://www.virtualbox.org/wiki/Changelog-7.2",
      "new": false
     }
@@ -3691,7 +3670,7 @@
      "new": false
     }
    ],
-   "news_count": 10,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
@@ -3773,9 +3752,9 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 73,
+  "news": 72,
   "new": 1,
-  "releases_week": 5
+  "releases_week": 6
  },
  "history": {
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tOFNBWFhYQXZqOXgybnhfa2FTU1h2aU5XdEVjX25wTkdEVTA1R3ZOWk1UNmFVSkNETlEtWkhzNUVtTFRaQnBLLUc1TzY2N2JvSENXVzhHMkVldw?oc=5": "2026-11-04",
