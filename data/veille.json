@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:37:11Z",
+ "generated_at": "2026-12-15T23:07:10Z",
  "threats": {
   "posts": [
    {
@@ -173,16 +173,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "welspun.com",
-    "group": "scarlettgroup",
-    "date": "2026-12-15T19:15:31Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/breaches#217457404fa983a823",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "atlashp.com",
     "group": "brain cipher",
     "date": "2026-12-15T19:14:58Z",
@@ -301,11 +291,22 @@
     "url": "https://www.ransomlook.io/n/meadhunt-com",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "welspun.com",
+    "group": "Scarlettgroup",
+    "date": "2026-12-15T18:32:56Z",
+    "country": "IN",
+    "sector": "Manufacturing",
+    "domain": "welspun.com",
+    "url": "https://www.ransomware.live/id/d2Vsc3B1bi5jb21AU2NhcmxldHRncm91cA==",
+    "france": false,
+    "source": "ransomware.live"
    }
   ],
-  "week_total": 157,
+  "week_total": 158,
   "week_capped": true,
-  "sample": 157,
+  "sample": 158,
   "groups": [
    {
     "name": "brain cipher",
@@ -317,7 +318,11 @@
    },
    {
     "name": "gorgona",
-    "count": 14
+    "count": 13
+   },
+   {
+    "name": "braincipher",
+    "count": 10
    },
    {
     "name": "ven0m",
@@ -325,10 +330,6 @@
    },
    {
     "name": "play",
-    "count": 7
-   },
-   {
-    "name": "braincipher",
     "count": 7
    },
    {
@@ -1203,8 +1204,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190285,
-    "pushed": "2026-12-15T22:33:28Z",
+    "stars": 190287,
+    "pushed": "2026-12-15T23:06:49Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1243,6 +1244,15 @@
      "new": false
     },
     {
+     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
+     "date": "2026-12-10T18:50:37Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
      "date": "2026-12-10T15:10:57Z",
@@ -1276,8 +1286,8 @@
      "new": false
     },
     {
-     "title": "Ollama GUI tutorial: How to set up and use Ollama with Open WebUI",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YQTNvMksza0pMaEJJN1kxRFRicGtNMjhEYXlpZU1ZNzZLVlF5ZVUwdUoxbkJrNFpRSjFJbDFtOUhvT3NReHJIRlBSTEVOT2RTbFJEUGtmcUpieXJBWE5ZWFk1RDJlbk9OSjdz?oc=5",
+     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOVE5OURGaVpZZjFsRElMN2k4SUQtV0VZVUVGdzF0NHZrYjZ4bFZseG51Zmt5UXlIWnNFNThQbjV6c3RBRlJkVTcwOWpwV3laNHRLVWR0b1VMYXA0aDFDRE40bmxTVjV1ZGV3?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -1285,13 +1295,13 @@
      "also": [
       {
        "source": "Hostinger",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05aTJXNmREVTVXLVAyZC1Sbko2ZmExWmFDYktjd1Y5TkJEdXlnYzBseVhRU0xCYmVGaXdPYjV3SWptcDVGVS1CcUJwRE13MnJVZnRfWUVpRlptbTE3azBaMFYxemIxb3RGYk9R?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40MVc3UzNMN2NxdUVJM21SSE1iMGppVVR1WG5TQzRCRHUwYldzRGNfWG1CWl9WWUY5LUt1T1N1ZGx3TW1Rc01saWZpX3JaOVlNTE9FUmFGcTNNUHFpWmlvTEE4eG5vai1BRjRN?oc=5"
       }
      ],
      "new": true
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1327,6 +1337,13 @@
    },
    "releases": [
     {
+     "version": "1.14.1",
+     "tag": "v1.14.1",
+     "date": "2026-12-15T23:06:13Z",
+     "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.1",
+     "new": true
+    },
+    {
      "version": "1.14.0",
      "tag": "v1.14.0",
      "date": "2026-12-08T23:48:04Z",
@@ -1338,13 +1355,6 @@
      "tag": "v1.13.5",
      "date": "2026-12-01T17:32:28Z",
      "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.13.5",
-     "new": false
-    },
-    {
-     "version": "1.13.4",
-     "tag": "v1.13.4",
-     "date": "2026-11-24T18:07:45Z",
-     "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.13.4",
      "new": false
     }
    ],
@@ -1360,7 +1370,7 @@
      "url": "https://github.com/langflow-ai/langflow"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "confirmed",
@@ -1781,7 +1791,7 @@
     {
      "title": "Linux kernel patch proposes L2 cache isolation",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XVWtQTWtaRGFSSEtseTdRcm0wVy1WXzhGOHU0NVMxRGJKX3A5R3Y0cVd6OTEzRkpLTFU1TkR1V3RnbmJRSmdaZ3F0RkxaLUhkVDFtZ3JsMnZkS0M2b01SZjFwYUw3cF82b2lLQldVUXhlQUQtM1Zrd3FDM2I?oc=5",
-     "date": "2026-12-04T08:00:00Z",
+     "date": "2026-12-04T09:38:27Z",
      "source": "NeoTeo",
      "summary": "",
      "lang": "en",
@@ -2076,6 +2086,15 @@
      "new": false
     },
     {
+     "title": "Debian issues kernel update for critical Linux NFS server vulnerability",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdThPd3p5YVprOVI3MkU5V2phX29JQlBlQW1ubjZMUWU1Q3FqbVV2eWp0RnNEVGZHRXN0dlhEa3NPaENkak0wcElvNHRpSU1OeFFLRlNjTW04R0RIc2JieVIzaG9UZV9ad0VEOFBOUVZPVW8wUVdnWllsNl85LWQyaTlIN3ZoNlZiVEtPaEhBY0V5S2dXemNSa19GSlBGaENoZXBCTVdGMA?oc=5",
+     "date": "2026-11-28T08:00:00Z",
+     "source": "CXO Digitalpulse",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Updated Debian 13: 13.8 released",
      "url": "https://www.debian.org/News/2026/20261121",
      "date": "2026-11-21T00:00:00Z",
@@ -2093,18 +2112,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Debian's APT Removing Some Features Due To Advancements In AI Security Discoveries",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XRVhYNGNrMWFmSlFkbU9SRlcya1Q5OUFHQ1ZvSHVWWHl3MVhJeno5NVZFV2ZDRU1DcENGXzRlOU5OVFQwWVN3cld4dFlLWThHa2RLTEdSUElNLUl4ZjdCVWZ2U0xKR3JPWFE?oc=5",
-     "date": "2026-11-19T08:00:00Z",
-     "source": "Phoronix",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -2249,7 +2259,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -2485,18 +2495,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Owl OS 1.0 : ce nouveau rival de Kali Linux embarque 275 outils maison sous licence propriétaire",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnVBOWMxUTNFaHRjNE04TVhna0Q4eVQzVC1PdEJuaUpPZG5sUjNmVGpKd0NsLVpIN0dsZk1CWlgtaWY1WFQyd3YtTktBcEw3WHdoMXNsaTVtN2FVanhUcVdrMzZFTFFLcHdZdmo4QkRCcTBhbG5Pc2FvQlV3b3J2bDNWaG5HcE5YNDB6WA?oc=5",
-     "date": "2026-11-24T08:00:00Z",
-     "source": "GoodTechInfo",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -3174,7 +3175,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46908,
+    "stars": 46909,
     "pushed": "2026-12-15T06:59:21Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3228,7 +3229,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40849,
+    "stars": 40851,
     "pushed": "2026-12-15T22:14:02Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3686,7 +3687,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5011,
+    "stars": 5012,
     "pushed": "2026-12-12T17:43:15Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3927,7 +3928,7 @@
   "exploited": 5,
   "cves_critical": 27,
   "news": 82,
-  "new": 21,
+  "new": 22,
   "releases_week": 6
  },
  "history": {
@@ -4874,6 +4875,7 @@
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5": "2026-12-15",
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OUElUSlYtQ1RwR2REUlM5YUEzWl9yc21nU1FhbEsycXVIeEtWb3NBcGV6OGhtV0FaUEZxdHBjY0RKcW15aDVqVURCNUZZZTZiSzQtWGJGRTNUWXR3cWlhNE5tZFpUNnB0UGc?oc=5": "2026-12-15",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU3N5Zm5nQUMwNFBwRzJxMEU2Ml80ZGczaThTMV93YTdUZjh3UDJGTkNJZTZLcEo5WXFtcVY3QWlma3YtcE9fTHpybDJPaUJnNVhGVk5JX2phYXpQUTVuZ293T3FfZWVjdVNSdFpHQ01PclJVbmVhcUFZYWdESWdmZGNwSVJxM1BEb242MFNROHRVbll0cy1ZNWt3VXJ3UUMzWG9WSGM0Z21memFRQi1rNWhPTFVTTnNvaGNvaA?oc=5": "2026-12-15",
-  "https://korben.info/sbox-gratuit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-15"
+  "https://korben.info/sbox-gratuit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-15",
+  "https://github.com/langflow-ai/langflow/releases/tag/v1.14.1": "2026-12-15"
  }
 }
