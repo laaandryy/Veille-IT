@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-15T17:07:18Z",
+ "generated_at": "2026-12-15T17:37:13Z",
  "threats": {
   "posts": [
+   {
+    "title": "Bickery",
+    "group": "payload",
+    "date": "2026-12-15T18:16:03Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/posts/f0f3f0b4-cc5b-4160-a057-5842f121f3f0",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "aventon.com",
+    "group": "lockbit5",
+    "date": "2026-12-15T18:16:00Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/f184c416f0d6e42e99d323f604f1067f",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Town of East Greenwich",
+    "group": "inc ransom",
+    "date": "2026-12-15T18:15:42Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/?id=5484e462-d9f6-4a56-8bad-11ae154f1688",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "MEDXJORDAN",
     "group": "sanguis",
@@ -278,44 +308,11 @@
     "url": "https://www.ransomware.live/id/RnVzaW9uQ29ubmVjdEBIYW5kc29tZSBCb3kgSGFja2luZyBDbHVi",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "William Blair & Company",
-    "group": "Handsome Boy Hacking Club",
-    "date": "2026-12-15T05:55:40Z",
-    "country": "US",
-    "sector": "Financial Services",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/V2lsbGlhbSBCbGFpciAmIENvbXBhbnlASGFuZHNvbWUgQm95IEhhY2tpbmcgQ2x1Yg==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Gucci",
-    "group": "emperador",
-    "date": "2026-12-15T05:54:15Z",
-    "country": "IT",
-    "sector": "Retail & E-Commerce",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/R3VjY2lAZW1wZXJhZG9y",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Prada Group",
-    "group": "emperador",
-    "date": "2026-12-15T05:53:35Z",
-    "country": "IT",
-    "sector": "Retail & E-Commerce",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/UHJhZGEgR3JvdXBAZW1wZXJhZG9y",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 141,
+  "week_total": 142,
   "week_capped": true,
-  "sample": 141,
+  "sample": 142,
   "groups": [
    {
     "name": "2027 dataleaks",
@@ -405,11 +402,29 @@
   ],
   "news": [
    {
+    "title": "Trend Micro victime d’une cyberattaque : les mots de passe de son portail partenaires dérobés",
+    "url": "https://www.cyberattaque.org/trend-micro-victime-dune-cyberattaque-via-la-faille-microsoft-nemesiis/",
+    "date": "2026-12-15T17:37:06Z",
+    "source": "Cyberattaque.org",
+    "summary": "Trend Micro, éditeur de solutions de cybersécurité basé à Tokyo, confirme ce mardi 15 décembre 2026 le vol... L’article Trend Micro victime d’une cyberattaque : les mots de passe de son portail partenaires dérobés est…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Cotral Lab : le géant français de la protection auditive ferme son extranet après une cyberattaque",
     "url": "https://www.cyberattaque.org/cotral-lab-le-geant-francais-de-la-protection-auditive-ferme-son-extranet-apres-une-cyberattaque/",
     "date": "2026-12-15T15:11:24Z",
     "source": "Cyberattaque.org",
     "summary": "Cotral Lab, leader mondial de la fabrication de protections auditives sur mesure pour les professionnels, confirme avoir été... L’article Cotral Lab : le géant français de la protection auditive ferme son extranet…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39 – Attacking AI Models with Prompt Injections",
+    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-attacking-ai-models-with-prompt-injections/",
+    "date": "2026-12-15T15:05:40Z",
+    "source": "Hackers-Arise",
+    "summary": "We showed you how to test your LLM endpoint for prompt injection vulnerabilities before deploying it to production. The post Artificial Intelligence (AI) in Cybersecurity, Part 39 – Attacking AI Models with Prompt…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -518,24 +533,6 @@
     "date": "2026-12-14T20:18:40Z",
     "source": "Cyberattaque.org",
     "summary": "La SNCF alerte ses salariés après une cyberattaque visant Medius, son prestataire informatique chargé de la gestion des... L’article SNCF : les coordonnées bancaires des cheminots exposées après le piratage de leur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Le fabricant de protections auditives Alpine victime d’une cyberattaque sur sa boutique en ligne",
-    "url": "https://www.cyberattaque.org/alpine-les-donnees-des-clients-de-sa-boutique-en-ligne-derobees-lors-dune-cyberattaque/",
-    "date": "2026-12-14T20:10:16Z",
-    "source": "Cyberattaque.org",
-    "summary": "Il n’était même pas nécessaire d’avoir effectué un achat pour être concerné. Alpine Hearing Protection, spécialiste des protections... L’article Le fabricant de protections auditives Alpine victime d’une cyberattaque…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Rançongiciel Akira, une opération vise ses hébergeurs",
-    "url": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/",
-    "date": "2026-12-14T17:44:50Z",
-    "source": "Zataz",
-    "summary": "L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis. Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -876,7 +873,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24198,
-    "pushed": "2026-12-15T15:24:57Z",
+    "pushed": "2026-12-15T17:23:21Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1197,7 +1194,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190257,
+    "stars": 190263,
     "pushed": "2026-12-15T15:30:26Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1315,7 +1312,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157292,
-    "pushed": "2026-12-15T17:04:27Z",
+    "pushed": "2026-12-15T17:29:34Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1540,7 +1537,7 @@
      "new": false
     }
    ],
-   "news_count": 21,
+   "news_count": 22,
    "links": [
     {
      "label": "Site officiel",
@@ -1669,22 +1666,17 @@
    ],
    "news": [
     {
-     "title": "Linux 7.4 remplace le pilote Android Binder par une version en Rust pour des milliards d’appareils",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWEw2T21WbVlxSHhxdHlGd2Zid3FydDFHcW16VTVHT0ZuOWNQMlNHbnpTcGY1LU5QVklxMTNEWDdIeEJGR2pWZ2VzVlA5WjJCVnFQM2NPVW94UE5lN0xSRi01emdIZWhMNHF4dnVmZnIwc0dXS0xWaDZPUy1mR1hST0FVZ0YzRUhzTGhlXzhCcHg3bldOUnVGSmtidWNuNElWNEhTTWRSZFNVZEhDQ2xWRU1RLXlycUZYbThxbHJwaEh2QWw4dWF5OGNn?oc=5",
-     "date": "2026-12-12T09:08:08Z",
-     "source": "news.lavx.hu",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Wildcat Lake-R emerges in Linux kernel patches",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2Qzd3Vsc0ZuOWJYQk1jUFREaTNFdVBvZmZJOUVLcUMzbnRCT3ZGdXNwM3U1WWlTbHdCb3FncGtTdTZ1ajE1WTdKUUpQU1hvdTJnWklYQW42NE4xNGNFelpGT3BoNkp2ZEM2SHBwVzV5c0hfWF9DUHB4bE5pd0V5M3ZNX1dPMDFLQUhLR2ltRnViUkR3WE9iaWwwTVVNUQ?oc=5",
-     "date": "2026-12-11T08:00:00Z",
-     "source": "Foro3D",
+     "title": "Warning: Actively Exploited Vulnerability in Linux Kernel BPF Reuseport Mechanism, Patch Immediately!",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUNCUUZPRXpPYWVmbHJERjVkaTdwRVpCQVo2cTNEUG9fbU5ZRFNEVkxSVmp4MFF5RGg4MGRNWDlxV2Rra0JyVUJEbGUyVF9jV0xDMEQ1dkZZa1RjdXVlWm9sUVpVZTF5cDhUWnQxTmtURXN2T0sxaE5zN1Z6REprTFRmeEVTZmRlTUpIZkdUcnVGTnZjZzlJLUNDUDZwSWJLQ01oVFRuZmJMaWlzWDBWc0JZbDhtdTk1?oc=5",
+     "date": "2026-12-15T17:29:21Z",
+     "source": "CCB Belgium",
      "summary": "",
      "lang": "en",
      "also": [
+      {
+       "source": "Foro3D",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2Qzd3Vsc0ZuOWJYQk1jUFREaTNFdVBvZmZJOUVLcUMzbnRCT3ZGdXNwM3U1WWlTbHdCb3FncGtTdTZ1ajE1WTdKUUpQU1hvdTJnWklYQW42NE4xNGNFelpGT3BoNkp2ZEM2SHBwVzV5c0hfWF9DUHB4bE5pd0V5M3ZNX1dPMDFLQUhLR2ltRnViUkR3WE9iaWwwTVVNUQ?oc=5"
+      },
       {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5"
@@ -1770,6 +1762,15 @@
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90YkZtMkJ6VE95Q2dDamw0RGgxZ3YxWXJYWXAtWVpDNTZvdWUtMUFvSGRUVEV1b3M1R3pYbWRaQ2hzVU9nLUxBMEVnZEFtUWtacVNOVmFHSW9lS2lMcWdxRDNmR01POFMweEZnRVNPNkZzTExHTGtlQUFaSQ?oc=5"
       }
      ],
+     "new": true
+    },
+    {
+     "title": "Linux 7.4 remplace le pilote Android Binder par une version en Rust pour des milliards d’appareils",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWEw2T21WbVlxSHhxdHlGd2Zid3FydDFHcW16VTVHT0ZuOWNQMlNHbnpTcGY1LU5QVklxMTNEWDdIeEJGR2pWZ2VzVlA5WjJCVnFQM2NPVW94UE5lN0xSRi01emdIZWhMNHF4dnVmZnIwc0dXS0xWaDZPUy1mR1hST0FVZ0YzRUhzTGhlXzhCcHg3bldOUnVGSmtidWNuNElWNEhTTWRSZFNVZEhDQ2xWRU1RLXlycUZYbThxbHJwaEh2QWw4dWF5OGNn?oc=5",
+     "date": "2026-12-12T09:08:08Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "fr",
      "new": false
     },
     {
@@ -1821,7 +1822,7 @@
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -2394,21 +2395,6 @@
      "new": false
     },
     {
-     "title": "Shelly 3.4.2 Arch Linux Package Manager Expands TUI Mouse Support",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5",
-     "date": "2026-11-26T08:00:00Z",
-     "source": "Linuxiac",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGpZZWtxWGxEaFFzd2hiTEF2bXRETnh3LUFrdENGc0pFY05UNmtnaWVNYUx1cDVqX3RLN3luMUNoM0RPS2J2VlI3R2g4Z2VVNjhFZnRnakpPZ0g3UWFoXzUxVF9zeVZQTjR5UU5kTVRpY2VxSHNZdzJJb1pxV3NMaTlfRHdCSG1XbzBfVnJ0bUkwSG4zZlNJamtDXzk?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Shelly 3.4 GUI Package Manager for Arch Linux Introduces Firmware Updates",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzhiSFRvdGRqeHplbXlUYjJiREtYLXJaTGxFa2VXVHpuLVdvM1Riby1XM2NwOU5melBCRUZMZE91U2dLREZ1dVpvNVpzejBEb29Dd25CamRkZE41UnBtWU5YcUlWdDZfdDNkblJ5dkoyQmxqc0s3RG81c1ZtUVJMUjFJLWU4OWdlaEF2SXdGM1YtVDZRYk5Wd2VvVQ?oc=5",
      "date": "2026-11-19T08:00:00Z",
@@ -2836,7 +2822,7 @@
    "cve_total": 54,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 39,
+   "cves_cna": 38,
    "kev": []
   },
   {
@@ -3218,8 +3204,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40836,
-    "pushed": "2026-12-15T16:54:09Z",
+    "stars": 40837,
+    "pushed": "2026-12-15T17:33:06Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3570,7 +3556,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7881,
-    "pushed": "2026-12-15T16:30:50Z",
+    "pushed": "2026-12-15T17:26:49Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3750,13 +3736,35 @@
      "new": true
     },
     {
-     "title": "Aniimo sur Steam Deck et Mac : certification et configuration requise",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMDJwc0pVa04zYU93MXlUZ2FqenNkdUw2RlE5N3VJY0JkYUktd3RNMlRGQi12UnptTWdhN2tfZk1CbnJFQkhKTW1zR19tVGVENWFMWmZ1S2ZQUXFyWGtudnVucVRCc08zczZRRHB6Q1ZZRF9pTEM5Z2NsWWJ6SEVtSVN6Y2dCSkhBLUpGVjI5MHJDallVbmZ0eVZSbm1yQkdwOWtuXw?oc=5",
-     "date": "2026-12-12T08:32:42Z",
-     "source": "games.gg",
+     "title": "Alors que l’espoir d’avoir des nouvelles de Half-Life 3 s’amenuise, la collection The Orange Box est mise à jour dans le backend de Steam",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNWtRekFiSXFlaEFpR3hRNW1abkkydUQxZ0xFUnh6aG5ZYUh0VGpHaE1MX1hxdVFqblh0d0FfYjdMMFJONnA4N3M2THI3eVNWeWpHUE9KZjJJcEREbGdBU2wxN0VqYXRkYnV4blIwOThSUzBjSXhwVG0wVVFEMXo4U3RueFRudlctYk44VE02d3pfd29NaFhOOXJJNXpFdmNfVnRpYlRsQXp0eVdQczZVam9fZEdQM18xUFRCNENLQThqZE45dTRGZkgwbDBxWGlVbDhKQjJ3Uk5EQWVkRnViVklqUUZGemwxXzVWdU94RGJIaEZSYmdxRDh0YWlmM3BmbWV4dXFLYzhlR1paSkE?oc=5",
+     "date": "2026-12-10T04:15:00Z",
+     "source": "Notebookcheck.fr",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Steam gamers issued warning over major exploit that can leave your PC vulnerable",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckgwSnJsOUowREY4bnNJUFFfRDNmMXlJQ0xqeml0OFNiZWVUSVJSTm1pNjVrNVVXaWdMeEZRc1VyaEtaREZYWngxVHZ1ZzZzNVVIemFDVUtTcEpXQW1HeXlsNmtxMmVvTllKdklzZ3FmcTl4VlFLZ1otS1NMWnliSHpfaXZRaFJ3UGZhWjA5RG5KdXU3Umc?oc=5",
+     "date": "2026-12-06T08:00:00Z",
+     "source": "GAMINGbible",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Steam Frame : la mise à jour SteamOS 0.5 apporte 48 améliorations au casque VR de Valve",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTlhZSXVFM0pfSWNWbDlCZHlNNzVHSlJ5eDJ1YUEzQ3JGMTNEMDk5bDVUVUJrUmp5S0FjMmxrY1NrdEhkVHh1a0c5cnFIZ1BJOC01eEdVLVVjV2I1aTFWQUdrM3pPZ09pQ0NYVU0zWTlMUWczTmllbmVwTXlLZlRRdVZEVFJnTWlkSDkxU0ZHMng?oc=5",
+     "date": "2026-12-02T15:51:34Z",
+     "source": "big-n.fr",
      "summary": "",
      "lang": "fr",
      "also": [
+      {
+       "source": "games.gg",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMDJwc0pVa04zYU93MXlUZ2FqenNkdUw2RlE5N3VJY0JkYUktd3RNMlRGQi12UnptTWdhN2tfZk1CbnJFQkhKTW1zR19tVGVENWFMWmZ1S2ZQUXFyWGtudnVucVRCc08zczZRRHB6Q1ZZRF9pTEM5Z2NsWWJ6SEVtSVN6Y2dCSkhBLUpGVjI5MHJDallVbmZ0eVZSbm1yQkdwOWtuXw?oc=5"
+      },
       {
        "source": "big-n.fr",
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYUpoRHdYR2tZaGktZHlUZGc3Q1g5WnNFSnh2LTVlcDlwdWE2Z3pPSVAzVmlhaWtCZXFfYVhGc01hZ0czYi13TThnWkJnbk5LS3g0Vm80aU9tVVhxV0pDZEszeDhnUTBmZm9QRWROaG5MaldJNDlLaEt4eTBCQ2dEUVFnTEQtSjg?oc=5"
@@ -3784,26 +3792,20 @@
       {
        "source": "jeu.video",
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NeENXN3NCZ2lTcTVqUEVGRzFpMkl1MUV1S25LeGY0Wnc0T3pwN0pPRDljcDQ0UFZwNmR6OUxEYWJCdm9EMk1Rc0kzVVg0TE1OYTBxejBaMUZUSVpPbWtIRkdRSQ?oc=5"
+      },
+      {
+       "source": "jeu.video",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51Z2hvQ3IyUkZRY1JGcHpPWGxrZkxZTmc5cWN5cTlxRGtTZDdPRVZjM3Q2VkR4SzUtTkxXb29BZXNEclZPMWxJal9UYi13ZFF0ZVFPUktGa1UtR1dsVExmdXV1UnB0UQ?oc=5"
+      },
+      {
+       "source": "realite-virtuelle.com",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU24wbWR3VTY4TjUzaDdIUG5iWVVTUUlPcENUSG96RmZLTjFxOTgzRjFvMkRoRmt1MTBHTUZhYjdtenVQRVFtVi1NRFFGeXhUYldVQV94VXNuM0V3VVBkSURZMXRNZXp0cUJaaF8xTjhKODMyX09sTEZ5dk85QlozazhGQVIxWGJWMVMyLXpJYU90eDNhRzNrOWVyZjZPVUJzbG1NSTdzS1pSMndOaWFkRWVPUGpVa0hCclNOczJyQi1Ha0E?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYk5tQnpMNGVKd2JKZTMydnlvZm5BYXNXX18xbW5uOVNMamo0WUI2cW52YWxIRzZsLWhhNlgxcUxFMUFRVFhPYkJRNWlNaDRNOTZ2UXYyMzhwdHhYbi1NNWtkV3BRNUNnUE9CaTE5eVJidUo2cFVCZFBYdi1ERkUyZjloUkVxZDhSTWc?oc=5"
       }
      ],
-     "new": false
-    },
-    {
-     "title": "Alors que l’espoir d’avoir des nouvelles de Half-Life 3 s’amenuise, la collection The Orange Box est mise à jour dans le backend de Steam",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNWtRekFiSXFlaEFpR3hRNW1abkkydUQxZ0xFUnh6aG5ZYUh0VGpHaE1MX1hxdVFqblh0d0FfYjdMMFJONnA4N3M2THI3eVNWeWpHUE9KZjJJcEREbGdBU2wxN0VqYXRkYnV4blIwOThSUzBjSXhwVG0wVVFEMXo4U3RueFRudlctYk44VE02d3pfd29NaFhOOXJJNXpFdmNfVnRpYlRsQXp0eVdQczZVam9fZEdQM18xUFRCNENLQThqZE45dTRGZkgwbDBxWGlVbDhKQjJ3Uk5EQWVkRnViVklqUUZGemwxXzVWdU94RGJIaEZSYmdxRDh0YWlmM3BmbWV4dXFLYzhlR1paSkE?oc=5",
-     "date": "2026-12-10T04:15:00Z",
-     "source": "Notebookcheck.fr",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Steam gamers issued warning over major exploit that can leave your PC vulnerable",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckgwSnJsOUowREY4bnNJUFFfRDNmMXlJQ0xqeml0OFNiZWVUSVJSTm1pNjVrNVVXaWdMeEZRc1VyaEtaREZYWngxVHZ1ZzZzNVVIemFDVUtTcEpXQW1HeXlsNmtxMmVvTllKdklzZ3FmcTl4VlFLZ1otS1NMWnliSHpfaXZRaFJ3UGZhWjA5RG5KdXU3Umc?oc=5",
-     "date": "2026-12-06T08:00:00Z",
-     "source": "GAMINGbible",
-     "summary": "",
-     "lang": "en",
      "new": false
     },
     {
@@ -3822,7 +3824,7 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
@@ -3848,7 +3850,7 @@
    "repo": "apache/guacamole-server",
    "repo_meta": {
     "stars": 4081,
-    "pushed": "2026-12-14T21:24:38Z",
+    "pushed": "2026-12-15T17:31:54Z",
     "url": "https://github.com/apache/guacamole-server",
     "description": "The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support."
    },
@@ -3904,8 +3906,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 82,
-  "new": 19,
+  "news": 81,
+  "new": 20,
   "releases_week": 6
  },
  "history": {
@@ -4846,6 +4848,7 @@
   "https://alpinelinux.org/posts/alpine-3.25.1-released/": "2026-12-15",
   "https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/": "2026-12-15",
   "https://github.com/brave/brave-browser/releases/tag/v1.103.43": "2026-12-15",
-  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBScnU0Yk5MT3NXdFdDem9FVlVMM0pyeHFmWnFHMWNaZjZWcHMwNnZIa192WkRFNk1aRTRxcVNuMm9MNDhBRkFnTjNzYTlXSEdjRkJzTzEtYmx5MW9kNEFtY1B1QWluZw?oc=5": "2026-12-15"
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBScnU0Yk5MT3NXdFdDem9FVlVMM0pyeHFmWnFHMWNaZjZWcHMwNnZIa192WkRFNk1aRTRxcVNuMm9MNDhBRkFnTjNzYTlXSEdjRkJzTzEtYmx5MW9kNEFtY1B1QWluZw?oc=5": "2026-12-15",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUNCUUZPRXpPYWVmbHJERjVkaTdwRVpCQVo2cTNEUG9fbU5ZRFNEVkxSVmp4MFF5RGg4MGRNWDlxV2Rra0JyVUJEbGUyVF9jV0xDMEQ1dkZZa1RjdXVlWm9sUVpVZTF5cDhUWnQxTmtURXN2T0sxaE5zN1Z6REprTFRmeEVTZmRlTUpIZkdUcnVGTnZjZzlJLUNDUDZwSWJLQ01oVFRuZmJMaWlzWDBWc0JZbDhtdTk1?oc=5": "2026-12-15"
  }
 }
