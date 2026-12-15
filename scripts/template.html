@@ -441,7 +441,7 @@ const DATA = /*__DATA__*/null;
            ${eolHtml}</div>`
       : "";
     const news = r.news.length
-      ? `<ul class="news">${r.news.map((n) => `<li><a href="${esc(n.url)}" target="_blank" rel="noopener">
+      ? `<ul class="news">${r.news.map((n) => `<li><a href="${esc(n.url)}" target="_blank" rel="noopener"${n.relevance != null ? ` title="Pertinence ${esc(n.relevance)}/100${(n.relevance_why || []).length ? " : " + esc(n.relevance_why.join(", ")) : ""}"` : ""}>
            <div class="t">${esc(n.title)}</div>
            <div class="meta">${n.new ? '<span class="nw">Nouveau</span>·' : ""}${n.official ? '<span class="off">Officiel</span>' : n.reference ? '<span class="off ref">Référence</span>' : ""}<span>${esc(n.source || "")}</span>${n.date ? `<span>· ${esc(ago(n.date))}</span>` : ""}${alsoTag(n)}</div>
          </a></li>`).join("")}</ul>`
