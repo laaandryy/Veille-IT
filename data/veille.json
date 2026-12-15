@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-15T10:07:10Z",
+ "generated_at": "2026-12-15T10:37:11Z",
  "threats": {
   "posts": [
+   {
+    "title": "Fives Group",
+    "group": "takahashi",
+    "date": "2026-12-15T11:15:38Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/v/fives-group",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Brillio",
+    "group": "takahashi",
+    "date": "2026-12-15T11:15:37Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/v/brillio",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Vision Resources of Central Pennsylvania",
     "group": "osiris2026",
@@ -304,28 +324,6 @@
     "url": "https://www.ransomware.live/id/SUNPTUVSIFRlY2hub2xvZ3kgQ28uLCBMdGQuQG1ldGFlbmNyeXB0b3I=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "SHINWOO ENG CO., LTD.",
-    "group": "metaencryptor",
-    "date": "2026-12-14T19:49:32Z",
-    "country": "KR",
-    "sector": "Manufacturing",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/U0hJTldPTyBFTkcgQ08uLCBMVEQuQG1ldGFlbmNyeXB0b3I=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Doowon.Co., Ltd.",
-    "group": "metaencryptor",
-    "date": "2026-12-14T19:49:01Z",
-    "country": "KR",
-    "sector": "Manufacturing",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/RG9vd29uLkNvLiwgTHRkLkBtZXRhZW5jcnlwdG9y",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 139,
@@ -404,6 +402,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Une vidéo pornographique publiée sur l’ENT d’un collège",
+    "url": "https://www.zataz.com/ecole-outil-video/",
+    "date": "2026-12-15T10:16:54Z",
+    "source": "Zataz",
+    "summary": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! Cet article Une vidéo pornographique publiée sur l’ENT d’un collège est apparu…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Microsoft 365 : des millions d’emails frauduleux authentifiés par Microsoft",
     "url": "https://www.cyberattaque.org/microsoft-365-des-millions-demails-frauduleux-authentifies-par-microsoft/",
@@ -527,15 +534,6 @@
     "date": "2026-12-14T14:07:18Z",
     "source": "Cyberattaque.org",
     "summary": "Vélos, équipements de cyclisme, chaussures de running : les informations relatives aux achats des clients d’Alltricks sont désormais... L’article Alltricks : les achats des sportifs exposés après une cyberattaque chez…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Main Square d’Arras, gare aux arnaques",
-    "url": "https://www.zataz.com/main-square-darras-gare-aux-arnaques/",
-    "date": "2026-12-14T14:01:04Z",
-    "source": "Zataz",
-    "summary": "Main Square d’Arras, gare aux arnaques. ZATAZ vous décortique la conversation entre un escroc et une maman qui souhaite des billets. Cet article Main Square d’Arras, gare aux arnaques est apparu en premier sur…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -875,8 +873,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24189,
-    "pushed": "2026-12-15T09:27:06Z",
+    "stars": 24191,
+    "pushed": "2026-12-15T10:25:01Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1090,7 +1088,7 @@
     {
      "title": "Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWgzMTBuR2FtTGdnYXdQWEF0cHVibDZwMm85ZFBMamoyckRERUFrUTZKWjgyMU1nZVRpMHpwSFJBYUJVQ1VaWTN5aFRJdFpVLUZ5NEc3dEtld3VaSW5MUUx0V09ZdEpFWGRYSXU5MlJEMEVXN214MW43SExHRVF5c0x6eXlac1RjVUZfbmpkWDBTNmJ2Ny1ieTdYNzlsclFsa2VLeUpIMGhVell0c3otNA?oc=5",
-     "date": "2026-11-22T08:00:07Z",
+     "date": "2026-11-22T08:00:00Z",
      "source": "SitePoint",
      "summary": "",
      "lang": "en",
@@ -1197,7 +1195,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190216,
+    "stars": 190219,
     "pushed": "2026-12-15T04:13:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1299,7 +1297,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157287,
+    "stars": 157286,
     "pushed": "2026-12-15T03:27:59Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1654,13 +1652,17 @@
    ],
    "news": [
     {
-     "title": "Linux 7.5 To Land More Patches For Speeding Up The Kernel Build Process",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5",
-     "date": "2026-12-10T12:59:00Z",
-     "source": "Phoronix",
+     "title": "Wildcat Lake-R emerges in Linux kernel patches",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2Qzd3Vsc0ZuOWJYQk1jUFREaTNFdVBvZmZJOUVLcUMzbnRCT3ZGdXNwM3U1WWlTbHdCb3FncGtTdTZ1ajE1WTdKUUpQU1hvdTJnWklYQW42NE4xNGNFelpGT3BoNkp2ZEM2SHBwVzV5c0hfWF9DUHB4bE5pd0V5M3ZNX1dPMDFLQUhLR2ltRnViUkR3WE9iaWwwTVVNUQ?oc=5",
+     "date": "2026-12-11T08:00:00Z",
+     "source": "Foro3D",
      "summary": "",
      "lang": "en",
      "also": [
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5"
+      },
       {
        "source": "Rescana",
        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU3B4QXdkd3lLWEJFRDA0MldUMDdoR0Z3QzB6R29lYW8teVJKZWJjV21JVGRFUVlUREFERi1RclFFX3NhM1dXVmU2VlluSHRZR2t0WTRMc1lmMlVudVJxelBpUkl2ejVzN25zc3NpTHY0bGtYM0U4NUpWRWVyZmc2clhxcmg4TnhNQ3Q2WG9DVHRmd202WVNFN1hjcGhBM0lmZVJ6c25zSHFPTWpHZF9HS1dQdmJFTHBMZWx3MFM0YmVjTHFDNnNRWFZn?oc=5"
@@ -1745,6 +1747,21 @@
      "new": false
     },
     {
+     "title": "Linux kernel patch proposes L2 cache isolation",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XVWtQTWtaRGFSSEtseTdRcm0wVy1WXzhGOHU0NVMxRGJKX3A5R3Y0cVd6OTEzRkpLTFU1TkR1V3RnbmJRSmdaZ3F0RkxaLUhkVDFtZ3JsMnZkS0M2b01SZjFwYUw3cF82b2lLQldVUXhlQUQtM1Zrd3FDM2I?oc=5",
+     "date": "2026-12-04T08:00:00Z",
+     "source": "NeoTeo",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNzI3WVltM01QalVrZWRwcDNTNDJxaGF6LW9rbW52REkzNnJRbm5samNKLWVJbGkxNnBpNEdnSmdNS2dHQllzdUxOZldIMWdaVEVsT2pkWWFKSDdXWmtmMmM5Y21vdjJTcm4zaHlPYXFXM1dxVGdpRlVUenNOeV9jT2JFT3BhRk5jOU1vanNwWFU?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Linux : comment connaître la version du noyau",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2ltQkNLTUZOMHVtbUZOcUNvX2UxSGVsN3ZOSG9EYUpIdnUtYktuOXJ3c1dWMEdkUWp6dXJfT0hKRVU0NS1KTzRCOElQbFBzY2xMdW43NFUzR05nbEZ3Nl9oVGtJLXhrb2thTVdXS1dkbmE2YWNlLUZYWDI5Nk9UMw?oc=5",
      "date": "2026-12-01T11:36:56Z",
@@ -1776,25 +1793,16 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Linux 7.4-rc5 Released: \"Another Huge RC\" With All The AI Activity",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OQ3R2OFdDZk1ZRVRxeTRHRldJdE1zUU1wQnZaQk5sZG1oYUhqeG1vUzZhYVowcnhMaUppRE5xSkNWaHhQMllnOGFNQm5fSFhteWZUanE1bzJSOWdpaFg1cEt3?oc=5",
-     "date": "2026-11-29T08:00:00Z",
-     "source": "Phoronix",
-     "summary": "",
-     "lang": "en",
-     "new": true
     }
    ],
-   "news_count": 20,
+   "news_count": 21,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -2338,21 +2346,6 @@
      "new": false
     },
     {
-     "title": "Shelly 3.4.2 Arch Linux Package Manager Expands TUI Mouse Support",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5",
-     "date": "2026-11-26T08:00:00Z",
-     "source": "Linuxiac",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGpZZWtxWGxEaFFzd2hiTEF2bXRETnh3LUFrdENGc0pFY05UNmtnaWVNYUx1cDVqX3RLN3luMUNoM0RPS2J2VlI3R2g4Z2VVNjhFZnRnakpPZ0g3UWFoXzUxVF9zeVZQTjR5UU5kTVRpY2VxSHNZdzJJb1pxV3NMaTlfRHdCSG1XbzBfVnJ0bUkwSG4zZlNJamtDXzk?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Shelly 3.4 GUI Package Manager for Arch Linux Introduces Firmware Updates",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzhiSFRvdGRqeHplbXlUYjJiREtYLXJaTGxFa2VXVHpuLVdvM1Riby1XM2NwOU5melBCRUZMZE91U2dLREZ1dVpvNVpzejBEb29Dd25CamRkZE41UnBtWU5YcUlWdDZfdDNkblJ5dkoyQmxqc0s3RG81c1ZtUVJMUjFJLWU4OWdlaEF2SXdGM1YtVDZRYk5Wd2VvVQ?oc=5",
      "date": "2026-11-19T08:00:00Z",
@@ -2612,6 +2605,10 @@
       {
        "source": "StorageReview.com",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHhUYkVRZTNwVkVpS3hfX3lGMjQtd3RXd1llNW1VRTJyS0FfOEtNRnZTUjYwUld1clVTUEJJOUlDeVFXaEppc1haNkFuWEtaS3Z6SnU5eVU4UDNlLVhfV1U5OGJYb3dPNVoydVhDVnZSZ0xvZlJxX2RXOXRwd0tFeXlqTGFLMFZkblZYbHdmeUprUWg0M2fSAZsBQVVfeXFMUHVKTXlhanZLampzWTVzTkNOeFRnNVpEdHBkQXM2c3Z2WWh3Y1FWU2pCeWNWWExtcm9KNDdPcDJQSDExOE1mdHd5VF9fSllMNkR5Q1d5emhkUFNweGV6UDB6cGpwYTNzYWJRT3hmS1U4NWZhQ1hzQ3Byck1VUkpMZjRqbHJfQUdhMWxtejB0WVhQdGtUVzlQX3N0QjQ?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTW5qSmItMmQ4YXBGMjJOVTFnRmhVV2tzVS1kTTUybzRVQUZtM1BYNUwzbGtScUVuUVZlYnFZSkV2WjBpYllJSVkzWTd5bk5vV1YxLWVKa3pELS1hQ1VZaEpJSWFqcTF0cURDZXRGRDRmLXZGR2tNclAzdktQSTF4X2dYTmluVnhoVWc?oc=5"
       }
      ],
      "new": false
@@ -2840,6 +2837,10 @@
      "summary": "",
      "lang": "fr",
      "also": [
+      {
+       "source": "GIGAZINE",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aSk1DYmJvOXZoTDJlUkxQNUEwY3JoQUIxX1ljQ2JLTzhPdW5ib0VocWN3OVJSVXVqaXlmNjF0T2dBbnY2ckxxY2VMbmg5eUhtYXhvcHJrN0o4eHZGQnlnR1NkMng4Yk83eTJYUjZtVmxxMVZUMk5B?oc=5"
+      },
       {
        "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
@@ -3127,7 +3128,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40813,
+    "stars": 40814,
     "pushed": "2026-12-15T05:49:52Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3267,13 +3268,17 @@
    ],
    "news": [
     {
-     "title": "Oracle VirtualBox Goes Quiet as Commits Collapse and Its Architect of 24 Years Leaves",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS0NYQXVjd2hLdlM2VVllaWRNWTViTWZiUHdRMzRGS1UtVGFwSEFKd0l2RW5VQXhrbzNWQ2xZY1pxYWJzV1ZzZFZsYW1FSGNWYV9zRkpWZ2NZSWZuTUN5V0prTXZDSkwwSGN5cWFJR3BXSjMyb3RieUd4Qm5XSjQ4YVpUTmllMDdTTmVrUDA1S1JYWHVucU5DX09ZU2o1OEZ2ckdwYmlaMWhCWFRmUWJwelFVMA?oc=5",
-     "date": "2026-12-15T07:07:51Z",
-     "source": "Hardware Busters",
+     "title": "Oracle's VirtualBox commits drop to near zero as key developers leave",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMVgxQVR2ek9HRndXNXJNaWZELWZYUzdxOTdCS3JtZV9DMWNXcVF1eEdUMk0zbmItNi02YmVHenp5MnJQakRDV1VFUHBMQnZVZWFnYUxuTVVwSDNfN3FZNUNvZnlnT3FEdFZTYlhkU1FBVVRFV1oyekRKR21UZUJjOXgzS0J3SG9INWRaWDhvRzM0dEk?oc=5",
+     "date": "2026-12-15T10:28:52Z",
+     "source": "MLQ.ai",
      "summary": "",
      "lang": "en",
      "also": [
+      {
+       "source": "Hardware Busters",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS0NYQXVjd2hLdlM2VVllaWRNWTViTWZiUHdRMzRGS1UtVGFwSEFKd0l2RW5VQXhrbzNWQ2xZY1pxYWJzV1ZzZFZsYW1FSGNWYV9zRkpWZ2NZSWZuTUN5V0prTXZDSkwwSGN5cWFJR3BXSjMyb3RieUd4Qm5XSjQ4YVpUTmllMDdTTmVrUDA1S1JYWHVucU5DX09ZU2o1OEZ2ckdwYmlaMWhCWFRmUWJwelFVMA?oc=5"
+      },
       {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16aTFkVXdTMENBekdzbzVSeE1XdlJ2ZTQ4RUxUMnVnVGpZZ2dwV0VSdjhoUmxjSWJTejlBNjh3N3dmZkRuUGJzVUpmYmNMYW40TXlkbWxFMFAzVEV0NGJKQTAtWEtwQjJ6Y0c3eg?oc=5"
@@ -3378,7 +3383,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24487,
+    "stars": 24488,
     "pushed": "2026-12-15T04:03:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3462,7 +3467,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7881,
-    "pushed": "2026-12-15T09:59:28Z",
+    "pushed": "2026-12-15T10:37:08Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3796,8 +3801,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 77,
-  "new": 9,
+  "news": 76,
+  "new": 8,
   "releases_week": 6
  },
  "history": {
@@ -4719,6 +4724,7 @@
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OQ3R2OFdDZk1ZRVRxeTRHRldJdE1zUU1wQnZaQk5sZG1oYUhqeG1vUzZhYVowcnhMaUppRE5xSkNWaHhQMllnOGFNQm5fSFhteWZUanE1bzJSOWdpaFg1cEt3?oc=5": "2026-12-15",
   "https://korben.info/openmrs-dossier-medical-open-source.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-15",
   "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rbkt5V05WcFBxaW1ILTF0U2pORVczNHNnRGROZ2dOMnBRdWFDREFxSVZBaDlVTEpNZjVqRk5FbEo1WkFucE93cG9pcGwwaVdWbjUzeENvVFFuTXJEcU1jTUdSbVBhdDVMS1pEWjZQT2MxYWo3?oc=5": "2026-12-15",
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5": "2026-12-15"
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5": "2026-12-15",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMVgxQVR2ek9HRndXNXJNaWZELWZYUzdxOTdCS3JtZV9DMWNXcVF1eEdUMk0zbmItNi02YmVHenp5MnJQakRDV1VFUHBMQnZVZWFnYUxuTVVwSDNfN3FZNUNvZnlnT3FEdFZTYlhkU1FBVVRFV1oyekRKR21UZUJjOXgzS0J3SG9INWRaWDhvRzM0dEk?oc=5": "2026-12-15"
  }
 }
