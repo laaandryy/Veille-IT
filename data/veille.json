@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-12-15T05:07:09Z",
+ "generated_at": "2026-12-15T05:37:10Z",
  "threats": {
   "posts": [
+   {
+    "title": "Fannie Mae",
+    "group": "emperador",
+    "date": "2026-12-15T04:57:00Z",
+    "country": null,
+    "sector": null,
+    "url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/fannie-mae/",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Brunello Cucinelli",
+    "group": "emperador",
+    "date": "2026-12-15T04:56:00Z",
+    "country": null,
+    "sector": null,
+    "url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/brunello-cucinelli/",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Loro Piana",
+    "group": "emperador",
+    "date": "2026-12-15T04:55:00Z",
+    "country": null,
+    "sector": null,
+    "url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/loro-piana/",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Prada Group",
+    "group": "emperador",
+    "date": "2026-12-15T04:54:00Z",
+    "country": null,
+    "sector": null,
+    "url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/prada-group/",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Gucci",
+    "group": "emperador",
+    "date": "2026-12-15T04:53:00Z",
+    "country": null,
+    "sector": null,
+    "url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/gucci/",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Fabtek Aero",
     "group": "endzone",
@@ -271,61 +321,6 @@
     "url": "https://www.ransomware.live/id/cmltb25sYXcuY29tQDIwMjcgRGF0YWxlYWtz",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Resnick & Louis",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-14T18:21:46Z",
-    "country": null,
-    "sector": "Professional Services",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/UmVzbmljayAmIExvdWlzQDIwMjcgRGF0YWxlYWtz",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Derrick Law Firm",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-14T18:21:23Z",
-    "country": null,
-    "sector": "Professional Services",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/RGVycmljayBMYXcgRmlybUAyMDI3IERhdGFsZWFrcw==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "greatgray.com",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-14T18:20:59Z",
-    "country": "US",
-    "sector": "Other",
-    "domain": "greatgray.com",
-    "url": "https://www.ransomware.live/id/Z3JlYXRncmF5LmNvbUAyMDI3IERhdGFsZWFrcw==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "cgw.com.au",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-14T18:20:35Z",
-    "country": "AU",
-    "sector": "Not Found",
-    "domain": "cgw.com.au",
-    "url": "https://www.ransomware.live/id/Y2d3LmNvbS5hdUAyMDI3IERhdGFsZWFrcw==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "synlab.com",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-14T18:20:11Z",
-    "country": "DE",
-    "sector": "Healthcare",
-    "domain": "synlab.com",
-    "url": "https://www.ransomware.live/id/c3lubGFiLmNvbUAyMDI3IERhdGFsZWFrcw==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 143,
@@ -353,16 +348,16 @@
     "count": 9
    },
    {
-    "name": "orova",
-    "count": 7
-   },
-   {
     "name": "metaencryptor",
     "count": 6
    },
    {
     "name": "akira",
     "count": 6
+   },
+   {
+    "name": "emperador",
+    "count": 5
    }
   ],
   "france": [
@@ -876,7 +871,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24191,
+    "stars": 24190,
     "pushed": "2026-12-15T04:28:21Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1091,7 +1086,7 @@
     {
      "title": "Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWgzMTBuR2FtTGdnYXdQWEF0cHVibDZwMm85ZFBMamoyckRERUFrUTZKWjgyMU1nZVRpMHpwSFJBYUJVQ1VaWTN5aFRJdFpVLUZ5NEc3dEtld3VaSW5MUUx0V09ZdEpFWGRYSXU5MlJEMEVXN214MW43SExHRVF5c0x6eXlac1RjVUZfbmpkWDBTNmJ2Ny1ieTdYNzlsclFsa2VLeUpIMGhVell0c3otNA?oc=5",
-     "date": "2026-11-22T08:00:07Z",
+     "date": "2026-11-22T08:00:00Z",
      "source": "SitePoint",
      "summary": "",
      "lang": "en",
@@ -1198,7 +1193,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190186,
+    "stars": 190190,
     "pushed": "2026-12-15T04:13:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1433,7 +1428,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72383,
+    "stars": 72384,
     "pushed": "2026-12-14T17:49:37Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1654,17 +1649,13 @@
    ],
    "news": [
     {
-     "title": "Wildcat Lake-R emerges in Linux kernel patches",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2Qzd3Vsc0ZuOWJYQk1jUFREaTNFdVBvZmZJOUVLcUMzbnRCT3ZGdXNwM3U1WWlTbHdCb3FncGtTdTZ1ajE1WTdKUUpQU1hvdTJnWklYQW42NE4xNGNFelpGT3BoNkp2ZEM2SHBwVzV5c0hfWF9DUHB4bE5pd0V5M3ZNX1dPMDFLQUhLR2ltRnViUkR3WE9iaWwwTVVNUQ?oc=5",
-     "date": "2026-12-11T08:00:00Z",
-     "source": "Foro3D",
+     "title": "Linux 7.5 To Land More Patches For Speeding Up The Kernel Build Process",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5",
+     "date": "2026-12-10T12:59:00Z",
+     "source": "Phoronix",
      "summary": "",
      "lang": "en",
      "also": [
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5"
-      },
       {
        "source": "Rescana",
        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU3B4QXdkd3lLWEJFRDA0MldUMDdoR0Z3QzB6R29lYW8teVJKZWJjV21JVGRFUVlUREFERi1RclFFX3NhM1dXVmU2VlluSHRZR2t0WTRMc1lmMlVudVJxelBpUkl2ejVzN25zc3NpTHY0bGtYM0U4NUpWRWVyZmc2clhxcmg4TnhNQ3Q2WG9DVHRmd202WVNFN1hjcGhBM0lmZVJ6c25zSHFPTWpHZF9HS1dQdmJFTHBMZWx3MFM0YmVjTHFDNnNRWFZn?oc=5"
@@ -1789,7 +1780,7 @@
      "new": false
     }
    ],
-   "news_count": 20,
+   "news_count": 21,
    "links": [
     {
      "label": "Site officiel",
@@ -2337,6 +2328,21 @@
      "source": "Pasquale Pillitteri",
      "summary": "",
      "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Shelly 3.4.2 Arch Linux Package Manager Expands TUI Mouse Support",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5",
+     "date": "2026-11-26T08:00:00Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGpZZWtxWGxEaFFzd2hiTEF2bXRETnh3LUFrdENGc0pFY05UNmtnaWVNYUx1cDVqX3RLN3luMUNoM0RPS2J2VlI3R2g4Z2VVNjhFZnRnakpPZ0g3UWFoXzUxVF9zeVZQTjR5UU5kTVRpY2VxSHNZdzJJb1pxV3NMaTlfRHdCSG1XbzBfVnJ0bUkwSG4zZlNJamtDXzk?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -3041,7 +3047,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46883,
+    "stars": 46885,
     "pushed": "2026-12-14T14:47:02Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3095,7 +3101,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40796,
+    "stars": 40798,
     "pushed": "2026-12-15T03:08:05Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3424,7 +3430,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7880,
-    "pushed": "2026-12-15T04:55:22Z",
+    "pushed": "2026-12-15T05:37:04Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3529,7 +3535,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5002,
+    "stars": 5003,
     "pushed": "2026-12-12T17:43:15Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3758,7 +3764,7 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 74,
+  "news": 75,
   "new": 4,
   "releases_week": 6
  },
