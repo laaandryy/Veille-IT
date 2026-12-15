@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-15T14:07:10Z",
+ "generated_at": "2026-12-15T14:37:10Z",
  "threats": {
   "posts": [
+   {
+    "title": "ABB interieurs",
+    "group": "rhysida",
+    "date": "2026-12-15T15:15:56Z",
+    "country": null,
+    "sector": null,
+    "url": "archive.php?company=338",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "PSK Holding Group Co., Ltd",
+    "group": "qilin",
+    "date": "2026-12-15T15:15:53Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=380537e4-ed09-4ed0-8ba6-a749916c8532",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "State of Alberta [UPDATE]",
     "group": "azur group",
@@ -302,28 +322,6 @@
     "url": "https://www.ransomware.live/id/bW9ydGVuc29uQGlhaDY0Nzc=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "takaful.ae",
-    "group": "lockbit5",
-    "date": "2026-12-14T20:50:19Z",
-    "country": "AE",
-    "sector": "Financial Services",
-    "domain": "takaful.ae",
-    "url": "https://www.ransomware.live/id/dGFrYWZ1bC5hZUBsb2NrYml0NQ==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "apollo",
-    "group": "iah6477",
-    "date": "2026-12-14T20:48:55Z",
-    "country": "US",
-    "sector": "Technology",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/YXBvbGxvQGlhaDY0Nzc=",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 140,
@@ -343,12 +341,12 @@
     "count": 10
    },
    {
-    "name": "ven0m",
+    "name": "qilin",
     "count": 9
    },
    {
-    "name": "qilin",
-    "count": 8
+    "name": "ven0m",
+    "count": 9
    },
    {
     "name": "metaencryptor",
@@ -564,8 +562,8 @@
     "due": "2026-12-14",
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-    "epss": 0.04264,
-    "percentile": 0.91569,
+    "epss": 0.04779,
+    "percentile": 0.9229,
     "tech": null
    },
    {
@@ -578,8 +576,8 @@
     "due": "2026-12-13",
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
-    "epss": 0.10789,
-    "percentile": 0.96086,
+    "epss": 0.685,
+    "percentile": 0.99357,
     "tech": null
    },
    {
@@ -593,7 +591,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
     "epss": 0.04002,
-    "percentile": 0.91068,
+    "percentile": 0.90992,
     "tech": null
    },
    {
@@ -607,7 +605,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
     "epss": 0.01611,
-    "percentile": 0.772,
+    "percentile": 0.77133,
     "tech": null
    },
    {
@@ -620,8 +618,8 @@
     "due": "2026-12-13",
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-    "epss": 0.55467,
-    "percentile": 0.99101,
+    "epss": 0.87938,
+    "percentile": 0.99766,
     "tech": null
    },
    {
@@ -634,8 +632,8 @@
     "due": "2026-12-23",
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-    "epss": 0.01586,
-    "percentile": 0.76858,
+    "epss": 0.02656,
+    "percentile": 0.86408,
     "tech": null
    },
    {
@@ -649,7 +647,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
     "epss": 0.00665,
-    "percentile": 0.53466,
+    "percentile": 0.53421,
     "tech": "Kernel Linux"
    },
    {
@@ -662,8 +660,8 @@
     "due": "2026-12-12",
     "ransomware": true,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-    "epss": 0.9999,
-    "percentile": 0.99987,
+    "epss": 0.99992,
+    "percentile": 0.99985,
     "tech": null
    },
    {
@@ -677,7 +675,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
     "epss": 0.1246,
-    "percentile": 0.96452,
+    "percentile": 0.96391,
     "tech": null
    },
    {
@@ -690,8 +688,8 @@
     "due": "2026-12-23",
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-    "epss": 0.0249,
-    "percentile": 0.85454,
+    "epss": 0.05105,
+    "percentile": 0.92718,
     "tech": null
    },
    {
@@ -705,7 +703,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
     "epss": 0.09974,
-    "percentile": 0.95853,
+    "percentile": 0.95795,
     "tech": null
    },
    {
@@ -719,7 +717,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
     "epss": 0.23785,
-    "percentile": 0.97947,
+    "percentile": 0.9791,
     "tech": null
    },
    {
@@ -732,8 +730,8 @@
     "due": "2026-12-07",
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-    "epss": 0.09728,
-    "percentile": 0.95773,
+    "epss": 0.11676,
+    "percentile": 0.96233,
     "tech": null
    },
    {
@@ -747,7 +745,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
     "epss": 0.32436,
-    "percentile": 0.9843,
+    "percentile": 0.984,
     "tech": null
    },
    {
@@ -761,7 +759,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
     "epss": 0.02527,
-    "percentile": 0.85697,
+    "percentile": 0.85634,
     "tech": null
    }
   ]
@@ -854,8 +852,8 @@
      "exploited": false,
      "summary": "The ExpressTechSoftwares Discord Add-on for Paid Memberships Pro WordPress plugin through 2.0.1 does not verify that the targeted user belongs to the requester, nor check any capability, before disconnecting a member's Discord account and changing their…",
      "new": false,
-     "epss": 0.00204,
-     "percentile": 0.10751
+     "epss": 0.00235,
+     "percentile": 0.15171
     },
     {
      "status": "cna",
@@ -869,7 +867,7 @@
      "summary": "Incorrect Privilege Assignment vulnerability in expresstechsoftware MemberPress Discord Addon expresstechsoftwares-memberpress-discord-add-on allows Privilege Escalation.This issue affects MemberPress Discord Addon: from n/a through 1.1.5.",
      "new": false,
      "epss": 0.00551,
-     "percentile": 0.47677
+     "percentile": 0.47641
     }
    ],
    "cve_total": 2,
@@ -889,7 +887,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24194,
-    "pushed": "2026-12-15T13:25:37Z",
+    "pushed": "2026-12-15T14:26:09Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -927,25 +925,34 @@
      "new": false
     },
     {
-     "title": "Obsidian now works with AI agents: What they can do in your notes",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXdXQXZXS2JfaUExMXpvWmZVSFVZOUdFa1MwOFRBdVhSdnlJOTIxdlVNUl8xdTBfalNGam1mVV9va3NEbzlOVjZpb1ZtLTFYYmRESk9ucnZsWjcyajhnMXhRMXp6emJpdDRLWmVWVW5TTVpBWE8xZTFrZW5vQjMwdkI1OF8yUkVLb3R6UnNfdExuRTdSNnJjRXNKVi0zVms1ZklNTkFSNkZ6R1FRcHc?oc=5",
-     "date": "2026-11-28T08:00:00Z",
-     "source": "Notebookcheck",
+     "title": "Obsidian donne des skills aux agents IA, mais l’accès au coffre reste sensible",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZUZZUkh1b2JxWjNfLVVyX29pbkFqSkViamtTb1dMZHd6c01aWVF4cTA0THBxU1JsbjI1Z1lCMGlZazVwMFhTUmpnaXlibGtDQ3N5bGRJWW1vUFlEbTJUdFl4eUxxRHJoUzhvaHdUSHB1UGlrTkxmLXVacXJqeWZBWlZySFhvMFU?oc=5",
+     "date": "2026-11-29T08:00:00Z",
+     "source": "Kingofgeek",
      "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Obsidian Skills - Let your AI agent tidy up your notes",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tUEpQYVlIbzBzSTE2bFdUZlM2bUdhWXdGblctRFR4UkIwUG1mOXF4OEMxRVJBSTZncUZHS2k1QlhnbnBkSVp4dXVTcmQwZFdVdmpEYnloQzh3Y3FpOFhTQllDSEJkY2ZNX240TlRJQk0?oc=5",
-     "date": "2026-11-27T08:00:00Z",
-     "source": "Korben",
-     "summary": "",
-     "lang": "en",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZlFwakt2TmhBRUVBaE1uc0lWcjJ5N3VxR0JEcEktTmRHcW0xOUZyR2hQaWVwcFZWX2RBamRNczUwVFBOby1XQ0pZanM5dlBzeDlJUXlrRjJDNENmMmZWenlNRHk3WWZvUDM5dFFBM3NtUU9KZkgzZEpvRXd0U0E2VG9JS3pOZ2d5d040Ql9IbUVlQm5yeTc2a296cHNrMDAxaUF2YlZaMmdVZVVXcWJCYkQ2ZzgyaDk1Wk5odnVoZXg2RUo4SXZlWXdkWW9EU28?oc=5"
+      },
+      {
+       "source": "Notebookcheck",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXdXQXZXS2JfaUExMXpvWmZVSFVZOUdFa1MwOFRBdVhSdnlJOTIxdlVNUl8xdTBfalNGam1mVV9va3NEbzlOVjZpb1ZtLTFYYmRESk9ucnZsWjcyajhnMXhRMXp6emJpdDRLWmVWVW5TTVpBWE8xZTFrZW5vQjMwdkI1OF8yUkVLb3R6UnNfdExuRTdSNnJjRXNKVi0zVms1ZklNTkFSNkZ6R1FRcHc?oc=5"
+      },
+      {
+       "source": "Korben",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vSkZDY0xQX2k4N2lTSXN0RVNzSktxWmZPZzJ6Y1VwT3NUXzNuTmpvbnZNaWRoN2l0OXlfWHJ3eks1cnFyTnM1ZjZOcWliRml2WHZuNVlPQkdaNVFkR0JR?oc=5"
+      },
+      {
+       "source": "Korben",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tUEpQYVlIbzBzSTE2bFdUZlM2bUdhWXdGblctRFR4UkIwUG1mOXF4OEMxRVJBSTZncUZHS2k1QlhnbnBkSVp4dXVTcmQwZFdVdmpEYnloQzh3Y3FpOFhTQllDSEJkY2ZNX240TlRJQk0?oc=5"
+      }
+     ],
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -974,7 +981,7 @@
      "summary": "Note Toolbar is an Obsidian plugin that adds customizable, context-aware toolbars to notes. Prior to 1.34.13, Note Toolbar substitutes raw note frontmatter values referenced through {{prop_NAME}} in src/Toolbar/VariableResolver.ts replaceVars() before…",
      "new": false,
      "epss": 0.00455,
-     "percentile": 0.41244
+     "percentile": 0.41192
     },
     {
      "status": "cna",
@@ -988,7 +995,7 @@
      "summary": "Supernote (Unofficial) is an Obsidian community plugin that integrates Supernote devices with Obsidian vaults. Prior to 3.0.2-beta.25, the device auto-sync workflow accepts a device-controlled uri field from the unauthenticated local HTTP directory listing…",
      "new": false,
      "epss": 0.00307,
-     "percentile": 0.25161
+     "percentile": 0.25139
     },
     {
      "status": "cna",
@@ -1002,7 +1009,7 @@
      "summary": "obsidian-sync-mcp is an MCP server that gives AI agents access to Obsidian vaults. Prior to 0.5.7, deployments running without MCP_AUTH_TOKEN install no serverOptions.authenticate check for the HTTP /mcp endpoint, so requests are dispatched without…",
      "new": false,
      "epss": 0.00606,
-     "percentile": 0.50641
+     "percentile": 0.50595
     }
    ],
    "cve_total": 3,
@@ -1126,7 +1133,7 @@
      "summary": "LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of LM Studio. Authentication is not required to exploit this vulnerability. The…",
      "new": false,
      "epss": 0.01078,
-     "percentile": 0.66657
+     "percentile": 0.66621
     },
     {
      "status": "cna",
@@ -1140,7 +1147,7 @@
      "summary": "LM Studio JSON Schema Server-Side Request Forgery Information Disclosure Vulnerability. This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio. Authentication is not required to exploit this…",
      "new": false,
      "epss": 0.0071,
-     "percentile": 0.55234
+     "percentile": 0.55193
     },
     {
      "status": "cna",
@@ -1154,7 +1161,7 @@
      "summary": "LM Studio JSON Schema Validation Error Message Information Disclosure Vulnerability. This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio. Authentication is not required to exploit this…",
      "new": false,
      "epss": 0.00703,
-     "percentile": 0.55007
+     "percentile": 0.5496
     },
     {
      "status": "cna",
@@ -1168,7 +1175,7 @@
      "summary": "LM Studio Weak Credentials Authentication Bypass Vulnerability. This vulnerability allows remote attackers to bypass authentication on affected installations of LM Studio. Authentication is not required to exploit this vulnerability. The specific flaw exists…",
      "new": false,
      "epss": 0.00666,
-     "percentile": 0.53497
+     "percentile": 0.53451
     },
     {
      "status": "cna",
@@ -1182,7 +1189,7 @@
      "summary": "LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability. This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio. Authentication is required to exploit this vulnerability. The…",
      "new": false,
      "epss": 0.02408,
-     "percentile": 0.8493
+     "percentile": 0.84865
     }
    ],
    "cve_total": 5,
@@ -1256,26 +1263,11 @@
      "source": "NeoTeo",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5"
-      }
-     ],
      "new": true
     },
     {
-     "title": "Coder avec une IA locale gratuite : Qwen, Ollama et OpenCode peuvent-ils remplacer Claude Code",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUNQTi1yQmFnX083b3lNTHZzTUhoeE9jSWFHY25WVzBpYXkxS2prSGd4ckxrTUNHR1ljVjBaYVk5aWdVY05GX3VVNWlTX1RmTmIxN3ZLU2w4dUtjOXhIMGRTNThPUWdXckdRbllqamVhOXVoeTZyLU9teWJ3NXh0T19VTUxnN3FPQmVaNlp0Y055NE5rd0JmOTc0ZTZLd2VNa3gwNGZlSkVBc3Z4RndSa3VYVGxtc1YxME9SSnFoOWxIWng0UlVQdU5ja2c?oc=5",
-     "date": "2026-11-24T08:00:00Z",
-     "source": "ZDNET",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Ollama GUI tutorial: How to set up and use Ollama with Open WebUI",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40MVc3UzNMN2NxdUVJM21SSE1iMGppVVR1WG5TQzRCRHUwYldzRGNfWG1CWl9WWUY5LUt1T1N1ZGx3TW1Rc01saWZpX3JaOVlNTE9FUmFGcTNNUHFpWmlvTEE4eG5vai1BRjRN?oc=5",
+     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOVE5OURGaVpZZjFsRElMN2k4SUQtV0VZVUVGdzF0NHZrYjZ4bFZseG51Zmt5UXlIWnNFNThQbjV6c3RBRlJkVTcwOWpwV3laNHRLVWR0b1VMYXA0aDFDRE40bmxTVjV1ZGV3?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -1283,13 +1275,13 @@
      "also": [
       {
        "source": "Hostinger",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yRjRUQXhpZDN3ZVdyOVB0bWFSRWRTTU9mcjMzQVRqc3Atd2w4VklBYnlsdE5BX0tRQ2gtS2stZ0Zqa2UyN0puZTVZaXFEU0dEdlZYT3dNbTVfZkxMeGkxMEhPOUZhRTZPOWR3?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40MVc3UzNMN2NxdUVJM21SSE1iMGppVVR1WG5TQzRCRHUwYldzRGNfWG1CWl9WWUY5LUt1T1N1ZGx3TW1Rc01saWZpX3JaOVlNTE9FUmFGcTNNUHFpWmlvTEE4eG5vai1BRjRN?oc=5"
       }
      ],
      "new": true
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -1372,7 +1364,7 @@
      "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information, tamper with data, or cause a denial of service due to improper authorization controls leading to a namespace collision between user and flow…",
      "new": false,
      "epss": 0.00695,
-     "percentile": 0.54703
+     "percentile": 0.54659
     },
     {
      "status": "confirmed",
@@ -1386,7 +1378,7 @@
      "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information due to a server-side request forgery vulnerability.",
      "new": false,
      "epss": 0.00686,
-     "percentile": 0.54362
+     "percentile": 0.54313
     },
     {
      "status": "confirmed",
@@ -1400,7 +1392,7 @@
      "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface…",
      "new": false,
      "epss": 0.00727,
-     "percentile": 0.55886
+     "percentile": 0.55844
     },
     {
      "status": "confirmed",
@@ -1414,7 +1406,7 @@
      "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows as tools, with custom component code restricted to administrators when that control is enabled. When generating tool schemas during…",
      "new": false,
      "epss": 0.00721,
-     "percentile": 0.5566
+     "percentile": 0.55618
     },
     {
      "status": "confirmed",
@@ -1428,7 +1420,7 @@
      "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 agentic MCP endpoint uses an internal client to send requests to the server's own API, and this client is intended to contact only the server itself. The destination address was derived from the Host header supplied by…",
      "new": false,
      "epss": 0.00373,
-     "percentile": 0.33203
+     "percentile": 0.3316
     }
    ],
    "cve_total": 29,
@@ -1451,7 +1443,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72383,
+    "stars": 72384,
     "pushed": "2026-12-14T17:49:37Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1517,6 +1509,12 @@
      "summary": "Ce tutoriel explique comment effectuer l'installation de Nextcloud avec Docker et Docker Compose pour auto-héberger cette solution collaborative open source. Le post Installer Nextcloud avec Docker : le guide pas à pas…",
      "reference": true,
      "ref_kind": "it",
+     "also": [
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXl4RUpPeTdZLWk1UWdEb1hocW16djFGcU5LZEplRlkxVU90Y3c5YVRuZTJMNW5QOEJsODdDcXppM3AxZzc2U2c4Y2Z3X0N3SnVBdEw1VENVZEJyVWxfTUJOWHA1dkwxUXNoT1VySzNMZXVFaXRUbzUtdmtydHEzWFFSUzkyMFB3QjNPT1VzcHFyWTNoRmhOSXFGdXYxdEpqWDJVQWx2cEZpVzVYZ3Y4?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -1538,7 +1536,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 21,
    "links": [
     {
      "label": "Site officiel",
@@ -1563,7 +1561,7 @@
      "summary": "Sysbox special-volume synchronization did not sufficiently confine image-controlled paths or resolve symlinks within the container's root filesystem. A malicious system-container image or a root process inside a system container could redirect privileged…",
      "new": false,
      "epss": 0.00277,
-     "percentile": 0.2126
+     "percentile": 0.21237
     },
     {
      "status": "cna",
@@ -1577,7 +1575,7 @@
      "summary": "Sysbox-fs remount authorization could be bypassed by spoofing the mount(2) filesystem-type argument, incorrectly exempting read-only procfs/sysfs bind submounts based on their real filesystem type, combining MS_REMOUNT with move or propagation flags that…",
      "new": false,
      "epss": 0.00193,
-     "percentile": 0.09245
+     "percentile": 0.09232
     },
     {
      "status": "cna",
@@ -1591,7 +1589,7 @@
      "summary": "Docker Sandboxes versions since 0.27.0, before 0.55.0 substituted custom-secret placeholders in arbitrary outbound request headers without restricting the destination header or removing reflected values from responses. Code running inside a sandbox could…",
      "new": false,
      "epss": 0.00309,
-     "percentile": 0.25337
+     "percentile": 0.25311
     },
     {
      "status": "cna",
@@ -1605,7 +1603,7 @@
      "summary": "Docker Desktop versions before 4.101.0 insufficiently restricted internal network addresses, allowing a malicious container to impersonate the host endpoint used by host.docker.internal. A user-defined bridge network encompassing the internal IPv4 network…",
      "new": false,
      "epss": 0.00246,
-     "percentile": 0.16755
+     "percentile": 0.16742
     },
     {
      "status": "cna",
@@ -1619,7 +1617,7 @@
      "summary": "MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.9.3 to before version 0.43.1, the dynamic management tools mcp-add and mcp-config-set are exposed with no authorization gate, and config supplied to them is validated…",
      "new": false,
      "epss": 0.0052,
-     "percentile": 0.45849
+     "percentile": 0.45803
     }
    ],
    "cve_total": 25,
@@ -1667,29 +1665,127 @@
    ],
    "news": [
     {
-     "title": "Zorin OS 18.2 : Wine 11, polices compatibles Office, noyau Linux 7… Découvrez les nouveautés !",
-     "url": "https://www.it-connect.fr/zorin-os-18-2-nouveautes/",
-     "date": "2026-12-11T10:06:00Z",
-     "source": "IT-Connect",
-     "summary": "Zorin OS 18.2 est disponible avec Wine 11, plus de 430 applications Windows reconnues, de nouvelles polices et le noyau Linux 7. Voici ce qu'il faut retenir. Le post Zorin OS 18.2 : Wine 11, polices compatibles Office,…",
-     "reference": true,
-     "ref_kind": "it",
-     "new": true
-    },
-    {
-     "title": "Noyau Linux, CVE-2026-143532 permet de détourner des ports TCP et 2 300 alertes CVE arrivent",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLVg5T1o4V0dPMDM5b0oyVTZBY3pZOUZXMHp4VWE2WmhLZy01WUxoNFFaYWFCY1FQX2lwU2dFR0NJUGtwakM3ZnFXOE50MHFMNzJZYktES0NfdENxdWFNdzJxMkNMd1NBeUNIeWhocDRhWGdadkdKVEc2U0FISGFoY0lIeDlpLUNzamtJaFNkZ0lIdU1OcU1fOVVSNmM1d1E?oc=5",
-     "date": "2026-12-08T12:49:05Z",
-     "source": "Meteora Web",
+     "title": "Linux 7.4 remplace le pilote Android Binder par une version en Rust pour des milliards d’appareils",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWEw2T21WbVlxSHhxdHlGd2Zid3FydDFHcW16VTVHT0ZuOWNQMlNHbnpTcGY1LU5QVklxMTNEWDdIeEJGR2pWZ2VzVlA5WjJCVnFQM2NPVW94UE5lN0xSRi01emdIZWhMNHF4dnVmZnIwc0dXS0xWaDZPUy1mR1hST0FVZ0YzRUhzTGhlXzhCcHg3bldOUnVGSmtidWNuNElWNEhTTWRSZFNVZEhDQ2xWRU1RLXlycUZYbThxbHJwaEh2QWw4dWF5OGNn?oc=5",
+     "date": "2026-12-12T09:08:08Z",
+     "source": "news.lavx.hu",
      "summary": "",
      "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Wildcat Lake-R emerges in Linux kernel patches",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2Qzd3Vsc0ZuOWJYQk1jUFREaTNFdVBvZmZJOUVLcUMzbnRCT3ZGdXNwM3U1WWlTbHdCb3FncGtTdTZ1ajE1WTdKUUpQU1hvdTJnWklYQW42NE4xNGNFelpGT3BoNkp2ZEM2SHBwVzV5c0hfWF9DUHB4bE5pd0V5M3ZNX1dPMDFLQUhLR2ltRnViUkR3WE9iaWwwTVVNUQ?oc=5",
+     "date": "2026-12-11T08:00:00Z",
+     "source": "Foro3D",
+     "summary": "",
+     "lang": "en",
      "also": [
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5"
+      },
+      {
+       "source": "Rescana",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU3B4QXdkd3lLWEJFRDA0MldUMDdoR0Z3QzB6R29lYW8teVJKZWJjV21JVGRFUVlUREFERi1RclFFX3NhM1dXVmU2VlluSHRZR2t0WTRMc1lmMlVudVJxelBpUkl2ejVzN25zc3NpTHY0bGtYM0U4NUpWRWVyZmc2clhxcmg4TnhNQ3Q2WG9DVHRmd202WVNFN1hjcGhBM0lmZVJ6c25zSHFPTWpHZF9HS1dQdmJFTHBMZWx3MFM0YmVjTHFDNnNRWFZn?oc=5"
+      },
+      {
+       "source": "MLQ.ai",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcjdMWmMyT3k5bldYX1d3UTNJekpXa2U1Ti1FSkdpTjcyS19xWEc5OVBvaXI5dTI3NzMxamUtVktYSHFkYVpRWnBzR1NZLUdOVnVhbXBTTzVyQnNCbi1PWlhhbnpjanlRRjFXbzRFNzgzVW5lbWkwVGpON193akJHR2hMTnBOeUR3Q3dvb0NxS212cUp4WEE?oc=5"
+      },
+      {
+       "source": "SOC Prime",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXE1cVdaN2twWTNpdnRaa1BtbzhNMzF6VU4wV0pJQWRsWWswZXJ0dFF5NnFpUWpaNURvNDVJVGJRS3dON0NnV2ViNEtiM3R2dTkyZ3FOclZvSXY2UUJ5MWVjM1RKbXluNkFhejVnMnVnVU5ONmQ1Tk9jbWhMZzFseThYZGhjOTRFb21ObVhFUVA1SUE5N2ttOElrQW16SFViTVREQXFGdG1mU2ZBcXdz?oc=5"
+      },
+      {
+       "source": "igor´sLAB",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNENsYzNkUmdzc0syZWFpMEVQYTVIM2JuOGNmUGhzSXE0RllUdlNmM1c5bklDRHRaTUxxcktCd2JZQWhZaEU5cnhkYm5hTkpJdzBkV3FNY0tHalI3akkwQXdXU2prVnUzdkpCYjg1eHc2OE5udFZOaVR6Q3VGVGc0S01pcHkxNnB6TVg3WkNLT2ZRdHpoaGc?oc=5"
+      },
+      {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUHI3cmRqN1VkNHpBTm1FWURYTE9Lc2RfaFowOXcxcTlUaXZybFByZUItR2NnNVVlaGVCXzZIRmlRYXFpSmFjSl9ibFNZSnFTVmpMLWViMEc2NEMtRGhkM2VoZmNCaEpjSDRDUXFScy12S2ZBVUE?oc=5"
+      },
+      {
+       "source": "Meteora Web",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLVg5T1o4V0dPMDM5b0oyVTZBY3pZOUZXMHp4VWE2WmhLZy01WUxoNFFaYWFCY1FQX2lwU2dFR0NJUGtwakM3ZnFXOE50MHFMNzJZYktES0NfdENxdWFNdzJxMkNMd1NBeUNIeWhocDRhWGdadkdKVEc2U0FISGFoY0lIeDlpLUNzamtJaFNkZ0lIdU1OcU1fOVVSNmM1d1E?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iV0xhQTNyR1FXSzRpTjZ0aDhwRFlMaDNBcG9xOTF4WDQyaS1pV08za3FyOHRNNVFoX1NVUHFZcjFadjFqcXdvZUI4djJPTWJ6WmEzRFM3TWhTbUs5TnNqazFxLW1mZw?oc=5"
+      },
+      {
+       "source": "Techzine Global",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSy1nVVFoY0NzcUYxNzZPVlF4LWoxQW92YUVPNzdCMGpQdHZiYlNRVnkwdEtXYnRIcnhESEw0bnFTdU1EcjcxR0k5TkdMS2dLa242dl9OT1JGTTRNUVVocG5HbDdPR0RCdHI4eVd5bEhKM2hVRzRWU1FVV09ZVDJzaUl1c1NmTm9IcERWeWRDRkxVeUpvVDhEUWV4ZU1DOFZSYjN0SUVOMldUSWhvRHotWVRR?oc=5"
+      },
+      {
+       "source": "SC Media",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaS1lTm5sM0d1R2czeFFmVkpLcGZoNFRjZkNTQmJSNUNUR2R2bUt2Vml1TGl6NHhEN3JuNUNLbkhtYzl2RU1pMWdSLXhnOTRERlFYdEhMdVJkM2JDdFZkTmdBME8wQ2diVFgtS1NGUzFLWWdPVm9vbmpsUGt5LURHLWhOdTQ1M3pnUVhCWFBwQ1FiT1h5eVE?oc=5"
+      },
+      {
+       "source": "Aikido Security",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ycWdBbTc5V0xveWxUdGRJR1ZDRUd5Yl84bWpiZ1I0cGtEMENkZHl0djRmQTBwNEhwMkt5MTJDR2pJTGRnTHprSmZwM2MwYjVuSXltVFgyaGllQnAzVHZVTDNWNA?oc=5"
+      },
+      {
+       "source": "Foro3D",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRC1yUGZ2SHAydXo1eGRCSGhPalFOZ2QxNzJ5cVl3NnJLUUhWdFNLR0FJdUhXaVhRZDVhTzU0d0l5UEU2M0YxSlB1VXRid2Mxa2NteTRLbkREZjJOWUpIZTJtOUJRSGZaMFBWbE9peFN3UE1KQUE5ZE9lT1Q3azNCa1B5bm1sTllYQ0RGdWJJQXFHWG0zQkREVXlXVkl1Zw?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tVnl4cjh3YnF5eXA0c2xBcHZzOC1Edmw2Y3d5dHZJZm1rLUhrY3Z5bGFxU1cxUURUUVluM2tJWDF0NHNHNFpHZUtqbkNiQXo5OGRmRG5rWjlPU3FYMi1rMzhUay00MHZNUHVRTTdMSTFZUE5iX0ZrOVBYSnJNbWM?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LUUR1ald1RTNwODktUFF2WFd4SDkxX3pobThJZ3d6WEhyOFZ6QmllaUUybEl0UGR4ZWQ4WDA3dFk5djZfeXdwZGhDWjc4cENQRGJqTGRQa1g1RFRUT1VQSjRsd0xjU0poUWVr?oc=5"
+      },
+      {
+       "source": "SecurityWeek",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPenFyTXotbWdKTzQtbDZEMEJmVldnZjZVUlVCeHQ2ZkJUVXFVdGZUeXpsZ0RTWU9TWlNsWTg1eURXUk9TbXJXWGZYbFhiMTZxcFRvTHNaaVd6cWZ3RzV3d1pISzRJX3luQXJDa3RwU1B3djR5UDZGNHRLcmxnaEtCbjBicDJkQlZtcDJua2pIY3I1X1V5eDFkdnlrMVI0TTTSAaQBQVVfeXFMTzE3ZHM1bE5FVGJVTk9qMDJlUWlzNWg0cGpZd0NTemIzUGFsSUVYc2swRlk5WVU0ZUJ6RDZqdzM1SzFRa0piSkxLVkg5ZldHMWhQY2xHVm43ekVJVUNLUjBsR2RlU1VFWWtLMF9TOHc0Rk84SFNvQjlnUkZoRGpjbEo3RHVqaTVOM1hmdjE5ZXVPaTc2Z1Zadi1pR29DUmphMnQ3Z18?oc=5"
+      },
+      {
+       "source": "Security Affairs",
+       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSW5ZeTBBWWd6a01CNWxtWW1oY1VhbFA5Rkw4dEQtRGg5Q3lROWMxZnVaVDh5cm01UE5iU1RyNFRJM1Atc1lRMzBzT3lTeWt6VVJpdzZxVVZXaVlSM2JJcGJGLWRoeTZfelM5dE9tX2I3T0lNcnc4Z3c5Mm9DdklWaHRCZktjVlhrNzRaT3M1VFVoaS1mbmNCLV9iZVFFcnRZWXR2LVVpTDRHVi1DbFQtdmQ2SkRpOVBGZXdBSHFFOGtBVFBQX08wWUFJT2FBMzV5SzZleFQ1azBza1VhT2t3RjUtY21FVTNFdkt0UnZScWRYQkl2bl9ONVUtUXJQZ0pibVRZWmJRUDFOQnVVQTh5QzJqc1VOSFB5alZjR1U5Ni3SAaYCQVVfeXFMTXFUV2FKWmo0RjNwYkdFOENuVkJTelR1bUxsOE5NMDlhbUhMSFJ6NWN3ODdSQXlsS0xLUXBDcnJQWlZiMkJmTm9wdk5yNTVDdVZMQjdRTVlJTTlBdDV2ekRmWk5UbHB1R1pBLWZ0R1lteDhhSTg2U0JMXzFvc1ZIOTRieG9mU3liVjlqMUlqM3UyaXVtMVFVYjR4TWtFM2hlcjMxLUZGZ0llSThJTllvNE1oekdXZGtFdTVLRUJhMndTbHROZnRmWmczQ25CQXNUMDNSVXQ1amNJRU9JaVNhUWh3TXhaTV9NOXdrMzZJaUlVaGFzWmRLWWxtWEdJS0ZsUE5ZNmFYcDJqb1QzZlZ6SzJnYi1laFNTdTJRX25BdGx6dEJNUWln?oc=5"
+      },
       {
        "source": "next.ink",
        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2NkNUZVLVVfZWJSajlIaC1RZzlhc05HQkpqbElrODRtdWNxNVQ0Z25ZbmFrMlFfVjVBMW5HaUI5NkJDYkNVc1RUQWV5NlktYkFaYjdZTmxYMUh4VC0wbkQ5b1BPaTVJa3I3WHhtVmtWZlVfWUxZclp6cy1IQmliTW1zdXVhRHNJdS03V1RPR0lkOEZjZFZZdkVHd1hqMDBHUzl3YnhrblhRTG9lUTJUVXdVYlluVGs?oc=5"
+      },
+      {
+       "source": "The Register",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZmtBNkNZdG9obFh2NDRhdW53d0JnQnJZMUhLODhwQU5NeTFkY2tiVXZ1UldGQmtIRFlaZmMybFV6ZHcteWRRUUJWOVFfZDlCRktRUVhUMnhRbzl3cmNvbFhVLWZfNXJmNWdIeVNSMFBYbmFJVTZZbklJcVctNVh2VHh1RFVhSzhhWC1MVEdabjEzbkRZSzQyRnhNbzE1SjRNN3NaU1dOX3JpZEYtRXBIZS1vTGtvdnVDQlZqZzd4cjg0enhobDF0Q2M2bjVJNkZl?oc=5"
+      },
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmR2UFkzVXpsOTNzVHZWTnlsa0E4a2RNd3VERnlPUFlNQkZJemJGTFNnc05vQWRNcXd2TEFYRGFBQ3V6NEdtbVliX1MtclVLanpfSE1wM1Jfelg3VXpEMmJqVkowZTFRVlVJQ2xtUlY2RXVRNDNNR0d2SmlHZGkwcjVzOXBYUlRTeUlpMGlsWDRTZw?oc=5"
+      },
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWpRbENET01jNHdkWDBYSVBVVTFWdmtVYWhmRFR5MWJscjZGc3VIbFlkWld6aC03OU9lU0wzSmN6TWVwcVc5Mm16YUJCOUNaTjRpdk1fb1NSclItSVBkbDQzNzlPV0g2RjNJeGNhalBKb3VBbGllYktiTUwzSjBxbC12N1BOM3BwMTNUdGQtd0drTVBRWmRGcw?oc=5"
+      },
+      {
+       "source": "The Hacker News",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeXhwZE1LSmNMWHhKY3pUd3Q5SW9FdU1OODJvQU14aFh0SzFiZXN5QzZBcnEyYWN2eDdkN1lqZnpWUTA5SUU5anl4TFhjUnhtUFFUYXB1RUtGOGs2SWphOGpncGpUT1JjUVF2ZUx5UG54ZWNDODBFR2gtN0VRSjVhc0dUSQ?oc=5"
+      },
+      {
+       "source": "The Hacker News",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90YkZtMkJ6VE95Q2dDamw0RGgxZ3YxWXJYWXAtWVpDNTZvdWUtMUFvSGRUVEV1b3M1R3pYbWRaQ2hzVU9nLUxBMEVnZEFtUWtacVNOVmFHSW9lS2lMcWdxRDNmR01POFMweEZnRVNPNkZzTExHTGtlQUFaSQ?oc=5"
       }
      ],
-     "new": true
+     "new": false
+    },
+    {
+     "title": "Linux kernel patch proposes L2 cache isolation",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XVWtQTWtaRGFSSEtseTdRcm0wVy1WXzhGOHU0NVMxRGJKX3A5R3Y0cVd6OTEzRkpLTFU1TkR1V3RnbmJRSmdaZ3F0RkxaLUhkVDFtZ3JsMnZkS0M2b01SZjFwYUw3cF82b2lLQldVUXhlQUQtM1Zrd3FDM2I?oc=5",
+     "date": "2026-12-04T09:38:27Z",
+     "source": "NeoTeo",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNzI3WVltM01QalVrZWRwcDNTNDJxaGF6LW9rbW52REkzNnJRbm5samNKLWVJbGkxNnBpNEdnSmdNS2dHQllzdUxOZldIMWdaVEVsT2pkWWFKSDdXWmtmMmM5Y21vdjJTcm4zaHlPYXFXM1dxVGdpRlVUenNOeV9jT2JFT3BhRk5jOU1vanNwWFU?oc=5"
+      }
+     ],
+     "new": false
     },
     {
      "title": "Linux : comment connaître la version du noyau",
@@ -1701,32 +1797,29 @@
      "new": false
     },
     {
-     "title": "Linus Torvalds s'emporte à propos d'un « correctif » de 41 000 li ...",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUi16akhUVkNuMEVMenVaVTc5MjNDMlIzeS1RY3FWVkVpR2pfc1hoSVEtTU02ODhIczNIYjluaHdzWFNmR19Ma1d6RWYtVEdTc2JVTm1EVmhFWHJyMGE5RXIwOGZiRTJzQ083LW1iQm9Fc3o2S1dyNzRYNXZzWEhnVDhoUm5GZ1M3VktoYnlCSDJfNlQxVHkzd2tUamJ1NGFhM0xpWFhGandlUE1HZTJnaVE2Qzh6ejhJOFpmcWN5ZVFUV0YyeTBPNGRtWE96cm9Za25pN19NQTNtVTExTnZFUVk3emdTclBlUEd0TQ?oc=5",
-     "date": "2026-11-30T08:00:00Z",
-     "source": "ZDNET",
+     "title": "Manjaro-Based Mabox Linux 26.11 Released with Linux Kernel 7.3",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnBQREFfeDViTS1RWU5tN3ZpbURiaTBtYkRpWmRkMjc2bExYQlRWNnhKbVYtaVpFQUZkR0VfVGJVNHpjVUJBM3QzU1hKV3BvQlFSdUxESUJ0dGt5cHd3c0JJdWJ1bU1McmF6RENibFdIWEhqQXluNVk0aElCU0I0eVJaSDFjcjBYTVRudQ?oc=5",
+     "date": "2026-12-01T10:18:39Z",
+     "source": "Linuxiac",
      "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "NFS2ROOT CVE-2026-99362, noyau Linux à mettre à jour",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdXg0Q0FhUzNXNG1kaGUzUExJeldHTWtsMkVXUkpnS2V2ZGYyN2w3Q1pDZ1U5TV9vSFJjeV9VNmdPN0lzSUlCLVhMWFVLajB2MWlFYzlLZmhsQlI3Z0FXZ3doM0pYYTE0X3pybndsSUFGWVVCcnFRT3lPQjYyQl9LSDRYaDI5cHMyOENmd1JlTQ?oc=5",
-     "date": "2026-11-27T15:47:11Z",
-     "source": "Meteora Web",
-     "summary": "",
-     "lang": "fr",
+     "lang": "en",
+     "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdFE5UFdVdGNjUFlPUU9QZExwbnRqdU9vdzBoMkJWMWpDdkhLUklCRTZFSVlGSHQ4aFRyazhURDVZb2NwUHRVU3E2eWpWcktFLWlvM2p6aF9YY2t1aXNNbk1LUjNjdmJ1T1dQVnA3cndDSzlSUFFtZk9lVmtWSHhxLUpGMTNkN3F0TjFkN3pTc3o?oc=5"
+      }
+     ],
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 22,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 2,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1740,7 +1833,7 @@
      "summary": "In the Linux kernel, the following vulnerability has been resolved: USB: serial: oti6858: fix the teardown order in close The driver passes a baton around: the completion handler of the interrupt urb either resubmits the urb, submits the read urb or…",
      "new": false,
      "epss": 0.00187,
-     "percentile": 0.08474
+     "percentile": 0.08457
     },
     {
      "status": "cna",
@@ -1754,7 +1847,7 @@
      "summary": "In the Linux kernel, the following vulnerability has been resolved: USB: serial: garmin_gps: fix deadlock on reset request The garmin_gps driver has a reset feature that is supposed to reset the device when writing a private reset request packet. The reset…",
      "new": false,
      "epss": 0.00211,
-     "percentile": 0.11747
+     "percentile": 0.11751
     },
     {
      "status": "cna",
@@ -1768,7 +1861,7 @@
      "summary": "In the Linux kernel, the following vulnerability has been resolved: thunderbolt: stream: Undo more if the start fails If the receive buffers cannot be allocated or mapped, tbstream_dev_start() stops and frees the rings, but - leaves the DMA paths through the…",
      "new": false,
      "epss": 0.0019,
-     "percentile": 0.08828
+     "percentile": 0.08816
     },
     {
      "status": "cna",
@@ -1782,7 +1875,7 @@
      "summary": "In the Linux kernel, the following vulnerability has been resolved: usb: gadget: f_mass_storage: take filesem in nofua store to fix backing-file UAF fsg_store_nofua() syncs the LUN's backing file when switching from async to sync mode: if (!nofua &&…",
      "new": false,
      "epss": 0.00211,
-     "percentile": 0.11748
+     "percentile": 0.11755
     },
     {
      "status": "cna",
@@ -1795,8 +1888,8 @@
      "exploited": false,
      "summary": "In the Linux kernel, the following vulnerability has been resolved: usb: xhci: disable the correct slot on alloc_dev failure xhci_alloc_dev() stores the Slot ID returned by the Enable Slot command in the local slot_id variable. udev->slot_id is updated only…",
      "new": false,
-     "epss": 0.00201,
-     "percentile": 0.10227
+     "epss": 0.00206,
+     "percentile": 0.1102
     }
    ],
    "cve_total": 2000,
@@ -1815,7 +1908,7 @@
      "ransomware": false,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
      "epss": 0.00665,
-     "percentile": 0.53466
+     "percentile": 0.53421
     },
     {
      "id": "CVE-2026-46300",
@@ -1827,8 +1920,8 @@
      "due": "2026-10-31",
      "ransomware": false,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-46300",
-     "epss": 0.20541,
-     "percentile": 0.97663
+     "epss": 0.23562,
+     "percentile": 0.97892
     },
     {
      "id": "CVE-2025-39964",
@@ -1840,8 +1933,8 @@
      "due": "2026-09-21",
      "ransomware": false,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-39964",
-     "epss": 0.01289,
-     "percentile": 0.7166
+     "epss": 0.01597,
+     "percentile": 0.76939
     },
     {
      "id": "CVE-2026-53266",
@@ -1853,8 +1946,8 @@
      "due": "2026-09-21",
      "ransomware": false,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53266",
-     "epss": 0.00729,
-     "percentile": 0.55977
+     "epss": 0.00934,
+     "percentile": 0.62386
     },
     {
      "id": "CVE-2025-39682",
@@ -1867,7 +1960,7 @@
      "ransomware": false,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-39682",
      "epss": 0.03234,
-     "percentile": 0.88925
+     "percentile": 0.88849
     }
    ]
   },
@@ -2014,7 +2107,7 @@
      "summary": "An arbitrary file read vulnerability was discovered in debbugs, a bug tracking system based on the active Debian BTS. versions.cgi failed to correctly sanitize package name inputs in found and fixed query parameters. Crafted query parameters could cause…",
      "new": false,
      "epss": 0.00841,
-     "percentile": 0.59594
+     "percentile": 0.59561
     },
     {
      "status": "cna",
@@ -2028,7 +2121,7 @@
      "summary": "Due to a Debian-specific patch, the directory used to share data between the LightDM and the users logging in was writable by the lightdm user of the unprivileged greeter process. A process running under the lightdm identity could leverage write access to…",
      "new": false,
      "epss": 0.00174,
-     "percentile": 0.06882
+     "percentile": 0.06864
     }
    ],
    "cve_total": 2,
@@ -2061,6 +2154,37 @@
     }
    ],
    "news": [
+    {
+     "title": "Ubuntu Touch 24.04-2.3 Released With Better Power Management",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0NsWDJUaGxMZkx1OEl2ZXhHQklwMWdZY2lIZE0yS19Tc2xodkRHX2lnTjladWx2QUlrWHVQN2NmMHozNjNfcW5nYkxxQWNkTUZkMHlITEFJV092UWJaaVQybFRqMlJjUVpyX1Z5bzZJZUZXMkNwTmk0bUxDeFc1V19MLVVPOUhXT1E?oc=5",
+     "date": "2026-12-15T14:14:23Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGp6WHJ6Y2dMZ090eW0wOUNLYTJmdlZKRzFwa2hCeWljb3ZybHAtZ2JqbXNvLURPcER1dTFWekZyQ0xFNU9BZFNPQkY3WnFiNE1FRURrc0g1NE53dGJqUVFhT01YNDVGX1kwakhyQ3hDUzVBU0YtanZKaDdvSGtHdDV6T1pIcHQycWRTRWZJUkpMUThrQ2dGaA?oc=5"
+      },
+      {
+       "source": "Foro3D",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2tPbkQwY2xubTAtSnMxczJlNDFrTlhGRVJVLXp5RFF3YmZMS3hDQzJObUNNR3YtNF9FYlVPTXJnX1Bxc09rOTlGZ1ktc3FaRXBXM3dMNlBfbW1VZ0xFRGM0UlVwRVVrQ0FxYzItZ0VEdm94RUJVREdfWnZHV0F4Yld3NC1lWDdfMllyVGRBU3FBSHlaMmhVV3BHUXNJNjJwb1VIVEZDcw?oc=5"
+      },
+      {
+       "source": "Hardware Busters",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT1Z6bGV0WEZ1UmcwOGFWSjQyZEw3cXl1RWpmNEtUZHVZSDlEdks1aDhpX1lMOW0wS2lCblpZX2JOMEw1U01RcUJMYTNQTzJOckIzQnhja0tuaU4xcUp0dUl1djBobXVFWlpfM0RNVGVCemNER1FaYUFkTGJ5TUdVbVBQYU42ZU55Vi1JWEwzbEV3OW9SSVhVZy0wa05aZGF5cHZZcWlsYVEtUWx0SjlBcGRnakhpWmJO?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGlNZGJsZzA1eEtINHdxdHBPWmlzSnNhcHRYN1hnOXIyRC1ZRGZHQUJlSzNzb1llcXhyRXh5dmNfa2Rka242R2tzUDdfVVpwT1RFNjZxVlRqNWxpRDR4ckVSTUgzZlhILVpNN1RTYlFtVGpGOUlFQzNvRGNwWUhXZ21PSEw4T2gySC10cURxeVl3STFUX1VN?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUZtRE9vWnRBNE5qN2tFQTNkNWtpSmZWZHpuenp0MHNSSldDWTN3emY1Qkw4XzRVa1FjdE1iN3FWaEFDMVJrcW9TM3hEdjNaclNuNWZ4RDRSVzdmTXBfTjBkalJXb1ZwQWRGaEsxRzBvaHVYOVpkaWtzajdxMk9SRTU5MXBfWU9BQjdkNg?oc=5"
+      }
+     ],
+     "new": true
+    },
     {
      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
@@ -2097,15 +2221,6 @@
      "summary": "Ubuntu has long been the base operating system for robotics. It is the primary target platform for ROS, a widely used robotics framework with more than 1.3 million unique users, that synchronizes its own releases…",
      "official": true,
      "new": false
-    },
-    {
-     "title": "Snap your robot’s ROS 2 Lyrical apps on core26",
-     "url": "https://ubuntu.com//blog/snap-your-robots-ros-2-lyrical-apps-on-core26",
-     "date": "2026-12-02T18:44:11Z",
-     "source": "ubuntu.com",
-     "summary": "ROS 2 Lyrical Luth, Ubuntu 26.04 LTS and Ubuntu Core 26 establish a new foundation for long-term robotics deployments. Learn how to package Lyrical applications on core26, choose between bundled and content-shared ROS…",
-     "official": true,
-     "new": false
     }
    ],
    "news_count": 28,
@@ -2115,7 +2230,7 @@
      "url": "https://ubuntu.com/blog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2247,6 +2362,15 @@
      "new": false
     },
     {
+     "title": "Installer Arch Linux avec archinstall et le maintenir à jour",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkRQaGdmdXlkTk55X1pLM3JnbXdiQ2k2WGFjZ01nM2htMmc5Zjdzd19ZRTZrd0MzZGl3bWtjOVlpellTTzFUajMweTdEX0J0bEtQTjdDX19HVVJjRk1nQ0tQWWdiMzJFYnVweDEtalp0Rk5hMklaWExvRGcyUWh3RTRnaDlaR2JPeHExcElqbHJfdFU?oc=5",
+     "date": "2026-12-01T08:00:00Z",
+     "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Shelly 3.4.2 Arch Linux Package Manager Expands TUI Mouse Support",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5",
      "date": "2026-11-26T08:00:00Z",
@@ -2289,7 +2413,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2457,6 +2581,15 @@
    ],
    "news": [
     {
+     "title": "Installer Home Assistant OS sur un Mini PC ou Proxmox en local",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0VmpLZUZKSk1WYVMwR1FxMkVGSWdFMFVoenZMZFp0U1Q1VzdoV2t3RzNFS2N3cE41UTlZaEJNc051SVJUcVpiWERRNkFsdWJYX05EMXBzd3JrbmJfNG95aXJzQW53SnpTaGwxblF3QkRGc2VRdlJ5b0lNWHRfc2s?oc=5",
+     "date": "2026-12-15T07:23:14Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "Proxmox VE : créer un modèle Windows Server 2025 avec Sysprep et Cloudbase-Init",
      "url": "https://www.it-connect.fr/proxmox-modele-windows-server-cloudbase-init/",
      "date": "2026-12-14T17:00:00Z",
@@ -2464,6 +2597,15 @@
      "summary": "Créez un modèle Windows Server 2025 sur Proxmox VE avec Sysprep et Cloudbase-Init, puis déployez des serveurs prêts à l'emploi et joints au domaine AD. Le post Proxmox VE : créer un modèle Windows Server 2025 avec…",
      "reference": true,
      "ref_kind": "it",
+     "new": false
+    },
+    {
+     "title": "Catalogic DPX 4.17 ajoute la sauvegarde Nutanix AHV, la restauration instantanée Proxmox et un serveur MCP en lecture seule.",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObHlmdTBRejN2QUJHZFJvaE5vamdocUxEQVp5QlNVRzlLRWVKbzk2UnRRZG43V1pYbjNCOE9raGNObGstVC1faDBQWnhybENyR1p1Nmtsd3RSU3Ffc1AyNDUwM0htVXdIaWJVWWRhSEp1SWlaQ1E1NnVIX09jVldVQlVDRjJSU09tekI5R2d4a1hUSkptcWRFaDFoNGpSemhEQzNZWFdR0gGrAUFVX3lxTE8xZkU2ZlJURHlveTFaZDQwazZscVlSaDhyYlI5bXhsY3JOLWZQZG53S2dOV3RzRGV0NDJjcXhyM1U0N2k0OHNJN0pveFFHRS1SOG1QVERkUnVpaGNwRkZPX19FamJhX0l0aFo1MnQ1dW5oNEc0cHpXRmlPUmdlT2ZGclVJQTdadEY0VWZud2hRMVNfT1JnSk1fNGNzdkZxdzV4eDRhTzR4NUU3MA?oc=5",
+     "date": "2026-12-11T04:41:02Z",
+     "source": "StorageReview.com",
+     "summary": "",
+     "lang": "fr",
      "new": false
     },
     {
@@ -2485,29 +2627,41 @@
      "new": false
     },
     {
-     "title": "Proxmox VE 9.3 released with a SAN view and production LVM snapshots",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFJkcV9wLXpUTnNqa1cxTS1lOXUyb2FiNFAzQ2RjODMtMlE3VlR4ZkhIQmlCM05kUzJlbzE1WmZUb1pfQWFEdl9vdk9SZ0dHTldWcUJoYnlibEUyVUxPNTZod09UWHhkM0hxQ0lpTFlJQXdNdng5c09Eb2NpdEVkVF9lTjJ6RTlMT2VPVzln?oc=5",
+     "title": "Sortie de Proxmox VE 9.3, vue SAN et snapshots LVM prêts pour la production",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQll3eFFmMF9IaWxMOU0tNVp5MGoxZG1teXBhRWkzNC1sVEk1dFFRX25VTW53anV5ZmYzeGVINmhUMWxnRW9zSEVmRndYa0F0b1JwLUFvTmhhejU5OVREMlZuZHdNcU5lWEFVSm1pY19jODdETFVSdExYcmxmQmRHMXc1ZVI0bzQ?oc=5",
      "date": "2026-11-25T08:00:00Z",
      "source": "Pasquale Pillitteri",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "also": [
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFJkcV9wLXpUTnNqa1cxTS1lOXUyb2FiNFAzQ2RjODMtMlE3VlR4ZkhIQmlCM05kUzJlbzE1WmZUb1pfQWFEdl9vdk9SZ0dHTldWcUJoYnlibEUyVUxPNTZod09UWHhkM0hxQ0lpTFlJQXdNdng5c09Eb2NpdEVkVF9lTjJ6RTlMT2VPVzln?oc=5"
+      },
+      {
+       "source": "StorageReview.com",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQTVWa2lMRkFJb0hfb3FCalJ5UnJQeG1SZkduUUJwT0RYZk93ckZzcm9jc1JoaEJoTlh1ZnFXbW12NUc2QnZOSVl3ZVF0aTdwRjB1WkFfYzFFOFE1SkdvNjZ2a1FlV3o5STIwRnVGSUMwVUxVeC04N0Y5QURORkpuYzd2Sm5SNENsb0tnd2lJSjJtTkZ6MGVIaEd30gGfAUFVX3lxTE84QTZFeThDQ1B1aHhWdm1PNVNhRE1qQzRRTF92SVgxaHhrYmt0OFl1a3NsNFhkR3ZEbDJYSjl1cXhQZGdDR2RPal9mSzRib2hXcVluVzdYc1Y4SXVuMVhyOFRLQ09GemhndThWWTlkRVVVMDU2RU1XcmVpd1Mzb0REQmViT1FvZkNKc2FDWGVZQy1IeG1wcHV1dFFoZjJuZw?oc=5"
+      },
       {
        "source": "StorageReview.com",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHhUYkVRZTNwVkVpS3hfX3lGMjQtd3RXd1llNW1VRTJyS0FfOEtNRnZTUjYwUld1clVTUEJJOUlDeVFXaEppc1haNkFuWEtaS3Z6SnU5eVU4UDNlLVhfV1U5OGJYb3dPNVoydVhDVnZSZ0xvZlJxX2RXOXRwd0tFeXlqTGFLMFZkblZYbHdmeUprUWg0M2fSAZsBQVVfeXFMUHVKTXlhanZLampzWTVzTkNOeFRnNVpEdHBkQXM2c3Z2WWh3Y1FWU2pCeWNWWExtcm9KNDdPcDJQSDExOE1mdHd5VF9fSllMNkR5Q1d5emhkUFNweGV6UDB6cGpwYTNzYWJRT3hmS1U4NWZhQ1hzQ3Byck1VUkpMZjRqbHJfQUdhMWxtejB0WVhQdGtUVzlQX3N0QjQ?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTW5qSmItMmQ4YXBGMjJOVTFnRmhVV2tzVS1kTTUybzRVQUZtM1BYNUwzbGtScUVuUVZlYnFZSkV2WjBpYllJSVkzWTd5bk5vV1YxLWVKa3pELS1hQ1VZaEpJSWFqcTF0cURDZXRGRDRmLXZGR2tNclAzdktQSTF4X2dYTmluVnhoVWc?oc=5"
       }
      ],
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.proxmox.com/en/about/company-details/press-releases"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2548,9 +2702,9 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNjRTWEtkM2ViVHJQcDBLaXZKcEF1djJybTRid21VenNwbHljbjcwWm9uSUtOVmF1UHRIb0lxVUFEeVhrbXFJS0lUWldkQW84eF9FLUdPNy01MHFMYUtfbW9Wdk9rTWlvSlVzVEdiakpyczBrX0xWbVdWNUhCVTZpZVpFUC0xcW5BdGVza3NxbFNhTEZIeDdzUHFneUlJMTM1SkJaNk1hRnpKZlhmd2tndXRwMUIzN1kwLTZyTVZwRmN2YnNsNVc1QzYtbzh4S3FSUDRMVlpIUkF2YUoyQlI1czA3WHU?oc=5",
-     "date": "2026-12-10T14:04:00Z",
-     "source": "PR Newswire",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3NEcWpOZTlxT2RFVjRuSlViMzR6ZmJNMmV4ZDZlXzIzaUxtQ0NvM1FqUDQ2cEFHUUItT2EwMmNqZUJqXzlDVG5WTk9vSV82UVBTbXNVVkhpTUdyd1lXVlgxU0RRQjFvdk9hbVRRSW0wZG45dXVfT2NvTV9wemNFNGl1c0JjUi02QnpIMkJmYzJ5cDJMTW9uSUYxa0FzUkhDbTJKZFRxWHBORWNLWnUtQ0xOVFNKODNOVlZqdHVPdUU0TjhJalU4UEU1cFl6TEEzRlQ0QlFtcTFXdFZtVUVxWGxUVjQ?oc=5",
+     "date": "2026-12-09T18:10:37Z",
+     "source": "The Detroit News",
      "summary": "",
      "lang": "en",
      "new": false
@@ -2596,7 +2750,7 @@
      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
      "new": false,
      "epss": 0.00267,
-     "percentile": 0.19854
+     "percentile": 0.19835
     },
     {
      "status": "cna",
@@ -2610,7 +2764,7 @@
      "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally.",
      "new": false,
      "epss": 0.00164,
-     "percentile": 0.05615
+     "percentile": 0.0559
     },
     {
      "status": "cna",
@@ -2624,7 +2778,7 @@
      "summary": "Use after free in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.",
      "new": false,
      "epss": 0.01494,
-     "percentile": 0.75472
+     "percentile": 0.75407
     },
     {
      "status": "cna",
@@ -2638,7 +2792,7 @@
      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
      "new": false,
      "epss": 0.00282,
-     "percentile": 0.21943
+     "percentile": 0.21921
     },
     {
      "status": "cna",
@@ -2652,13 +2806,13 @@
      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to disclose information over a network.",
      "new": false,
      "epss": 0.00738,
-     "percentile": 0.56292
+     "percentile": 0.5625
     }
    ],
    "cve_total": 54,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 46,
+   "cves_cna": 45,
    "kev": []
   },
   {
@@ -2694,7 +2848,7 @@
      "summary": "Netgate pfSense CE XMLRPC Incorrect Authorization Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of Netgate pfSense. Authentication is required to exploit this…",
      "new": false,
      "epss": 0.02721,
-     "percentile": 0.86812
+     "percentile": 0.86739
     }
    ],
    "cve_total": 1,
@@ -2719,6 +2873,15 @@
      "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
      "date": "2026-12-15T14:03:14Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
+     "title": "Créer son propre VPN WireGuard gratuit sur Freebox ou routeur",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YNU5wV3hjek9mQUpJa2ExZkpsN0ZjRjlLUXdRNzVydkdaRmFkSzY0ajVfUjhXTnFFLTdES2l2R2xwME5oR1VjREJab003cTJadjc0NzIxOXdWTzFzdllicW02cTJ2SXItUVZjVGVxN0pHY0ctS1hMekU4VXU2eDg?oc=5",
+     "date": "2026-12-15T13:23:14Z",
      "source": "www.linformatique.org",
      "summary": "",
      "lang": "fr",
@@ -2779,7 +2942,7 @@
      "url": "https://www.wireguard.com"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [
     {
      "status": "cna",
@@ -2793,7 +2956,7 @@
      "summary": "A vulnerability was detected in smartalock wireguard-lwip up to cfba91666590e86bd67842c71cedf9a423be823a. This affects the function wireguard_generate_unique_index of the file src/wireguard.c of the component Session Index Allocator. The manipulation of the…",
      "new": false,
      "epss": 0.00154,
-     "percentile": 0.04627
+     "percentile": 0.04606
     },
     {
      "status": "cna",
@@ -2807,7 +2970,7 @@
      "summary": "A vulnerability was determined in smartalock wireguard-lwip up to cfba91666590e86bd67842c71cedf9a423be823a. Impacted is the function mul of the file src/crypto/refc/x25519.c of the component X25519 Ladder. Executing a manipulation can lead to out-of-bounds…",
      "new": false,
      "epss": 0.0066,
-     "percentile": 0.53223
+     "percentile": 0.53179
     },
     {
      "status": "cna",
@@ -2821,7 +2984,7 @@
      "summary": "wireguard_webadmin before 0.9981 contains a missing authorization vulnerability in scheduler/views.py that allows low-privilege authenticated users to manage peer schedules without Peer Manager level. View Only or Debugging Analyst users can create, modify,…",
      "new": false,
      "epss": 0.00386,
-     "percentile": 0.34774
+     "percentile": 0.3473
     }
    ],
    "cve_total": 3,
@@ -2958,7 +3121,7 @@
      "summary": "Pi-hole FTL 6.8 with Pi-hole Core before 6.6 contains an SQL injection vulnerability that allows authenticated admins to execute OS commands as the pihole user via the files.gravity setting. Attackers can set a single-quoted payload through PATCH /api/config…",
      "new": false,
      "epss": 0.00834,
-     "percentile": 0.59363
+     "percentile": 0.59333
     }
    ],
    "cve_total": 1,
@@ -3031,7 +3194,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40825,
+    "stars": 40828,
     "pushed": "2026-12-15T10:44:14Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3220,7 +3383,7 @@
      "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows unauthenticated attacker with access to the physical communication segment…",
      "new": false,
      "epss": 0.00243,
-     "percentile": 0.16347
+     "percentile": 0.1634
     },
     {
      "status": "cna",
@@ -3234,7 +3397,7 @@
      "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows unauthenticated attacker with network access via RDP to compromise Oracle…",
      "new": false,
      "epss": 0.00461,
-     "percentile": 0.41659
+     "percentile": 0.41611
     },
     {
      "status": "cna",
@@ -3248,7 +3411,7 @@
      "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows unauthenticated attacker with logon to the infrastructure where Oracle VM…",
      "new": false,
      "epss": 0.00112,
-     "percentile": 0.01422
+     "percentile": 0.01405
     },
     {
      "status": "cna",
@@ -3262,7 +3425,7 @@
      "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows unauthenticated attacker with logon to the infrastructure where Oracle VM…",
      "new": false,
      "epss": 0.00162,
-     "percentile": 0.0545
+     "percentile": 0.05422
     },
     {
      "status": "cna",
@@ -3276,7 +3439,7 @@
      "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows unauthenticated attacker with logon to the infrastructure where Oracle VM…",
      "new": false,
      "epss": 0.00116,
-     "percentile": 0.01716
+     "percentile": 0.01701
     }
    ],
    "cve_total": 11,
@@ -3379,7 +3542,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7881,
-    "pushed": "2026-12-15T13:44:32Z",
+    "pushed": "2026-12-15T14:37:09Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3451,7 +3614,7 @@
      "summary": "Mullvad gotatun 0.1.0 before 0.10.1 contains a denial of service vulnerability that allows unauthenticated remote attackers to crash the Linux UDP receive task by sending an empty datagram. The recvmmsg receive path panics on a zero-length datagram before…",
      "new": false,
      "epss": 0.01585,
-     "percentile": 0.7685
+     "percentile": 0.76784
     },
     {
      "status": "cna",
@@ -3465,7 +3628,7 @@
      "summary": "Mullvad gotatun 0.4.1 before 0.10.1 contains a memory exhaustion vulnerability that allows remote unauthenticated attackers to grow the handshake RateLimiter per-source-IP HashMap without bound. Attackers who know the device public key can craft handshake…",
      "new": false,
      "epss": 0.01526,
-     "percentile": 0.75975
+     "percentile": 0.7591
     }
    ],
    "cve_total": 2,
@@ -3609,7 +3772,7 @@
     {
      "title": "Steam gamers issued warning over major exploit that can leave your PC vulnerable",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckgwSnJsOUowREY4bnNJUFFfRDNmMXlJQ0xqeml0OFNiZWVUSVJSTm1pNjVrNVVXaWdMeEZRc1VyaEtaREZYWngxVHZ1ZzZzNVVIemFDVUtTcEpXQW1HeXlsNmtxMmVvTllKdklzZ3FmcTl4VlFLZ1otS1NMWnliSHpfaXZRaFJ3UGZhWjA5RG5KdXU3Umc?oc=5",
-     "date": "2026-12-06T12:00:00Z",
+     "date": "2026-12-06T08:00:00Z",
      "source": "GAMINGbible",
      "summary": "",
      "lang": "en",
@@ -3713,8 +3876,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 78,
-  "new": 16,
+  "news": 80,
+  "new": 17,
   "releases_week": 6
  },
  "history": {
@@ -4647,6 +4810,8 @@
   "https://www.it-connect.fr/zorin-os-18-2-nouveautes/": "2026-12-15",
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLVg5T1o4V0dPMDM5b0oyVTZBY3pZOUZXMHp4VWE2WmhLZy01WUxoNFFaYWFCY1FQX2lwU2dFR0NJUGtwakM3ZnFXOE50MHFMNzJZYktES0NfdENxdWFNdzJxMkNMd1NBeUNIeWhocDRhWGdadkdKVEc2U0FISGFoY0lIeDlpLUNzamtJaFNkZ0lIdU1OcU1fOVVSNmM1d1E?oc=5": "2026-12-15",
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5": "2026-12-15",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDNRSzloMFdoMXF1czVhdGhibHpxc1ZFSktxZUVkdXBNWVQyT0pmY2RtZkRKM3YtQTFpbjFESVhlSFAtYmQyX1NiTlpDVkdQd3FiOUpIUzNlRmh1R0pLUTVvRHhLUVZIYzFMQ29ybXRnVkgzV3ZPRlZqOVB4NXlHTk91UU54QVR6Q1hmY0pLT2dsSUU0VHdaNnBRNnBzNEE?oc=5": "2026-12-15"
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDNRSzloMFdoMXF1czVhdGhibHpxc1ZFSktxZUVkdXBNWVQyT0pmY2RtZkRKM3YtQTFpbjFESVhlSFAtYmQyX1NiTlpDVkdQd3FiOUpIUzNlRmh1R0pLUTVvRHhLUVZIYzFMQ29ybXRnVkgzV3ZPRlZqOVB4NXlHTk91UU54QVR6Q1hmY0pLT2dsSUU0VHdaNnBRNnBzNEE?oc=5": "2026-12-15",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOVE5OURGaVpZZjFsRElMN2k4SUQtV0VZVUVGdzF0NHZrYjZ4bFZseG51Zmt5UXlIWnNFNThQbjV6c3RBRlJkVTcwOWpwV3laNHRLVWR0b1VMYXA0aDFDRE40bmxTVjV1ZGV3?oc=5": "2026-12-15",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0NsWDJUaGxMZkx1OEl2ZXhHQklwMWdZY2lIZE0yS19Tc2xodkRHX2lnTjladWx2QUlrWHVQN2NmMHozNjNfcW5nYkxxQWNkTUZkMHlITEFJV092UWJaaVQybFRqMlJjUVpyX1Z5bzZJZUZXMkNwTmk0bUxDeFc1V19MLVVPOUhXT1E?oc=5": "2026-12-15"
  }
 }
