@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-15T22:07:10Z",
+ "generated_at": "2026-12-15T22:37:11Z",
  "threats": {
   "posts": [
+   {
+    "title": "Avionics Test & Analysis Corporation",
+    "group": "inc ransom",
+    "date": "2026-12-15T23:15:06Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/?id=2bf738b9-7c0c-474a-bdd5-c00c86a5e93c",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "BirdDog Media",
     "group": "spirals",
@@ -291,21 +301,11 @@
     "url": "https://www.ransomlook.io/n/meadhunt-com",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Town of East Greenwich",
-    "group": "inc ransom",
-    "date": "2026-12-15T18:15:42Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/post/?id=5484e462-d9f6-4a56-8bad-11ae154f1688",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 150,
+  "week_total": 157,
   "week_capped": true,
-  "sample": 150,
+  "sample": 157,
   "groups": [
    {
     "name": "brain cipher",
@@ -328,15 +328,15 @@
     "count": 7
    },
    {
+    "name": "braincipher",
+    "count": 7
+   },
+   {
     "name": "akira",
     "count": 6
    },
    {
     "name": "qilin",
-    "count": 5
-   },
-   {
-    "name": "emperador",
     "count": 5
    }
   ],
@@ -881,8 +881,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24201,
-    "pushed": "2026-12-15T21:23:46Z",
+    "stars": 24202,
+    "pushed": "2026-12-15T22:24:18Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1203,8 +1203,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190281,
-    "pushed": "2026-12-15T21:32:27Z",
+    "stars": 190285,
+    "pushed": "2026-12-15T22:33:28Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1243,15 +1243,6 @@
      "new": false
     },
     {
-     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
-     "date": "2026-12-10T18:50:37Z",
-     "source": "news.lavx.hu",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
      "date": "2026-12-10T15:10:57Z",
@@ -1285,8 +1276,8 @@
      "new": false
     },
     {
-     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOVE5OURGaVpZZjFsRElMN2k4SUQtV0VZVUVGdzF0NHZrYjZ4bFZseG51Zmt5UXlIWnNFNThQbjV6c3RBRlJkVTcwOWpwV3laNHRLVWR0b1VMYXA0aDFDRE40bmxTVjV1ZGV3?oc=5",
+     "title": "Ollama GUI tutorial: How to set up and use Ollama with Open WebUI",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YQTNvMksza0pMaEJJN1kxRFRicGtNMjhEYXlpZU1ZNzZLVlF5ZVUwdUoxbkJrNFpRSjFJbDFtOUhvT3NReHJIRlBSTEVOT2RTbFJEUGtmcUpieXJBWE5ZWFk1RDJlbk9OSjdz?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -1294,13 +1285,13 @@
      "also": [
       {
        "source": "Hostinger",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40MVc3UzNMN2NxdUVJM21SSE1iMGppVVR1WG5TQzRCRHUwYldzRGNfWG1CWl9WWUY5LUt1T1N1ZGx3TW1Rc01saWZpX3JaOVlNTE9FUmFGcTNNUHFpWmlvTEE4eG5vai1BRjRN?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05aTJXNmREVTVXLVAyZC1Sbko2ZmExWmFDYktjd1Y5TkJEdXlnYzBseVhRU0xCYmVGaXdPYjV3SWptcDVGVS1CcUJwRE13MnJVZnRfWUVpRlptbTE3azBaMFYxemIxb3RGYk9R?oc=5"
       }
      ],
      "new": true
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1788,6 +1779,15 @@
      "new": false
     },
     {
+     "title": "Linux kernel patch proposes L2 cache isolation",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XVWtQTWtaRGFSSEtseTdRcm0wVy1WXzhGOHU0NVMxRGJKX3A5R3Y0cVd6OTEzRkpLTFU1TkR1V3RnbmJRSmdaZ3F0RkxaLUhkVDFtZ3JsMnZkS0M2b01SZjFwYUw3cF82b2lLQldVUXhlQUQtM1Zrd3FDM2I?oc=5",
+     "date": "2026-12-04T08:00:00Z",
+     "source": "NeoTeo",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Linux : comment connaître la version du noyau",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2ltQkNLTUZOMHVtbUZOcUNvX2UxSGVsN3ZOSG9EYUpIdnUtYktuOXJ3c1dWMEdkUWp6dXJfT0hKRVU0NS1KTzRCOElQbFBzY2xMdW43NFUzR05nbEZ3Nl9oVGtJLXhrb2thTVdXS1dkbmE2YWNlLUZYWDI5Nk9UMw?oc=5",
      "date": "2026-12-01T11:36:56Z",
@@ -1799,7 +1799,7 @@
     {
      "title": "Manjaro-Based Mabox Linux 26.11 Released with Linux Kernel 7.3",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnBQREFfeDViTS1RWU5tN3ZpbURiaTBtYkRpWmRkMjc2bExYQlRWNnhKbVYtaVpFQUZkR0VfVGJVNHpjVUJBM3QzU1hKV3BvQlFSdUxESUJ0dGt5cHd3c0JJdWJ1bU1McmF6RENibFdIWEhqQXluNVk0aElCU0I0eVJaSDFjcjBYTVRudQ?oc=5",
-     "date": "2026-12-01T10:18:39Z",
+     "date": "2026-12-01T08:00:00Z",
      "source": "Linuxiac",
      "summary": "",
      "lang": "en",
@@ -1818,18 +1818,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Linus Torvalds s'emporte à propos d'un « correctif » de 41 000 li ...",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUi16akhUVkNuMEVMenVaVTc5MjNDMlIzeS1RY3FWVkVpR2pfc1hoSVEtTU02ODhIczNIYjluaHdzWFNmR19Ma1d6RWYtVEdTc2JVTm1EVmhFWHJyMGE5RXIwOGZiRTJzQ083LW1iQm9Fc3o2S1dyNzRYNXZzWEhnVDhoUm5GZ1M3VktoYnlCSDJfNlQxVHkzd2tUamJ1NGFhM0xpWFhGandlUE1HZTJnaVE2Qzh6ejhJOFpmcWN5ZVFUV0YyeTBPNGRtWE96cm9Za25pN19NQTNtVTExTnZFUVk3emdTclBlUEd0TQ?oc=5",
-     "date": "2026-11-30T08:00:00Z",
-     "source": "ZDNET",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 20,
+   "news_count": 21,
    "links": [
     {
      "label": "Site officiel",
@@ -2182,13 +2173,17 @@
    ],
    "news": [
     {
-     "title": "Ubuntu Touch OTA 2.3 Based on Ubuntu 24.04 LTS Is Out with Improvements",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGp6WHJ6Y2dMZ090eW0wOUNLYTJmdlZKRzFwa2hCeWljb3ZybHAtZ2JqbXNvLURPcER1dTFWekZyQ0xFNU9BZFNPQkY3WnFiNE1FRURrc0g1NE53dGJqUVFhT01YNDVGX1kwakhyQ3hDUzVBU0YtanZKaDdvSGtHdDV6T1pIcHQycWRTRWZJUkpMUThrQ2dGaA?oc=5",
-     "date": "2026-12-15T14:13:43Z",
-     "source": "9to5Linux",
+     "title": "Ubuntu Touch 24.04-2.3 Released With Better Power Management",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0NsWDJUaGxMZkx1OEl2ZXhHQklwMWdZY2lIZE0yS19Tc2xodkRHX2lnTjladWx2QUlrWHVQN2NmMHozNjNfcW5nYkxxQWNkTUZkMHlITEFJV092UWJaaVQybFRqMlJjUVpyX1Z5bzZJZUZXMkNwTmk0bUxDeFc1V19MLVVPOUhXT1E?oc=5",
+     "date": "2026-12-15T14:14:23Z",
+     "source": "Linuxiac",
      "summary": "",
      "lang": "en",
      "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGp6WHJ6Y2dMZ090eW0wOUNLYTJmdlZKRzFwa2hCeWljb3ZybHAtZ2JqbXNvLURPcER1dTFWekZyQ0xFNU9BZFNPQkY3WnFiNE1FRURrc0g1NE53dGJqUVFhT01YNDVGX1kwakhyQ3hDUzVBU0YtanZKaDdvSGtHdDV6T1pIcHQycWRTRWZJUkpMUThrQ2dGaA?oc=5"
+      },
       {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2tPbkQwY2xubTAtSnMxczJlNDFrTlhGRVJVLXp5RFF3YmZMS3hDQzJObUNNR3YtNF9FYlVPTXJnX1Bxc09rOTlGZ1ktc3FaRXBXM3dMNlBfbW1VZ0xFRGM0UlVwRVVrQ0FxYzItZ0VEdm94RUJVREdfWnZHV0F4Yld3NC1lWDdfMllyVGRBU3FBSHlaMmhVV3BHUXNJNjJwb1VIVEZDcw?oc=5"
@@ -2254,7 +2249,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2490,9 +2485,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Owl OS 1.0 : ce nouveau rival de Kali Linux embarque 275 outils maison sous licence propriétaire",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnVBOWMxUTNFaHRjNE04TVhna0Q4eVQzVC1PdEJuaUpPZG5sUjNmVGpKd0NsLVpIN0dsZk1CWlgtaWY1WFQyd3YtTktBcEw3WHdoMXNsaTVtN2FVanhUcVdrMzZFTFFLcHdZdmo4QkRCcTBhbG5Pc2FvQlV3b3J2bDNWaG5HcE5YNDB6WA?oc=5",
+     "date": "2026-11-24T08:00:00Z",
+     "source": "GoodTechInfo",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -2688,6 +2692,10 @@
       {
        "source": "StorageReview.com",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHhUYkVRZTNwVkVpS3hfX3lGMjQtd3RXd1llNW1VRTJyS0FfOEtNRnZTUjYwUld1clVTUEJJOUlDeVFXaEppc1haNkFuWEtaS3Z6SnU5eVU4UDNlLVhfV1U5OGJYb3dPNVoydVhDVnZSZ0xvZlJxX2RXOXRwd0tFeXlqTGFLMFZkblZYbHdmeUprUWg0M2fSAZsBQVVfeXFMUHVKTXlhanZLampzWTVzTkNOeFRnNVpEdHBkQXM2c3Z2WWh3Y1FWU2pCeWNWWExtcm9KNDdPcDJQSDExOE1mdHd5VF9fSllMNkR5Q1d5emhkUFNweGV6UDB6cGpwYTNzYWJRT3hmS1U4NWZhQ1hzQ3Byck1VUkpMZjRqbHJfQUdhMWxtejB0WVhQdGtUVzlQX3N0QjQ?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTW5qSmItMmQ4YXBGMjJOVTFnRmhVV2tzVS1kTTUybzRVQUZtM1BYNUwzbGtScUVuUVZlYnFZSkV2WjBpYllJSVkzWTd5bk5vV1YxLWVKa3pELS1hQ1VZaEpJSWFqcTF0cURDZXRGRDRmLXZGR2tNclAzdktQSTF4X2dYTmluVnhoVWc?oc=5"
       }
      ],
      "new": false
@@ -2737,12 +2745,12 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
-     "date": "2026-12-09T18:03:40Z",
-     "source": "The Columbus Dispatch",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3NEcWpOZTlxT2RFVjRuSlViMzR6ZmJNMmV4ZDZlXzIzaUxtQ0NvM1FqUDQ2cEFHUUItT2EwMmNqZUJqXzlDVG5WTk9vSV82UVBTbXNVVkhpTUdyd1lXVlgxU0RRQjFvdk9hbVRRSW0wZG45dXVfT2NvTV9wemNFNGl1c0JjUi02QnpIMkJmYzJ5cDJMTW9uSUYxa0FzUkhDbTJKZFRxWHBORWNLWnUtQ0xOVFNKODNOVlZqdHVPdUU0TjhJalU4UEU1cFl6TEEzRlQ0QlFtcTFXdFZtVUVxWGxUVjQ?oc=5",
+     "date": "2026-12-09T18:10:37Z",
+     "source": "The Detroit News",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs",
@@ -2771,7 +2779,7 @@
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 2,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3029,7 +3037,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27761,
+    "stars": 27762,
     "pushed": "2026-12-14T07:32:46Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3220,8 +3228,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40846,
-    "pushed": "2026-12-15T22:00:39Z",
+    "stars": 40849,
+    "pushed": "2026-12-15T22:14:02Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3404,6 +3412,54 @@
     {
      "status": "cna",
      "affects": null,
+     "id": "CVE-2026-127585",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127585",
+     "date": "2026-12-15T22:19:37Z",
+     "severity": "LOW",
+     "score": 2.5,
+     "exploited": false,
+     "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Difficult to exploit vulnerability allows low privileged attacker with logon to the infrastructure where Oracle VM…",
+     "new": true
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-127584",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127584",
+     "date": "2026-12-15T22:19:36Z",
+     "severity": "MEDIUM",
+     "score": 5.5,
+     "exploited": false,
+     "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows unauthenticated attacker with logon to the infrastructure where Oracle VM…",
+     "new": true
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-127572",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127572",
+     "date": "2026-12-15T22:19:35Z",
+     "severity": "HIGH",
+     "score": 7.5,
+     "exploited": false,
+     "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows unauthenticated attacker with network access via RDP to compromise Oracle…",
+     "new": true
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-127573",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127573",
+     "date": "2026-12-15T22:19:35Z",
+     "severity": "HIGH",
+     "score": 8.2,
+     "exploited": false,
+     "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows high privileged attacker with logon to the infrastructure where Oracle VM…",
+     "new": true
+    },
+    {
+     "status": "cna",
+     "affects": null,
      "id": "CVE-2026-127426",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127426",
      "date": "2026-11-17T22:19:08Z",
@@ -3414,68 +3470,12 @@
      "new": false,
      "epss": 0.00243,
      "percentile": 0.1634
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-127427",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127427",
-     "date": "2026-11-17T22:19:08Z",
-     "severity": "HIGH",
-     "score": 7.5,
-     "exploited": false,
-     "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows unauthenticated attacker with network access via RDP to compromise Oracle…",
-     "new": false,
-     "epss": 0.00461,
-     "percentile": 0.41611
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-127420",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127420",
-     "date": "2026-11-17T22:19:07Z",
-     "severity": "MEDIUM",
-     "score": 4.4,
-     "exploited": false,
-     "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows unauthenticated attacker with logon to the infrastructure where Oracle VM…",
-     "new": false,
-     "epss": 0.00112,
-     "percentile": 0.01405
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-127421",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127421",
-     "date": "2026-11-17T22:19:07Z",
-     "severity": "HIGH",
-     "score": 8.6,
-     "exploited": false,
-     "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows unauthenticated attacker with logon to the infrastructure where Oracle VM…",
-     "new": false,
-     "epss": 0.00162,
-     "percentile": 0.05422
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-127422",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127422",
-     "date": "2026-11-17T22:19:07Z",
-     "severity": "HIGH",
-     "score": 7.1,
-     "exploited": false,
-     "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows unauthenticated attacker with logon to the infrastructure where Oracle VM…",
-     "new": false,
-     "epss": 0.00116,
-     "percentile": 0.01701
     }
    ],
-   "cve_total": 11,
+   "cve_total": 15,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 11,
+   "cves_cna": 15,
    "kev": []
   },
   {
@@ -3743,6 +3743,16 @@
    "releases": [],
    "news": [
     {
+     "title": "s&box devient gratuit et revient aux sources de Garry's Mod",
+     "url": "https://korben.info/sbox-gratuit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+     "date": "2026-12-15T22:09:41Z",
+     "source": "Korben",
+     "summary": "Facepunch rend s&box gratuit sur Steam, sous Windows et Linux, et le recentre sur le mode Sandbox et le Workshop. L'export de jeux autonomes, lui, passe toujours par Valve.",
+     "reference": true,
+     "ref_kind": "it",
+     "new": true
+    },
+    {
      "title": "Réalité virtuelle : le Steam Frame fait douter les fans du Quest 3",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTUduTUpmT2F1Tkt1ZHl5Qy1la2pTZl9kVDVhNGRfTHd2Q2pBXzY4TlZPVTF1YS01YUdvSHBtZVBoZkN2NEg2MUZiNEdnYnZ2R0RjaGxCQTJld09TR2d2dXYyb2hmVTVMS0dGUkFGcHpyeWZPTnhZSVp2MnU5NEh6bnB5QzVkM2NkWHV1YVlzMDFsclpCbzRYTHV6MGRQZnEy?oc=5",
      "date": "2026-12-14T12:58:11Z",
@@ -3832,31 +3842,16 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Black Mesa : la mise à jour Anomalous Improvements apporte le support Steam Deck et des optimisations majeures",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFhkNkw1WThBTHhJblFrQ21UTHhkYTUxVUNmNHBLaDE2ZF9uNUo5SXhkdDdxSzFLTTNsMG0yMlVBTzh4cllkZHhHVzNLLTQ3Z0hYeEhsRzlrd1VwMkRYN2RmdUI2djQ3eWQ4SzRabVZoaXVGMEZGZ2RzbUhtTnVOOVl2QV9jVFliWjEwc2pBTnJTaEpfekRhd0t1TTduTHF6M0Z1c1ZLN1M?oc=5",
-     "date": "2026-11-17T08:00:00Z",
-     "source": "big-n.fr",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "Cowcotland.com",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWmtkdnFLd1plMFlDc1JlOUFpWGhxUzhUbEI2SnR0WWphMHpLRzhyam4zVmpwSTZCM1NGaGFmS2ZHeVNuS3k2MDQxSkJybTU1VkM4TFUydkNtNG9GZkJYLXUzeTM2LWk1RDNqMTBfUWpKbGd6dVl2OFM0ZXBZWndOS0dieGE0TjFpZGhsSUhJNzdkNldVa3B4d1U0eklZR3lGTUw2OWk0eUJjanJUaWNBaTBzV1pNZw?oc=5"
-      }
-     ],
-     "new": false
     }
    ],
-   "news_count": 11,
+   "news_count": 12,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://store.steampowered.com/news/collection/steam"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3930,7 +3925,7 @@
   "eol_ended": 0,
   "cves_affecting": 0,
   "exploited": 5,
-  "cves_critical": 28,
+  "cves_critical": 27,
   "news": 82,
   "new": 21,
   "releases_week": 6
@@ -4878,6 +4873,7 @@
   "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YQTNvMksza0pMaEJJN1kxRFRicGtNMjhEYXlpZU1ZNzZLVlF5ZVUwdUoxbkJrNFpRSjFJbDFtOUhvT3NReHJIRlBSTEVOT2RTbFJEUGtmcUpieXJBWE5ZWFk1RDJlbk9OSjdz?oc=5": "2026-12-15",
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5": "2026-12-15",
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OUElUSlYtQ1RwR2REUlM5YUEzWl9yc21nU1FhbEsycXVIeEtWb3NBcGV6OGhtV0FaUEZxdHBjY0RKcW15aDVqVURCNUZZZTZiSzQtWGJGRTNUWXR3cWlhNE5tZFpUNnB0UGc?oc=5": "2026-12-15",
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU3N5Zm5nQUMwNFBwRzJxMEU2Ml80ZGczaThTMV93YTdUZjh3UDJGTkNJZTZLcEo5WXFtcVY3QWlma3YtcE9fTHpybDJPaUJnNVhGVk5JX2phYXpQUTVuZ293T3FfZWVjdVNSdFpHQ01PclJVbmVhcUFZYWdESWdmZGNwSVJxM1BEb242MFNROHRVbll0cy1ZNWt3VXJ3UUMzWG9WSGM0Z21memFRQi1rNWhPTFVTTnNvaGNvaA?oc=5": "2026-12-15"
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU3N5Zm5nQUMwNFBwRzJxMEU2Ml80ZGczaThTMV93YTdUZjh3UDJGTkNJZTZLcEo5WXFtcVY3QWlma3YtcE9fTHpybDJPaUJnNVhGVk5JX2phYXpQUTVuZ293T3FfZWVjdVNSdFpHQ01PclJVbmVhcUFZYWdESWdmZGNwSVJxM1BEb242MFNROHRVbll0cy1ZNWt3VXJ3UUMzWG9WSGM0Z21memFRQi1rNWhPTFVTTnNvaGNvaA?oc=5": "2026-12-15",
+  "https://korben.info/sbox-gratuit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-15"
  }
 }
