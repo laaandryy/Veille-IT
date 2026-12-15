@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:37:11Z",
+ "generated_at": "2026-12-15T02:07:09Z",
  "threats": {
   "posts": [
    {
@@ -31,6 +31,17 @@
     "url": "https://www.ransomlook.io/leak/twpd/",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "mortenson",
+    "group": "iah6477",
+    "date": "2026-12-14T21:46:46Z",
+    "country": "US",
+    "sector": "Not Found",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/bW9ydGVuc29uQGlhaDY0Nzc=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Swanson, Martin & Bell",
@@ -315,16 +326,6 @@
     "url": "https://www.ransomware.live/id/VHVubmVsIE9wZXJhdG9yQHZlbjBt",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "f***.ru",
-    "group": "gargona",
-    "date": "2026-12-14T17:49:13Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/gargona",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 146,
@@ -340,15 +341,15 @@
     "count": 11
    },
    {
-    "name": "shard",
-    "count": 11
-   },
-   {
     "name": "qilin",
     "count": 10
    },
    {
     "name": "gargona",
+    "count": 10
+   },
+   {
+    "name": "shard",
     "count": 10
    },
    {
@@ -503,6 +504,15 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Network Forensics: Detecting AI-Driven Intrusions with Agentic Attack Detection Rules",
+    "url": "https://hackers-arise.com/network-forensics-detecting-ai-driven-intrusions-with-agentic-attack-detection-rules/",
+    "date": "2026-12-14T15:14:42Z",
+    "source": "Hackers-Arise",
+    "summary": "Learn how to detect intrusions carried out using agentic AI frameworks (ARTEX, CyberStrikeAI, Hermes, etc.) and import detection rules into your security platform. The post Network Forensics: Detecting AI-Driven…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Alltricks : les achats des sportifs exposés après une cyberattaque chez son fournisseur",
     "url": "https://www.cyberattaque.org/alltricks-les-achats-des-sportifs-exposes-apres-une-cyberattaque-chez-son-fournisseur/",
     "date": "2026-12-14T14:07:18Z",
@@ -526,15 +536,6 @@
     "date": "2026-12-14T13:18:49Z",
     "source": "Zataz",
     "summary": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans. Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Etherscan confirme une cyberattaque contre ses serveurs après l’exploitation de failles Microsoft",
-    "url": "https://www.cyberattaque.org/etherscan-confirme-une-cyberattaque-contre-ses-serveurs-apres-lexploitation-de-failles-microsoft/",
-    "date": "2026-12-14T12:07:39Z",
-    "source": "Cyberattaque.org",
-    "summary": "La vague de cyberattaques exploitant les récentes failles de sécurité de Microsoft s’étend désormais au secteur des cryptomonnaies.... L’article Etherscan confirme une cyberattaque contre ses serveurs après…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -872,7 +873,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24188,
+    "stars": 24189,
     "pushed": "2026-12-15T01:27:17Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1194,7 +1195,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190175,
+    "stars": 190176,
     "pushed": "2026-12-15T00:58:13Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1297,7 +1298,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157283,
-    "pushed": "2026-12-15T00:28:31Z",
+    "pushed": "2026-12-15T01:58:18Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1429,7 +1430,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72382,
+    "stars": 72383,
     "pushed": "2026-12-14T17:49:37Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1485,6 +1486,12 @@
      "summary": "Ce tutoriel explique comment effectuer l'installation de Nextcloud avec Docker et Docker Compose pour auto-héberger cette solution collaborative open source. Le post Installer Nextcloud avec Docker : le guide pas à pas…",
      "reference": true,
      "ref_kind": "it",
+     "also": [
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXl4RUpPeTdZLWk1UWdEb1hocW16djFGcU5LZEplRlkxVU90Y3c5YVRuZTJMNW5QOEJsODdDcXppM3AxZzc2U2c4Y2Z3X0N3SnVBdEw1VENVZEJyVWxfTUJOWHA1dkwxUXNoT1VySzNMZXVFaXRUbzUtdmtydHEzWFFSUzkyMFB3QjNPT1VzcHFyWTNoRmhOSXFGdXYxdEpqWDJVQWx2cEZpVzVYZ3Y4?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -1644,17 +1651,13 @@
    ],
    "news": [
     {
-     "title": "Wildcat Lake-R emerges in Linux kernel patches",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2Qzd3Vsc0ZuOWJYQk1jUFREaTNFdVBvZmZJOUVLcUMzbnRCT3ZGdXNwM3U1WWlTbHdCb3FncGtTdTZ1ajE1WTdKUUpQU1hvdTJnWklYQW42NE4xNGNFelpGT3BoNkp2ZEM2SHBwVzV5c0hfWF9DUHB4bE5pd0V5M3ZNX1dPMDFLQUhLR2ltRnViUkR3WE9iaWwwTVVNUQ?oc=5",
-     "date": "2026-12-11T08:00:00Z",
-     "source": "Foro3D",
+     "title": "Linux 7.5 To Land More Patches For Speeding Up The Kernel Build Process",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5",
+     "date": "2026-12-10T12:59:00Z",
+     "source": "Phoronix",
      "summary": "",
      "lang": "en",
      "also": [
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5"
-      },
       {
        "source": "Rescana",
        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU3B4QXdkd3lLWEJFRDA0MldUMDdoR0Z3QzB6R29lYW8teVJKZWJjV21JVGRFUVlUREFERi1RclFFX3NhM1dXVmU2VlluSHRZR2t0WTRMc1lmMlVudVJxelBpUkl2ejVzN25zc3NpTHY0bGtYM0U4NUpWRWVyZmc2clhxcmg4TnhNQ3Q2WG9DVHRmd202WVNFN1hjcGhBM0lmZVJ6c25zSHFPTWpHZF9HS1dQdmJFTHBMZWx3MFM0YmVjTHFDNnNRWFZn?oc=5"
@@ -1757,12 +1760,6 @@
      "source": "NeoTeo",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNzI3WVltM01QalVrZWRwcDNTNDJxaGF6LW9rbW52REkzNnJRbm5samNKLWVJbGkxNnBpNEdnSmdNS2dHQllzdUxOZldIMWdaVEVsT2pkWWFKSDdXWmtmMmM5Y21vdjJTcm4zaHlPYXFXM1dxVGdpRlVUenNOeV9jT2JFT3BhRk5jOU1vanNwWFU?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -3099,7 +3096,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40789,
+    "stars": 40790,
     "pushed": "2026-12-15T01:10:23Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3237,15 +3234,25 @@
      "new": false
     }
    ],
-   "news": [],
-   "news_count": 0,
+   "news": [
+    {
+     "title": "The Apparent End Of The Road For Oracle VirtualBox",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16aTFkVXdTMENBekdzbzVSeE1XdlJ2ZTQ4RUxUMnVnVGpZZ2dwV0VSdjhoUmxjSWJTejlBNjh3N3dmZkRuUGJzVUpmYmNMYW40TXlkbWxFMFAzVEV0NGJKQTAtWEtwQjJ6Y0c3eg?oc=5",
+     "date": "2026-12-15T01:37:00Z",
+     "source": "Phoronix",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    }
+   ],
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.virtualbox.org/wiki/Changelog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3418,7 +3425,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7880,
-    "pushed": "2026-12-15T00:57:51Z",
+    "pushed": "2026-12-15T01:45:48Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3672,7 +3679,7 @@
      "new": false
     }
    ],
-   "news_count": 11,
+   "news_count": 10,
    "links": [
     {
      "label": "Site officiel",
@@ -3754,8 +3761,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 72,
-  "new": 1,
+  "news": 73,
+  "new": 2,
   "releases_week": 6
  },
  "history": {
@@ -4666,6 +4673,7 @@
   "https://www.cyberattaque.org/alpine-les-donnees-des-clients-de-sa-boutique-en-ligne-derobees-lors-dune-cyberattaque/": "2026-12-14",
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5": "2026-12-14",
   "https://github.com/brave/brave-browser/releases/tag/v1.103.40": "2026-12-15",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2NYaUxyTlo4dGxpbzlGcy0zaVIzSXF3MFMtMTF3dG9HWDVEM2drSWlCTmdKVjdiTnRPaThfZ0J1cU9CV2t6MlhFUktTeXlOUkpSZzJIaU4yX1RpQ3BUMVNsV2NyQUYtMEhLSkFQYkVZQ2I1VEtLNTVpVktTRWRVdlZucWdPdGRLcUtDeVJURUVmMkd4TDJETG1SQzhzbVdxUVE?oc=5": "2026-12-15"
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2NYaUxyTlo4dGxpbzlGcy0zaVIzSXF3MFMtMTF3dG9HWDVEM2drSWlCTmdKVjdiTnRPaThfZ0J1cU9CV2t6MlhFUktTeXlOUkpSZzJIaU4yX1RpQ3BUMVNsV2NyQUYtMEhLSkFQYkVZQ2I1VEtLNTVpVktTRWRVdlZucWdPdGRLcUtDeVJURUVmMkd4TDJETG1SQzhzbVdxUVE?oc=5": "2026-12-15",
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE16aTFkVXdTMENBekdzbzVSeE1XdlJ2ZTQ4RUxUMnVnVGpZZ2dwV0VSdjhoUmxjSWJTejlBNjh3N3dmZkRuUGJzVUpmYmNMYW40TXlkbWxFMFAzVEV0NGJKQTAtWEtwQjJ6Y0c3eg?oc=5": "2026-12-15"
  }
 }
