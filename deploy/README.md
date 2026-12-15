@@ -86,6 +86,17 @@ Renseignez dans `.env` :
 - **`NVD_API_KEY`** (conseillée) : gratuite sur <https://nvd.nist.gov/developers/request-an-api-key>.
   Sans clé, la collecte des CVE prend ≈ 3 min par passage ; avec, ≈ 30 s.
 
+Les autres variables ont une valeur par défaut adaptée :
+
+| Variable                  | Rôle                                                                 |
+|---------------------------|----------------------------------------------------------------------|
+| `VEILLE_INTERVAL_MINUTES` | Intervalle entre deux collectes, aligné sur l'horloge (défaut : 10). |
+| `VEILLE_PORT`             | Port local du site (défaut : 8080).                                  |
+| `VEILLE_AUTO_UPDATE`      | `1` : télécharge la dernière version du dépôt avant chaque collecte. |
+| `VEILLE_BRANCH`           | Branche du dépôt suivie (défaut : `main`).                           |
+| `VEILLE_DOMAIN`           | Domaine servi en HTTPS par Caddy, alternative au tunnel (annexe).    |
+| `CLOUDFLARE_TUNNEL_TOKEN` | Jeton du tunnel (étape 5). Sans jeton, `veille-tunnel` redémarre en boucle, le site reste accessible en local. |
+
 Laissez `CLOUDFLARE_TUNNEL_TOKEN` vide pour l'instant (étape 5), puis protégez le fichier :
 `chmod 600 .env`.
 
@@ -139,10 +150,14 @@ Aucune règle *Access* n'est nécessaire : sans elle, le site est public.
 ```bash
 cd /opt/veille/deploy
 docker compose up -d --build
-docker compose ps                      # 3 conteneurs : generateur, web, tunnel
-docker compose logs -f cloudflared     # attendre « Registered tunnel connection », Ctrl+C
-docker compose logs -f veille          # première collecte (2 à 5 min), Ctrl+C
+docker compose ps
+docker compose logs -f cloudflared
+docker compose logs -f veille
 ```
+
+`docker compose ps` doit lister 3 conteneurs (générateur, web, tunnel). Dans les journaux de
+`cloudflared`, attendez « Registered tunnel connection », puis quittez avec Ctrl+C. Les journaux de
+`veille` montrent la première collecte (2 à 5 min).
 
 Au tout premier démarrage, la dernière version publiée dans le dépôt est servie le temps que la
 première collecte se termine.
@@ -224,9 +239,12 @@ sur le port 8080 et, en option, le tunnel Cloudflare. Étapes 4 et 5 identiques,
 apt update && apt install -y curl
 curl -fsSL https://raw.githubusercontent.com/VOTRE-COMPTE/Veille-IT/main/deploy/install-local.sh -o install-local.sh
 VEILLE_REPO_URL=https://github.com/VOTRE-COMPTE/Veille-IT.git sh install-local.sh --tunnel="eyJ…"
-nano /etc/veille-it.env               # GITHUB_TOKEN (et NVD_API_KEY)
-systemctl start veille-it             # collecte immédiate avec les clés
+nano /etc/veille-it.env
+systemctl start veille-it
 ```
+
+Renseignez `GITHUB_TOKEN` (et `NVD_API_KEY`) dans `/etc/veille-it.env`, puis lancez une collecte
+immédiate avec `systemctl start veille-it`.
 
 | Action                       | Commande                                          |
 |------------------------------|---------------------------------------------------|

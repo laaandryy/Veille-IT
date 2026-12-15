@@ -13,9 +13,11 @@ ce dépôt sur votre compte GitHub :
 
 ```bash
 git clone https://github.com/VOTRE-COMPTE/Veille-IT.git /opt/veille && cd /opt/veille/deploy
-cp .env.example .env    # VEILLE_REPO, GITHUB_TOKEN, NVD_API_KEY, CLOUDFLARE_TUNNEL_TOKEN
+cp .env.example .env
 docker compose up -d --build
 ```
+
+Avant le démarrage, renseignez dans `.env` les variables `VEILLE_REPO`, `GITHUB_TOKEN`, `NVD_API_KEY` et `CLOUDFLARE_TUNNEL_TOKEN`.
 
 Remplacez `VOTRE-COMPTE` par votre identifiant GitHub et `veille.example.com` par votre propre domaine.
 
@@ -75,8 +77,10 @@ et les revendications de rançongiciels (RansomLook + ransomware.live) sont auss
 
 ## En local
 
+Lancez une collecte (Python 3.10+, aucune dépendance) :
+
 ```bash
-python3 scripts/veille.py   # une collecte, Python 3.10+, aucune dépendance
+python3 scripts/veille.py
 ```
 
 Pour une installation qui collecte **toutes les 10 minutes**, voir la section
