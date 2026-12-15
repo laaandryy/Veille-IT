@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-15T13:07:19Z",
+ "generated_at": "2026-12-15T13:37:13Z",
  "threats": {
   "posts": [
+   {
+    "title": "State of Alberta [UPDATE]",
+    "group": "azur group",
+    "date": "2026-12-15T14:15:15Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/azur%20group",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Mineracao Santa Edwiges Extracao E Britamento Ltda",
     "group": "bavacai",
@@ -31,6 +41,17 @@
     "url": "https://www.ransomlook.io/v/brillio",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "fijisportclub.ru",
+    "group": "Gorgona",
+    "date": "2026-12-15T09:23:43Z",
+    "country": "RU",
+    "sector": "Hospitality",
+    "domain": "fijisportclub.ru",
+    "url": "https://www.ransomware.live/id/ZmlqaXNwb3J0Y2x1Yi5ydUBHb3Jnb25h",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Vision Resources of Central Pennsylvania",
@@ -301,33 +322,11 @@
     "url": "https://www.ransomware.live/id/YXBvbGxvQGlhaDY0Nzc=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "World Freight Company",
-    "group": "qilin",
-    "date": "2026-12-14T19:51:50Z",
-    "country": null,
-    "sector": "Transportation",
-    "domain": "www.worldfreightcompany.com",
-    "url": "https://www.ransomware.live/id/V29ybGQgRnJlaWdodCBDb21wYW55QHFpbGlu",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Hanssak Co., Ltd.",
-    "group": "metaencryptor",
-    "date": "2026-12-14T19:50:35Z",
-    "country": "KR",
-    "sector": "Manufacturing",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/SGFuc3NhayBDby4sIEx0ZC5AbWV0YWVuY3J5cHRvcg==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 139,
+  "week_total": 140,
   "week_capped": true,
-  "sample": 139,
+  "sample": 140,
   "groups": [
    {
     "name": "2027 dataleaks",
@@ -335,7 +334,7 @@
    },
    {
     "name": "gorgona",
-    "count": 12
+    "count": 13
    },
    {
     "name": "gargona",
@@ -873,7 +872,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24194,
-    "pushed": "2026-12-15T12:32:30Z",
+    "pushed": "2026-12-15T13:25:37Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1194,7 +1193,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190230,
+    "stars": 190233,
     "pushed": "2026-12-15T04:13:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1231,15 +1230,6 @@
      "summary": "Luciole, la famille de LLM ouverts de LINAGORA et OpenLLM-France, se lance dans Ollama en une commande. Trois tailles entraînées sur Jean Zay, poids, code et données publiés, et un essai sur mon Mac avec les vieux…",
      "reference": true,
      "ref_kind": "it",
-     "new": false
-    },
-    {
-     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
-     "date": "2026-12-10T18:50:37Z",
-     "source": "news.lavx.hu",
-     "summary": "",
-     "lang": "fr",
      "new": false
     },
     {
@@ -1282,10 +1272,16 @@
      "source": "Hostinger",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "Hostinger",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yRjRUQXhpZDN3ZVdyOVB0bWFSRWRTTU9mcjMzQVRqc3Atd2w4VklBYnlsdE5BX0tRQ2gtS2stZ0Zqa2UyN0puZTVZaXFEU0dEdlZYT3dNbTVfZkxMeGkxMEhPOUZhRTZPOWR3?oc=5"
+      }
+     ],
      "new": true
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1314,7 +1310,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157290,
+    "stars": 157291,
     "pushed": "2026-12-15T12:40:29Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1766,16 +1762,10 @@
     {
      "title": "Linux kernel patch proposes L2 cache isolation",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XVWtQTWtaRGFSSEtseTdRcm0wVy1WXzhGOHU0NVMxRGJKX3A5R3Y0cVd6OTEzRkpLTFU1TkR1V3RnbmJRSmdaZ3F0RkxaLUhkVDFtZ3JsMnZkS0M2b01SZjFwYUw3cF82b2lLQldVUXhlQUQtM1Zrd3FDM2I?oc=5",
-     "date": "2026-12-04T08:00:00Z",
+     "date": "2026-12-04T09:38:27Z",
      "source": "NeoTeo",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNzI3WVltM01QalVrZWRwcDNTNDJxaGF6LW9rbW52REkzNnJRbm5samNKLWVJbGkxNnBpNEdnSmdNS2dHQllzdUxOZldIMWdaVEVsT2pkWWFKSDdXWmtmMmM5Y21vdjJTcm4zaHlPYXFXM1dxVGdpRlVUenNOeV9jT2JFT3BhRk5jOU1vanNwWFU?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -2155,25 +2145,6 @@
    ],
    "news": [
     {
-     "title": "Canonical Backports Post-Quantum TLS to Ubuntu 24.04 LTS, Starting With an OpenSSL 3.5 PPA",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT1Z6bGV0WEZ1UmcwOGFWSjQyZEw3cXl1RWpmNEtUZHVZSDlEdks1aDhpX1lMOW0wS2lCblpZX2JOMEw1U01RcUJMYTNQTzJOckIzQnhja0tuaU4xcUp0dUl1djBobXVFWlpfM0RNVGVCemNER1FaYUFkTGJ5TUdVbVBQYU42ZU55Vi1JWEwzbEV3OW9SSVhVZy0wa05aZGF5cHZZcWlsYVEtUWx0SjlBcGRnakhpWmJO?oc=5",
-     "date": "2026-12-12T13:08:36Z",
-     "source": "Hardware Busters",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGlNZGJsZzA1eEtINHdxdHBPWmlzSnNhcHRYN1hnOXIyRC1ZRGZHQUJlSzNzb1llcXhyRXh5dmNfa2Rka242R2tzUDdfVVpwT1RFNjZxVlRqNWxpRDR4ckVSTUgzZlhILVpNN1RTYlFtVGpGOUlFQzNvRGNwWUhXZ21PSEw4T2gySC10cURxeVl3STFUX1VN?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUZtRE9vWnRBNE5qN2tFQTNkNWtpSmZWZHpuenp0MHNSSldDWTN3emY1Qkw4XzRVa1FjdE1iN3FWaEFDMVJrcW9TM3hEdjNaclNuNWZ4RDRSVzdmTXBfTjBkalJXb1ZwQWRGaEsxRzBvaHVYOVpkaWtzajdxMk9SRTU5MXBfWU9BQjdkNg?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
      "date": "2026-12-11T00:00:00Z",
@@ -2207,6 +2178,15 @@
      "date": "2026-12-07T09:00:00Z",
      "source": "ubuntu.com",
      "summary": "Ubuntu has long been the base operating system for robotics. It is the primary target platform for ROS, a widely used robotics framework with more than 1.3 million unique users, that synchronizes its own releases…",
+     "official": true,
+     "new": false
+    },
+    {
+     "title": "Snap your robot’s ROS 2 Lyrical apps on core26",
+     "url": "https://ubuntu.com//blog/snap-your-robots-ros-2-lyrical-apps-on-core26",
+     "date": "2026-12-02T18:44:11Z",
+     "source": "ubuntu.com",
+     "summary": "ROS 2 Lyrical Luth, Ubuntu 26.04 LTS and Ubuntu Core 26 establish a new foundation for long-term robotics deployments. Learn how to package Lyrical applications on core26, choose between bundled and content-shared ROS…",
      "official": true,
      "new": false
     }
@@ -2356,6 +2336,21 @@
      "source": "Pasquale Pillitteri",
      "summary": "",
      "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Shelly 3.4.2 Arch Linux Package Manager Expands TUI Mouse Support",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5",
+     "date": "2026-11-26T08:00:00Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGpZZWtxWGxEaFFzd2hiTEF2bXRETnh3LUFrdENGc0pFY05UNmtnaWVNYUx1cDVqX3RLN3luMUNoM0RPS2J2VlI3R2g4Z2VVNjhFZnRnakpPZ0g3UWFoXzUxVF9zeVZQTjR5UU5kTVRpY2VxSHNZdzJJb1pxV3NMaTlfRHdCSG1XbzBfVnJ0bUkwSG4zZlNJamtDXzk?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2556,7 +2551,7 @@
     {
      "title": "Installer Home Assistant OS sur un Mini PC ou Proxmox en local",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0VmpLZUZKSk1WYVMwR1FxMkVGSWdFMFVoenZMZFp0U1Q1VzdoV2t3RzNFS2N3cE41UTlZaEJNc051SVJUcVpiWERRNkFsdWJYX05EMXBzd3JrbmJfNG95aXJzQW53SnpTaGwxblF3QkRGc2VRdlJ5b0lNWHRfc2s?oc=5",
-     "date": "2026-12-15T10:17:08Z",
+     "date": "2026-12-15T07:23:14Z",
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
@@ -2843,6 +2838,15 @@
    "releases": [],
    "news": [
     {
+     "title": "Créer son propre VPN WireGuard gratuit sur Freebox ou routeur",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YNU5wV3hjek9mQUpJa2ExZkpsN0ZjRjlLUXdRNzVydkdaRmFkSzY0ajVfUjhXTnFFLTdES2l2R2xwME5oR1VjREJab003cTJadjc0NzIxOXdWTzFzdllicW02cTJ2SXItUVZjVGVxN0pHY0ctS1hMekU4VXU2eDg?oc=5",
+     "date": "2026-12-15T13:23:14Z",
+     "source": "www.linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "Le créateur de WireGuard explore un protocole VPN résistant aux ordinateurs quantiques",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5",
      "date": "2026-12-04T08:00:00Z",
@@ -2867,6 +2871,10 @@
        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQNmtRUlo4bjlQb2pCVEZnX29DRWFTUWE3RXJrbVVScXdQTDRHQ1hibDcwblNLZHFPVnQ4WElBbmRQTTNGdXM5UDhLUkd5cjRIQXZ2c2doSnBLTkVWaGN3dVptRkUxUTViTEw1NHp4VFAtelpRZDQ3WVB3?oc=5"
       },
       {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOEFGVG9sNnhsaGs1NlpCUkM1dEdJNkQ3ZlYzQWNhU2FuMkQ4Y2FmRnltcUNMSGNoM1RpUHZ2d052UllCVm9BUl9jb01zUVZwRGwyd3BXaFQ1dnJnLXo0X0JVdEJyaVRsZDA0R05ST01IWGFxUS1qTkowYWowLXNidjBiNEYydDk0MTJiU3poOTZsbmpzRDBUa1FNeVhwQXRXYzdjRU5WSVNuZERuTW5TTjdzanp3ckdUeWlmTHB5WVVvNXd0OHNRcy0zSm9BemlYczBQZnhWZDc4QW1J?oc=5"
+      },
+      {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5"
       },
@@ -2886,14 +2894,14 @@
      "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.wireguard.com"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -2954,7 +2962,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27758,
+    "stars": 27759,
     "pushed": "2026-12-14T07:32:46Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3091,7 +3099,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46892,
+    "stars": 46893,
     "pushed": "2026-12-15T06:59:21Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3493,7 +3501,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7881,
-    "pushed": "2026-12-15T13:05:06Z",
+    "pushed": "2026-12-15T13:31:02Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3827,8 +3835,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 79,
-  "new": 13,
+  "news": 80,
+  "new": 14,
   "releases_week": 6
  },
  "history": {
@@ -4756,6 +4764,7 @@
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRYUdPWloydlMwRXIwdzZIc3U2Mm50eHpiYnpiNUhwY1BRZTJldTUyM0ZZVUJYUzFHRDRzX0dtQVpMY09rRFIzMzRFOXR1bm9TMlBxYlVwUmU5Q1pSY2hSRFd3?oc=5": "2026-12-15",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oa0FvdGJnaFVuZ1BMRXVNaWIzeTFDRktDNkpCaFg0MFZPa3JRN3BGcGFuVnZXRHFsWnoyaDU3Nmlzczh0T3IyUFRqWGJscnVEdW82N3VXOExFd2RLNjk2TWM5ZVVxNHkx?oc=5": "2026-12-15",
   "https://github.com/brave/brave-browser/releases/tag/v1.103.41": "2026-12-15",
-  "https://github.com/brave/brave-browser/releases/tag/v1.103.42": "2026-12-15"
+  "https://github.com/brave/brave-browser/releases/tag/v1.103.42": "2026-12-15",
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YNU5wV3hjek9mQUpJa2ExZkpsN0ZjRjlLUXdRNzVydkdaRmFkSzY0ajVfUjhXTnFFLTdES2l2R2xwME5oR1VjREJab003cTJadjc0NzIxOXdWTzFzdllicW02cTJ2SXItUVZjVGVxN0pHY0ctS1hMekU4VXU2eDg?oc=5": "2026-12-15"
  }
 }
