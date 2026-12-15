@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T03:37:10Z",
+ "generated_at": "2026-12-15T04:07:13Z",
  "threats": {
   "posts": [
    {
@@ -31,6 +31,17 @@
     "url": "https://www.ransomlook.io/group/endzone",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "360 Behavioral Health",
+    "group": "Sub-Rosa",
+    "date": "2026-12-14T23:36:50Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/MzYwIEJlaGF2aW9yYWwgSGVhbHRoQFN1Yi1Sb3Nh",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "fi*********ub.ru",
@@ -315,22 +326,11 @@
     "url": "https://www.ransomware.live/id/c3lubGFiLmNvbUAyMDI3IERhdGFsZWFrcw==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Events and Festivals",
-    "group": "ven0m",
-    "date": "2026-12-14T17:50:44Z",
-    "country": "CH",
-    "sector": "Hospitality",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/RXZlbnRzIGFuZCBGZXN0aXZhbHNAdmVuMG0=",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 144,
+  "week_total": 143,
   "week_capped": true,
-  "sample": 144,
+  "sample": 143,
   "groups": [
    {
     "name": "2027 dataleaks",
@@ -354,7 +354,7 @@
    },
    {
     "name": "orova",
-    "count": 8
+    "count": 7
    },
    {
     "name": "metaencryptor",
@@ -767,6 +767,52 @@
    "releases": [],
    "news": [
     {
+     "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
+     "date": "2026-12-14T11:08:06Z",
+     "source": "next.ink",
+     "summary": "",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "Instant Gaming News",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWWxUSjJaRnpWbXNMTG1Hc3ZyV2xWdHZUV3dyTmJ2THRfcFV6Z3dlUjV5cWRZbktrV0FfTEZ1OXVHd1RmN0U2aENXRHlIbmM1ZHhneUFtYy1DeWgzbVZzU0FKcHFSNG1PeFlFdGZ6RzRiNzY4T29hRVpJTTliRkpFbnlKcUVLRGFLNEFVY0hta3dncHdnMGhTM1FkRmZuMGxlUV9RWHVYYW5wVTg3QlltZWxKUTRMRXJPRzJJTnJrU2xORF9Edkg3Y3JBb2NEZFBXWm5fa2tTcW1KaHhVV25US3I2UQ?oc=5"
+      },
+      {
+       "source": "fr.qz.com",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
+     "title": "McDonald's débarque sur Discord pour livrer des burgers aux joueurs en pleine partie",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFNITHY1MmpOZmViR1c2ZGRVUmRVam9XV0NmOWhvVzBuWDlBUXRac3VsRnRSY0xlWDZrTzYxbVltbnFwQTI2TnJRQ1ZoOVNFZEFwa2dzSEhlS1MxMzlXX1Axa3U1QmhldjRfWk55OGJyWGpEUzhDVmtNaUl1OVVFX1A4NHhzWThqaXQyM2xDczJkbWdKQ3oxR3prbGNoVXdNM3czTFo3S1NFanhHelJPaGFvM1ZxQQ?oc=5",
+     "date": "2026-12-13T08:00:00Z",
+     "source": "FrenchBreaches",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Discord Checkpoint 2026 est disponible : le guide pour retrouver votre bilan et vos statistiques",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzdNYXIwanVFV1lMdzE2ZE9UREZLaUU0TjJhLUlwZW5KaUhzbXZFbDhWaEhPbkNpYTRYS19lSlVWcDFpWUliX2RLZXNHQ3NEVnJzVUt6QjZHNzBfTEtVNkhVVjBmOC1QQS1kSlktaW1aNDVzVTh4emxxODBCMm1jZEZMNjBtc2g3NXVKVy1tTGFoNzZPUWxjdHNxZTlkbjg?oc=5",
+     "date": "2026-12-08T21:31:47Z",
+     "source": "Kingofgeek",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Présentation des nouvelles fonctionnalités sociales et intégration de Discord sur MTG Arena",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFFxZXd3aUlJSEYyV1pyRWFaRUJfXzY1UGNVN0NzRkdBZ2p1WS1xUk1PNEE2V3JKZUZmcUV2ZGdhcWc3SnhPeGtCZ0pJOXZNdU9QRWUwak5FdkdzNUZ6NjNWZC1XTjZ3c3dZSHZYbDZRZUdpSDNIRkRycGFlT0NfMnJIdThlWVpXdkE?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "Magic: The Gathering",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "McDonald's lands on Discord to deliver burgers to players mid-game",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2NYaUxyTlo4dGxpbzlGcy0zaVIzSXF3MFMtMTF3dG9HWDVEM2drSWlCTmdKVjdiTnRPaThfZ0J1cU9CV2t6MlhFUktTeXlOUkpSZzJIaU4yX1RpQ3BUMVNsV2NyQUYtMEhLSkFQYkVZQ2I1VEtLNTVpVktTRWRVdlZucWdPdGRLcUtDeVJURUVmMkd4TDJETG1SQzhzbVdxUVE?oc=5",
      "date": "2026-11-21T08:00:00Z",
@@ -776,7 +822,7 @@
      "new": true
     }
    ],
-   "news_count": 1,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -1045,7 +1091,7 @@
     {
      "title": "Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWgzMTBuR2FtTGdnYXdQWEF0cHVibDZwMm85ZFBMamoyckRERUFrUTZKWjgyMU1nZVRpMHpwSFJBYUJVQ1VaWTN5aFRJdFpVLUZ5NEc3dEtld3VaSW5MUUx0V09ZdEpFWGRYSXU5MlJEMEVXN214MW43SExHRVF5c0x6eXlac1RjVUZfbmpkWDBTNmJ2Ny1ieTdYNzlsclFsa2VLeUpIMGhVell0c3otNA?oc=5",
-     "date": "2026-11-22T08:00:07Z",
+     "date": "2026-11-22T08:00:00Z",
      "source": "SitePoint",
      "summary": "",
      "lang": "en",
@@ -1152,8 +1198,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190185,
-    "pushed": "2026-12-15T00:58:13Z",
+    "stars": 190184,
+    "pushed": "2026-12-15T04:05:42Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1387,7 +1433,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72383,
+    "stars": 72384,
     "pushed": "2026-12-14T17:49:37Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -2017,7 +2063,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -2903,7 +2949,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11865,
+    "stars": 11864,
     "pushed": "2026-12-12T10:54:25Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3295,7 +3341,7 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24482,
-    "pushed": "2026-12-15T00:03:58Z",
+    "pushed": "2026-12-15T04:03:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3377,7 +3423,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7881,
+    "stars": 7880,
     "pushed": "2026-12-15T01:45:48Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3561,10 +3607,6 @@
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYUpoRHdYR2tZaGktZHlUZGc3Q1g5WnNFSnh2LTVlcDlwdWE2Z3pPSVAzVmlhaWtCZXFfYVhGc01hZ0czYi13TThnWkJnbk5LS3g0Vm80aU9tVVhxV0pDZEszeDhnUTBmZm9QRWROaG5MaldJNDlLaEt4eTBCQ2dEUVFnTEQtSjg?oc=5"
       },
       {
-       "source": "big-n.fr",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TZDZ3SWV2RFZVMU5UUGtWaGE3N2NmTXJWZDNPOTFZNVVZQ1JtR0lpTzN4blJLUllBWVIyR2FLZWtKVm9sWmZ3MFVqV1FWWUtfS1MxYWViYTJSLUxXLW9sQ09DR014U0N4aG1rSENORDg?oc=5"
-      },
-      {
        "source": "mobidevices.com",
        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
       },
@@ -3619,10 +3661,10 @@
      "new": false
     },
     {
-     "title": "Black Mesa : la mise à jour Anomalous Improvements apporte le support Steam Deck et des optimisations majeures",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFhkNkw1WThBTHhJblFrQ21UTHhkYTUxVUNmNHBLaDE2ZF9uNUo5SXhkdDdxSzFLTTNsMG0yMlVBTzh4cllkZHhHVzNLLTQ3Z0hYeEhsRzlrd1VwMkRYN2RmdUI2djQ3eWQ4SzRabVZoaXVGMEZGZ2RzbUhtTnVOOVl2QV9jVFliWjEwc2pBTnJTaEpfekRhd0t1TTduTHF6M0Z1c1ZLN1M?oc=5",
-     "date": "2026-11-17T08:00:00Z",
-     "source": "big-n.fr",
+     "title": "Le procès de Denuvo ne parvient pas à trouver voices38, tandis qu’un hacker fustige Valve pour avoir partagé des comptes Steam",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNUhOX0ZCNTdhSzF4clpxMFVkRWo5Ul9yenZpN1hCei1udk9LWlJfOG9OLXZyOFZmclE4TWJZQ0V5T3hoWVM3S3ZuaVJteEg5QVJqc0tpc0NodWFodnpMVm02MVRSbEJac1hOellvaGNkdG1aUlgzcWhfYXNPSWNzWDN2Nm9jTTJaZ3M3YTNScHRjVWd0YkRlLW9UT21fZTIzUkxrVzIwaU9sVVlEWld3VWpmc2NhelNtTXk1MVo1QUJFR19uYVVfUXFfN0V3ZE9rQVVEbGliNnp0YlZ0UnBnVWhEVFNIZ0tNSUZTenVwc1N5Rklndml4bjZKS09xOG8?oc=5",
+     "date": "2026-11-28T08:00:00Z",
+     "source": "Notebookcheck.fr",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -3710,7 +3752,7 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 70,
+  "news": 74,
   "new": 3,
   "releases_week": 6
  },
