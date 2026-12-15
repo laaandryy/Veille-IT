@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:37:11Z",
+ "generated_at": "2026-12-15T11:07:12Z",
  "threats": {
   "posts": [
    {
@@ -403,6 +403,24 @@
   ],
   "news": [
    {
+    "title": "NIS2 et fuites de données : ce que change le texte",
+    "url": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
+    "date": "2026-12-15T10:41:15Z",
+    "source": "Zataz",
+    "summary": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données. Cet article NIS2 et fuites de données : ce que change le texte est apparu en premier sur…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Gucci et Prada visés par une cyberattaque : les pirates réclament près d’un million de dollars",
+    "url": "https://www.cyberattaque.org/gucci-et-prada-vises-par-une-cyberattaque-les-pirates-reclament-pres-dun-million-de-dollars/",
+    "date": "2026-12-15T10:37:56Z",
+    "source": "Cyberattaque.org",
+    "summary": "Deux des plus grandes maisons de luxe italiennes sont visées par des revendications de cyberattaques ce mardi 15... L’article Gucci et Prada visés par une cyberattaque : les pirates réclament près d’un million de…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Une vidéo pornographique publiée sur l’ENT d’un collège",
     "url": "https://www.zataz.com/ecole-outil-video/",
     "date": "2026-12-15T10:16:54Z",
@@ -516,24 +534,6 @@
     "date": "2026-12-14T15:18:57Z",
     "source": "Cyberattaque.org",
     "summary": "Situation professionnelle, instabilité du logement, difficultés sociales, documents justificatifs : des informations particulièrement sensibles concernant des personnes sans... L’article Cyberattaque des ministères…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Network Forensics: Detecting AI-Driven Intrusions with Agentic Attack Detection Rules",
-    "url": "https://hackers-arise.com/network-forensics-detecting-ai-driven-intrusions-with-agentic-attack-detection-rules/",
-    "date": "2026-12-14T15:14:42Z",
-    "source": "Hackers-Arise",
-    "summary": "Learn how to detect intrusions carried out using agentic AI frameworks (ARTEX, CyberStrikeAI, Hermes, etc.) and import detection rules into your security platform. The post Network Forensics: Detecting AI-Driven…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Alltricks : les achats des sportifs exposés après une cyberattaque chez son fournisseur",
-    "url": "https://www.cyberattaque.org/alltricks-les-achats-des-sportifs-exposes-apres-une-cyberattaque-chez-son-fournisseur/",
-    "date": "2026-12-14T14:07:18Z",
-    "source": "Cyberattaque.org",
-    "summary": "Vélos, équipements de cyclisme, chaussures de running : les informations relatives aux achats des clients d’Alltricks sont désormais... L’article Alltricks : les achats des sportifs exposés après une cyberattaque chez…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1195,7 +1195,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190219,
+    "stars": 190220,
     "pushed": "2026-12-15T04:13:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1266,9 +1266,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Ollama GUI tutorial: How to set up and use Ollama with Open WebUI",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40MVc3UzNMN2NxdUVJM21SSE1iMGppVVR1WG5TQzRCRHUwYldzRGNfWG1CWl9WWUY5LUt1T1N1ZGx3TW1Rc01saWZpX3JaOVlNTE9FUmFGcTNNUHFpWmlvTEE4eG5vai1BRjRN?oc=5",
+     "date": "2026-11-23T08:00:00Z",
+     "source": "Hostinger",
+     "summary": "",
+     "lang": "en",
+     "new": true
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1279,7 +1288,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1297,7 +1306,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157286,
+    "stars": 157287,
     "pushed": "2026-12-15T03:27:59Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1749,7 +1758,7 @@
     {
      "title": "Linux kernel patch proposes L2 cache isolation",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XVWtQTWtaRGFSSEtseTdRcm0wVy1WXzhGOHU0NVMxRGJKX3A5R3Y0cVd6OTEzRkpLTFU1TkR1V3RnbmJRSmdaZ3F0RkxaLUhkVDFtZ3JsMnZkS0M2b01SZjFwYUw3cF82b2lLQldVUXhlQUQtM1Zrd3FDM2I?oc=5",
-     "date": "2026-12-04T08:00:00Z",
+     "date": "2026-12-04T09:38:27Z",
      "source": "NeoTeo",
      "summary": "",
      "lang": "en",
@@ -1978,6 +1987,15 @@
    ],
    "news": [
     {
+     "title": "Debian 14 Aims To Release Sooner, Sets Initial Freeze Dates",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRYUdPWloydlMwRXIwdzZIc3U2Mm50eHpiYnpiNUhwY1BRZTJldTUyM0ZZVUJYUzFHRDRzX0dtQVpMY09rRFIzMzRFOXR1bm9TMlBxYlVwUmU5Q1pSY2hSRFd3?oc=5",
+     "date": "2026-12-15T10:55:00Z",
+     "source": "Phoronix",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "Debian 14 \"Forky\" Artwork Voting Underway",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Kc2QtSGE3dVFBWWtxeVRCaHVDak9FYnFZRWpRay0tcVZRQ0pHR1dTMFJKb0NoVFZ2NkhTUExzVnhGZi0yaGNXYmlnSC1GWVZ2cjJhM2JFaUtBYVpVbS1QTGZ0eFQ?oc=5",
      "date": "2026-12-13T19:56:00Z",
@@ -2058,25 +2076,16 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Debian's APT Removing Some Features Due To Advancements In AI Security Discoveries",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XRVhYNGNrMWFmSlFkbU9SRlcya1Q5OUFHQ1ZvSHVWWHl3MVhJeno5NVZFV2ZDRU1DcENGXzRlOU5OVFQwWVN3cld4dFlLWThHa2RLTEdSUElNLUl4ZjdCVWZ2U0xKR3JPWFE?oc=5",
-     "date": "2026-11-19T08:00:00Z",
-     "source": "Phoronix",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.debian.org/News/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -2138,17 +2147,13 @@
    ],
    "news": [
     {
-     "title": "Canonical amène la cryptographie post-quantique à Ubuntu 24.04 LTS",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2tPbkQwY2xubTAtSnMxczJlNDFrTlhGRVJVLXp5RFF3YmZMS3hDQzJObUNNR3YtNF9FYlVPTXJnX1Bxc09rOTlGZ1ktc3FaRXBXM3dMNlBfbW1VZ0xFRGM0UlVwRVVrQ0FxYzItZ0VEdm94RUJVREdfWnZHV0F4Yld3NC1lWDdfMllyVGRBU3FBSHlaMmhVV3BHUXNJNjJwb1VIVEZDcw?oc=5",
-     "date": "2026-12-14T04:48:14Z",
-     "source": "Foro3D",
+     "title": "Canonical Backports Post-Quantum TLS to Ubuntu 24.04 LTS, Starting With an OpenSSL 3.5 PPA",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT1Z6bGV0WEZ1UmcwOGFWSjQyZEw3cXl1RWpmNEtUZHVZSDlEdks1aDhpX1lMOW0wS2lCblpZX2JOMEw1U01RcUJMYTNQTzJOckIzQnhja0tuaU4xcUp0dUl1djBobXVFWlpfM0RNVGVCemNER1FaYUFkTGJ5TUdVbVBQYU42ZU55Vi1JWEwzbEV3OW9SSVhVZy0wa05aZGF5cHZZcWlsYVEtUWx0SjlBcGRnakhpWmJO?oc=5",
+     "date": "2026-12-12T13:08:36Z",
+     "source": "Hardware Busters",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "also": [
-      {
-       "source": "Hardware Busters",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT1Z6bGV0WEZ1UmcwOGFWSjQyZEw3cXl1RWpmNEtUZHVZSDlEdks1aDhpX1lMOW0wS2lCblpZX2JOMEw1U01RcUJMYTNQTzJOckIzQnhja0tuaU4xcUp0dUl1djBobXVFWlpfM0RNVGVCemNER1FaYUFkTGJ5TUdVbVBQYU42ZU55Vi1JWEwzbEV3OW9SSVhVZy0wa05aZGF5cHZZcWlsYVEtUWx0SjlBcGRnakhpWmJO?oc=5"
-      },
       {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGlNZGJsZzA1eEtINHdxdHBPWmlzSnNhcHRYN1hnOXIyRC1ZRGZHQUJlSzNzb1llcXhyRXh5dmNfa2Rka242R2tzUDdfVVpwT1RFNjZxVlRqNWxpRDR4ckVSTUgzZlhILVpNN1RTYlFtVGpGOUlFQzNvRGNwWUhXZ21PSEw4T2gySC10cURxeVl3STFUX1VN?oc=5"
@@ -2543,7 +2548,7 @@
     {
      "title": "Installer Home Assistant OS sur un Mini PC ou Proxmox en local",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0VmpLZUZKSk1WYVMwR1FxMkVGSWdFMFVoenZMZFp0U1Q1VzdoV2t3RzNFS2N3cE41UTlZaEJNc051SVJUcVpiWERRNkFsdWJYX05EMXBzd3JrbmJfNG95aXJzQW53SnpTaGwxblF3QkRGc2VRdlJ5b0lNWHRfc2s?oc=5",
-     "date": "2026-12-15T07:23:14Z",
+     "date": "2026-12-15T10:17:08Z",
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
@@ -3128,8 +3133,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40814,
-    "pushed": "2026-12-15T05:49:52Z",
+    "stars": 40816,
+    "pushed": "2026-12-15T10:44:14Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3467,7 +3472,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7881,
-    "pushed": "2026-12-15T10:37:08Z",
+    "pushed": "2026-12-15T10:50:27Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3801,8 +3806,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 76,
-  "new": 8,
+  "news": 77,
+  "new": 10,
   "releases_week": 6
  },
  "history": {
@@ -4725,6 +4730,8 @@
   "https://korben.info/openmrs-dossier-medical-open-source.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-15",
   "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rbkt5V05WcFBxaW1ILTF0U2pORVczNHNnRGROZ2dOMnBRdWFDREFxSVZBaDlVTEpNZjVqRk5FbEo1WkFucE93cG9pcGwwaVdWbjUzeENvVFFuTXJEcU1jTUdSbVBhdDVMS1pEWjZQT2MxYWo3?oc=5": "2026-12-15",
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5": "2026-12-15",
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMVgxQVR2ek9HRndXNXJNaWZELWZYUzdxOTdCS3JtZV9DMWNXcVF1eEdUMk0zbmItNi02YmVHenp5MnJQakRDV1VFUHBMQnZVZWFnYUxuTVVwSDNfN3FZNUNvZnlnT3FEdFZTYlhkU1FBVVRFV1oyekRKR21UZUJjOXgzS0J3SG9INWRaWDhvRzM0dEk?oc=5": "2026-12-15"
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMVgxQVR2ek9HRndXNXJNaWZELWZYUzdxOTdCS3JtZV9DMWNXcVF1eEdUMk0zbmItNi02YmVHenp5MnJQakRDV1VFUHBMQnZVZWFnYUxuTVVwSDNfN3FZNUNvZnlnT3FEdFZTYlhkU1FBVVRFV1oyekRKR21UZUJjOXgzS0J3SG9INWRaWDhvRzM0dEk?oc=5": "2026-12-15",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE40MVc3UzNMN2NxdUVJM21SSE1iMGppVVR1WG5TQzRCRHUwYldzRGNfWG1CWl9WWUY5LUt1T1N1ZGx3TW1Rc01saWZpX3JaOVlNTE9FUmFGcTNNUHFpWmlvTEE4eG5vai1BRjRN?oc=5": "2026-12-15",
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRYUdPWloydlMwRXIwdzZIc3U2Mm50eHpiYnpiNUhwY1BRZTJldTUyM0ZZVUJYUzFHRDRzX0dtQVpMY09rRFIzMzRFOXR1bm9TMlBxYlVwUmU5Q1pSY2hSRFd3?oc=5": "2026-12-15"
  }
 }
