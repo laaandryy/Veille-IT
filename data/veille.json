@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-12-15T15:07:11Z",
+ "generated_at": "2026-12-15T15:37:10Z",
  "threats": {
   "posts": [
+   {
+    "title": "Becker & Poliakoff",
+    "group": "syntax",
+    "date": "2026-12-15T16:30:28Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/publications/becker-and-poliakoff",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Texas Commission on Environmental Quality",
+    "group": "shard",
+    "date": "2026-12-15T16:30:24Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/c/q0iup9hg/",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Family Medical Center",
+    "group": "genesis",
+    "date": "2026-12-15T16:15:37Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/94ncdfc93r5nhdxakj3/",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "John Hargreaves LTD (A part of Palm Grouppe)",
+    "group": "genesis",
+    "date": "2026-12-15T16:15:36Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/40x043jr3vojsd35vds/",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Softlogic Life",
+    "group": "genesis",
+    "date": "2026-12-15T16:15:35Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/2fj5t0x3mn4cdi3m4dkl/",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "ABB interieurs",
     "group": "rhysida",
@@ -269,64 +319,11 @@
     "url": "https://www.ransomware.live/id/U3dhbnNvbiwgTWFydGluICYgQmVsbEAyMDI3IERhdGFsZWFrcw==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "TWPD Law",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-14T23:20:12Z",
-    "country": null,
-    "sector": "Professional Services",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/VFdQRCBMYXdAMjAyNyBEYXRhbGVha3M=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "mortenson",
-    "group": "iah647",
-    "date": "2026-12-14T23:14:36Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/a/mortenson/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "schmieding.com",
-    "group": "safepay",
-    "date": "2026-12-14T22:59:42Z",
-    "country": "US",
-    "sector": "Manufacturing",
-    "domain": "schmieding.com",
-    "url": "https://www.ransomware.live/id/c2NobWllZGluZy5jb21Ac2FmZXBheQ==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "apollo",
-    "group": "iah647",
-    "date": "2026-12-14T22:14:52Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/a/apollo/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "mortenson",
-    "group": "iah6477",
-    "date": "2026-12-14T21:46:46Z",
-    "country": "US",
-    "sector": "Not Found",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/bW9ydGVuc29uQGlhaDY0Nzc=",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 140,
+  "week_total": 134,
   "week_capped": true,
-  "sample": 140,
+  "sample": 134,
   "groups": [
    {
     "name": "2027 dataleaks",
@@ -415,6 +412,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Cotral Lab : le géant français de la protection auditive ferme son extranet après une cyberattaque",
+    "url": "https://www.cyberattaque.org/cotral-lab-le-geant-francais-de-la-protection-auditive-ferme-son-extranet-apres-une-cyberattaque/",
+    "date": "2026-12-15T15:11:24Z",
+    "source": "Cyberattaque.org",
+    "summary": "Cotral Lab, leader mondial de la fabrication de protections auditives sur mesure pour les professionnels, confirme avoir été... L’article Cotral Lab : le géant français de la protection auditive ferme son extranet…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39 – Attacking AI Models with Prompt Injections",
     "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-attacking-ai-models-with-prompt-injections/",
@@ -538,15 +544,6 @@
     "date": "2026-12-14T20:10:16Z",
     "source": "Cyberattaque.org",
     "summary": "Il n’était même pas nécessaire d’avoir effectué un achat pour être concerné. Alpine Hearing Protection, spécialiste des protections... L’article Le fabricant de protections auditives Alpine victime d’une cyberattaque…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Rançongiciel Akira, une opération vise ses hébergeurs",
-    "url": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/",
-    "date": "2026-12-14T17:44:50Z",
-    "source": "Zataz",
-    "summary": "L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis. Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -886,8 +883,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24194,
-    "pushed": "2026-12-15T14:26:09Z",
+    "stars": 24197,
+    "pushed": "2026-12-15T15:24:57Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1208,8 +1205,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190239,
-    "pushed": "2026-12-15T04:13:23Z",
+    "stars": 190245,
+    "pushed": "2026-12-15T15:30:26Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1290,8 +1287,8 @@
      "new": false
     },
     {
-     "title": "Ollama GUI tutorial: How to set up and use Ollama with Open WebUI",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40MVc3UzNMN2NxdUVJM21SSE1iMGppVVR1WG5TQzRCRHUwYldzRGNfWG1CWl9WWUY5LUt1T1N1ZGx3TW1Rc01saWZpX3JaOVlNTE9FUmFGcTNNUHFpWmlvTEE4eG5vai1BRjRN?oc=5",
+     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOVE5OURGaVpZZjFsRElMN2k4SUQtV0VZVUVGdzF0NHZrYjZ4bFZseG51Zmt5UXlIWnNFNThQbjV6c3RBRlJkVTcwOWpwV3laNHRLVWR0b1VMYXA0aDFDRE40bmxTVjV1ZGV3?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -1299,7 +1296,7 @@
      "also": [
       {
        "source": "Hostinger",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yRjRUQXhpZDN3ZVdyOVB0bWFSRWRTTU9mcjMzQVRqc3Atd2w4VklBYnlsdE5BX0tRQ2gtS2stZ0Zqa2UyN0puZTVZaXFEU0dEdlZYT3dNbTVfZkxMeGkxMEhPOUZhRTZPOWR3?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40MVc3UzNMN2NxdUVJM21SSE1iMGppVVR1WG5TQzRCRHUwYldzRGNfWG1CWl9WWUY5LUt1T1N1ZGx3TW1Rc01saWZpX3JaOVlNTE9FUmFGcTNNUHFpWmlvTEE4eG5vai1BRjRN?oc=5"
       }
      ],
      "new": true
@@ -1335,7 +1332,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157292,
-    "pushed": "2026-12-15T15:07:18Z",
+    "pushed": "2026-12-15T15:33:27Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1560,7 +1557,7 @@
      "new": false
     }
    ],
-   "news_count": 22,
+   "news_count": 21,
    "links": [
     {
      "label": "Site officiel",
@@ -1799,6 +1796,12 @@
      "source": "NeoTeo",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNzI3WVltM01QalVrZWRwcDNTNDJxaGF6LW9rbW52REkzNnJRbm5samNKLWVJbGkxNnBpNEdnSmdNS2dHQllzdUxOZldIMWdaVEVsT2pkWWFKSDdXWmtmMmM5Y21vdjJTcm4zaHlPYXFXM1dxVGdpRlVUenNOeV9jT2JFT3BhRk5jOU1vanNwWFU?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2169,16 +2172,16 @@
    ],
    "news": [
     {
-     "title": "Ubuntu Touch 24.04-2.3 Released With Better Power Management",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0NsWDJUaGxMZkx1OEl2ZXhHQklwMWdZY2lIZE0yS19Tc2xodkRHX2lnTjladWx2QUlrWHVQN2NmMHozNjNfcW5nYkxxQWNkTUZkMHlITEFJV092UWJaaVQybFRqMlJjUVpyX1Z5bzZJZUZXMkNwTmk0bUxDeFc1V19MLVVPOUhXT1E?oc=5",
-     "date": "2026-12-15T14:14:23Z",
-     "source": "Linuxiac",
+     "title": "Ubuntu Touch OTA 2.3 Based on Ubuntu 24.04 LTS Is Out with Improvements",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGp6WHJ6Y2dMZ090eW0wOUNLYTJmdlZKRzFwa2hCeWljb3ZybHAtZ2JqbXNvLURPcER1dTFWekZyQ0xFNU9BZFNPQkY3WnFiNE1FRURrc0g1NE53dGJqUVFhT01YNDVGX1kwakhyQ3hDUzVBU0YtanZKaDdvSGtHdDV6T1pIcHQycWRTRWZJUkpMUThrQ2dGaA?oc=5",
+     "date": "2026-12-15T14:13:43Z",
+     "source": "9to5Linux",
      "summary": "",
      "lang": "en",
      "also": [
       {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGp6WHJ6Y2dMZ090eW0wOUNLYTJmdlZKRzFwa2hCeWljb3ZybHAtZ2JqbXNvLURPcER1dTFWekZyQ0xFNU9BZFNPQkY3WnFiNE1FRURrc0g1NE53dGJqUVFhT01YNDVGX1kwakhyQ3hDUzVBU0YtanZKaDdvSGtHdDV6T1pIcHQycWRTRWZJUkpMUThrQ2dGaA?oc=5"
+       "source": "Foro3D",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2tPbkQwY2xubTAtSnMxczJlNDFrTlhGRVJVLXp5RFF3YmZMS3hDQzJObUNNR3YtNF9FYlVPTXJnX1Bxc09rOTlGZ1ktc3FaRXBXM3dMNlBfbW1VZ0xFRGM0UlVwRVVrQ0FxYzItZ0VEdm94RUJVREdfWnZHV0F4Yld3NC1lWDdfMllyVGRBU3FBSHlaMmhVV3BHUXNJNjJwb1VIVEZDcw?oc=5"
       },
       {
        "source": "Hardware Busters",
@@ -2273,6 +2276,15 @@
    ],
    "news": [
     {
+     "title": "Alpine 3.25.1 released",
+     "url": "https://alpinelinux.org/posts/alpine-3.25.1-released/",
+     "date": "2026-12-15T00:00:00Z",
+     "source": "alpinelinux.org",
+     "summary": "Alpine 3.25.1 released",
+     "official": true,
+     "new": true
+    },
+    {
      "title": "Le fabricant de protections auditives Alpine victime d’une cyberattaque sur sa boutique en ligne",
      "url": "https://www.cyberattaque.org/alpine-les-donnees-des-clients-de-sa-boutique-en-ligne-derobees-lors-dune-cyberattaque/",
      "date": "2026-12-14T20:10:16Z",
@@ -2335,14 +2347,14 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://alpinelinux.org/posts/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2498,7 +2510,7 @@
    "repo": "git-for-windows/git",
    "repo_meta": {
     "stars": 9567,
-    "pushed": "2026-12-15T12:09:54Z",
+    "pushed": "2026-12-15T15:28:56Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
    },
@@ -2595,15 +2607,6 @@
      "new": false
     },
     {
-     "title": "Catalogic DPX 4.17 ajoute la sauvegarde Nutanix AHV, la restauration instantanée Proxmox et un serveur MCP en lecture seule.",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObHlmdTBRejN2QUJHZFJvaE5vamdocUxEQVp5QlNVRzlLRWVKbzk2UnRRZG43V1pYbjNCOE9raGNObGstVC1faDBQWnhybENyR1p1Nmtsd3RSU3Ffc1AyNDUwM0htVXdIaWJVWWRhSEp1SWlaQ1E1NnVIX09jVldVQlVDRjJSU09tekI5R2d4a1hUSkptcWRFaDFoNGpSemhEQzNZWFdR0gGrAUFVX3lxTE8xZkU2ZlJURHlveTFaZDQwazZscVlSaDhyYlI5bXhsY3JOLWZQZG53S2dOV3RzRGV0NDJjcXhyM1U0N2k0OHNJN0pveFFHRS1SOG1QVERkUnVpaGNwRkZPX19FamJhX0l0aFo1MnQ1dW5oNEc0cHpXRmlPUmdlT2ZGclVJQTdadEY0VWZud2hRMVNfT1JnSk1fNGNzdkZxdzV4eDRhTzR4NUU3MA?oc=5",
-     "date": "2026-12-11T04:41:02Z",
-     "source": "StorageReview.com",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
      "date": "2026-12-07T09:55:00Z",
@@ -2640,12 +2643,16 @@
       {
        "source": "StorageReview.com",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHhUYkVRZTNwVkVpS3hfX3lGMjQtd3RXd1llNW1VRTJyS0FfOEtNRnZTUjYwUld1clVTUEJJOUlDeVFXaEppc1haNkFuWEtaS3Z6SnU5eVU4UDNlLVhfV1U5OGJYb3dPNVoydVhDVnZSZ0xvZlJxX2RXOXRwd0tFeXlqTGFLMFZkblZYbHdmeUprUWg0M2fSAZsBQVVfeXFMUHVKTXlhanZLampzWTVzTkNOeFRnNVpEdHBkQXM2c3Z2WWh3Y1FWU2pCeWNWWExtcm9KNDdPcDJQSDExOE1mdHd5VF9fSllMNkR5Q1d5emhkUFNweGV6UDB6cGpwYTNzYWJRT3hmS1U4NWZhQ1hzQ3Byck1VUkpMZjRqbHJfQUdhMWxtejB0WVhQdGtUVzlQX3N0QjQ?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTW5qSmItMmQ4YXBGMjJOVTFnRmhVV2tzVS1kTTUybzRVQUZtM1BYNUwzbGtScUVuUVZlYnFZSkV2WjBpYllJSVkzWTd5bk5vV1YxLWVKa3pELS1hQ1VZaEpJSWFqcTF0cURDZXRGRDRmLXZGR2tNclAzdktQSTF4X2dYTmluVnhoVWc?oc=5"
       }
      ],
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -2681,7 +2688,7 @@
      "lang": "fr",
      "also": [
       {
-       "source": "itdaily.fr",
+       "source": "ITdaily.",
        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rbkt5V05WcFBxaW1ILTF0U2pORVczNHNnRGROZ2dOMnBRdWFDREFxSVZBaDlVTEpNZjVqRk5FbEo1WkFucE93cG9pcGwwaVdWbjUzeENvVFFuTXJEcU1jTUdSbVBhdDVMS1pEWjZQT2MxYWo3?oc=5"
       },
       {
@@ -2693,12 +2700,12 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
-     "date": "2026-12-09T18:03:40Z",
-     "source": "The Columbus Dispatch",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3NEcWpOZTlxT2RFVjRuSlViMzR6ZmJNMmV4ZDZlXzIzaUxtQ0NvM1FqUDQ2cEFHUUItT2EwMmNqZUJqXzlDVG5WTk9vSV82UVBTbXNVVkhpTUdyd1lXVlgxU0RRQjFvdk9hbVRRSW0wZG45dXVfT2NvTV9wemNFNGl1c0JjUi02QnpIMkJmYzJ5cDJMTW9uSUYxa0FzUkhDbTJKZFRxWHBORWNLWnUtQ0xOVFNKODNOVlZqdHVPdUU0TjhJalU4UEU1cFl6TEEzRlQ0QlFtcTFXdFZtVUVxWGxUVjQ?oc=5",
+     "date": "2026-12-09T18:10:37Z",
+     "source": "The Detroit News",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs",
@@ -2727,7 +2734,7 @@
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 2,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3185,7 +3192,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40828,
+    "stars": 40832,
     "pushed": "2026-12-15T10:44:14Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3449,7 +3456,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24490,
+    "stars": 24489,
     "pushed": "2026-12-15T12:33:55Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3533,7 +3540,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7881,
-    "pushed": "2026-12-15T15:06:34Z",
+    "pushed": "2026-12-15T15:31:01Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -4804,6 +4811,8 @@
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDNRSzloMFdoMXF1czVhdGhibHpxc1ZFSktxZUVkdXBNWVQyT0pmY2RtZkRKM3YtQTFpbjFESVhlSFAtYmQyX1NiTlpDVkdQd3FiOUpIUzNlRmh1R0pLUTVvRHhLUVZIYzFMQ29ybXRnVkgzV3ZPRlZqOVB4NXlHTk91UU54QVR6Q1hmY0pLT2dsSUU0VHdaNnBRNnBzNEE?oc=5": "2026-12-15",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOVE5OURGaVpZZjFsRElMN2k4SUQtV0VZVUVGdzF0NHZrYjZ4bFZseG51Zmt5UXlIWnNFNThQbjV6c3RBRlJkVTcwOWpwV3laNHRLVWR0b1VMYXA0aDFDRE40bmxTVjV1ZGV3?oc=5": "2026-12-15",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0NsWDJUaGxMZkx1OEl2ZXhHQklwMWdZY2lIZE0yS19Tc2xodkRHX2lnTjladWx2QUlrWHVQN2NmMHozNjNfcW5nYkxxQWNkTUZkMHlITEFJV092UWJaaVQybFRqMlJjUVpyX1Z5bzZJZUZXMkNwTmk0bUxDeFc1V19MLVVPOUhXT1E?oc=5": "2026-12-15",
-  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5": "2026-12-15"
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5": "2026-12-15",
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGp6WHJ6Y2dMZ090eW0wOUNLYTJmdlZKRzFwa2hCeWljb3ZybHAtZ2JqbXNvLURPcER1dTFWekZyQ0xFNU9BZFNPQkY3WnFiNE1FRURrc0g1NE53dGJqUVFhT01YNDVGX1kwakhyQ3hDUzVBU0YtanZKaDdvSGtHdDV6T1pIcHQycWRTRWZJUkpMUThrQ2dGaA?oc=5": "2026-12-15",
+  "https://alpinelinux.org/posts/alpine-3.25.1-released/": "2026-12-15"
  }
 }
