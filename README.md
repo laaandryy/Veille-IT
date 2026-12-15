@@ -5,16 +5,19 @@ Site vitrine (`index.html`) mis à jour toutes les 30 minutes par la tâche plan
 
 ## Autohébergement (Docker + tunnel Cloudflare)
 
-Pour faire tourner la veille sur ton propre serveur (conteneur LXC Proxmox), avec une collecte
-toutes les 10 minutes et une publication sur `https://it.ldoriot.fr` par un tunnel Cloudflare
-(aucun port ouvert sur la box, site public sans authentification), suis la procédure pas à pas de
-[`deploy/README.md`](deploy/README.md). En résumé :
+Pour faire tourner la veille sur votre propre serveur (VM, conteneur LXC, VPS…), avec une collecte
+toutes les 10 minutes et une publication sur votre domaine (par exemple `https://veille.example.com`)
+par un tunnel Cloudflare (aucun port ouvert sur votre box ou pare-feu, site public sans authentification),
+suivez la procédure pas à pas de [`deploy/README.md`](deploy/README.md). En résumé, après avoir forké
+ce dépôt sur votre compte GitHub :
 
 ```bash
-git clone https://github.com/laaandryy/Veille-IT.git /opt/veille && cd /opt/veille/deploy
-cp .env.example .env    # GITHUB_TOKEN, NVD_API_KEY, CLOUDFLARE_TUNNEL_TOKEN
+git clone https://github.com/VOTRE-COMPTE/Veille-IT.git /opt/veille && cd /opt/veille/deploy
+cp .env.example .env    # VEILLE_REPO, GITHUB_TOKEN, NVD_API_KEY, CLOUDFLARE_TUNNEL_TOKEN
 docker compose up -d --build
 ```
+
+Remplacez `VOTRE-COMPTE` par votre identifiant GitHub et `veille.example.com` par votre propre domaine.
 
 ## Fonctionnement
 
@@ -88,16 +91,16 @@ racine du dépôt). L'autohébergement Docker l'utilise pour ne jamais modifier 
 La 3e colonne de `technologies.csv` (« Version installée ») est facultative. Renseignée, elle permet
 d'afficher sur la carte « ✓ À jour » ou « Mise à jour → x.y.z » (comparaison avec la dernière release ;
 pour le noyau, dans la même branche, ex. 6.1.x) et de signaler les CVE dont la plage vulnérable
-contient ta version. Exemple : `Ollama;;0.12.3`.
+contient la version installée. Exemple : `Ollama;;0.12.3`.
 
-Valeurs spéciales : `latest` (ou `lastest`, `dernière`) = tu suis toujours la dernière version publiée :
+Valeurs spéciales : `latest` (ou `lastest`, `dernière`) = suivre toujours la dernière version publiée :
 la carte l'affiche et les CVE sont comparées à cette version. Pour Debian/Ubuntu, un nom de code
 (`Trixie`, `Noble`…) désigne la branche correspondante. Les doublons du CSV (« Pi Hole » / « Pi-Hole »)
 sont fusionnés et une ligne saisie avec des virgules (`Steam,latest`) est corrigée à la lecture.
 
 Pour les produits suivis sur [endoflife.date](https://endoflife.date) (clé `eol` de `sources.json` :
 noyau Linux, Debian, Ubuntu, Alpine, Docker Engine, Proxmox VE, VirtualBox), la carte indique
-aussi la branche de ta version et sa date de fin de support (⚠ si elle n'est plus supportée), et la
+aussi la branche de la version installée et sa date de fin de support (⚠ si elle n'est plus supportée), et la
 mise à jour est comparée à la dernière version de cette branche.
 
 ## Failles (CVE)
@@ -107,7 +110,7 @@ L'onglet **Failles CVE** liste, pour chaque technologie, les 5 CVE les plus réc
 dans la description, puis vérification des identifiants CPE (motifs `cpe` de `sources.json`). Une CVE
 déjà analysée qui vise un autre produit est écartée. Pour les CVE pas encore analysées par la NVD,
 le script consulte [CVE.org](https://www.cve.org) (produits et versions déclarés par l'éditeur dès
-la publication, jusqu'à 150 CVE par technologie) ; à défaut, elles restent « À confirmer ». Les CVE touchant ta version installée sont affichées en priorité. Sans clé, la NVD limite le débit (≈ 3 min de collecte). Facultatif : créer
+la publication, jusqu'à 150 CVE par technologie) ; à défaut, elles restent « À confirmer ». Les CVE touchant la version installée sont affichées en priorité. Sans clé, la NVD limite le débit (≈ 3 min de collecte). Facultatif : créer
 un secret `NVD_API_KEY` (clé gratuite sur nvd.nist.gov) pour accélérer.
 
 ## Rafraîchissement automatique de la page
