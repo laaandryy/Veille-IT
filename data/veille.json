@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T10:37:12Z",
+ "generated_at": "2026-12-16T11:07:13Z",
  "threats": {
   "posts": [
    {
@@ -390,6 +390,15 @@
   ],
   "news": [
    {
+    "title": "Oracle24Shell : une faille critique passée inaperçue pendant 24 ans permet de pirater les serveurs Oracle sans mot de passe",
+    "url": "https://www.cyberattaque.org/oracle24shell-cve-2026-127507-faille-critique-oracle/",
+    "date": "2026-12-16T10:45:59Z",
+    "source": "Cyberattaque.org",
+    "summary": "Il aura fallu 24 ans pour découvrir une vulnérabilité critique permettant de prendre le contrôle à distance d’un... L’article Oracle24Shell : une faille critique passée inaperçue pendant 24 ans permet de pirater les…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Cyberattaque chez Scalingo : les clés d’accès aux services de ses clients dérobées",
     "url": "https://www.cyberattaque.org/cyberattaque-chez-scalingo-les-cles-dacces-aux-services-de-ses-clients-derobees/",
     "date": "2026-12-16T07:08:46Z",
@@ -512,15 +521,6 @@
     "date": "2026-12-15T10:37:56Z",
     "source": "Cyberattaque.org",
     "summary": "Deux des plus grandes maisons de luxe italiennes sont visées par des revendications de cyberattaques ce mardi 15... L’article Gucci et Prada visés par une cyberattaque : les pirates réclament près d’un million de…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Une vidéo pornographique publiée sur l’ENT d’un collège",
-    "url": "https://www.zataz.com/ecole-outil-video/",
-    "date": "2026-12-15T10:16:54Z",
-    "source": "Zataz",
-    "summary": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! Cet article Une vidéo pornographique publiée sur l’ENT d’un collège est apparu…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1192,7 +1192,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190346,
+    "stars": 190345,
     "pushed": "2026-12-16T09:02:34Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1309,7 +1309,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157317,
+    "stars": 157319,
     "pushed": "2026-12-16T04:00:32Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1442,7 +1442,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72388,
+    "stars": 72389,
     "pushed": "2026-12-14T17:49:37Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1699,10 +1699,6 @@
       {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaS1lTm5sM0d1R2czeFFmVkpLcGZoNFRjZkNTQmJSNUNUR2R2bUt2Vml1TGl6NHhEN3JuNUNLbkhtYzl2RU1pMWdSLXhnOTRERlFYdEhMdVJkM2JDdFZkTmdBME8wQ2diVFgtS1NGUzFLWWdPVm9vbmpsUGt5LURHLWhOdTQ1M3pnUVhCWFBwQ1FiT1h5eVE?oc=5"
-      },
-      {
-       "source": "Aikido Security",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ycWdBbTc5V0xveWxUdGRJR1ZDRUd5Yl84bWpiZ1I0cGtEMENkZHl0djRmQTBwNEhwMkt5MTJDR2pJTGRnTHprSmZwM2MwYjVuSXltVFgyaGllQnAzVHZVTDNWNA?oc=5"
       },
       {
        "source": "Foro3D",
@@ -2409,6 +2405,21 @@
      "new": false
     },
     {
+     "title": "Shelly 3.4.2 Arch Linux Package Manager Expands TUI Mouse Support",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5",
+     "date": "2026-11-26T08:00:00Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGpZZWtxWGxEaFFzd2hiTEF2bXRETnh3LUFrdENGc0pFY05UNmtnaWVNYUx1cDVqX3RLN3luMUNoM0RPS2J2VlI3R2g4Z2VVNjhFZnRnakpPZ0g3UWFoXzUxVF9zeVZQTjR5UU5kTVRpY2VxSHNZdzJJb1pxV3NMaTlfRHdCSG1XbzBfVnJ0bUkwSG4zZlNJamtDXzk?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Shelly 3.4 GUI Package Manager for Arch Linux Introduces Firmware Updates",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzhiSFRvdGRqeHplbXlUYjJiREtYLXJaTGxFa2VXVHpuLVdvM1Riby1XM2NwOU5melBCRUZMZE91U2dLREZ1dVpvNVpzejBEb29Dd25CamRkZE41UnBtWU5YcUlWdDZfdDNkblJ5dkoyQmxqc0s3RG81c1ZtUVJMUjFJLWU4OWdlaEF2SXdGM1YtVDZRYk5Wd2VvVQ?oc=5",
      "date": "2026-11-19T08:00:00Z",
@@ -2464,15 +2475,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
-     "date": "2026-12-06T08:30:32Z",
-     "source": "Pasquale Pillitteri",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Owl OS 1.0 : ce nouveau rival de Kali Linux embarque 275 outils maison sous licence propriétaire",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnVBOWMxUTNFaHRjNE04TVhna0Q4eVQzVC1PdEJuaUpPZG5sUjNmVGpKd0NsLVpIN0dsZk1CWlgtaWY1WFQyd3YtTktBcEw3WHdoMXNsaTVtN2FVanhUcVdrMzZFTFFLcHdZdmo4QkRCcTBhbG5Pc2FvQlV3b3J2bDNWaG5HcE5YNDB6WA?oc=5",
      "date": "2026-11-24T08:00:00Z",
@@ -2480,25 +2482,16 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Hostinger",
-     "summary": "",
-     "lang": "en",
-     "new": true
     }
    ],
-   "news_count": 3,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3227,7 +3220,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40905,
+    "stars": 40906,
     "pushed": "2026-12-16T00:27:24Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3605,7 +3598,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7881,
-    "pushed": "2026-12-16T10:36:45Z",
+    "pushed": "2026-12-16T11:01:17Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3836,7 +3829,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -3931,8 +3924,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 84,
-  "new": 10,
+  "news": 83,
+  "new": 9,
   "releases_week": 7
  },
  "history": {
