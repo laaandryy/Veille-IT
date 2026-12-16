@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:37:10Z",
+ "generated_at": "2026-12-16T07:07:09Z",
  "threats": {
   "posts": [
    {
@@ -94,53 +94,58 @@
    },
    {
     "title": "Lincoln Gustafson & Cercos",
-    "group": "wallstreet",
-    "date": "2026-12-16T04:15:20Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/wallstreet",
+    "group": "Wallstreet",
+    "date": "2026-12-16T03:01:35Z",
+    "country": "US",
+    "sector": "Professional Services",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/TGluY29sbiBHdXN0YWZzb24gJiBDZXJjb3NAV2FsbHN0cmVldA==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Vanda Pharmaceuticals",
-    "group": "vortex",
-    "date": "2026-12-16T03:15:02Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/c/56",
+    "group": "Vortex",
+    "date": "2026-12-16T03:01:12Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/VmFuZGEgUGhhcm1hY2V1dGljYWxzQFZvcnRleA==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "ClinChoice Inc",
-    "group": "vortex",
-    "date": "2026-12-16T03:15:01Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/c/57",
+    "group": "Vortex",
+    "date": "2026-12-16T03:00:37Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Q2xpbkNob2ljZSBJbmNAVm9ydGV4",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Veracyte, Inc.",
-    "group": "vortex",
-    "date": "2026-12-16T03:15:00Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/c/58",
+    "group": "Vortex",
+    "date": "2026-12-16T03:00:00Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/VmVyYWN5dGUsIEluYy5AVm9ydGV4",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "BioMarin",
-    "group": "vortex",
-    "date": "2026-12-16T03:14:59Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/c/59",
+    "group": "Vortex",
+    "date": "2026-12-16T02:59:25Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/QmlvTWFyaW5AVm9ydGV4",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "R. S. & Associates, CPA-PSC.",
@@ -311,9 +316,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 170,
+  "week_total": 165,
   "week_capped": true,
-  "sample": 170,
+  "sample": 165,
   "groups": [
    {
     "name": "brain cipher",
@@ -340,11 +345,11 @@
     "count": 5
    },
    {
-    "name": "qilin",
+    "name": "emperador",
     "count": 5
    },
    {
-    "name": "emperador",
+    "name": "metaencryptor",
     "count": 5
    }
   ],
@@ -370,17 +375,6 @@
     "url": "https://www.ransomware.live/id/Rml2ZXMgR3JvdXBAdGFrYWhhc2hp",
     "france": true,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Globecast",
-    "group": "qilin",
-    "date": "2026-12-14T15:01:08Z",
-    "country": "FR",
-    "sector": "Technology",
-    "domain": "www.globecast.com",
-    "url": "https://www.ransomware.live/id/R2xvYmVjYXN0QHFpbGlu",
-    "france": true,
-    "source": "ransomware.live"
    }
   ],
   "france_sectors": [
@@ -390,10 +384,6 @@
    ],
    [
     "Manufacturing",
-    1
-   ],
-   [
-    "Technology",
     1
    ]
   ],
@@ -874,7 +864,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24220,
+    "stars": 24222,
     "pushed": "2026-12-16T06:27:39Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1236,6 +1226,15 @@
      "new": false
     },
     {
+     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
+     "date": "2026-12-10T18:50:37Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
      "date": "2026-12-10T15:10:57Z",
@@ -1284,7 +1283,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1313,7 +1312,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157309,
+    "stars": 157310,
     "pushed": "2026-12-16T04:00:32Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1486,6 +1485,15 @@
      "new": false
     },
     {
+     "title": "La faille de Docker (CVE-2026-34040) permet de contourner les contrôles de sécurité et de prendre le contrôle des hôtes",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd0l4bHlpUUlJT20xdTRqc3dBeGZaQmxuMldKTlgwd202Z3JycHo5VlVBRUo4SnpQU0lCSV8xOUVqWk9mSzJIZkRCbzV3Y1FUWjQ4azlGZGN3RWdkWXZBX2VYd1ItbXJPRlZ0YTNUQlFYd3ZPQ0V5WXd6aXR5SmRaUVo1dlJDWmV3cllPSzZGc05PVHJYVFFoQVJ3cURoVW9JUXBoaHV4VHo3S3dPNFpOX2VGSHBROUxhS25BUTJQLWdqNWxJUDZzM0lFX0ZkWDFJVXNlLWpVR1VYbjdBeHVJRlQ3V2MwRGw0TFhmeUU0ZGJMNDA?oc=5",
+     "date": "2026-12-14T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Ito.ai is Joining Docker",
      "url": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
      "date": "2026-12-09T15:00:00Z",
@@ -1514,15 +1522,6 @@
      "new": false
     },
     {
-     "title": "Announcing Docker VMM GA",
-     "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
-     "date": "2026-12-01T14:07:23Z",
-     "source": "docker.com",
-     "summary": "Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.",
-     "official": true,
-     "new": false
-    },
-    {
      "title": "Docker patches Java4Shell and the NGINX HTTP/2 with Docker Hardened Images",
      "url": "https://www.docker.com/blog/docker-patches-java4shell-and-the-nginx-http-2-with-docker-hardened-images/",
      "date": "2026-11-19T17:38:08Z",
@@ -1532,7 +1531,7 @@
      "new": false
     }
    ],
-   "news_count": 22,
+   "news_count": 23,
    "links": [
     {
      "label": "Site officiel",
@@ -2008,6 +2007,10 @@
       {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUpqZFlNZGRaSlR3N3RycFdKZ3FMVlFJcVJmQTMzdHdHcU1LR2o4X3NoQ3RkZTQ3WjFLVW04MUgwNzg0bmowamxIcWtuSkxJREJBak9GTlRBNDNiOEZTR2taUkdiVjRocGdXX1BLTEp2N24ycEQzWkJGWWtUcWg0dUtmSU5ncGc0R2xmdk1TSkI3enpfdENVaWZkY0JITzdhSmtz?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Kc2QtSGE3dVFBWWtxeVRCaHVDak9FYnFZRWpRay0tcVZRQ0pHR1dTMFJKb0NoVFZ2NkhTUExzVnhGZi0yaGNXYmlnSC1GWVZ2cjJhM2JFaUtBYVpVbS1QTGZ0eFQ?oc=5"
       }
      ],
      "new": false
@@ -2086,7 +2089,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -2155,20 +2158,20 @@
    ],
    "news": [
     {
-     "title": "Ubuntu Touch 24.04-2.3 Released With Better Power Management",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0NsWDJUaGxMZkx1OEl2ZXhHQklwMWdZY2lIZE0yS19Tc2xodkRHX2lnTjladWx2QUlrWHVQN2NmMHozNjNfcW5nYkxxQWNkTUZkMHlITEFJV092UWJaaVQybFRqMlJjUVpyX1Z5bzZJZUZXMkNwTmk0bUxDeFc1V19MLVVPOUhXT1E?oc=5",
-     "date": "2026-12-15T14:14:23Z",
-     "source": "Linuxiac",
+     "title": "Ubuntu Touch OTA 2.3 Based on Ubuntu 24.04 LTS Is Out with Improvements",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGp6WHJ6Y2dMZ090eW0wOUNLYTJmdlZKRzFwa2hCeWljb3ZybHAtZ2JqbXNvLURPcER1dTFWekZyQ0xFNU9BZFNPQkY3WnFiNE1FRURrc0g1NE53dGJqUVFhT01YNDVGX1kwakhyQ3hDUzVBU0YtanZKaDdvSGtHdDV6T1pIcHQycWRTRWZJUkpMUThrQ2dGaA?oc=5",
+     "date": "2026-12-15T14:13:43Z",
+     "source": "9to5Linux",
      "summary": "",
      "lang": "en",
      "also": [
       {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGp6WHJ6Y2dMZ090eW0wOUNLYTJmdlZKRzFwa2hCeWljb3ZybHAtZ2JqbXNvLURPcER1dTFWekZyQ0xFNU9BZFNPQkY3WnFiNE1FRURrc0g1NE53dGJqUVFhT01YNDVGX1kwakhyQ3hDUzVBU0YtanZKaDdvSGtHdDV6T1pIcHQycWRTRWZJUkpMUThrQ2dGaA?oc=5"
-      },
-      {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2tPbkQwY2xubTAtSnMxczJlNDFrTlhGRVJVLXp5RFF3YmZMS3hDQzJObUNNR3YtNF9FYlVPTXJnX1Bxc09rOTlGZ1ktc3FaRXBXM3dMNlBfbW1VZ0xFRGM0UlVwRVVrQ0FxYzItZ0VEdm94RUJVREdfWnZHV0F4Yld3NC1lWDdfMllyVGRBU3FBSHlaMmhVV3BHUXNJNjJwb1VIVEZDcw?oc=5"
+      },
+      {
+       "source": "Hardware Busters",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT1Z6bGV0WEZ1UmcwOGFWSjQyZEw3cXl1RWpmNEtUZHVZSDlEdks1aDhpX1lMOW0wS2lCblpZX2JOMEw1U01RcUJMYTNQTzJOckIzQnhja0tuaU4xcUp0dUl1djBobXVFWlpfM0RNVGVCemNER1FaYUFkTGJ5TUdVbVBQYU42ZU55Vi1JWEwzbEV3OW9SSVhVZy0wa05aZGF5cHZZcWlsYVEtUWx0SjlBcGRnakhpWmJO?oc=5"
       },
       {
        "source": "Phoronix",
@@ -2247,10 +2250,6 @@
        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR09pRG1kXzNnOVduSERhNFpKRmg1TTBUc1EzU0ZHMnJLWFFjeVoyWjNyTG41eTF1aWVYNkxqRjlIU0hFb0MwOElfeEZQcEpIQ3lnT2FRYjRfd1JkRUN3ck1CMU41SDJ5UmFGVHBHaExHOFVzdExrQTVyNmwwREdvaWlCRHJaSzlGWGtqUlpBc0h6bzd5QzZLSm9sX1dfRE5U?oc=5"
       },
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
-      },
-      {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
       },
@@ -2266,7 +2265,7 @@
      "new": false
     }
    ],
-   "news_count": 29,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2747,9 +2746,9 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3NEcWpOZTlxT2RFVjRuSlViMzR6ZmJNMmV4ZDZlXzIzaUxtQ0NvM1FqUDQ2cEFHUUItT2EwMmNqZUJqXzlDVG5WTk9vSV82UVBTbXNVVkhpTUdyd1lXVlgxU0RRQjFvdk9hbVRRSW0wZG45dXVfT2NvTV9wemNFNGl1c0JjUi02QnpIMkJmYzJ5cDJMTW9uSUYxa0FzUkhDbTJKZFRxWHBORWNLWnUtQ0xOVFNKODNOVlZqdHVPdUU0TjhJalU4UEU1cFl6TEEzRlQ0QlFtcTFXdFZtVUVxWGxUVjQ?oc=5",
-     "date": "2026-12-09T18:10:37Z",
-     "source": "The Detroit News",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
+     "date": "2026-12-09T18:03:40Z",
+     "source": "The Columbus Dispatch",
      "summary": "",
      "lang": "en",
      "new": false
@@ -3039,7 +3038,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27766,
+    "stars": 27767,
     "pushed": "2026-12-14T07:32:46Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3230,7 +3229,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40878,
+    "stars": 40883,
     "pushed": "2026-12-16T00:27:24Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3506,7 +3505,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24495,
+    "stars": 24496,
     "pushed": "2026-12-16T04:57:33Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3816,7 +3815,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -3898,7 +3897,7 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 27,
-  "news": 81,
+  "news": 82,
   "new": 5,
   "releases_week": 7
  },
