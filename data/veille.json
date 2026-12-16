@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:37:12Z",
+ "generated_at": "2026-12-16T01:07:10Z",
  "threats": {
   "posts": [
    {
@@ -53,36 +53,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "Assured Storm Protection",
-    "group": "play",
-    "date": "2026-12-15T22:15:39Z",
-    "country": null,
-    "sector": null,
-    "url": "topic.php?id=zVSlLj0NCEffJ",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Nuso",
-    "group": "play",
-    "date": "2026-12-15T22:15:38Z",
-    "country": null,
-    "sector": null,
-    "url": "topic.php?id=wc8DC6tZEfmIMM",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Western Water",
-    "group": "play",
-    "date": "2026-12-15T22:15:37Z",
-    "country": null,
-    "sector": null,
-    "url": "topic.php?id=ilrkjfgCbsBXFA",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "megapalacehotel.com",
     "group": "gorgona",
     "date": "2026-12-15T22:15:15Z",
@@ -93,14 +63,48 @@
     "source": "RansomLook"
    },
    {
+    "title": "Assured Storm Protection",
+    "group": "play",
+    "date": "2026-12-15T20:54:09Z",
+    "country": "US",
+    "sector": "Other",
+    "domain": "www.assuredstormwindow.com",
+    "url": "https://www.ransomware.live/id/QXNzdXJlZCBTdG9ybSBQcm90ZWN0aW9uQHBsYXk=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Nuso",
+    "group": "play",
+    "date": "2026-12-15T20:53:35Z",
+    "country": "CL",
+    "sector": "Not Found",
+    "domain": "www.nuso.cloud",
+    "url": "https://www.ransomware.live/id/TnVzb0BwbGF5",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Western Water",
+    "group": "play",
+    "date": "2026-12-15T20:53:01Z",
+    "country": "GB",
+    "sector": "Energy & Utilities",
+    "domain": "www.wwwsco.com",
+    "url": "https://www.ransomware.live/id/V2VzdGVybiBXYXRlckBwbGF5",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
     "title": "A la mode",
     "group": "play",
-    "date": "2026-12-15T21:15:24Z",
-    "country": null,
-    "sector": null,
-    "url": "topic.php?id=8lnFfOWiEzPYWJ",
+    "date": "2026-12-15T20:52:26Z",
+    "country": "US",
+    "sector": "Retail & E-Commerce",
+    "domain": "www.alamode.com",
+    "url": "https://www.ransomware.live/id/QSBsYSBtb2RlQHBsYXk=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "nshealth.ca",
@@ -313,9 +317,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 163,
+  "week_total": 159,
   "week_capped": true,
-  "sample": 163,
+  "sample": 159,
   "groups": [
    {
     "name": "brain cipher",
@@ -334,10 +338,6 @@
     "count": 13
    },
    {
-    "name": "akira",
-    "count": 6
-   },
-   {
     "name": "qilin",
     "count": 5
    },
@@ -347,6 +347,10 @@
    },
    {
     "name": "metaencryptor",
+    "count": 5
+   },
+   {
+    "name": "ven0m",
     "count": 5
    }
   ],
@@ -383,17 +387,6 @@
     "url": "https://www.ransomware.live/id/R2xvYmVjYXN0QHFpbGlu",
     "france": true,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Atlantique Caisses Systèmes (ACS)",
-    "group": "Alduin",
-    "date": "2026-12-14T01:20:07Z",
-    "country": "FR",
-    "sector": "Financial Services",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/QXRsYW50aXF1ZSBDYWlzc2VzIFN5c3TDqG1lcyAoQUNTKUBBbGR1aW4=",
-    "france": true,
-    "source": "ransomware.live"
    }
   ],
   "france_sectors": [
@@ -407,10 +400,6 @@
    ],
    [
     "Technology",
-    1
-   ],
-   [
-    "Financial Services",
     1
    ]
   ],
@@ -891,8 +880,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24206,
-    "pushed": "2026-12-16T00:15:36Z",
+    "stars": 24207,
+    "pushed": "2026-12-16T00:39:18Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -930,28 +919,25 @@
      "new": false
     },
     {
-     "title": "Obsidian fonctionne désormais avec des agents d’IA : ce qu’ils peuvent faire dans vos notes",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZlFwakt2TmhBRUVBaE1uc0lWcjJ5N3VxR0JEcEktTmRHcW0xOUZyR2hQaWVwcFZWX2RBamRNczUwVFBOby1XQ0pZanM5dlBzeDlJUXlrRjJDNENmMmZWenlNRHk3WWZvUDM5dFFBM3NtUU9KZkgzZEpvRXd0U0E2VG9JS3pOZ2d5d040Ql9IbUVlQm5yeTc2a296cHNrMDAxaUF2YlZaMmdVZVVXcWJCYkQ2ZzgyaDk1Wk5odnVoZXg2RUo4SXZlWXdkWW9EU28?oc=5",
-     "date": "2026-11-28T08:00:00Z",
-     "source": "Notebookcheck.fr",
+     "title": "Obsidian donne des skills aux agents IA, mais l’accès au coffre reste sensible",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZUZZUkh1b2JxWjNfLVVyX29pbkFqSkViamtTb1dMZHd6c01aWVF4cTA0THBxU1JsbjI1Z1lCMGlZazVwMFhTUmpnaXlibGtDQ3N5bGRJWW1vUFlEbTJUdFl4eUxxRHJoUzhvaHdUSHB1UGlrTkxmLXVacXJqeWZBWlZySFhvMFU?oc=5",
+     "date": "2026-11-29T08:00:00Z",
+     "source": "Kingofgeek",
      "summary": "",
      "lang": "fr",
      "also": [
       {
+       "source": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZlFwakt2TmhBRUVBaE1uc0lWcjJ5N3VxR0JEcEktTmRHcW0xOUZyR2hQaWVwcFZWX2RBamRNczUwVFBOby1XQ0pZanM5dlBzeDlJUXlrRjJDNENmMmZWenlNRHk3WWZvUDM5dFFBM3NtUU9KZkgzZEpvRXd0U0E2VG9JS3pOZ2d5d040Ql9IbUVlQm5yeTc2a296cHNrMDAxaUF2YlZaMmdVZVVXcWJCYkQ2ZzgyaDk1Wk5odnVoZXg2RUo4SXZlWXdkWW9EU28?oc=5"
+      },
+      {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXdXQXZXS2JfaUExMXpvWmZVSFVZOUdFa1MwOFRBdVhSdnlJOTIxdlVNUl8xdTBfalNGam1mVV9va3NEbzlOVjZpb1ZtLTFYYmRESk9ucnZsWjcyajhnMXhRMXp6emJpdDRLWmVWVW5TTVpBWE8xZTFrZW5vQjMwdkI1OF8yUkVLb3R6UnNfdExuRTdSNnJjRXNKVi0zVms1ZklNTkFSNkZ6R1FRcHc?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "Obsidian Skills - Laissez votre agent IA ranger vos notes",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vSkZDY0xQX2k4N2lTSXN0RVNzSktxWmZPZzJ6Y1VwT3NUXzNuTmpvbnZNaWRoN2l0OXlfWHJ3eks1cnFyTnM1ZjZOcWliRml2WHZuNVlPQkdaNVFkR0JR?oc=5",
-     "date": "2026-11-27T08:00:00Z",
-     "source": "Korben",
-     "summary": "",
-     "lang": "fr",
-     "also": [
+      },
+      {
+       "source": "Korben",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vSkZDY0xQX2k4N2lTSXN0RVNzSktxWmZPZzJ6Y1VwT3NUXzNuTmpvbnZNaWRoN2l0OXlfWHJ3eks1cnFyTnM1ZjZOcWliRml2WHZuNVlPQkdaNVFkR0JR?oc=5"
+      },
       {
        "source": "Korben",
        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tUEpQYVlIbzBzSTE2bFdUZlM2bUdhWXdGblctRFR4UkIwUG1mOXF4OEMxRVJBSTZncUZHS2k1QlhnbnBkSVp4dXVTcmQwZFdVdmpEYnloQzh3Y3FpOFhTQllDSEJkY2ZNX240TlRJQk0?oc=5"
@@ -960,7 +946,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1216,8 +1202,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190293,
-    "pushed": "2026-12-16T00:02:39Z",
+    "stars": 190295,
+    "pushed": "2026-12-16T01:05:56Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1298,8 +1284,8 @@
      "new": false
     },
     {
-     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOVE5OURGaVpZZjFsRElMN2k4SUQtV0VZVUVGdzF0NHZrYjZ4bFZseG51Zmt5UXlIWnNFNThQbjV6c3RBRlJkVTcwOWpwV3laNHRLVWR0b1VMYXA0aDFDRE40bmxTVjV1ZGV3?oc=5",
+     "title": "Ollama GUI tutorial: How to set up and use Ollama with Open WebUI",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YQTNvMksza0pMaEJJN1kxRFRicGtNMjhEYXlpZU1ZNzZLVlF5ZVUwdUoxbkJrNFpRSjFJbDFtOUhvT3NReHJIRlBSTEVOT2RTbFJEUGtmcUpieXJBWE5ZWFk1RDJlbk9OSjdz?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -1307,7 +1293,7 @@
      "also": [
       {
        "source": "Hostinger",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40MVc3UzNMN2NxdUVJM21SSE1iMGppVVR1WG5TQzRCRHUwYldzRGNfWG1CWl9WWUY5LUt1T1N1ZGx3TW1Rc01saWZpX3JaOVlNTE9FUmFGcTNNUHFpWmlvTEE4eG5vai1BRjRN?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOVE5OURGaVpZZjFsRElMN2k4SUQtV0VZVUVGdzF0NHZrYjZ4bFZseG51Zmt5UXlIWnNFNThQbjV6c3RBRlJkVTcwOWpwV3laNHRLVWR0b1VMYXA0aDFDRE40bmxTVjV1ZGV3?oc=5"
       }
      ],
      "new": false
@@ -1342,7 +1328,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157295,
+    "stars": 157296,
     "pushed": "2026-12-16T00:25:11Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1568,7 +1554,7 @@
      "new": false
     }
    ],
-   "news_count": 22,
+   "news_count": 21,
    "links": [
     {
      "label": "Site officiel",
@@ -1801,6 +1787,15 @@
      "new": false
     },
     {
+     "title": "Linux kernel patch proposes L2 cache isolation",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XVWtQTWtaRGFSSEtseTdRcm0wVy1WXzhGOHU0NVMxRGJKX3A5R3Y0cVd6OTEzRkpLTFU1TkR1V3RnbmJRSmdaZ3F0RkxaLUhkVDFtZ3JsMnZkS0M2b01SZjFwYUw3cF82b2lLQldVUXhlQUQtM1Zrd3FDM2I?oc=5",
+     "date": "2026-12-04T08:00:00Z",
+     "source": "NeoTeo",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Linux : comment connaître la version du noyau",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2ltQkNLTUZOMHVtbUZOcUNvX2UxSGVsN3ZOSG9EYUpIdnUtYktuOXJ3c1dWMEdkUWp6dXJfT0hKRVU0NS1KTzRCOElQbFBzY2xMdW43NFUzR05nbEZ3Nl9oVGtJLXhrb2thTVdXS1dkbmE2YWNlLUZYWDI5Nk9UMw?oc=5",
      "date": "2026-12-01T11:36:56Z",
@@ -1831,18 +1826,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Linus Torvalds s'emporte à propos d'un « correctif » de 41 000 li ...",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUi16akhUVkNuMEVMenVaVTc5MjNDMlIzeS1RY3FWVkVpR2pfc1hoSVEtTU02ODhIczNIYjluaHdzWFNmR19Ma1d6RWYtVEdTc2JVTm1EVmhFWHJyMGE5RXIwOGZiRTJzQ083LW1iQm9Fc3o2S1dyNzRYNXZzWEhnVDhoUm5GZ1M3VktoYnlCSDJfNlQxVHkzd2tUamJ1NGFhM0xpWFhGandlUE1HZTJnaVE2Qzh6ejhJOFpmcWN5ZVFUV0YyeTBPNGRtWE96cm9Za25pN19NQTNtVTExTnZFUVk3emdTclBlUEd0TQ?oc=5",
-     "date": "2026-11-30T08:00:00Z",
-     "source": "ZDNET",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 20,
+   "news_count": 21,
    "links": [
     {
      "label": "Site officiel",
@@ -2191,13 +2177,17 @@
    ],
    "news": [
     {
-     "title": "Ubuntu Touch OTA 2.3 Based on Ubuntu 24.04 LTS Is Out with Improvements",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGp6WHJ6Y2dMZ090eW0wOUNLYTJmdlZKRzFwa2hCeWljb3ZybHAtZ2JqbXNvLURPcER1dTFWekZyQ0xFNU9BZFNPQkY3WnFiNE1FRURrc0g1NE53dGJqUVFhT01YNDVGX1kwakhyQ3hDUzVBU0YtanZKaDdvSGtHdDV6T1pIcHQycWRTRWZJUkpMUThrQ2dGaA?oc=5",
-     "date": "2026-12-15T14:13:43Z",
-     "source": "9to5Linux",
+     "title": "Ubuntu Touch 24.04-2.3 Released With Better Power Management",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0NsWDJUaGxMZkx1OEl2ZXhHQklwMWdZY2lIZE0yS19Tc2xodkRHX2lnTjladWx2QUlrWHVQN2NmMHozNjNfcW5nYkxxQWNkTUZkMHlITEFJV092UWJaaVQybFRqMlJjUVpyX1Z5bzZJZUZXMkNwTmk0bUxDeFc1V19MLVVPOUhXT1E?oc=5",
+     "date": "2026-12-15T14:14:23Z",
+     "source": "Linuxiac",
      "summary": "",
      "lang": "en",
      "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGp6WHJ6Y2dMZ090eW0wOUNLYTJmdlZKRzFwa2hCeWljb3ZybHAtZ2JqbXNvLURPcER1dTFWekZyQ0xFNU9BZFNPQkY3WnFiNE1FRURrc0g1NE53dGJqUVFhT01YNDVGX1kwakhyQ3hDUzVBU0YtanZKaDdvSGtHdDV6T1pIcHQycWRTRWZJUkpMUThrQ2dGaA?oc=5"
+      },
       {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2tPbkQwY2xubTAtSnMxczJlNDFrTlhGRVJVLXp5RFF3YmZMS3hDQzJObUNNR3YtNF9FYlVPTXJnX1Bxc09rOTlGZ1ktc3FaRXBXM3dMNlBfbW1VZ0xFRGM0UlVwRVVrQ0FxYzItZ0VEdm94RUJVREdfWnZHV0F4Yld3NC1lWDdfMllyVGRBU3FBSHlaMmhVV3BHUXNJNjJwb1VIVEZDcw?oc=5"
@@ -2263,7 +2253,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
@@ -2335,10 +2325,6 @@
      "summary": "",
      "lang": "fr",
      "also": [
-      {
-       "source": "Brief IA",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa3R4TTJTc1JPaXlyQWVoMjg2QlZJTW9IRUhmYzhORE91WFFxcUtFSDdIcmNOZDdwVU9Sb1pGUm1CdXRDRW96VVl2ZXVoWW5VVVJaSTRmWTA1QVVfUDg0SEJHNE4tQWRWX3RzanZqaEJpRjVja0pRdXAxSi0yMEZBZ0dSWWRVQQ?oc=5"
-      },
       {
        "source": "The Register",
        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5"
@@ -2503,9 +2489,27 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Owl OS 1.0 : ce nouveau rival de Kali Linux embarque 275 outils maison sous licence propriétaire",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnVBOWMxUTNFaHRjNE04TVhna0Q4eVQzVC1PdEJuaUpPZG5sUjNmVGpKd0NsLVpIN0dsZk1CWlgtaWY1WFQyd3YtTktBcEw3WHdoMXNsaTVtN2FVanhUcVdrMzZFTFFLcHdZdmo4QkRCcTBhbG5Pc2FvQlV3b3J2bDNWaG5HcE5YNDB6WA?oc=5",
+     "date": "2026-11-24T08:00:00Z",
+     "source": "GoodTechInfo",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Kali Linux tutorial: Manage tools and run security tests",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BaW5vOXlsdnFCc1paQndiVDFrZkxWemtWelhZRWlRblFYcm5iVWJPVW1PQ1RoTzQ3eGZRS19GVE9LYW8zLVZ0NDR3dFNXbVpwYUlGSFA3WE0xR0gxckY2a2ptRTNkYUZ2c2E4?oc=5",
+     "date": "2026-11-23T08:00:00Z",
+     "source": "Hostinger",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -2557,7 +2561,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9565,
+    "stars": 9564,
     "pushed": "2026-12-15T15:44:03Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -3050,7 +3054,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27764,
+    "stars": 27765,
     "pushed": "2026-12-14T07:32:46Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3187,7 +3191,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46910,
+    "stars": 46911,
     "pushed": "2026-12-15T06:59:21Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3381,13 +3385,21 @@
    ],
    "news": [
     {
-     "title": "Is Oracle Giving Up on VirtualBox?",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBScnU0Yk5MT3NXdFdDem9FVlVMM0pyeHFmWnFHMWNaZjZWcHMwNnZIa192WkRFNk1aRTRxcVNuMm9MNDhBRkFnTjNzYTlXSEdjRkJzTzEtYmx5MW9kNEFtY1B1QWluZw?oc=5",
-     "date": "2026-12-15T16:38:48Z",
-     "source": "Linuxiac",
+     "title": "VirtualBox : départs chez Oracle et avenir incertain",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2Y1TmxlX3Y4SF9pV0NwOTVoaW1Za2p1ZUowMTdQSy1BVmpuUVpDUTJqUDY4TkU3Z3pmNmdPVFFOY0hmWlpNR1RXQ3hyRkVvVnhqdzFVX2diMFgyS0JIT3didEREY2hKaDFBeFFqa3V1UjVyRGNtVmVDb3pRLUhyc0FPanduZ0FsSDFOdU41UHVHb0tTVmU5cUticlplNXotcGFtV1VmaFp5WXN4M0dYRjE3NGpadFVERTMxVDBn?oc=5",
+     "date": "2026-12-16T01:01:00Z",
+     "source": "KarloBag.eu",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "also": [
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpHdlRSZEt5d3BWQnotelhTVlgtcG5tcThxbm5IaTlwaHNMQWZYeHgyZDBwd1hNV0JFWFhvbjN5VHV0WVZVNjhic1RLZ2xMclAzQkhvdkdFOWZpRE9tZXlPWldNaHhNdzA4OWozVFBZMEJDa3FmcDhIR0tPMGNTV2I0OEVFLUUwM1g4dGRnUjRqWkh1SkJGWjMyejNoYWlmSHN0T091X0I3TVZTZkRBbExOOFViQmw3NlVBQw?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBScnU0Yk5MT3NXdFdDem9FVlVMM0pyeHFmWnFHMWNaZjZWcHMwNnZIa192WkRFNk1aRTRxcVNuMm9MNDhBRkFnTjNzYTlXSEdjRkJzTzEtYmx5MW9kNEFtY1B1QWluZw?oc=5"
+      },
       {
        "source": "MLQ.ai",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMVgxQVR2ek9HRndXNXJNaWZELWZYUzdxOTdCS3JtZV9DMWNXcVF1eEdUMk0zbmItNi02YmVHenp5MnJQakRDV1VFUHBMQnZVZWFnYUxuTVVwSDNfN3FZNUNvZnlnT3FEdFZTYlhkU1FBVVRFV1oyekRKR21UZUJjOXgzS0J3SG9INWRaWDhvRzM0dEk?oc=5"
@@ -3401,7 +3413,7 @@
        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16aTFkVXdTMENBekdzbzVSeE1XdlJ2ZTQ4RUxUMnVnVGpZZ2dwV0VSdjhoUmxjSWJTejlBNjh3N3dmZkRuUGJzVUpmYmNMYW40TXlkbWxFMFAzVEV0NGJKQTAtWEtwQjJ6Y0c3eg?oc=5"
       }
      ],
-     "new": false
+     "new": true
     },
     {
      "title": "VirtualBox : bientôt la fin du célèbre logiciel de virtualisation ?",
@@ -3420,7 +3432,7 @@
      "url": "https://www.virtualbox.org/wiki/Changelog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3593,7 +3605,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7880,
+    "stars": 7881,
     "pushed": "2026-12-16T00:06:14Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3939,8 +3951,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 27,
-  "news": 83,
-  "new": 1,
+  "news": 84,
+  "new": 2,
   "releases_week": 7
  },
  "history": {
@@ -4890,6 +4902,7 @@
   "https://korben.info/sbox-gratuit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-15",
   "https://github.com/langflow-ai/langflow/releases/tag/v1.14.1": "2026-12-15",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BaW5vOXlsdnFCc1paQndiVDFrZkxWemtWelhZRWlRblFYcm5iVWJPVW1PQ1RoTzQ3eGZRS19GVE9LYW8zLVZ0NDR3dFNXbVpwYUlGSFA3WE0xR0gxckY2a2ptRTNkYUZ2c2E4?oc=5": "2026-12-15",
-  "https://github.com/brave/brave-browser/releases/tag/v1.103.44": "2026-12-16"
+  "https://github.com/brave/brave-browser/releases/tag/v1.103.44": "2026-12-16",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2Y1TmxlX3Y4SF9pV0NwOTVoaW1Za2p1ZUowMTdQSy1BVmpuUVpDUTJqUDY4TkU3Z3pmNmdPVFFOY0hmWlpNR1RXQ3hyRkVvVnhqdzFVX2diMFgyS0JIT3didEREY2hKaDFBeFFqa3V1UjVyRGNtVmVDb3pRLUhyc0FPanduZ0FsSDFOdU41UHVHb0tTVmU5cUticlplNXotcGFtV1VmaFp5WXN4M0dYRjE3NGpadFVERTMxVDBn?oc=5": "2026-12-16"
  }
 }
