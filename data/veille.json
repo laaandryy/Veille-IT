@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:37:17Z",
+ "generated_at": "2026-12-16T05:07:20Z",
  "threats": {
   "posts": [
    {
@@ -457,15 +457,6 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39 – Attacking AI Models with Prompt Injections",
-    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-attacking-ai-models-with-prompt-injections/",
-    "date": "2026-12-15T15:05:40Z",
-    "source": "Hackers-Arise",
-    "summary": "We showed you how to test your LLM endpoint for prompt injection vulnerabilities before deploying it to production. The post Artificial Intelligence (AI) in Cybersecurity, Part 39 – Attacking AI Models with Prompt…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
     "url": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
     "date": "2026-12-15T15:00:04Z",
@@ -534,6 +525,15 @@
     "date": "2026-12-14T20:54:07Z",
     "source": "Cyberattaque.org",
     "summary": "HAIX, fabricant allemand de chaussures professionnelles notamment destinées aux pompiers, aux policiers et aux militaires, confirme une intrusion... L’article HAIX : le fournisseur de chaussures des forces de l’ordre…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "COS Méditerranée : même les anciens bénéficiaires rattrapés par une cyberattaque",
+    "url": "https://www.cyberattaque.org/cos-mediterranee-meme-les-anciens-beneficiaires-rattrapes-par-une-cyberattaque/",
+    "date": "2026-12-14T20:46:04Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le COS Méditerranée, organisme d’action sociale accompagnant des centaines d’entreprises et de collectivités du sud de la France,... L’article COS Méditerranée : même les anciens bénéficiaires rattrapés par une…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -874,7 +874,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24213,
+    "stars": 24215,
     "pushed": "2026-12-16T04:21:44Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1539,7 +1539,7 @@
      "new": false
     }
    ],
-   "news_count": 22,
+   "news_count": 21,
    "links": [
     {
      "label": "Site officiel",
@@ -2061,6 +2061,15 @@
      "new": false
     },
     {
+     "title": "Debian issues kernel update for critical Linux NFS server vulnerability",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdThPd3p5YVprOVI3MkU5V2phX29JQlBlQW1ubjZMUWU1Q3FqbVV2eWp0RnNEVGZHRXN0dlhEa3NPaENkak0wcElvNHRpSU1OeFFLRlNjTW04R0RIc2JieVIzaG9UZV9ad0VEOFBOUVZPVW8wUVdnWllsNl85LWQyaTlIN3ZoNlZiVEtPaEhBY0V5S2dXemNSa19GSlBGaENoZXBCTVdGMA?oc=5",
+     "date": "2026-11-28T08:00:00Z",
+     "source": "CXO Digitalpulse",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Updated Debian 13: 13.8 released",
      "url": "https://www.debian.org/News/2026/20261121",
      "date": "2026-11-21T00:00:00Z",
@@ -2078,18 +2087,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Debian's APT Removing Some Features Due To Advancements In AI Security Discoveries",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XRVhYNGNrMWFmSlFkbU9SRlcya1Q5OUFHQ1ZvSHVWWHl3MVhJeno5NVZFV2ZDRU1DcENGXzRlOU5OVFQwWVN3cld4dFlLWThHa2RLTEdSUElNLUl4ZjdCVWZ2U0xKR3JPWFE?oc=5",
-     "date": "2026-11-19T08:00:00Z",
-     "source": "Phoronix",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -2307,6 +2307,10 @@
      "lang": "fr",
      "also": [
       {
+       "source": "Brief IA",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa3R4TTJTc1JPaXlyQWVoMjg2QlZJTW9IRUhmYzhORE91WFFxcUtFSDdIcmNOZDdwVU9Sb1pGUm1CdXRDRW96VVl2ZXVoWW5VVVJaSTRmWTA1QVVfUDg0SEJHNE4tQWRWX3RzanZqaEJpRjVja0pRdXAxSi0yMEZBZ0dSWWRVQQ?oc=5"
+      },
+      {
        "source": "The Register",
        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5"
       }
@@ -2390,21 +2394,6 @@
      "source": "Pasquale Pillitteri",
      "summary": "",
      "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Shelly 3.4.2 Arch Linux Package Manager Expands TUI Mouse Support",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5",
-     "date": "2026-11-26T08:00:00Z",
-     "source": "Linuxiac",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGpZZWtxWGxEaFFzd2hiTEF2bXRETnh3LUFrdENGc0pFY05UNmtnaWVNYUx1cDVqX3RLN3luMUNoM0RPS2J2VlI3R2g4Z2VVNjhFZnRnakpPZ0g3UWFoXzUxVF9zeVZQTjR5UU5kTVRpY2VxSHNZdzJJb1pxV3NMaTlfRHdCSG1XbzBfVnJ0bUkwSG4zZlNJamtDXzk?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -3172,7 +3161,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46913,
+    "stars": 46914,
     "pushed": "2026-12-15T06:59:21Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3226,7 +3215,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40866,
+    "stars": 40873,
     "pushed": "2026-12-16T00:27:24Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3366,9 +3355,9 @@
    ],
    "news": [
     {
-     "title": "VirtualBox has a new release, but it might not have a future",
+     "title": "VirtualBox has a new release, but does it have a future?",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRdUtweXdlWXBQMjZraDUxYkgyVGFTRFgzWXUxZVJNMG45SklDdjI0Y09oTHR4RVpvbFlheWZWQkY5RjJzZEhEZFhkekpBWGhadk13RG0zUVRIS0pkVEIybHJYSW85MVV1NmVKSEU2bzg2WHg2cktqX9IBfkFVX3lxTE9TUFc2V1V5dkFtNy1IM3VZYzNBYzJHN295ZkV0ZFllSWd6NmRJNUdXd2wtN3BxbXFtcW04LTBjTV9nLWg1ODZaS0EtbFZqbzNWbVRsdGZpeUtBQVZrYVFWYVNtczBhUzJ1WmtudDdVZTJSdlZwb21ZWC1HWU52Zw?oc=5",
-     "date": "2026-12-16T00:06:51Z",
+     "date": "2026-12-16T01:52:33Z",
      "source": "OMG! Ubuntu",
      "summary": "",
      "lang": "en",
@@ -3503,7 +3492,7 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24494,
-    "pushed": "2026-12-16T04:03:59Z",
+    "pushed": "2026-12-16T04:57:33Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3595,7 +3584,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7881,
-    "pushed": "2026-12-16T02:44:59Z",
+    "pushed": "2026-12-16T04:57:40Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3700,7 +3689,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5017,
+    "stars": 5018,
     "pushed": "2026-12-12T17:43:15Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3894,7 +3883,7 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 27,
-  "news": 83,
+  "news": 82,
   "new": 3,
   "releases_week": 7
  },
