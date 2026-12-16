@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-16T20:07:10Z",
+ "generated_at": "2026-12-16T20:37:09Z",
  "threats": {
   "posts": [
+   {
+    "title": "Rhode Island Novelty",
+    "group": "play",
+    "date": "2026-12-16T21:15:10Z",
+    "country": null,
+    "sector": null,
+    "url": "topic.php?id=uUVVpvjiATXkQO",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Ardian",
     "group": "whitearmor",
@@ -291,16 +301,6 @@
     "url": "https://www.ransomlook.io/leak/intersolutions/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "aerasmedical.com",
-    "group": "memory hole",
-    "date": "2026-12-16T19:10:22Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/memory%20hole",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 200,
@@ -309,7 +309,7 @@
   "groups": [
    {
     "name": "2027 dataleaks",
-    "count": 53
+    "count": 52
    },
    {
     "name": "n0n",
@@ -332,11 +332,11 @@
     "count": 6
    },
    {
-    "name": "vortex",
+    "name": "play",
     "count": 5
    },
    {
-    "name": "emperador",
+    "name": "vortex",
     "count": 5
    }
   ],
@@ -857,7 +857,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24236,
-    "pushed": "2026-12-16T19:20:45Z",
+    "pushed": "2026-12-16T20:21:11Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -900,6 +900,10 @@
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXdXQXZXS2JfaUExMXpvWmZVSFVZOUdFa1MwOFRBdVhSdnlJOTIxdlVNUl8xdTBfalNGam1mVV9va3NEbzlOVjZpb1ZtLTFYYmRESk9ucnZsWjcyajhnMXhRMXp6emJpdDRLWmVWVW5TTVpBWE8xZTFrZW5vQjMwdkI1OF8yUkVLb3R6UnNfdExuRTdSNnJjRXNKVi0zVms1ZklNTkFSNkZ6R1FRcHc?oc=5"
+      },
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcDJUUlFJSUdNdTUyZ2FPQjgxZ2x1QkI3TXoxN21OQjdpZGdQTlRwQnFkRmVYdF9VdTBtTjlIN0RWMXh6a05ub3ItN0JhVS11UVBkY3J5RlotbE42MWl5UjVKc3BFSGxVX0NYcFZMendmSk16VG9BQnhwY3VGMXZNWl9B?oc=5"
       },
       {
        "source": "Korben",
@@ -1170,7 +1174,7 @@
    "repo": "ollama/ollama",
    "repo_meta": {
     "stars": 190395,
-    "pushed": "2026-12-16T19:57:10Z",
+    "pushed": "2026-12-16T20:32:59Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1287,7 +1291,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157337,
-    "pushed": "2026-12-16T19:58:23Z",
+    "pushed": "2026-12-16T20:28:09Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1991,12 +1995,18 @@
      "new": false
     },
     {
-     "title": "Debian 13 with GNOME runs on iPad Pro 2020 (A12Z) via tethered boot exploit",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5",
+     "title": "Debian 13 avec GNOME fonctionne sur un iPad Pro 2020 (A12Z) grâce à un exploit de démarrage par connexion filaire",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUUVkWFJNX2IyY0FvRTlfbzJiM1hUNXREV3ZkZEp3RmZRbHYtLU0tcGdhS09tbEttd19lbXZhd1hXYzhPSGRzRHVMeHl0WkhWUnhxQXRmcmdDRmxIZm5rLXY4bElOeUdKUEQtZDNPS1JrWjZ0OUdDWkMwbzg0QlkwdnA5WktTMkxyNVZrdXkyZ01teUdVcWxuQTdHR3g1Z0lPZ0huVF9zbzMxclJCMHBCdTZBX2VWQVgwb0lxS0dHUjZsTzU3anMyU0dmYVRBaDBISnNuQ1JMdlAzNzg?oc=5",
      "date": "2026-12-13T03:10:45Z",
      "source": "news.lavx.hu",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2429,25 +2439,16 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Hostinger",
-     "summary": "",
-     "lang": "en",
-     "new": true
     }
    ],
-   "news_count": 2,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2708,9 +2709,9 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3NEcWpOZTlxT2RFVjRuSlViMzR6ZmJNMmV4ZDZlXzIzaUxtQ0NvM1FqUDQ2cEFHUUItT2EwMmNqZUJqXzlDVG5WTk9vSV82UVBTbXNVVkhpTUdyd1lXVlgxU0RRQjFvdk9hbVRRSW0wZG45dXVfT2NvTV9wemNFNGl1c0JjUi02QnpIMkJmYzJ5cDJMTW9uSUYxa0FzUkhDbTJKZFRxWHBORWNLWnUtQ0xOVFNKODNOVlZqdHVPdUU0TjhJalU4UEU1cFl6TEEzRlQ0QlFtcTFXdFZtVUVxWGxUVjQ?oc=5",
-     "date": "2026-12-09T18:10:37Z",
-     "source": "The Detroit News",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
+     "date": "2026-12-09T18:03:40Z",
+     "source": "The Columbus Dispatch",
      "summary": "",
      "lang": "en",
      "new": false
@@ -2990,7 +2991,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27776,
+    "stars": 27778,
     "pushed": "2026-12-16T14:35:18Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3182,7 +3183,7 @@
    "repo": "tailscale/tailscale",
    "repo_meta": {
     "stars": 40933,
-    "pushed": "2026-12-16T19:54:59Z",
+    "pushed": "2026-12-16T20:15:55Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3435,7 +3436,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24505,
+    "stars": 24507,
     "pushed": "2026-12-16T16:04:35Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3514,7 +3515,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7883,
-    "pushed": "2026-12-16T19:45:40Z",
+    "pushed": "2026-12-16T20:13:38Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3876,8 +3877,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 80,
-  "new": 15,
+  "news": 79,
+  "new": 14,
   "releases_week": 9
  },
  "history": {
