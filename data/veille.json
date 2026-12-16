@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:37:12Z",
+ "generated_at": "2026-12-16T04:07:10Z",
  "threats": {
   "posts": [
    {
@@ -813,15 +813,6 @@
      "new": false
     },
     {
-     "title": "Une petite faim ? Vous pouvez commander à manger directement depuis Discord",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG0zQWJJYXIzcUtzN2xJNUlLOGEzQmZHbHR6MmV6dVpyc05DUEdxcDlaTUtCQ092WThTZ0dMdnpYUzdsZDZDWEdGN3FOU3lLTGliaWVTdWdoc0cyUWt6VDNERUFpMDI0VUcwZG1YaUIzU3hLOHQ2c21nRWV5eVU2dEV4ZVVGemFmNzBQMk50bFhBUTZTU3hhUTBKNzJ6SFdnNEZaZUwyT1o?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Gamewave",
-     "summary": "",
-     "lang": "fr",
-     "new": true
-    },
-    {
      "title": "McDonald's lands on Discord to deliver burgers to players mid-game",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2NYaUxyTlo4dGxpbzlGcy0zaVIzSXF3MFMtMTF3dG9HWDVEM2drSWlCTmdKVjdiTnRPaThfZ0J1cU9CV2t6MlhFUktTeXlOUkpSZzJIaU4yX1RpQ3BUMVNsV2NyQUYtMEhLSkFQYkVZQ2I1VEtLNTVpVktTRWRVdlZucWdPdGRLcUtDeVJURUVmMkd4TDJETG1SQzhzbVdxUVE?oc=5",
      "date": "2026-11-21T08:00:00Z",
@@ -831,14 +822,14 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -885,7 +876,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24210,
+    "stars": 24211,
     "pushed": "2026-12-16T03:21:32Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1207,7 +1198,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190311,
+    "stars": 190316,
     "pushed": "2026-12-16T02:32:17Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1247,6 +1238,15 @@
      "new": false
     },
     {
+     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
+     "date": "2026-12-10T18:50:37Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
      "date": "2026-12-10T15:10:57Z",
@@ -1280,8 +1280,8 @@
      "new": false
     },
     {
-     "title": "Ollama GUI tutorial: How to set up and use Ollama with Open WebUI",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YQTNvMksza0pMaEJJN1kxRFRicGtNMjhEYXlpZU1ZNzZLVlF5ZVUwdUoxbkJrNFpRSjFJbDFtOUhvT3NReHJIRlBSTEVOT2RTbFJEUGtmcUpieXJBWE5ZWFk1RDJlbk9OSjdz?oc=5",
+     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -1289,13 +1289,13 @@
      "also": [
       {
        "source": "Hostinger",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOVE5OURGaVpZZjFsRElMN2k4SUQtV0VZVUVGdzF0NHZrYjZ4bFZseG51Zmt5UXlIWnNFNThQbjV6c3RBRlJkVTcwOWpwV3laNHRLVWR0b1VMYXA0aDFDRE40bmxTVjV1ZGV3?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QbEM1WXlLX0w0a3hHaEpJVWkyYUc4SGJuM1FfY3F5SEU2dFJDMzFoM2J3Qmg3MGtoVXlqZ1RCRUVNcG9WVU1JcjZMSGhyT01Ma3NhdFJ1ZHhYQ1l1SUsyMVJoUGNTODVRWGNv?oc=5"
       }
      ],
-     "new": false
+     "new": true
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1306,7 +1306,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1324,8 +1324,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157302,
-    "pushed": "2026-12-16T03:32:11Z",
+    "stars": 157301,
+    "pushed": "2026-12-16T04:00:32Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1497,15 +1497,6 @@
      "new": false
     },
     {
-     "title": "La faille de Docker (CVE-2026-34040) permet de contourner les contrôles de sécurité et de prendre le contrôle des hôtes",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd0l4bHlpUUlJT20xdTRqc3dBeGZaQmxuMldKTlgwd202Z3JycHo5VlVBRUo4SnpQU0lCSV8xOUVqWk9mSzJIZkRCbzV3Y1FUWjQ4azlGZGN3RWdkWXZBX2VYd1ItbXJPRlZ0YTNUQlFYd3ZPQ0V5WXd6aXR5SmRaUVo1dlJDWmV3cllPSzZGc05PVHJYVFFoQVJ3cURoVW9JUXBoaHV4VHo3S3dPNFpOX2VGSHBROUxhS25BUTJQLWdqNWxJUDZzM0lFX0ZkWDFJVXNlLWpVR1VYbjdBeHVJRlQ3V2MwRGw0TFhmeUU0ZGJMNDA?oc=5",
-     "date": "2026-12-14T08:00:00Z",
-     "source": "eSecurity Planet",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Ito.ai is Joining Docker",
      "url": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
      "date": "2026-12-09T15:00:00Z",
@@ -1541,6 +1532,15 @@
      "new": false
     },
     {
+     "title": "Docker and the move to post-quantum cryptography",
+     "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+     "date": "2026-12-04T18:07:50Z",
+     "source": "docker.com",
+     "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
+     "official": true,
+     "new": false
+    },
+    {
      "title": "Docker patches Java4Shell and the NGINX HTTP/2 with Docker Hardened Images",
      "url": "https://www.docker.com/blog/docker-patches-java4shell-and-the-nginx-http-2-with-docker-hardened-images/",
      "date": "2026-11-19T17:38:08Z",
@@ -1550,7 +1550,7 @@
      "new": false
     }
    ],
-   "news_count": 23,
+   "news_count": 22,
    "links": [
     {
      "label": "Site officiel",
@@ -2072,15 +2072,6 @@
      "new": false
     },
     {
-     "title": "Debian issues kernel update for critical Linux NFS server vulnerability",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdThPd3p5YVprOVI3MkU5V2phX29JQlBlQW1ubjZMUWU1Q3FqbVV2eWp0RnNEVGZHRXN0dlhEa3NPaENkak0wcElvNHRpSU1OeFFLRlNjTW04R0RIc2JieVIzaG9UZV9ad0VEOFBOUVZPVW8wUVdnWllsNl85LWQyaTlIN3ZoNlZiVEtPaEhBY0V5S2dXemNSa19GSlBGaENoZXBCTVdGMA?oc=5",
-     "date": "2026-11-28T08:00:00Z",
-     "source": "CXO Digitalpulse",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Updated Debian 13: 13.8 released",
      "url": "https://www.debian.org/News/2026/20261121",
      "date": "2026-11-21T00:00:00Z",
@@ -2098,9 +2089,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Debian's APT Removing Some Features Due To Advancements In AI Security Discoveries",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XRVhYNGNrMWFmSlFkbU9SRlcya1Q5OUFHQ1ZvSHVWWHl3MVhJeno5NVZFV2ZDRU1DcENGXzRlOU5OVFQwWVN3cld4dFlLWThHa2RLTEdSUElNLUl4ZjdCVWZ2U0xKR3JPWFE?oc=5",
+     "date": "2026-11-19T08:00:00Z",
+     "source": "Phoronix",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2183,6 +2183,10 @@
       {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2tPbkQwY2xubTAtSnMxczJlNDFrTlhGRVJVLXp5RFF3YmZMS3hDQzJObUNNR3YtNF9FYlVPTXJnX1Bxc09rOTlGZ1ktc3FaRXBXM3dMNlBfbW1VZ0xFRGM0UlVwRVVrQ0FxYzItZ0VEdm94RUJVREdfWnZHV0F4Yld3NC1lWDdfMllyVGRBU3FBSHlaMmhVV3BHUXNJNjJwb1VIVEZDcw?oc=5"
+      },
+      {
+       "source": "Hardware Busters",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT1Z6bGV0WEZ1UmcwOGFWSjQyZEw3cXl1RWpmNEtUZHVZSDlEdks1aDhpX1lMOW0wS2lCblpZX2JOMEw1U01RcUJMYTNQTzJOckIzQnhja0tuaU4xcUp0dUl1djBobXVFWlpfM0RNVGVCemNER1FaYUFkTGJ5TUdVbVBQYU42ZU55Vi1JWEwzbEV3OW9SSVhVZy0wa05aZGF5cHZZcWlsYVEtUWx0SjlBcGRnakhpWmJO?oc=5"
       },
       {
        "source": "Phoronix",
@@ -2313,6 +2317,10 @@
      "summary": "",
      "lang": "fr",
      "also": [
+      {
+       "source": "Brief IA",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa3R4TTJTc1JPaXlyQWVoMjg2QlZJTW9IRUhmYzhORE91WFFxcUtFSDdIcmNOZDdwVU9Sb1pGUm1CdXRDRW96VVl2ZXVoWW5VVVJaSTRmWTA1QVVfUDg0SEJHNE4tQWRWX3RzanZqaEJpRjVja0pRdXAxSi0yMEZBZ0dSWWRVQQ?oc=5"
+      },
       {
        "source": "The Register",
        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5"
@@ -2468,8 +2476,27 @@
    "repo": null,
    "repo_meta": null,
    "releases": [],
-   "news": [],
-   "news_count": 0,
+   "news": [
+    {
+     "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
+     "date": "2026-12-06T08:30:32Z",
+     "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Owl OS 1.0 : ce nouveau rival de Kali Linux embarque 275 outils maison sous licence propriétaire",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnVBOWMxUTNFaHRjNE04TVhna0Q4eVQzVC1PdEJuaUpPZG5sUjNmVGpKd0NsLVpIN0dsZk1CWlgtaWY1WFQyd3YtTktBcEw3WHdoMXNsaTVtN2FVanhUcVdrMzZFTFFLcHdZdmo4QkRCcTBhbG5Pc2FvQlV3b3J2bDNWaG5HcE5YNDB6WA?oc=5",
+     "date": "2026-11-24T02:28:48Z",
+     "source": "GoodTechInfo",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    }
+   ],
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -2521,7 +2548,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9565,
+    "stars": 9566,
     "pushed": "2026-12-15T15:44:03Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -3151,7 +3178,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46912,
+    "stars": 46913,
     "pushed": "2026-12-15T06:59:21Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3205,7 +3232,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40863,
+    "stars": 40866,
     "pushed": "2026-12-16T00:27:24Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3345,13 +3372,17 @@
    ],
    "news": [
     {
-     "title": "VirtualBox : départs chez Oracle et avenir incertain",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2Y1TmxlX3Y4SF9pV0NwOTVoaW1Za2p1ZUowMTdQSy1BVmpuUVpDUTJqUDY4TkU3Z3pmNmdPVFFOY0hmWlpNR1RXQ3hyRkVvVnhqdzFVX2diMFgyS0JIT3didEREY2hKaDFBeFFqa3V1UjVyRGNtVmVDb3pRLUhyc0FPanduZ0FsSDFOdU41UHVHb0tTVmU5cUticlplNXotcGFtV1VmaFp5WXN4M0dYRjE3NGpadFVERTMxVDBn?oc=5",
-     "date": "2026-12-16T01:01:00Z",
-     "source": "KarloBag.eu",
+     "title": "VirtualBox has a new release, but it might not have a future",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRdUtweXdlWXBQMjZraDUxYkgyVGFTRFgzWXUxZVJNMG45SklDdjI0Y09oTHR4RVpvbFlheWZWQkY5RjJzZEhEZFhkekpBWGhadk13RG0zUVRIS0pkVEIybHJYSW85MVV1NmVKSEU2bzg2WHg2cktqX9IBfkFVX3lxTE9TUFc2V1V5dkFtNy1IM3VZYzNBYzJHN295ZkV0ZFllSWd6NmRJNUdXd2wtN3BxbXFtcW04LTBjTV9nLWg1ODZaS0EtbFZqbzNWbVRsdGZpeUtBQVZrYVFWYVNtczBhUzJ1WmtudDdVZTJSdlZwb21ZWC1HWU52Zw?oc=5",
+     "date": "2026-12-16T00:06:51Z",
+     "source": "OMG! Ubuntu",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "also": [
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2Y1TmxlX3Y4SF9pV0NwOTVoaW1Za2p1ZUowMTdQSy1BVmpuUVpDUTJqUDY4TkU3Z3pmNmdPVFFOY0hmWlpNR1RXQ3hyRkVvVnhqdzFVX2diMFgyS0JIT3didEREY2hKaDFBeFFqa3V1UjVyRGNtVmVDb3pRLUhyc0FPanduZ0FsSDFOdU41UHVHb0tTVmU5cUticlplNXotcGFtV1VmaFp5WXN4M0dYRjE3NGpadFVERTMxVDBn?oc=5"
+      },
       {
        "source": "KarloBag.eu",
        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpHdlRSZEt5d3BWQnotelhTVlgtcG5tcThxbm5IaTlwaHNMQWZYeHgyZDBwd1hNV0JFWFhvbjN5VHV0WVZVNjhic1RLZ2xMclAzQkhvdkdFOWZpRE9tZXlPWldNaHhNdzA4OWozVFBZMEJDa3FmcDhIR0tPMGNTV2I0OEVFLUUwM1g4dGRnUjRqWkh1SkJGWjMyejNoYWlmSHN0T091X0I3TVZTZkRBbExOOFViQmw3NlVBQw?oc=5"
@@ -3477,8 +3508,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24493,
-    "pushed": "2026-12-16T00:04:07Z",
+    "stars": 24494,
+    "pushed": "2026-12-16T04:03:59Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3675,7 +3706,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5015,
+    "stars": 5017,
     "pushed": "2026-12-12T17:43:15Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3915,7 +3946,7 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 27,
-  "news": 81,
+  "news": 83,
   "new": 4,
   "releases_week": 7
  },
@@ -4870,6 +4901,8 @@
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2Y1TmxlX3Y4SF9pV0NwOTVoaW1Za2p1ZUowMTdQSy1BVmpuUVpDUTJqUDY4TkU3Z3pmNmdPVFFOY0hmWlpNR1RXQ3hyRkVvVnhqdzFVX2diMFgyS0JIT3didEREY2hKaDFBeFFqa3V1UjVyRGNtVmVDb3pRLUhyc0FPanduZ0FsSDFOdU41UHVHb0tTVmU5cUticlplNXotcGFtV1VmaFp5WXN4M0dYRjE3NGpadFVERTMxVDBn?oc=5": "2026-12-16",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QbEM1WXlLX0w0a3hHaEpJVWkyYUc4SGJuM1FfY3F5SEU2dFJDMzFoM2J3Qmg3MGtoVXlqZ1RCRUVNcG9WVU1JcjZMSGhyT01Ma3NhdFJ1ZHhYQ1l1SUsyMVJoUGNTODVRWGNv?oc=5": "2026-12-16",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUkNWbUYtQXRRek5mTWRsemV6U1NvR3NNUVkwbnBvQ04zdW5DRXhzak9odTFVZUlBY1dVTlctSHRjNkFjSHdPWEtTWlNQMUpINUQycXctcnhvUjBxcXRGUzE4Q25Sd3NLYlRPX0JjOVB3VWdyVk9rbnVNeDF6Vkx3UWhrN2hBZw?oc=5": "2026-12-16",
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG0zQWJJYXIzcUtzN2xJNUlLOGEzQmZHbHR6MmV6dVpyc05DUEdxcDlaTUtCQ092WThTZ0dMdnpYUzdsZDZDWEdGN3FOU3lLTGliaWVTdWdoc0cyUWt6VDNERUFpMDI0VUcwZG1YaUIzU3hLOHQ2c21nRWV5eVU2dEV4ZVVGemFmNzBQMk50bFhBUTZTU3hhUTBKNzJ6SFdnNEZaZUwyT1o?oc=5": "2026-12-16"
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG0zQWJJYXIzcUtzN2xJNUlLOGEzQmZHbHR6MmV6dVpyc05DUEdxcDlaTUtCQ092WThTZ0dMdnpYUzdsZDZDWEdGN3FOU3lLTGliaWVTdWdoc0cyUWt6VDNERUFpMDI0VUcwZG1YaUIzU3hLOHQ2c21nRWV5eVU2dEV4ZVVGemFmNzBQMk50bFhBUTZTU3hhUTBKNzJ6SFdnNEZaZUwyT1o?oc=5": "2026-12-16",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5": "2026-12-16",
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRdUtweXdlWXBQMjZraDUxYkgyVGFTRFgzWXUxZVJNMG45SklDdjI0Y09oTHR4RVpvbFlheWZWQkY5RjJzZEhEZFhkekpBWGhadk13RG0zUVRIS0pkVEIybHJYSW85MVV1NmVKSEU2bzg2WHg2cktqX9IBfkFVX3lxTE9TUFc2V1V5dkFtNy1IM3VZYzNBYzJHN295ZkV0ZFllSWd6NmRJNUdXd2wtN3BxbXFtcW04LTBjTV9nLWg1ODZaS0EtbFZqbzNWbVRsdGZpeUtBQVZrYVFWYVNtczBhUzJ1WmtudDdVZTJSdlZwb21ZWC1HWU52Zw?oc=5": "2026-12-16"
  }
 }
