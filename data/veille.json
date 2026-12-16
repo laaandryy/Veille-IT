@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-16T11:07:13Z",
+ "generated_at": "2026-12-16T11:37:16Z",
  "threats": {
   "posts": [
+   {
+    "title": "Uwharrie Capital",
+    "group": "qilin",
+    "date": "2026-12-16T12:16:35Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=030f3c8a-b095-4d01-8577-a5a821d3e091",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "balderip.com",
+    "group": "2027 dataleaks",
+    "date": "2026-12-16T12:16:06Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/leak/balderip/",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Hoglund & Mrozik, P.L.L.C.",
     "group": "aurora",
@@ -43,34 +63,37 @@
     "source": "RansomLook"
    },
    {
-    "title": "Aereo Leste",
-    "group": "rhysida",
-    "date": "2026-12-16T08:15:37Z",
+    "title": "cc*****l.com",
+    "group": "everstake",
+    "date": "2026-12-16T07:35:27Z",
     "country": null,
-    "sector": null,
-    "url": "archive.php?company=339",
+    "sector": "Not Found",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Y2MqKioqKmwuY29tQGV2ZXJzdGFrZQ==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
-    "title": "cc***l.com",
-    "group": "everstake",
-    "date": "2026-12-16T08:15:12Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/about/announcement/72e2ad84-8d92-4c6a-aa1b-17e41bae30c7/",
+    "title": "Aereo Leste",
+    "group": "rhysida",
+    "date": "2026-12-16T07:14:23Z",
+    "country": "BR",
+    "sector": "Transportation",
+    "domain": "aereoleste.com.br",
+    "url": "https://www.ransomware.live/id/QWVyZW8gTGVzdGVAcmh5c2lkYQ==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "C.R. Laurence Co., Inc.",
-    "group": "vortex",
-    "date": "2026-12-16T07:14:42Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/c/60",
+    "group": "Vortex",
+    "date": "2026-12-16T07:01:24Z",
+    "country": "US",
+    "sector": "Manufacturing",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Qy5SLiBMYXVyZW5jZSBDby4sIEluYy5AVm9ydGV4",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "BIONIQ HEALTH",
@@ -289,33 +312,11 @@
     "url": "https://www.ransomware.live/id/QXZpb25pY3MgVGVzdCAmIEFuYWx5c2lzIENvcnBvcmF0aW9uQGluY3JhbnNvbQ==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "BirdDog Media",
-    "group": "Spirals",
-    "date": "2026-12-15T21:25:32Z",
-    "country": null,
-    "sector": "Technology",
-    "domain": "birddogmedia.com",
-    "url": "https://www.ransomware.live/id/QmlyZERvZyBNZWRpYUBTcGlyYWxz",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "megapalacehotel.com",
-    "group": "Gorgona",
-    "date": "2026-12-15T21:21:42Z",
-    "country": "MX",
-    "sector": "Hospitality",
-    "domain": "megapalacehotel.com",
-    "url": "https://www.ransomware.live/id/bWVnYXBhbGFjZWhvdGVsLmNvbUBHb3Jnb25h",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 171,
+  "week_total": 170,
   "week_capped": true,
-  "sample": 171,
+  "sample": 170,
   "groups": [
    {
     "name": "brain cipher",
@@ -327,7 +328,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 15
+    "count": 16
    },
    {
     "name": "gorgona",
@@ -390,87 +391,6 @@
   ],
   "news": [
    {
-    "title": "Oracle24Shell : une faille critique passée inaperçue pendant 24 ans permet de pirater les serveurs Oracle sans mot de passe",
-    "url": "https://www.cyberattaque.org/oracle24shell-cve-2026-127507-faille-critique-oracle/",
-    "date": "2026-12-16T10:45:59Z",
-    "source": "Cyberattaque.org",
-    "summary": "Il aura fallu 24 ans pour découvrir une vulnérabilité critique permettant de prendre le contrôle à distance d’un... L’article Oracle24Shell : une faille critique passée inaperçue pendant 24 ans permet de pirater les…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque chez Scalingo : les clés d’accès aux services de ses clients dérobées",
-    "url": "https://www.cyberattaque.org/cyberattaque-chez-scalingo-les-cles-dacces-aux-services-de-ses-clients-derobees/",
-    "date": "2026-12-16T07:08:46Z",
-    "source": "Cyberattaque.org",
-    "summary": "Quatre mois après une première cyberattaque ayant exposé les données de 90 000 personnes, l’hébergeur cloud français Scalingo... L’article Cyberattaque chez Scalingo : les clés d’accès aux services de ses clients…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Face au risque de cyberguerre, le Canada demande à sa population de constituer des réserves",
-    "url": "https://www.cyberattaque.org/face-au-risque-de-cyberguerre-le-canada-demande-a-sa-population-de-constituer-des-reserves/",
-    "date": "2026-12-16T05:46:46Z",
-    "source": "Cyberattaque.org",
-    "summary": "Conserver de l’argent liquide, imprimer ses documents importants, constituer des réserves pour au moins 72 heures et prévoir... L’article Face au risque de cyberguerre, le Canada demande à sa population de constituer…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque chez Yotpo : les données des clients de milliers de marques menacées",
-    "url": "https://www.cyberattaque.org/cyberattaque-chez-yotpo-les-donnees-des-clients-de-milliers-de-marques-menacees/",
-    "date": "2026-12-15T21:30:00Z",
-    "source": "Cyberattaque.org",
-    "summary": "Librairies, cosmétiques, lingerie, compléments alimentaires : les notifications de fuite de données se multiplient à travers le monde... L’article Cyberattaque chez Yotpo : les données des clients de milliers de…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Darjeeling : les achats de lingerie de ses clientes exposés après une cyberattaque",
-    "url": "https://www.cyberattaque.org/darjeeling-les-achats-de-lingerie-de-ses-clientes-exposes-apres-une-cyberattaque/",
-    "date": "2026-12-15T21:13:04Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le détail des achats effectués auprès de Darjeeling figure parmi les données compromises lors d’une cyberattaque visant l’un... L’article Darjeeling : les achats de lingerie de ses clientes exposés après une…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cdiscount victime d’une cyberattaque : les mots de passe de ses clients dérobés",
-    "url": "https://www.cyberattaque.org/cdiscount-victime-dune-cyberattaque-les-mots-de-passe-de-ses-clients-derobes/",
-    "date": "2026-12-15T21:01:25Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le géant français du commerce en ligne Cdiscount informe ses clients d’une cyberattaque ayant permis la possible interception... L’article Cdiscount victime d’une cyberattaque : les mots de passe de ses clients dérobés…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque chez Nurtik : près de 300 destinations touristiques menacées",
-    "url": "https://www.cyberattaque.org/cyberattaque-chez-nurtik-pres-de-300-destinations-touristiques-menacees/",
-    "date": "2026-12-15T19:36:48Z",
-    "source": "Cyberattaque.org",
-    "summary": "À quelques jours des vacances de Noël, une cyberattaque visant un prestataire informatique du secteur touristique français entraîne... L’article Cyberattaque chez Nurtik : près de 300 destinations touristiques menacées…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Trend Micro victime d’une cyberattaque : les mots de passe de son portail partenaires dérobés",
-    "url": "https://www.cyberattaque.org/trend-micro-victime-dune-cyberattaque-via-la-faille-microsoft-nemesiis/",
-    "date": "2026-12-15T17:37:06Z",
-    "source": "Cyberattaque.org",
-    "summary": "Trend Micro, éditeur de solutions de cybersécurité basé à Tokyo, confirme ce mardi 15 décembre 2026 le vol... L’article Trend Micro victime d’une cyberattaque : les mots de passe de son portail partenaires dérobés est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cotral Lab : le géant français de la protection auditive ferme son extranet après une cyberattaque",
-    "url": "https://www.cyberattaque.org/cotral-lab-le-geant-francais-de-la-protection-auditive-ferme-son-extranet-apres-une-cyberattaque/",
-    "date": "2026-12-15T15:11:24Z",
-    "source": "Cyberattaque.org",
-    "summary": "Cotral Lab, leader mondial de la fabrication de protections auditives sur mesure pour les professionnels, confirme avoir été... L’article Cotral Lab : le géant français de la protection auditive ferme son extranet…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39 – Attacking AI Models with Prompt Injections",
     "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-attacking-ai-models-with-prompt-injections/",
     "date": "2026-12-15T15:05:40Z",
@@ -489,24 +409,6 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "NIS2 : après 789 jours de retard, la France adopte enfin sa loi sur la cybersécurité",
-    "url": "https://www.cyberattaque.org/nis2-apres-789-jours-de-retard-la-france-adopte-enfin-sa-loi-sur-la-cybersecurite/",
-    "date": "2026-12-15T14:39:10Z",
-    "source": "Cyberattaque.org",
-    "summary": "Il aura fallu attendre 789 jours après l’échéance fixée par l’Union européenne. Ce mardi 15 décembre 2026, le... L’article NIS2 : après 789 jours de retard, la France adopte enfin sa loi sur la cybersécurité est apparu…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "FLOA Bank : les IBAN de clients de la filiale de BNP Paribas dérobés lors d’une cyberattaque",
-    "url": "https://www.cyberattaque.org/floa-bank-les-iban-de-clients-de-la-filiale-de-bnp-paribas-derobes-lors-dune-cyberattaque/",
-    "date": "2026-12-15T12:33:09Z",
-    "source": "Cyberattaque.org",
-    "summary": "Après la BRED Banque Populaire, Socram Banque et la Banque Delubac, c’est au tour de FLOA, spécialiste du... L’article FLOA Bank : les IBAN de clients de la filiale de BNP Paribas dérobés lors d’une cyberattaque est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "NIS2 et fuites de données : ce que change le texte",
     "url": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
     "date": "2026-12-15T10:41:15Z",
@@ -516,11 +418,110 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Gucci et Prada visés par une cyberattaque : les pirates réclament près d’un million de dollars",
-    "url": "https://www.cyberattaque.org/gucci-et-prada-vises-par-une-cyberattaque-les-pirates-reclament-pres-dun-million-de-dollars/",
-    "date": "2026-12-15T10:37:56Z",
-    "source": "Cyberattaque.org",
-    "summary": "Deux des plus grandes maisons de luxe italiennes sont visées par des revendications de cyberattaques ce mardi 15... L’article Gucci et Prada visés par une cyberattaque : les pirates réclament près d’un million de…",
+    "title": "Une vidéo pornographique publiée sur l’ENT d’un collège",
+    "url": "https://www.zataz.com/ecole-outil-video/",
+    "date": "2026-12-15T10:16:54Z",
+    "source": "Zataz",
+    "summary": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! Cet article Une vidéo pornographique publiée sur l’ENT d’un collège est apparu…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+    "date": "2026-12-15T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Rançongiciel Akira, une opération vise ses hébergeurs",
+    "url": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/",
+    "date": "2026-12-14T17:44:50Z",
+    "source": "Zataz",
+    "summary": "L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis. Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Network Forensics: Detecting AI-Driven Intrusions with Agentic Attack Detection Rules",
+    "url": "https://hackers-arise.com/network-forensics-detecting-ai-driven-intrusions-with-agentic-attack-detection-rules/",
+    "date": "2026-12-14T15:14:42Z",
+    "source": "Hackers-Arise",
+    "summary": "Learn how to detect intrusions carried out using agentic AI frameworks (ARTEX, CyberStrikeAI, Hermes, etc.) and import detection rules into your security platform. The post Network Forensics: Detecting AI-Driven…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Main Square d’Arras, gare aux arnaques",
+    "url": "https://www.zataz.com/main-square-darras-gare-aux-arnaques/",
+    "date": "2026-12-14T14:01:04Z",
+    "source": "Zataz",
+    "summary": "Main Square d’Arras, gare aux arnaques. ZATAZ vous décortique la conversation entre un escroc et une maman qui souhaite des billets. Cet article Main Square d’Arras, gare aux arnaques est apparu en premier sur…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Réseaux sociaux avant 15 ans : le projet français relancé",
+    "url": "https://www.zataz.com/reseaux-sociaux-avant-15-ans-le-projet-francais-relance/",
+    "date": "2026-12-14T13:18:49Z",
+    "source": "Zataz",
+    "summary": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans. Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Des jeux vidéo pour ralentir les cyberattaques par agent IA",
+    "url": "https://www.zataz.com/agent-ia-jeu-video/",
+    "date": "2026-12-14T11:14:17Z",
+    "source": "Zataz",
+    "summary": "Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin. Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Piratage de l’OM et du RN : le pirate était déjà en prison !",
+    "url": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/",
+    "date": "2026-12-14T09:27:11Z",
+    "source": "Zataz",
+    "summary": "Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées. Cet article Piratage de l’OM et du RN : le pirate était déjà en prison ! est apparu en premier sur…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "France / Algérie : un pirate revendique des vols de données",
+    "url": "https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/",
+    "date": "2026-12-14T08:47:54Z",
+    "source": "Zataz",
+    "summary": "Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud. Cet article France / Algérie : un pirate revendique des vols de données est apparu en premier…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+    "url": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+    "date": "2026-12-13T07:32:24Z",
+    "source": "Zataz",
+    "summary": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -870,8 +871,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24227,
-    "pushed": "2026-12-16T10:20:58Z",
+    "stars": 24229,
+    "pushed": "2026-12-16T11:20:36Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -900,15 +901,6 @@
    ],
    "news": [
     {
-     "title": "As Notion Circles the Drain, This is Why Obsidian Still Wins for Me | by Michael Swengel | Dec, 2026",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZmhFVDRBdDNDTXV3bzRGTmN4UV96SmRpNDJ3M2hMbk1iaW13Q0NiSEFWUWVIZ01Lc2hFQWdNQnFtSVlod1lhd291bjAyZUNlaS16UE93cHZSOEVqTDR6Mk5IcXVrTFQ0aGFXTDA2d2pkNTFJQVdyZWVad1g5MXVJRnlnTXYwTWlNMGFtUWU2VGZLVG9ZMkNSbUIzMEZGUzRNbHZZbl8yZ0xPMjAydkVtS1BKOHk?oc=5",
-     "date": "2026-12-13T07:32:26Z",
-     "source": "Medium",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Obsidian donne des skills aux agents IA, mais l’accès au coffre reste sensible",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZUZZUkh1b2JxWjNfLVVyX29pbkFqSkViamtTb1dMZHd6c01aWVF4cTA0THBxU1JsbjI1Z1lCMGlZazVwMFhTUmpnaXlibGtDQ3N5bGRJWW1vUFlEbTJUdFl4eUxxRHJoUzhvaHdUSHB1UGlrTkxmLXVacXJqeWZBWlZySFhvMFU?oc=5",
      "date": "2026-11-29T08:00:00Z",
@@ -921,22 +913,14 @@
        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZlFwakt2TmhBRUVBaE1uc0lWcjJ5N3VxR0JEcEktTmRHcW0xOUZyR2hQaWVwcFZWX2RBamRNczUwVFBOby1XQ0pZanM5dlBzeDlJUXlrRjJDNENmMmZWenlNRHk3WWZvUDM5dFFBM3NtUU9KZkgzZEpvRXd0U0E2VG9JS3pOZ2d5d040Ql9IbUVlQm5yeTc2a296cHNrMDAxaUF2YlZaMmdVZVVXcWJCYkQ2ZzgyaDk1Wk5odnVoZXg2RUo4SXZlWXdkWW9EU28?oc=5"
       },
       {
-       "source": "Notebookcheck",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXdXQXZXS2JfaUExMXpvWmZVSFVZOUdFa1MwOFRBdVhSdnlJOTIxdlVNUl8xdTBfalNGam1mVV9va3NEbzlOVjZpb1ZtLTFYYmRESk9ucnZsWjcyajhnMXhRMXp6emJpdDRLWmVWVW5TTVpBWE8xZTFrZW5vQjMwdkI1OF8yUkVLb3R6UnNfdExuRTdSNnJjRXNKVi0zVms1ZklNTkFSNkZ6R1FRcHc?oc=5"
-      },
-      {
        "source": "Korben",
        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vSkZDY0xQX2k4N2lTSXN0RVNzSktxWmZPZzJ6Y1VwT3NUXzNuTmpvbnZNaWRoN2l0OXlfWHJ3eks1cnFyTnM1ZjZOcWliRml2WHZuNVlPQkdaNVFkR0JR?oc=5"
-      },
-      {
-       "source": "Korben",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tUEpQYVlIbzBzSTE2bFdUZlM2bUdhWXdGblctRFR4UkIwUG1mOXF4OEMxRVJBSTZncUZHS2k1QlhnbnBkSVp4dXVTcmQwZFdVdmpEYnloQzh3Y3FpOFhTQllDSEJkY2ZNX240TlRJQk0?oc=5"
       }
      ],
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -1192,8 +1176,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190345,
-    "pushed": "2026-12-16T09:02:34Z",
+    "stars": 190347,
+    "pushed": "2026-12-16T11:23:09Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1309,7 +1293,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157319,
+    "stars": 157320,
     "pushed": "2026-12-16T04:00:32Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1482,15 +1466,6 @@
      "new": false
     },
     {
-     "title": "La faille de Docker (CVE-2026-34040) permet de contourner les contrôles de sécurité et de prendre le contrôle des hôtes",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd0l4bHlpUUlJT20xdTRqc3dBeGZaQmxuMldKTlgwd202Z3JycHo5VlVBRUo4SnpQU0lCSV8xOUVqWk9mSzJIZkRCbzV3Y1FUWjQ4azlGZGN3RWdkWXZBX2VYd1ItbXJPRlZ0YTNUQlFYd3ZPQ0V5WXd6aXR5SmRaUVo1dlJDWmV3cllPSzZGc05PVHJYVFFoQVJ3cURoVW9JUXBoaHV4VHo3S3dPNFpOX2VGSHBROUxhS25BUTJQLWdqNWxJUDZzM0lFX0ZkWDFJVXNlLWpVR1VYbjdBeHVJRlQ3V2MwRGw0TFhmeUU0ZGJMNDA?oc=5",
-     "date": "2026-12-14T08:00:00Z",
-     "source": "eSecurity Planet",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Ito.ai is Joining Docker",
      "url": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
      "date": "2026-12-09T15:00:00Z",
@@ -1515,6 +1490,15 @@
      "date": "2026-12-04T18:07:50Z",
      "source": "docker.com",
      "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
+     "official": true,
+     "new": false
+    },
+    {
+     "title": "Announcing Docker VMM GA",
+     "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
+     "date": "2026-12-01T14:07:23Z",
+     "source": "docker.com",
+     "summary": "Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.",
      "official": true,
      "new": false
     },
@@ -1701,6 +1685,18 @@
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaS1lTm5sM0d1R2czeFFmVkpLcGZoNFRjZkNTQmJSNUNUR2R2bUt2Vml1TGl6NHhEN3JuNUNLbkhtYzl2RU1pMWdSLXhnOTRERlFYdEhMdVJkM2JDdFZkTmdBME8wQ2diVFgtS1NGUzFLWWdPVm9vbmpsUGt5LURHLWhOdTQ1M3pnUVhCWFBwQ1FiT1h5eVE?oc=5"
       },
       {
+       "source": "SOC Prime",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTEJVQTk3bEVydFZTMmhxLWVYTmxULWZJT3FITWI3bGM0eTRHbjBPRnFXNFVHN2RUVlJFTWp5ZE0yWlZXTkpfa1pUdnRxTTFOT09fdktrRE95STFNVE5makNadV92UjhLUXhPcE9RaVp1dnhhd0NBTzNHYUoxeG90bDkyc2pkVFBIUXF4WWxyWmY2cEM2azVvRXg1WHBwLUhkNlRGcV9vVmpzRXdpQVR6U2dnbjN2eVFOTVFFaFpLUQ?oc=5"
+      },
+      {
+       "source": "SOC Prime",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDlxSDZwNENob3lmMkVVc19qZUc3VE8yVkwxZnN2RDk2NTkyVE1qOTk5ckU3SS03UEdlZnY2LUdlaHotT3dORnYzN1pGaVFFNDZUTUo3OHZCQmJPUXFabGZLTGpnMkR5bm1kYjBjSU9QUkY5MGVyUkZhYjl3ZDd5WEtEaUEwWUc4ckhSVXV6djhZdkx0SEZzWDg3aW8zTlU?oc=5"
+      },
+      {
+       "source": "CCB Belgium",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmJNRWFOY0lfUzdjM19MWV91NXQwN01wa3RvbDU5d0pEZUs3cmlMQVdPaFZyZWtXcFFXM1p1cV9mcmZnTlJfSEgzQXJReEpuYXZ4V25OU1EtY25NSF90clVxOUFmTExPNWRpWWlUa0hCdGk0em90R2NydjBLZ2Zaa0RFWTdFRER2SloxdWl2dGpHS0VYVkNvOW1EYw?oc=5"
+      },
+      {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRC1yUGZ2SHAydXo1eGRCSGhPalFOZ2QxNzJ5cVl3NnJLUUhWdFNLR0FJdUhXaVhRZDVhTzU0d0l5UEU2M0YxSlB1VXRid2Mxa2NteTRLbkREZjJOWUpIZTJtOUJRSGZaMFBWbE9peFN3UE1KQUE5ZE9lT1Q3azNCa1B5bm1sTllYQ0RGdWJJQXFHWG0zQkREVXlXVkl1Zw?oc=5"
       },
@@ -1711,14 +1707,6 @@
       {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LUUR1ald1RTNwODktUFF2WFd4SDkxX3pobThJZ3d6WEhyOFZ6QmllaUUybEl0UGR4ZWQ4WDA3dFk5djZfeXdwZGhDWjc4cENQRGJqTGRQa1g1RFRUT1VQSjRsd0xjU0poUWVr?oc=5"
-      },
-      {
-       "source": "SecurityWeek",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPenFyTXotbWdKTzQtbDZEMEJmVldnZjZVUlVCeHQ2ZkJUVXFVdGZUeXpsZ0RTWU9TWlNsWTg1eURXUk9TbXJXWGZYbFhiMTZxcFRvTHNaaVd6cWZ3RzV3d1pISzRJX3luQXJDa3RwU1B3djR5UDZGNHRLcmxnaEtCbjBicDJkQlZtcDJua2pIY3I1X1V5eDFkdnlrMVI0TTTSAaQBQVVfeXFMTzE3ZHM1bE5FVGJVTk9qMDJlUWlzNWg0cGpZd0NTemIzUGFsSUVYc2swRlk5WVU0ZUJ6RDZqdzM1SzFRa0piSkxLVkg5ZldHMWhQY2xHVm43ekVJVUNLUjBsR2RlU1VFWWtLMF9TOHc0Rk84SFNvQjlnUkZoRGpjbEo3RHVqaTVOM1hmdjE5ZXVPaTc2Z1Zadi1pR29DUmphMnQ3Z18?oc=5"
-      },
-      {
-       "source": "Security Affairs",
-       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSW5ZeTBBWWd6a01CNWxtWW1oY1VhbFA5Rkw4dEQtRGg5Q3lROWMxZnVaVDh5cm01UE5iU1RyNFRJM1Atc1lRMzBzT3lTeWt6VVJpdzZxVVZXaVlSM2JJcGJGLWRoeTZfelM5dE9tX2I3T0lNcnc4Z3c5Mm9DdklWaHRCZktjVlhrNzRaT3M1VFVoaS1mbmNCLV9iZVFFcnRZWXR2LVVpTDRHVi1DbFQtdmQ2SkRpOVBGZXdBSHFFOGtBVFBQX08wWUFJT2FBMzV5SzZleFQ1azBza1VhT2t3RjUtY21FVTNFdkt0UnZScWRYQkl2bl9ONVUtUXJQZ0pibVRZWmJRUDFOQnVVQTh5QzJqc1VOSFB5alZjR1U5Ni3SAaYCQVVfeXFMTXFUV2FKWmo0RjNwYkdFOENuVkJTelR1bUxsOE5NMDlhbUhMSFJ6NWN3ODdSQXlsS0xLUXBDcnJQWlZiMkJmTm9wdk5yNTVDdVZMQjdRTVlJTTlBdDV2ekRmWk5UbHB1R1pBLWZ0R1lteDhhSTg2U0JMXzFvc1ZIOTRieG9mU3liVjlqMUlqM3UyaXVtMVFVYjR4TWtFM2hlcjMxLUZGZ0llSThJTllvNE1oekdXZGtFdTVLRUJhMndTbHROZnRmWmczQ25CQXNUMDNSVXQ1amNJRU9JaVNhUWh3TXhaTV9NOXdrMzZJaUlVaGFzWmRLWWxtWEdJS0ZsUE5ZNmFYcDJqb1QzZlZ6SzJnYi1laFNTdTJRX25BdGx6dEJNUWln?oc=5"
       },
       {
        "source": "The Register",
@@ -1739,6 +1727,14 @@
       {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90YkZtMkJ6VE95Q2dDamw0RGgxZ3YxWXJYWXAtWVpDNTZvdWUtMUFvSGRUVEV1b3M1R3pYbWRaQ2hzVU9nLUxBMEVnZEFtUWtacVNOVmFHSW9lS2lMcWdxRDNmR01POFMweEZnRVNPNkZzTExHTGtlQUFaSQ?oc=5"
+      },
+      {
+       "source": "THE ELEC, Korea Electronics Industry Media",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XSUNDWUs1NnJGaDVlcUh6aHk5SzVKOUtnMFAwQmJ6bFBMNlo1QzItUDd1dlFtc28ySnAwRzlXMGx6NVlyRmtWenJyWDJDdkhUV2c1U2szRGoydzVVS2pvME5fNDdHRDA?oc=5"
+      },
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnhDazRCWVNWOTNVWVJ0U1A2azRBaEs1YzR2cmpRNTFNQmItVUZ5cXF3S1hyOFFYaDRzTXphOUxYN3lUT2kzcFZqc3JoeklyTVFoOG5YclEtQTAzdm13NXB1X2pib3FZdTZPYXp3bU1QWmZON0x5VzlpTG1zQVllRmF4eUQxU2VaN3NlOG8tMHNvdFloaXo4?oc=5"
       }
      ],
      "new": false
@@ -2183,10 +2179,6 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHZkNXBRcElVMWN2V0pOVTE1VjdtUkNQRU1FVXgzcWRFTU9TeHhodlVoZ1VyOGlIWUJINXdES0o0QnNLYWdaZThMbUo0X2g5bmpQTExBUndHNU9adWZua2N6MXVWeGo2cmhRZE5Zd3R4RXVTa2pnd0wxbDAxVFJZakpGZ2F2U2VacGZRSGowNjFEcW5HbEc1OWVRWXJYNEZycC1wMkZBU0lBWUNHbXloQ1RR?oc=5"
       },
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
-      },
-      {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
       },
@@ -2310,16 +2302,6 @@
      "new": false
     },
     {
-     "title": "Le fabricant de protections auditives Alpine victime d’une cyberattaque sur sa boutique en ligne",
-     "url": "https://www.cyberattaque.org/alpine-les-donnees-des-clients-de-sa-boutique-en-ligne-derobees-lors-dune-cyberattaque/",
-     "date": "2026-12-14T20:10:16Z",
-     "source": "Cyberattaque.org",
-     "summary": "Il n’était même pas nécessaire d’avoir effectué un achat pour être concerné. Alpine Hearing Protection, spécialiste des protections... L’article Le fabricant de protections auditives Alpine victime d’une cyberattaque…",
-     "reference": true,
-     "ref_kind": "cyber",
-     "new": false
-    },
-    {
      "title": "Alpine Linux autorise les contributions assistées par IA",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2JsZFpmYXUzMFBXM3VvN1RPYkd6dnd3QmxCaVhMMFV5Wng5SU5EM2VMREFIUVZyOGhfUUY4NG1TSTZVVF9DdTZnUTNLMDVlWlE2a3dCNUtIRzFvTmh4eU9QNGFtdGZ5aTdwcTJkdnJUZjA2RTVESUYta2M3T2xab0R3UkgyVjNSbmY0bUMyNFo?oc=5",
      "date": "2026-12-08T13:21:08Z",
@@ -2359,7 +2341,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -2475,6 +2457,15 @@
    "releases": [],
    "news": [
     {
+     "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
+     "date": "2026-12-06T08:30:32Z",
+     "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Owl OS 1.0 : ce nouveau rival de Kali Linux embarque 275 outils maison sous licence propriétaire",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnVBOWMxUTNFaHRjNE04TVhna0Q4eVQzVC1PdEJuaUpPZG5sUjNmVGpKd0NsLVpIN0dsZk1CWlgtaWY1WFQyd3YtTktBcEw3WHdoMXNsaTVtN2FVanhUcVdrMzZFTFFLcHdZdmo4QkRCcTBhbG5Pc2FvQlV3b3J2bDNWaG5HcE5YNDB6WA?oc=5",
      "date": "2026-11-24T08:00:00Z",
@@ -2482,9 +2473,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Kali Linux tutorial: Manage tools and run security tests",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BaW5vOXlsdnFCc1paQndiVDFrZkxWemtWelhZRWlRblFYcm5iVWJPVW1PQ1RoTzQ3eGZRS19GVE9LYW8zLVZ0NDR3dFNXbVpwYUlGSFA3WE0xR0gxckY2a2ptRTNkYUZ2c2E4?oc=5",
+     "date": "2026-11-23T08:00:00Z",
+     "source": "Hostinger",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -2537,7 +2537,7 @@
    "repo": "git-for-windows/git",
    "repo_meta": {
     "stars": 9566,
-    "pushed": "2026-12-15T15:44:03Z",
+    "pushed": "2026-12-16T11:22:45Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
    },
@@ -2717,6 +2717,16 @@
    "releases": [],
    "news": [
     {
+     "title": "Ransomwares et VMware Tools - Verrouillez d'abord l'ESXi",
+     "url": "https://korben.info/vmware-faille-ransomware-cisa.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+     "date": "2026-12-16T11:09:34Z",
+     "source": "Korben",
+     "summary": "La CISA range une faille VMware Tools de 2023 parmi celles utilisées par des ransomwares. Elle exige déjà un compte d'administration de l'ESXi, donc c'est l'hyperviseur qu'il faut verrouiller en priorité.",
+     "reference": true,
+     "ref_kind": "it",
+     "new": true
+    },
+    {
      "title": "Red Hat élargit la migration des VM à Hyper-V",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
      "date": "2026-12-15T09:37:31Z",
@@ -2764,14 +2774,14 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3166,7 +3176,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46920,
+    "stars": 46923,
     "pushed": "2026-12-16T10:25:47Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3220,7 +3230,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40906,
+    "stars": 40908,
     "pushed": "2026-12-16T00:27:24Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3505,7 +3515,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24500,
+    "stars": 24501,
     "pushed": "2026-12-16T04:57:33Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3598,7 +3608,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7881,
-    "pushed": "2026-12-16T11:01:17Z",
+    "pushed": "2026-12-16T11:22:36Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3924,8 +3934,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 83,
-  "new": 9,
+  "news": 84,
+  "new": 10,
   "releases_week": 7
  },
  "history": {
@@ -4890,6 +4900,7 @@
   "https://ubuntu.com//blog/ubuntu-summit-26-10-is-a-wrap-heres-to-27-04": "2026-12-16",
   "https://korben.info/firefox-script-installation-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-16",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNy1LVGRDb2cyaTRHWW9BdURmd2I0M2k5QjVVY3BOMEJfX0xqblhOUW9LSE10eEZ6bVpqSUczMjJ4dzZ3ZHl3Y0o4ZGhDVjJka3JSMDFiN3NZc095a0s5dVZMOHd3WVBzQjF1MHpfNjYzWkE1NnhiVkwxbkVld0RuOFdGaFhLakQ0Unc?oc=5": "2026-12-16",
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5": "2026-12-16"
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5": "2026-12-16",
+  "https://korben.info/vmware-faille-ransomware-cisa.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-16"
  }
 }
