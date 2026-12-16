@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:37:10Z",
+ "generated_at": "2026-12-16T16:07:19Z",
  "threats": {
   "posts": [
    {
@@ -303,9 +303,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 178,
+  "week_total": 177,
   "week_capped": true,
-  "sample": 178,
+  "sample": 177,
   "groups": [
    {
     "name": "2027 dataleaks",
@@ -379,15 +379,6 @@
    "ransomware.live"
   ],
   "news": [
-   {
-    "title": "Command and Control (C2): Nukerat – C2 for Advanced Red Team Operations",
-    "url": "https://hackers-arise.com/command-and-control-c2-nukerat-c2-for-advanced-red-team-operations/",
-    "date": "2026-12-16T15:33:45Z",
-    "source": "Hackers-Arise",
-    "summary": "We covered Nukerat, a new Command and Control (C2) framework featuring BOFs, AI assistance, and an MCP server. The post Command and Control (C2): Nukerat – C2 for Advanced Red Team Operations first appeared on Hackers…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
    {
     "title": "Cyberattaque : le spécialiste des cadeaux CadoMaestro alerte ses clients",
     "url": "https://www.cyberattaque.org/cyberattaque-le-specialiste-des-cadeaux-cadomaestro-alerte-ses-clients/",
@@ -506,11 +497,20 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39 – Attacking AI Models with Prompt Injections",
-    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-attacking-ai-models-with-prompt-injections/",
-    "date": "2026-12-15T15:05:40Z",
-    "source": "Hackers-Arise",
-    "summary": "We showed you how to test your LLM endpoint for prompt injection vulnerabilities before deploying it to production. The post Artificial Intelligence (AI) in Cybersecurity, Part 39 – Attacking AI Models with Prompt…",
+    "title": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
+    "url": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
+    "date": "2026-12-15T15:00:04Z",
+    "source": "Zataz",
+    "summary": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "NIS2 : après 789 jours de retard, la France adopte enfin sa loi sur la cybersécurité",
+    "url": "https://www.cyberattaque.org/nis2-apres-789-jours-de-retard-la-france-adopte-enfin-sa-loi-sur-la-cybersecurite/",
+    "date": "2026-12-15T14:39:10Z",
+    "source": "Cyberattaque.org",
+    "summary": "Il aura fallu attendre 789 jours après l’échéance fixée par l’Union européenne. Ce mardi 15 décembre 2026, le... L’article NIS2 : après 789 jours de retard, la France adopte enfin sa loi sur la cybersécurité est apparu…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -851,7 +851,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24233,
+    "stars": 24234,
     "pushed": "2026-12-16T15:20:35Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1155,7 +1155,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190364,
+    "stars": 190371,
     "pushed": "2026-12-16T14:42:06Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1272,8 +1272,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157328,
-    "pushed": "2026-12-16T14:21:45Z",
+    "stars": 157329,
+    "pushed": "2026-12-16T16:03:47Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1405,7 +1405,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72389,
+    "stars": 72388,
     "pushed": "2026-12-16T14:54:55Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1445,15 +1445,6 @@
      "new": false
     },
     {
-     "title": "La faille de Docker (CVE-2026-34040) permet de contourner les contrôles de sécurité et de prendre le contrôle des hôtes",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd0l4bHlpUUlJT20xdTRqc3dBeGZaQmxuMldKTlgwd202Z3JycHo5VlVBRUo4SnpQU0lCSV8xOUVqWk9mSzJIZkRCbzV3Y1FUWjQ4azlGZGN3RWdkWXZBX2VYd1ItbXJPRlZ0YTNUQlFYd3ZPQ0V5WXd6aXR5SmRaUVo1dlJDWmV3cllPSzZGc05PVHJYVFFoQVJ3cURoVW9JUXBoaHV4VHo3S3dPNFpOX2VGSHBROUxhS25BUTJQLWdqNWxJUDZzM0lFX0ZkWDFJVXNlLWpVR1VYbjdBeHVJRlQ3V2MwRGw0TFhmeUU0ZGJMNDA?oc=5",
-     "date": "2026-12-14T08:00:00Z",
-     "source": "eSecurity Planet",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Ito.ai is Joining Docker",
      "url": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
      "date": "2026-12-09T15:00:00Z",
@@ -1477,6 +1468,15 @@
      "date": "2026-12-01T14:07:23Z",
      "source": "docker.com",
      "summary": "Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.",
+     "official": true,
+     "new": false
+    },
+    {
+     "title": "Prove your AI agent guardrails work",
+     "url": "https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/",
+     "date": "2026-11-25T16:57:00Z",
+     "source": "docker.com",
+     "summary": "Coding agents can reach more than their task needs. See how Docker AI Governance controls network, filesystem, credential, and MCP access, then test it.",
      "official": true,
      "new": false
     },
@@ -1745,16 +1745,16 @@
      "new": false
     },
     {
-     "title": "Linux : comment connaître la version du noyau",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2ltQkNLTUZOMHVtbUZOcUNvX2UxSGVsN3ZOSG9EYUpIdnUtYktuOXJ3c1dWMEdkUWp6dXJfT0hKRVU0NS1KTzRCOElQbFBzY2xMdW43NFUzR05nbEZ3Nl9oVGtJLXhrb2thTVdXS1dkbmE2YWNlLUZYWDI5Nk9UMw?oc=5",
-     "date": "2026-12-01T11:36:56Z",
-     "source": "JustGeek",
+     "title": "Linux Kernel: PCIe Patch Speeds Up Initialization by 20%",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEx5YlJ3d1dsWWpyelhQY0JDYVQyQVl1WU9jemx2bE02QU5fUi1nbFlWc0JHTFFaT1A4eU8wcElkTEI1eDItOXFrNExhLTJQOTM2dWZXZHNJbG81UDRVeXphdnFWV3d0YnNxVzVTWXlTeGY0ZFlrOWRmeF9JeHFoYVVKd290VjM4b2c?oc=5",
+     "date": "2026-12-02T05:00:00Z",
+     "source": "igor´sLAB",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "new": false
     }
    ],
-   "news_count": 23,
+   "news_count": 24,
    "links": [
     {
      "label": "Site officiel",
@@ -1964,6 +1964,10 @@
       {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUpqZFlNZGRaSlR3N3RycFdKZ3FMVlFJcVJmQTMzdHdHcU1LR2o4X3NoQ3RkZTQ3WjFLVW04MUgwNzg0bmowamxIcWtuSkxJREJBak9GTlRBNDNiOEZTR2taUkdiVjRocGdXX1BLTEp2N24ycEQzWkJGWWtUcWg0dUtmSU5ncGc0R2xmdk1TSkI3enpfdENVaWZkY0JITzdhSmtz?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Kc2QtSGE3dVFBWWtxeVRCaHVDak9FYnFZRWpRay0tcVZRQ0pHR1dTMFJKb0NoVFZ2NkhTUExzVnhGZi0yaGNXYmlnSC1GWVZ2cjJhM2JFaUtBYVpVbS1QTGZ0eFQ?oc=5"
       }
      ],
      "new": false
@@ -2347,21 +2351,6 @@
      "new": false
     },
     {
-     "title": "Shelly 3.4.2 Arch Linux Package Manager Expands TUI Mouse Support",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5",
-     "date": "2026-11-26T08:00:00Z",
-     "source": "Linuxiac",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGpZZWtxWGxEaFFzd2hiTEF2bXRETnh3LUFrdENGc0pFY05UNmtnaWVNYUx1cDVqX3RLN3luMUNoM0RPS2J2VlI3R2g4Z2VVNjhFZnRnakpPZ0g3UWFoXzUxVF9zeVZQTjR5UU5kTVRpY2VxSHNZdzJJb1pxV3NMaTlfRHdCSG1XbzBfVnJ0bUkwSG4zZlNJamtDXzk?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Shelly 3.4 GUI Package Manager for Arch Linux Introduces Firmware Updates",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzhiSFRvdGRqeHplbXlUYjJiREtYLXJaTGxFa2VXVHpuLVdvM1Riby1XM2NwOU5melBCRUZMZE91U2dLREZ1dVpvNVpzejBEb29Dd25CamRkZE41UnBtWU5YcUlWdDZfdDNkblJ5dkoyQmxqc0s3RG81c1ZtUVJMUjFJLWU4OWdlaEF2SXdGM1YtVDZRYk5Wd2VvVQ?oc=5",
      "date": "2026-11-19T08:00:00Z",
@@ -2419,21 +2408,30 @@
     {
      "title": "Owl OS 1.0 : ce nouveau rival de Kali Linux embarque 275 outils maison sous licence propriétaire",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnVBOWMxUTNFaHRjNE04TVhna0Q4eVQzVC1PdEJuaUpPZG5sUjNmVGpKd0NsLVpIN0dsZk1CWlgtaWY1WFQyd3YtTktBcEw3WHdoMXNsaTVtN2FVanhUcVdrMzZFTFFLcHdZdmo4QkRCcTBhbG5Pc2FvQlV3b3J2bDNWaG5HcE5YNDB6WA?oc=5",
-     "date": "2026-11-24T02:28:48Z",
+     "date": "2026-11-24T08:00:00Z",
      "source": "GoodTechInfo",
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Kali Linux tutorial: Manage tools and run security tests",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
+     "date": "2026-11-23T08:00:00Z",
+     "source": "Hostinger",
+     "summary": "",
+     "lang": "en",
+     "new": true
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3108,7 +3106,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46928,
+    "stars": 46930,
     "pushed": "2026-12-16T10:25:47Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3162,8 +3160,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40918,
-    "pushed": "2026-12-16T15:37:07Z",
+    "stars": 40920,
+    "pushed": "2026-12-16T15:51:48Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3310,6 +3308,10 @@
      "lang": "en",
      "also": [
       {
+       "source": "www.cyberkendra.com",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNWhVb2pYamcyMUZYZW5KSEdUbGtZOC1rSFFpN3hYSk9yajRpVF9XU2pVelg0MlVSOWNUOXg0dXU0WmNZWk5fcnM5bW5udzhpM1puVjN6VjIxQlVsSEdfQzBVb2pTQzh6dlpORElOSWJTRUpGMHdxWF96Tm9wSzAxTHk3NXpkb2M?oc=5"
+      },
+      {
        "source": "next.ink",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5"
       },
@@ -3444,19 +3446,26 @@
   {
    "name": "Brave",
    "installed": "lastest",
-   "latest_version": "v1.103.46",
+   "latest_version": "v1.103.47",
    "version_status": "latest",
-   "effective_version": "v1.103.46",
+   "effective_version": "v1.103.47",
    "eol": null,
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24503,
-    "pushed": "2026-12-16T12:34:11Z",
+    "pushed": "2026-12-16T16:04:35Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
    "releases": [
+    {
+     "version": "v1.103.47",
+     "tag": "v1.103.47",
+     "date": null,
+     "url": "https://github.com/brave/brave-browser/releases/tag/v1.103.47",
+     "new": true
+    },
     {
      "version": "v1.103.46",
      "tag": "v1.103.46",
@@ -3469,13 +3478,6 @@
      "tag": "v1.103.45",
      "date": null,
      "url": "https://github.com/brave/brave-browser/releases/tag/v1.103.45",
-     "new": true
-    },
-    {
-     "version": "v1.103.44",
-     "tag": "v1.103.44",
-     "date": null,
-     "url": "https://github.com/brave/brave-browser/releases/tag/v1.103.44",
      "new": true
     }
    ],
@@ -3543,8 +3545,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7882,
-    "pushed": "2026-12-16T14:53:26Z",
+    "stars": 7883,
+    "pushed": "2026-12-16T16:04:00Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3775,7 +3777,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -3871,7 +3873,7 @@
   "exploited": 5,
   "cves_critical": 28,
   "news": 79,
-  "new": 16,
+  "new": 17,
   "releases_week": 8
  },
  "history": {
@@ -4844,6 +4846,7 @@
   "https://github.com/mullvad/mullvadvpn-app/releases/tag/android/2026.14": "2026-12-16",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajlQR1VqMWRkRHpMcTVvaUdkRUFXLVJsY1IydGkyMnp5czZlUWEyNTZBamtGNlNQMVQ4ZUZyN21Vd0FkekE1TkhhTVlyTUF0Tm90UUZrN200RUI0MlhFUl9tLUxRbHh1c3lWWnpjQTU2ZVJhaUpsbU1za2FkcDNTTEJsakpLWkJuZUhYYXN1Z0Q2OWZZbThGN2U2cXUyRjFJSC12TTNNMy1nMnlSSlA1Nm8yZUlxUy1nUkN1MA?oc=5": "2026-12-16",
   "https://tailscale.com/blog/vibe-coding-app-tailscale-sharing": "2026-12-16",
-  "https://tailscale.com/blog/vibe-coding-lm-studio-local-models": "2026-12-16"
+  "https://tailscale.com/blog/vibe-coding-lm-studio-local-models": "2026-12-16",
+  "https://github.com/brave/brave-browser/releases/tag/v1.103.47": "2026-12-16"
  }
 }
