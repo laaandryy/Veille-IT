@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:07:20Z",
+ "generated_at": "2026-12-16T05:37:13Z",
  "threats": {
   "posts": [
    {
@@ -457,6 +457,15 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39 – Attacking AI Models with Prompt Injections",
+    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-attacking-ai-models-with-prompt-injections/",
+    "date": "2026-12-15T15:05:40Z",
+    "source": "Hackers-Arise",
+    "summary": "We showed you how to test your LLM endpoint for prompt injection vulnerabilities before deploying it to production. The post Artificial Intelligence (AI) in Cybersecurity, Part 39 – Attacking AI Models with Prompt…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
     "url": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
     "date": "2026-12-15T15:00:04Z",
@@ -525,15 +534,6 @@
     "date": "2026-12-14T20:54:07Z",
     "source": "Cyberattaque.org",
     "summary": "HAIX, fabricant allemand de chaussures professionnelles notamment destinées aux pompiers, aux policiers et aux militaires, confirme une intrusion... L’article HAIX : le fournisseur de chaussures des forces de l’ordre…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "COS Méditerranée : même les anciens bénéficiaires rattrapés par une cyberattaque",
-    "url": "https://www.cyberattaque.org/cos-mediterranee-meme-les-anciens-beneficiaires-rattrapes-par-une-cyberattaque/",
-    "date": "2026-12-14T20:46:04Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le COS Méditerranée, organisme d’action sociale accompagnant des centaines d’entreprises et de collectivités du sud de la France,... L’article COS Méditerranée : même les anciens bénéficiaires rattrapés par une…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -874,8 +874,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24215,
-    "pushed": "2026-12-16T04:21:44Z",
+    "stars": 24217,
+    "pushed": "2026-12-16T05:21:02Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1196,7 +1196,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190321,
+    "stars": 190324,
     "pushed": "2026-12-16T04:24:06Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1278,7 +1278,7 @@
      "also": [
       {
        "source": "Hostinger",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOVE5OURGaVpZZjFsRElMN2k4SUQtV0VZVUVGdzF0NHZrYjZ4bFZseG51Zmt5UXlIWnNFNThQbjV6c3RBRlJkVTcwOWpwV3laNHRLVWR0b1VMYXA0aDFDRE40bmxTVjV1ZGV3?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5"
       }
      ],
      "new": false
@@ -1313,7 +1313,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157302,
+    "stars": 157306,
     "pushed": "2026-12-16T04:00:32Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1539,7 +1539,7 @@
      "new": false
     }
    ],
-   "news_count": 21,
+   "news_count": 22,
    "links": [
     {
      "label": "Site officiel",
@@ -2061,15 +2061,6 @@
      "new": false
     },
     {
-     "title": "Debian issues kernel update for critical Linux NFS server vulnerability",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdThPd3p5YVprOVI3MkU5V2phX29JQlBlQW1ubjZMUWU1Q3FqbVV2eWp0RnNEVGZHRXN0dlhEa3NPaENkak0wcElvNHRpSU1OeFFLRlNjTW04R0RIc2JieVIzaG9UZV9ad0VEOFBOUVZPVW8wUVdnWllsNl85LWQyaTlIN3ZoNlZiVEtPaEhBY0V5S2dXemNSa19GSlBGaENoZXBCTVdGMA?oc=5",
-     "date": "2026-11-28T08:00:00Z",
-     "source": "CXO Digitalpulse",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Updated Debian 13: 13.8 released",
      "url": "https://www.debian.org/News/2026/20261121",
      "date": "2026-11-21T00:00:00Z",
@@ -2086,6 +2077,15 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVBCaTA5QzRqVmFnSzNNaHlVckU4MUtKV2RtMG5KNWkyMFVVWHNPZ0V5aFM5d1d5SDN1YW5RRW9yLU9oTlpKQ0tZSENQYjd2TTdKWmhsSnpYWWN6TjFmVVlvWElmOHV1cGIzWGVvZmxnZmM5blJNbTRYbkVjSnlid2IwNXZDVzg1YkVLa2VvWE5rTV9icG0tWg?oc=5"
       }
      ],
+     "new": false
+    },
+    {
+     "title": "Debian's APT Removing Some Features Due To Advancements In AI Security Discoveries",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XRVhYNGNrMWFmSlFkbU9SRlcya1Q5OUFHQ1ZvSHVWWHl3MVhJeno5NVZFV2ZDRU1DcENGXzRlOU5OVFQwWVN3cld4dFlLWThHa2RLTEdSUElNLUl4ZjdCVWZ2U0xKR3JPWFE?oc=5",
+     "date": "2026-11-19T08:00:00Z",
+     "source": "Phoronix",
+     "summary": "",
+     "lang": "en",
      "new": false
     }
    ],
@@ -2307,10 +2307,6 @@
      "lang": "fr",
      "also": [
       {
-       "source": "Brief IA",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa3R4TTJTc1JPaXlyQWVoMjg2QlZJTW9IRUhmYzhORE91WFFxcUtFSDdIcmNOZDdwVU9Sb1pGUm1CdXRDRW96VVl2ZXVoWW5VVVJaSTRmWTA1QVVfUDg0SEJHNE4tQWRWX3RzanZqaEJpRjVja0pRdXAxSi0yMEZBZ0dSWWRVQQ?oc=5"
-      },
-      {
        "source": "The Register",
        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5"
       }
@@ -2394,6 +2390,21 @@
      "source": "Pasquale Pillitteri",
      "summary": "",
      "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Shelly 3.4.2 Arch Linux Package Manager Expands TUI Mouse Support",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5",
+     "date": "2026-11-26T08:00:00Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGpZZWtxWGxEaFFzd2hiTEF2bXRETnh3LUFrdENGc0pFY05UNmtnaWVNYUx1cDVqX3RLN3luMUNoM0RPS2J2VlI3R2g4Z2VVNjhFZnRnakpPZ0g3UWFoXzUxVF9zeVZQTjR5UU5kTVRpY2VxSHNZdzJJb1pxV3NMaTlfRHdCSG1XbzBfVnJ0bUkwSG4zZlNJamtDXzk?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -3215,7 +3226,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40873,
+    "stars": 40875,
     "pushed": "2026-12-16T00:27:24Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3491,7 +3502,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24494,
+    "stars": 24495,
     "pushed": "2026-12-16T04:57:33Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3746,6 +3757,15 @@
    "releases": [],
    "news": [
     {
+     "title": "Sans faire de bruit, Valve prépare depuis 7 ans le projet Fex : l'outil qui pourrait faire tourner vos jeux Steam partout",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQV2FGVXByQUsxaW9qZmxteldXU3FVdFBzYlZiclFweVRuRl9fTWdlSkRMNzViX3hwMGplSHlOMWQ3UXhfbkl2SVBRNVJwRXB4OEU0WGRxZ0RSakp3dGlNRHBPQTFsY0lTeHRVNE5PMm42cS14RGlmM2RrY25GMU1kTlFsNThhbU5DQVU2Xy04YkNGZ1Vmc19YbWdGeGQyU0dLU25KVHhKRlNyX2NuZ21fU1dDU1A5WXNmU1NhN0ExNjRsZUh0WjNqdUl6RUlyTVlNZVVMb0JOYTZqNU9tUXIxa0tCZm1rYTVLdzZrOHFsU252LU0?oc=5",
+     "date": "2026-12-16T05:05:07Z",
+     "source": "JeuxVideo.com",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "Mise à jour SteamOS 3.10.2 : correctifs Preview",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUkNWbUYtQXRRek5mTWRsemV6U1NvR3NNUVkwbnBvQ04zdW5DRXhzak9odTFVZUlBY1dVTlctSHRjNkFjSHdPWEtTWlNQMUpINUQycXctcnhvUjBxcXRGUzE4Q25Sd3NLYlRPX0JjOVB3VWdyVk9rbnVNeDF6Vkx3UWhrN2hBZw?oc=5",
      "date": "2026-12-15T23:38:37Z",
@@ -3774,15 +3794,6 @@
      "new": false
     },
     {
-     "title": "Deadlock : comment obtenir un accès et jouer sur Steam",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDNRSzloMFdoMXF1czVhdGhibHpxc1ZFSktxZUVkdXBNWVQyT0pmY2RtZkRKM3YtQTFpbjFESVhlSFAtYmQyX1NiTlpDVkdQd3FiOUpIUzNlRmh1R0pLUTVvRHhLUVZIYzFMQ29ybXRnVkgzV3ZPRlZqOVB4NXlHTk91UU54QVR6Q1hmY0pLT2dsSUU0VHdaNnBRNnBzNEE?oc=5",
-     "date": "2026-12-13T19:54:02Z",
-     "source": "games.gg",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Alors que l’espoir d’avoir des nouvelles de Half-Life 3 s’amenuise, la collection The Orange Box est mise à jour dans le backend de Steam",
      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNWtRekFiSXFlaEFpR3hRNW1abkkydUQxZ0xFUnh6aG5ZYUh0VGpHaE1MX1hxdVFqblh0d0FfYjdMMFJONnA4N3M2THI3eVNWeWpHUE9KZjJJcEREbGdBU2wxN0VqYXRkYnV4blIwOThSUzBjSXhwVG0wVVFEMXo4U3RueFRudlctYk44VE02d3pfd29NaFhOOXJJNXpFdmNfVnRpYlRsQXp0eVdQczZVam9fZEdQM18xUFRCNENLQThqZE45dTRGZkgwbDBxWGlVbDhKQjJ3Uk5EQWVkRnViVklqUUZGemwxXzVWdU94RGJIaEZSYmdxRDh0YWlmM3BmbWV4dXFLYzhlR1paSkE?oc=5",
      "date": "2026-12-10T04:15:00Z",
@@ -3801,14 +3812,14 @@
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://store.steampowered.com/news/collection/steam"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3883,8 +3894,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 27,
-  "news": 82,
-  "new": 3,
+  "news": 83,
+  "new": 4,
   "releases_week": 7
  },
  "history": {
@@ -4840,6 +4851,7 @@
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUkNWbUYtQXRRek5mTWRsemV6U1NvR3NNUVkwbnBvQ04zdW5DRXhzak9odTFVZUlBY1dVTlctSHRjNkFjSHdPWEtTWlNQMUpINUQycXctcnhvUjBxcXRGUzE4Q25Sd3NLYlRPX0JjOVB3VWdyVk9rbnVNeDF6Vkx3UWhrN2hBZw?oc=5": "2026-12-16",
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG0zQWJJYXIzcUtzN2xJNUlLOGEzQmZHbHR6MmV6dVpyc05DUEdxcDlaTUtCQ092WThTZ0dMdnpYUzdsZDZDWEdGN3FOU3lLTGliaWVTdWdoc0cyUWt6VDNERUFpMDI0VUcwZG1YaUIzU3hLOHQ2c21nRWV5eVU2dEV4ZVVGemFmNzBQMk50bFhBUTZTU3hhUTBKNzJ6SFdnNEZaZUwyT1o?oc=5": "2026-12-16",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5": "2026-12-16",
-  "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRdUtweXdlWXBQMjZraDUxYkgyVGFTRFgzWXUxZVJNMG45SklDdjI0Y09oTHR4RVpvbFlheWZWQkY5RjJzZEhEZFhkekpBWGhadk13RG0zUVRIS0pkVEIybHJYSW85MVV1NmVKSEU2bzg2WHg2cktqX9IBfkFVX3lxTE9TUFc2V1V5dkFtNy1IM3VZYzNBYzJHN295ZkV0ZFllSWd6NmRJNUdXd2wtN3BxbXFtcW04LTBjTV9nLWg1ODZaS0EtbFZqbzNWbVRsdGZpeUtBQVZrYVFWYVNtczBhUzJ1WmtudDdVZTJSdlZwb21ZWC1HWU52Zw?oc=5": "2026-12-16"
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRdUtweXdlWXBQMjZraDUxYkgyVGFTRFgzWXUxZVJNMG45SklDdjI0Y09oTHR4RVpvbFlheWZWQkY5RjJzZEhEZFhkekpBWGhadk13RG0zUVRIS0pkVEIybHJYSW85MVV1NmVKSEU2bzg2WHg2cktqX9IBfkFVX3lxTE9TUFc2V1V5dkFtNy1IM3VZYzNBYzJHN295ZkV0ZFllSWd6NmRJNUdXd2wtN3BxbXFtcW04LTBjTV9nLWg1ODZaS0EtbFZqbzNWbVRsdGZpeUtBQVZrYVFWYVNtczBhUzJ1WmtudDdVZTJSdlZwb21ZWC1HWU52Zw?oc=5": "2026-12-16",
+  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQV2FGVXByQUsxaW9qZmxteldXU3FVdFBzYlZiclFweVRuRl9fTWdlSkRMNzViX3hwMGplSHlOMWQ3UXhfbkl2SVBRNVJwRXB4OEU0WGRxZ0RSakp3dGlNRHBPQTFsY0lTeHRVNE5PMm42cS14RGlmM2RrY25GMU1kTlFsNThhbU5DQVU2Xy04YkNGZ1Vmc19YbWdGeGQyU0dLU25KVHhKRlNyX2NuZ21fU1dDU1A5WXNmU1NhN0ExNjRsZUh0WjNqdUl6RUlyTVlNZVVMb0JOYTZqNU9tUXIxa0tCZm1rYTVLdzZrOHFsU252LU0?oc=5": "2026-12-16"
  }
 }
