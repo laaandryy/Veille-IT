@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-16T10:07:14Z",
+ "generated_at": "2026-12-16T10:37:12Z",
  "threats": {
   "posts": [
+   {
+    "title": "Hoglund & Mrozik, P.L.L.C.",
+    "group": "aurora",
+    "date": "2026-12-16T11:15:50Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/blog/hoglund-mrozik-pllc-658332f3",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "MUSSAP Mútua d'Assegurances",
+    "group": "aurora",
+    "date": "2026-12-16T11:15:49Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/blog/mutua-de-seguros-y-reaseguros-a-prima-fija-6341c374",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Inspiria, Inc.",
     "group": "aurora",
@@ -291,33 +311,11 @@
     "url": "https://www.ransomware.live/id/bWVnYXBhbGFjZWhvdGVsLmNvbUBHb3Jnb25h",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Assured Storm Protection",
-    "group": "play",
-    "date": "2026-12-15T20:54:09Z",
-    "country": "US",
-    "sector": "Other",
-    "domain": "www.assuredstormwindow.com",
-    "url": "https://www.ransomware.live/id/QXNzdXJlZCBTdG9ybSBQcm90ZWN0aW9uQHBsYXk=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Nuso",
-    "group": "play",
-    "date": "2026-12-15T20:53:35Z",
-    "country": "CL",
-    "sector": "Not Found",
-    "domain": "www.nuso.cloud",
-    "url": "https://www.ransomware.live/id/TnVzb0BwbGF5",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 169,
+  "week_total": 171,
   "week_capped": true,
-  "sample": 169,
+  "sample": 171,
   "groups": [
    {
     "name": "brain cipher",
@@ -800,6 +798,15 @@
      "new": false
     },
     {
+     "title": "Une petite faim ? Vous pouvez commander à manger directement depuis Discord",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG0zQWJJYXIzcUtzN2xJNUlLOGEzQmZHbHR6MmV6dVpyc05DUEdxcDlaTUtCQ092WThTZ0dMdnpYUzdsZDZDWEdGN3FOU3lLTGliaWVTdWdoc0cyUWt6VDNERUFpMDI0VUcwZG1YaUIzU3hLOHQ2c21nRWV5eVU2dEV4ZVVGemFmNzBQMk50bFhBUTZTU3hhUTBKNzJ6SFdnNEZaZUwyT1o?oc=5",
+     "date": "2026-11-23T08:00:00Z",
+     "source": "Gamewave",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "McDonald's lands on Discord to deliver burgers to players mid-game",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2NYaUxyTlo4dGxpbzlGcy0zaVIzSXF3MFMtMTF3dG9HWDVEM2drSWlCTmdKVjdiTnRPaThfZ0J1cU9CV2t6MlhFUktTeXlOUkpSZzJIaU4yX1RpQ3BUMVNsV2NyQUYtMEhLSkFQYkVZQ2I1VEtLNTVpVktTRWRVdlZucWdPdGRLcUtDeVJURUVmMkd4TDJETG1SQzhzbVdxUVE?oc=5",
      "date": "2026-11-21T08:00:00Z",
@@ -809,14 +816,14 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -864,7 +871,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24227,
-    "pushed": "2026-12-16T09:22:08Z",
+    "pushed": "2026-12-16T10:20:58Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1225,15 +1232,6 @@
      "new": false
     },
     {
-     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
-     "date": "2026-12-10T18:50:37Z",
-     "source": "news.lavx.hu",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
      "date": "2026-12-10T15:10:57Z",
@@ -1282,7 +1280,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1311,7 +1309,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157316,
+    "stars": 157317,
     "pushed": "2026-12-16T04:00:32Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1484,6 +1482,15 @@
      "new": false
     },
     {
+     "title": "La faille de Docker (CVE-2026-34040) permet de contourner les contrôles de sécurité et de prendre le contrôle des hôtes",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd0l4bHlpUUlJT20xdTRqc3dBeGZaQmxuMldKTlgwd202Z3JycHo5VlVBRUo4SnpQU0lCSV8xOUVqWk9mSzJIZkRCbzV3Y1FUWjQ4azlGZGN3RWdkWXZBX2VYd1ItbXJPRlZ0YTNUQlFYd3ZPQ0V5WXd6aXR5SmRaUVo1dlJDWmV3cllPSzZGc05PVHJYVFFoQVJ3cURoVW9JUXBoaHV4VHo3S3dPNFpOX2VGSHBROUxhS25BUTJQLWdqNWxJUDZzM0lFX0ZkWDFJVXNlLWpVR1VYbjdBeHVJRlQ3V2MwRGw0TFhmeUU0ZGJMNDA?oc=5",
+     "date": "2026-12-14T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Ito.ai is Joining Docker",
      "url": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
      "date": "2026-12-09T15:00:00Z",
@@ -1508,15 +1515,6 @@
      "date": "2026-12-04T18:07:50Z",
      "source": "docker.com",
      "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
-     "official": true,
-     "new": false
-    },
-    {
-     "title": "Announcing Docker VMM GA",
-     "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
-     "date": "2026-12-01T14:07:23Z",
-     "source": "docker.com",
-     "summary": "Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.",
      "official": true,
      "new": false
     },
@@ -1691,10 +1689,6 @@
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUHI3cmRqN1VkNHpBTm1FWURYTE9Lc2RfaFowOXcxcTlUaXZybFByZUItR2NnNVVlaGVCXzZIRmlRYXFpSmFjSl9ibFNZSnFTVmpMLWViMEc2NEMtRGhkM2VoZmNCaEpjSDRDUXFScy12S2ZBVUE?oc=5"
       },
       {
-       "source": "Meteora Web",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLVg5T1o4V0dPMDM5b0oyVTZBY3pZOUZXMHp4VWE2WmhLZy01WUxoNFFaYWFCY1FQX2lwU2dFR0NJUGtwakM3ZnFXOE50MHFMNzJZYktES0NfdENxdWFNdzJxMkNMd1NBeUNIeWhocDRhWGdadkdKVEc2U0FISGFoY0lIeDlpLUNzamtJaFNkZ0lIdU1OcU1fOVVSNmM1d1E?oc=5"
-      },
-      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iV0xhQTNyR1FXSzRpTjZ0aDhwRFlMaDNBcG9xOTF4WDQyaS1pV08za3FyOHRNNVFoX1NVUHFZcjFadjFqcXdvZUI4djJPTWJ6WmEzRFM3TWhTbUs5TnNqazFxLW1mZw?oc=5"
       },
@@ -1705,6 +1699,10 @@
       {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaS1lTm5sM0d1R2czeFFmVkpLcGZoNFRjZkNTQmJSNUNUR2R2bUt2Vml1TGl6NHhEN3JuNUNLbkhtYzl2RU1pMWdSLXhnOTRERlFYdEhMdVJkM2JDdFZkTmdBME8wQ2diVFgtS1NGUzFLWWdPVm9vbmpsUGt5LURHLWhOdTQ1M3pnUVhCWFBwQ1FiT1h5eVE?oc=5"
+      },
+      {
+       "source": "Aikido Security",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ycWdBbTc5V0xveWxUdGRJR1ZDRUd5Yl84bWpiZ1I0cGtEMENkZHl0djRmQTBwNEhwMkt5MTJDR2pJTGRnTHprSmZwM2MwYjVuSXltVFgyaGllQnAzVHZVTDNWNA?oc=5"
       },
       {
        "source": "Foro3D",
@@ -1725,10 +1723,6 @@
       {
        "source": "Security Affairs",
        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSW5ZeTBBWWd6a01CNWxtWW1oY1VhbFA5Rkw4dEQtRGg5Q3lROWMxZnVaVDh5cm01UE5iU1RyNFRJM1Atc1lRMzBzT3lTeWt6VVJpdzZxVVZXaVlSM2JJcGJGLWRoeTZfelM5dE9tX2I3T0lNcnc4Z3c5Mm9DdklWaHRCZktjVlhrNzRaT3M1VFVoaS1mbmNCLV9iZVFFcnRZWXR2LVVpTDRHVi1DbFQtdmQ2SkRpOVBGZXdBSHFFOGtBVFBQX08wWUFJT2FBMzV5SzZleFQ1azBza1VhT2t3RjUtY21FVTNFdkt0UnZScWRYQkl2bl9ONVUtUXJQZ0pibVRZWmJRUDFOQnVVQTh5QzJqc1VOSFB5alZjR1U5Ni3SAaYCQVVfeXFMTXFUV2FKWmo0RjNwYkdFOENuVkJTelR1bUxsOE5NMDlhbUhMSFJ6NWN3ODdSQXlsS0xLUXBDcnJQWlZiMkJmTm9wdk5yNTVDdVZMQjdRTVlJTTlBdDV2ekRmWk5UbHB1R1pBLWZ0R1lteDhhSTg2U0JMXzFvc1ZIOTRieG9mU3liVjlqMUlqM3UyaXVtMVFVYjR4TWtFM2hlcjMxLUZGZ0llSThJTllvNE1oekdXZGtFdTVLRUJhMndTbHROZnRmWmczQ25CQXNUMDNSVXQ1amNJRU9JaVNhUWh3TXhaTV9NOXdrMzZJaUlVaGFzWmRLWWxtWEdJS0ZsUE5ZNmFYcDJqb1QzZlZ6SzJnYi1laFNTdTJRX25BdGx6dEJNUWln?oc=5"
-      },
-      {
-       "source": "Next.ink",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2NkNUZVLVVfZWJSajlIaC1RZzlhc05HQkpqbElrODRtdWNxNVQ0Z25ZbmFrMlFfVjVBMW5HaUI5NkJDYkNVc1RUQWV5NlktYkFaYjdZTmxYMUh4VC0wbkQ5b1BPaTVJa3I3WHhtVmtWZlVfWUxZclp6cy1IQmliTW1zdXVhRHNJdS03V1RPR0lkOEZjZFZZdkVHd1hqMDBHUzl3YnhrblhRTG9lUTJUVXdVYlluVGs?oc=5"
       },
       {
        "source": "The Register",
@@ -1783,7 +1777,7 @@
     {
      "title": "Manjaro-Based Mabox Linux 26.11 Released with Linux Kernel 7.3",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnBQREFfeDViTS1RWU5tN3ZpbURiaTBtYkRpWmRkMjc2bExYQlRWNnhKbVYtaVpFQUZkR0VfVGJVNHpjVUJBM3QzU1hKV3BvQlFSdUxESUJ0dGt5cHd3c0JJdWJ1bU1McmF6RENibFdIWEhqQXluNVk0aElCU0I0eVJaSDFjcjBYTVRudQ?oc=5",
-     "date": "2026-12-01T10:18:39Z",
+     "date": "2026-12-01T08:00:00Z",
      "source": "Linuxiac",
      "summary": "",
      "lang": "en",
@@ -1804,7 +1798,7 @@
      "new": false
     }
    ],
-   "news_count": 21,
+   "news_count": 22,
    "links": [
     {
      "label": "Site officiel",
@@ -1816,72 +1810,72 @@
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-142992",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142992",
-     "date": "2026-12-03T10:17:24Z",
+     "id": "CVE-2026-143013",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143013",
+     "date": "2026-12-03T10:17:28Z",
      "severity": "HIGH",
-     "score": 7.8,
+     "score": 7.1,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: USB: serial: oti6858: fix the teardown order in close The driver passes a baton around: the completion handler of the interrupt urb either resubmits the urb, submits the read urb or…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: dm-integrity: don't recalculate with HMAC because of a dirty bitmap Commit 5c02406428d5 (\"dm integrity: conditionally disable \"recalculate\" feature\") refuses a superblock with…",
      "new": false,
-     "epss": 0.00187,
-     "percentile": 0.08457
+     "epss": 0.0034,
+     "percentile": 0.29269
     },
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-142993",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142993",
-     "date": "2026-12-03T10:17:24Z",
+     "id": "CVE-2026-143014",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143014",
+     "date": "2026-12-03T10:17:28Z",
      "severity": null,
      "score": null,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: USB: serial: garmin_gps: fix deadlock on reset request The garmin_gps driver has a reset feature that is supposed to reset the device when writing a private reset request packet. The reset…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: dm-crypt: defer async write submission to write thread With no_write_workqueue, kcryptd_crypt_write_io_submit() submits the bio directly, even when called from kcryptd_async_done(). An async…",
      "new": false,
-     "epss": 0.00211,
-     "percentile": 0.11751
+     "epss": 0.00363,
+     "percentile": 0.32001
     },
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-142994",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142994",
-     "date": "2026-12-03T10:17:24Z",
+     "id": "CVE-2026-143015",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143015",
+     "date": "2026-12-03T10:17:28Z",
      "severity": null,
      "score": null,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: thunderbolt: stream: Undo more if the start fails If the receive buffers cannot be allocated or mapped, tbstream_dev_start() stops and frees the rings, but - leaves the DMA paths through the…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: dm-crypt: reject integrity_key_size with non-authenc AEAD ciphers When integrity_key_size parameter is paired with a pure AEAD cipher that is not an authenc composite,…",
      "new": false,
-     "epss": 0.0019,
-     "percentile": 0.08816
+     "epss": 0.00353,
+     "percentile": 0.30774
     },
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-142987",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142987",
-     "date": "2026-12-03T10:17:23Z",
+     "id": "CVE-2026-143016",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143016",
+     "date": "2026-12-03T10:17:28Z",
      "severity": null,
      "score": null,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: usb: gadget: f_mass_storage: take filesem in nofua store to fix backing-file UAF fsg_store_nofua() syncs the LUN's backing file when switching from async to sync mode: if (!nofua &&…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: dm-cache: fix NULL pointer dereference on open failure When __begin_transaction_flags in metadata_open fails, dm_cache_metadata_close is called. dm_cache_metadata_close attempts to execute…",
      "new": false,
-     "epss": 0.00211,
-     "percentile": 0.11755
+     "epss": 0.00371,
+     "percentile": 0.3298
     },
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-142988",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142988",
-     "date": "2026-12-03T10:17:23Z",
+     "id": "CVE-2026-143017",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143017",
+     "date": "2026-12-03T10:17:28Z",
      "severity": null,
      "score": null,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: usb: xhci: disable the correct slot on alloc_dev failure xhci_alloc_dev() stores the Slot ID returned by the Enable Slot command in the local slot_id variable. udev->slot_id is updated only…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: dm zoned: do not reclaim a random zone into another random zone dmz_reclaim_rnd_data() falls back to a random destination zone when no free sequential zone is available and the target has…",
      "new": false,
-     "epss": 0.00206,
-     "percentile": 0.1102
+     "epss": 0.00371,
+     "percentile": 0.32981
     }
    ],
    "cve_total": 2000,
@@ -1987,12 +1981,12 @@
    ],
    "news": [
     {
-     "title": "FyshOS : une nouvelle distribution Debian rapide et ludique",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFlCYzVKM211VFpiZmZJVHdvdVcwSmh5dWRaM0NOc1NZZFBEWnVlOFhsR3pBb1dpTjBLSVYtSmlrMnF1TV9pU0k3bURaWFF4LVFHMUN2eElYMmk4RkxQUWdFWmJHM2xMSTUyLVU1THpxcHpqZy1QNTFncEtQWDJpS0ZUSXNEWU92R25KendOam12aVpaMUJTbjlaUFp3T0gtdXc?oc=5",
-     "date": "2026-12-15T19:52:00Z",
-     "source": "Dosya Haber",
+     "title": "Debian 16 Officially Named “Gabby” After Toy Story 4 Character",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNy1LVGRDb2cyaTRHWW9BdURmd2I0M2k5QjVVY3BOMEJfX0xqblhOUW9LSE10eEZ6bVpqSUczMjJ4dzZ3ZHl3Y0o4ZGhDVjJka3JSMDFiN3NZc095a0s5dVZMOHd3WVBzQjF1MHpfNjYzWkE1NnhiVkwxbkVld0RuOFdGaFhLakQ0Unc?oc=5",
+     "date": "2026-12-16T10:33:39Z",
+     "source": "Linuxiac",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "new": true
     },
     {
@@ -2096,7 +2090,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 18,
    "links": [
     {
      "label": "Site officiel",
@@ -2181,18 +2175,6 @@
        "url": "https://ubuntu.com//blog/ubuntu-on-nvidia-rtx-spark"
       },
       {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUzZibDNnME1XUGY2OXgwSmlHUDMtX1A5dEZRbkdNT3RRQzI2Rmp0VjdjQTM5QzlpZHFoQ1RfdUNmczNUZTRDQ2ZlbVM1QjUtYkpBTHhsRzQtS3l0OFdadms1eTQtNlNKU2pZNHJacW9uU0lKdXpSR2JSLWVFajItM2hkckJGQWlWNmxWVE1GNGtnYlZx?oc=5"
-      },
-      {
-       "source": "LinkedIn",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWlORW9sMmdwNVlwSHRYMUtIeUNHOFNQQ1l0ODhCNkdLY0VNRlcyNTBOOWJYNDA3Mk1ZdzdvWFp2MmlIZXM2czkxb2pnZ0dNeFY3ZlhIYlNVbkxiRUpoanJVYUgzdkxESXNBQmxFdElhRkcyN2FwMXFfdGNHamx1U3Fjd2k?oc=5"
-      },
-      {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkl4SzBDczVtRjgyZG9qSEZmeGZwVVhTU2tkdExNcVQxaHlScmdSX01RVlVOYmMyWFVyLTl4X2stYmFLYnhDX2hIMTNWZEcwT0xTdTFPQU5xejNtLWd2aFZaZll5X1hqcG5SSmR6X1N0b01sTkZHOUhTR0lQd1dCallqMDFDcWY5STZtSw?oc=5"
       },
@@ -2201,28 +2183,12 @@
        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR09pRG1kXzNnOVduSERhNFpKRmg1TTBUc1EzU0ZHMnJLWFFjeVoyWjNyTG41eTF1aWVYNkxqRjlIU0hFb0MwOElfeEZQcEpIQ3lnT2FRYjRfd1JkRUN3ck1CMU41SDJ5UmFGVHBHaExHOFVzdExrQTVyNmwwREdvaWlCRHJaSzlGWGtqUlpBc0h6bzd5QzZLSm9sX1dfRE5U?oc=5"
       },
       {
+       "source": "igor´sLAB",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHZkNXBRcElVMWN2V0pOVTE1VjdtUkNQRU1FVXgzcWRFTU9TeHhodlVoZ1VyOGlIWUJINXdES0o0QnNLYWdaZThMbUo0X2g5bmpQTExBUndHNU9adWZua2N6MXVWeGo2cmhRZE5Zd3R4RXVTa2pnd0wxbDAxVFJZakpGZ2F2U2VacGZRSGowNjFEcW5HbEc1OWVRWXJYNEZycC1wMkZBU0lBWUNHbXloQ1RR?oc=5"
+      },
+      {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
-      },
-      {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2hxNUhTTGxSTkpYS3p4WF9nR3d5b1ZaYndhejdUT0doZmJ6UEtQZ2tlTU9VVGRzTWdyTXdoZ09OZnFqZERqNExTdDJjTGI5SHNHZFBlOGpSb3ktd3Z0dXR1bXBKcDFFZWFIYy1jaW5fWUREaUtHRGNjRmJHZGhUdWR2QTZqNVJxUGxNMUR2cW9UdHd0b3RSbjlTSQ?oc=5"
-      },
-      {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGwxazAxdU9jTWtrUnl2emRsWk1oNk0zWk1RWU1qRDJ5b0Z6emlSTHpOejdyTDdUZzZURnp6YkVuRHdKT2ZFbFgzUHV5STN6ck5EQzlIRUhjOWFGSGxGbXBqODJuOXlzelY5cmdNWkh6Q3EyRmluTVlFbnZVR1E4dWJJdlhMeWE1d3lPc3liRFV6Q242?oc=5"
-      },
-      {
-       "source": "OMG! Ubuntu",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56NGs4cTlEWWlmWHJYMlM4c3R0aVlQc3gxZW9pa2pHMDZaZFJ4UGdFUlNVZ1hOV01QNGMtWEdrOGdCRVVnQXlMM0tmWFpjSmFlSzc5NWozSFdHUGxydDdNNHVic0ZfMTZiZFEteXE2TUlUSncyOTJfSDZ30gF_QVVfeXFMT202bFpHa1JFM1ZfSk11TlJXeG5jTTlqTDBsaFdUbzVxVkFGWHcyb09UdHlOQTlPMnV4M3JLdWR2TEFoczduU1NCeU1EMy1ETkl4VjRSeEc0TWM1QTVZb01LR05oTlVYNnk2YjROZ3htOWx1UXhkTU1oX0hDejhhTQ?oc=5"
-      },
-      {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHptbmRsY3ZXd01FQjAydXV6MjBmMWhkcVlQZnZDYjk1ZHZScm5kSWplVTZURVhkbWY5a3ExNzRSc1lSdnA3dHE5VzlzRDhrUlNleHo0aE1LYnQwTU54YVNTbUFBNEg3SXNPb3A0NFVIV1dxSkp1UEdOdmFpemVIS184bGlEcFQxMWZzeE5CemNmZ1U?oc=5"
-      },
-      {
-       "source": "The Hacker News",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
       },
       {
        "source": "Foro3D",
@@ -2443,21 +2409,6 @@
      "new": false
     },
     {
-     "title": "Shelly 3.4.2 Arch Linux Package Manager Expands TUI Mouse Support",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5",
-     "date": "2026-11-26T08:00:00Z",
-     "source": "Linuxiac",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGpZZWtxWGxEaFFzd2hiTEF2bXRETnh3LUFrdENGc0pFY05UNmtnaWVNYUx1cDVqX3RLN3luMUNoM0RPS2J2VlI3R2g4Z2VVNjhFZnRnakpPZ0g3UWFoXzUxVF9zeVZQTjR5UU5kTVRpY2VxSHNZdzJJb1pxV3NMaTlfRHdCSG1XbzBfVnJ0bUkwSG4zZlNJamtDXzk?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Shelly 3.4 GUI Package Manager for Arch Linux Introduces Firmware Updates",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzhiSFRvdGRqeHplbXlUYjJiREtYLXJaTGxFa2VXVHpuLVdvM1Riby1XM2NwOU5melBCRUZMZE91U2dLREZ1dVpvNVpzejBEb29Dd25CamRkZE41UnBtWU5YcUlWdDZfdDNkblJ5dkoyQmxqc0s3RG81c1ZtUVJMUjFJLWU4OWdlaEF2SXdGM1YtVDZRYk5Wd2VvVQ?oc=5",
      "date": "2026-11-19T08:00:00Z",
@@ -2532,12 +2483,12 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BaW5vOXlsdnFCc1paQndiVDFrZkxWemtWelhZRWlRblFYcm5iVWJPVW1PQ1RoTzQ3eGZRS19GVE9LYW8zLVZ0NDR3dFNXbVpwYUlGSFA3WE0xR0gxckY2a2ptRTNkYUZ2c2E4?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
      "lang": "en",
-     "new": false
+     "new": true
     }
    ],
    "news_count": 3,
@@ -2547,7 +2498,7 @@
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3222,8 +3173,8 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46919,
-    "pushed": "2026-12-16T09:59:26Z",
+    "stars": 46920,
+    "pushed": "2026-12-16T10:25:47Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
    },
@@ -3276,7 +3227,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40904,
+    "stars": 40905,
     "pushed": "2026-12-16T00:27:24Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3473,7 +3424,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3561,7 +3512,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24499,
+    "stars": 24500,
     "pushed": "2026-12-16T04:57:33Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3654,7 +3605,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7881,
-    "pushed": "2026-12-16T10:00:03Z",
+    "pushed": "2026-12-16T10:36:45Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3885,7 +3836,7 @@
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -3980,8 +3931,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 85,
-  "new": 8,
+  "news": 84,
+  "new": 10,
   "releases_week": 7
  },
  "history": {
@@ -4944,6 +4895,8 @@
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vLXMycktidlg5NzJ1bzBGS1B3SlIyaEtOREw4NzAzVE9DOHlkNjVleTRWbmRMVmg5QkxnY0plTlp0bF8xTWl0SERhc3hzMkpyQnBOTHd4OHJEQQ?oc=5": "2026-12-16",
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UQ0RiZ1d4MEJOdjRpQmx6TVdqOEdIRjE3U0xhZTlGdnUtZnNVVTNsMzlYLUN5aVV6UkJCWmNoSVdoY2Jxd2Vsd2JrdEpYbk1SODJyT0hrQlM3Qmx6QkFmUFpZUlVORTRYcVE?oc=5": "2026-12-16",
   "https://ubuntu.com//blog/ubuntu-summit-26-10-is-a-wrap-heres-to-27-04": "2026-12-16",
-  "https://korben.info/firefox-script-installation-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-16"
+  "https://korben.info/firefox-script-installation-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-16",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNy1LVGRDb2cyaTRHWW9BdURmd2I0M2k5QjVVY3BOMEJfX0xqblhOUW9LSE10eEZ6bVpqSUczMjJ4dzZ3ZHl3Y0o4ZGhDVjJka3JSMDFiN3NZc095a0s5dVZMOHd3WVBzQjF1MHpfNjYzWkE1NnhiVkwxbkVld0RuOFdGaFhLakQ0Unc?oc=5": "2026-12-16",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5": "2026-12-16"
  }
 }
