@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:37:09Z",
+ "generated_at": "2026-12-16T21:07:09Z",
  "threats": {
   "posts": [
    {
@@ -303,13 +303,13 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 200,
+  "week_total": 179,
   "week_capped": true,
-  "sample": 200,
+  "sample": 179,
   "groups": [
    {
     "name": "2027 dataleaks",
-    "count": 52
+    "count": 45
    },
    {
     "name": "n0n",
@@ -379,6 +379,24 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Thomas Brioche : le fabricant vendéen visé par une cyberattaque, près de 39 000 fichiers en fuite",
+    "url": "https://www.cyberattaque.org/thomas-brioche-le-fabricant-vendeen-vise-par-une-cyberattaque-pres-de-39-000-fichiers-en-fuite/",
+    "date": "2026-12-16T21:03:10Z",
+    "source": "Cyberattaque.org",
+    "summary": "Thomas Brioche, fabricant historique de brioches vendéennes, est visé par une cyberattaque revendiquée ce mercredi 16 décembre 2026... L’article Thomas Brioche : le fabricant vendéen visé par une cyberattaque, près de…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Simba Sleep a quitté la France, mais les données de ses anciens clients français sont en fuite",
+    "url": "https://www.cyberattaque.org/simba-sleep-a-quitte-la-france-mais-les-donnees-de-ses-anciens-clients-francais-sont-en-fuite/",
+    "date": "2026-12-16T20:49:26Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le spécialiste britannique de la literie Simba Sleep alerte ses clients après une cyberattaque visant Yotpo, son prestataire... L’article Simba Sleep a quitté la France, mais les données de ses anciens clients français…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Atida Santédiscount : le géant français de la parapharmacie en ligne confirme une cyberattaque",
     "url": "https://www.cyberattaque.org/atida-santediscount-le-geant-francais-de-la-parapharmacie-en-ligne-confirme-une-cyberattaque/",
@@ -493,24 +511,6 @@
     "date": "2026-12-16T00:00:00Z",
     "source": "CERT-FR",
     "summary": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque chez Yotpo : les données des clients de milliers de marques menacées",
-    "url": "https://www.cyberattaque.org/cyberattaque-chez-yotpo-les-donnees-des-clients-de-milliers-de-marques-menacees/",
-    "date": "2026-12-15T21:30:00Z",
-    "source": "Cyberattaque.org",
-    "summary": "Librairies, cosmétiques, lingerie, compléments alimentaires : les notifications de fuite de données se multiplient à travers le monde... L’article Cyberattaque chez Yotpo : les données des clients de milliers de…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Darjeeling : les achats de lingerie de ses clientes exposés après une cyberattaque",
-    "url": "https://www.cyberattaque.org/darjeeling-les-achats-de-lingerie-de-ses-clientes-exposes-apres-une-cyberattaque/",
-    "date": "2026-12-15T21:13:04Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le détail des achats effectués auprès de Darjeeling figure parmi les données compromises lors d’une cyberattaque visant l’un... L’article Darjeeling : les achats de lingerie de ses clientes exposés après une…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -766,15 +766,6 @@
      "new": false
     },
     {
-     "title": "Discord Checkpoint 2026 est disponible : le guide pour retrouver votre bilan et vos statistiques",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzdNYXIwanVFV1lMdzE2ZE9UREZLaUU0TjJhLUlwZW5KaUhzbXZFbDhWaEhPbkNpYTRYS19lSlVWcDFpWUliX2RLZXNHQ3NEVnJzVUt6QjZHNzBfTEtVNkhVVjBmOC1QQS1kSlktaW1aNDVzVTh4emxxODBCMm1jZEZMNjBtc2g3NXVKVy1tTGFoNzZPUWxjdHNxZTlkbjg?oc=5",
-     "date": "2026-12-08T21:31:47Z",
-     "source": "Kingofgeek",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Présentation des nouvelles fonctionnalités sociales et intégration de Discord sur MTG Arena",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFFxZXd3aUlJSEYyV1pyRWFaRUJfXzY1UGNVN0NzRkdBZ2p1WS1xUk1PNEE2V3JKZUZmcUV2ZGdhcWc3SnhPeGtCZ0pJOXZNdU9QRWUwak5FdkdzNUZ6NjNWZC1XTjZ3c3dZSHZYbDZRZUdpSDNIRkRycGFlT0NfMnJIdThlWVpXdkE?oc=5",
      "date": "2026-12-03T08:00:00Z",
@@ -802,7 +793,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -856,7 +847,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24236,
+    "stars": 24237,
     "pushed": "2026-12-16T20:21:11Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -900,10 +891,6 @@
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXdXQXZXS2JfaUExMXpvWmZVSFVZOUdFa1MwOFRBdVhSdnlJOTIxdlVNUl8xdTBfalNGam1mVV9va3NEbzlOVjZpb1ZtLTFYYmRESk9ucnZsWjcyajhnMXhRMXp6emJpdDRLWmVWVW5TTVpBWE8xZTFrZW5vQjMwdkI1OF8yUkVLb3R6UnNfdExuRTdSNnJjRXNKVi0zVms1ZklNTkFSNkZ6R1FRcHc?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcDJUUlFJSUdNdTUyZ2FPQjgxZ2x1QkI3TXoxN21OQjdpZGdQTlRwQnFkRmVYdF9VdTBtTjlIN0RWMXh6a05ub3ItN0JhVS11UVBkY3J5RlotbE42MWl5UjVKc3BFSGxVX0NYcFZMendmSk16VG9BQnhwY3VGMXZNWl9B?oc=5"
       },
       {
        "source": "Korben",
@@ -1173,8 +1160,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190395,
-    "pushed": "2026-12-16T20:32:59Z",
+    "stars": 190397,
+    "pushed": "2026-12-16T21:07:03Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1291,7 +1278,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157337,
-    "pushed": "2026-12-16T20:28:09Z",
+    "pushed": "2026-12-16T21:02:38Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1423,7 +1410,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72389,
+    "stars": 72390,
     "pushed": "2026-12-16T14:54:55Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1686,6 +1673,10 @@
        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aRTE0OXJMYkEtQkd3RHJXNk5abFJlcG5vcmF3b1NZQ0l4OWI5ZmtyejBuRkIzLUp1c1lPM285TDJULXBvclZaeUhNR3hSZ0UxMFIwSTRuOVVwZWY5bjV0N3hBbWp0Z2xETjhvQTlZeEE?oc=5"
       },
       {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVbnJtMm12MTFKWVRZcWU4MUhSTkdEZ09vdkJfRXo2X0YzMXhkNjB6WE5qZXlqQnI2U0lIX2VmUkFhMnFabG5HOHRTM1JORzRCdTRlMTVBNWloT0M0Um56TEF1VVI1NU0zWlE?oc=5"
+      },
+      {
        "source": "Techzine Global",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSy1nVVFoY0NzcUYxNzZPVlF4LWoxQW92YUVPNzdCMGpQdHZiYlNRVnkwdEtXYnRIcnhESEw0bnFTdU1EcjcxR0k5TkdMS2dLa242dl9OT1JGTTRNUVVocG5HbDdPR0RCdHI4eVd5bEhKM2hVRzRWU1FVV09ZVDJzaUl1c1NmTm9IcERWeWRDRkxVeUpvVDhEUWV4ZU1DOFZSYjN0SUVOMldUSWhvRHotWVRR?oc=5"
       },
@@ -1776,7 +1767,7 @@
      "new": false
     }
    ],
-   "news_count": 24,
+   "news_count": 23,
    "links": [
     {
      "label": "Site officiel",
@@ -1995,18 +1986,12 @@
      "new": false
     },
     {
-     "title": "Debian 13 avec GNOME fonctionne sur un iPad Pro 2020 (A12Z) grâce à un exploit de démarrage par connexion filaire",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUUVkWFJNX2IyY0FvRTlfbzJiM1hUNXREV3ZkZEp3RmZRbHYtLU0tcGdhS09tbEttd19lbXZhd1hXYzhPSGRzRHVMeHl0WkhWUnhxQXRmcmdDRmxIZm5rLXY4bElOeUdKUEQtZDNPS1JrWjZ0OUdDWkMwbzg0QlkwdnA5WktTMkxyNVZrdXkyZ01teUdVcWxuQTdHR3g1Z0lPZ0huVF9zbzMxclJCMHBCdTZBX2VWQVgwb0lxS0dHUjZsTzU3anMyU0dmYVRBaDBISnNuQ1JMdlAzNzg?oc=5",
+     "title": "Debian 13 with GNOME runs on iPad Pro 2020 (A12Z) via tethered boot exploit",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5",
      "date": "2026-12-13T03:10:45Z",
      "source": "news.lavx.hu",
      "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5"
-      }
-     ],
+     "lang": "en",
      "new": false
     },
     {
@@ -2163,10 +2148,6 @@
       {
        "source": "igor´sLAB",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHZkNXBRcElVMWN2V0pOVTE1VjdtUkNQRU1FVXgzcWRFTU9TeHhodlVoZ1VyOGlIWUJINXdES0o0QnNLYWdaZThMbUo0X2g5bmpQTExBUndHNU9adWZua2N6MXVWeGo2cmhRZE5Zd3R4RXVTa2pnd0wxbDAxVFJZakpGZ2F2U2VacGZRSGowNjFEcW5HbEc1OWVRWXJYNEZycC1wMkZBU0lBWUNHbXloQ1RR?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
       },
       {
        "source": "Foro3D",
@@ -2377,6 +2358,21 @@
      "new": false
     },
     {
+     "title": "Shelly 3.4.2 Arch Linux Package Manager Expands TUI Mouse Support",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5",
+     "date": "2026-11-26T08:00:00Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGpZZWtxWGxEaFFzd2hiTEF2bXRETnh3LUFrdENGc0pFY05UNmtnaWVNYUx1cDVqX3RLN3luMUNoM0RPS2J2VlI3R2g4Z2VVNjhFZnRnakpPZ0g3UWFoXzUxVF9zeVZQTjR5UU5kTVRpY2VxSHNZdzJJb1pxV3NMaTlfRHdCSG1XbzBfVnJ0bUkwSG4zZlNJamtDXzk?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Shelly 3.4 GUI Package Manager for Arch Linux Introduces Firmware Updates",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzhiSFRvdGRqeHplbXlUYjJiREtYLXJaTGxFa2VXVHpuLVdvM1Riby1XM2NwOU5melBCRUZMZE91U2dLREZ1dVpvNVpzejBEb29Dd25CamRkZE41UnBtWU5YcUlWdDZfdDNkblJ5dkoyQmxqc0s3RG81c1ZtUVJMUjFJLWU4OWdlaEF2SXdGM1YtVDZRYk5Wd2VvVQ?oc=5",
      "date": "2026-11-19T08:00:00Z",
@@ -2439,9 +2435,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Kali Linux tutorial: Manage tools and run security tests",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BaW5vOXlsdnFCc1paQndiVDFrZkxWemtWelhZRWlRblFYcm5iVWJPVW1PQ1RoTzQ3eGZRS19GVE9LYW8zLVZ0NDR3dFNXbVpwYUlGSFA3WE0xR0gxckY2a2ptRTNkYUZ2c2E4?oc=5",
+     "date": "2026-11-23T08:00:00Z",
+     "source": "Hostinger",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -2709,9 +2714,9 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
-     "date": "2026-12-09T18:03:40Z",
-     "source": "The Columbus Dispatch",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3NEcWpOZTlxT2RFVjRuSlViMzR6ZmJNMmV4ZDZlXzIzaUxtQ0NvM1FqUDQ2cEFHUUItT2EwMmNqZUJqXzlDVG5WTk9vSV82UVBTbXNVVkhpTUdyd1lXVlgxU0RRQjFvdk9hbVRRSW0wZG45dXVfT2NvTV9wemNFNGl1c0JjUi02QnpIMkJmYzJ5cDJMTW9uSUYxa0FzUkhDbTJKZFRxWHBORWNLWnUtQ0xOVFNKODNOVlZqdHVPdUU0TjhJalU4UEU1cFl6TEEzRlQ0QlFtcTFXdFZtVUVxWGxUVjQ?oc=5",
+     "date": "2026-12-09T18:10:37Z",
+     "source": "The Detroit News",
      "summary": "",
      "lang": "en",
      "new": false
@@ -3182,8 +3187,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40933,
-    "pushed": "2026-12-16T20:15:55Z",
+    "stars": 40934,
+    "pushed": "2026-12-16T20:55:44Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3278,7 +3283,7 @@
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -3437,7 +3442,7 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24507,
-    "pushed": "2026-12-16T16:04:35Z",
+    "pushed": "2026-12-16T20:38:53Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3515,7 +3520,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7883,
-    "pushed": "2026-12-16T20:13:38Z",
+    "pushed": "2026-12-16T20:56:55Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3877,7 +3882,7 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 79,
+  "news": 80,
   "new": 14,
   "releases_week": 9
  },
