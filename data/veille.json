@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T12:07:13Z",
+ "generated_at": "2026-12-16T12:37:12Z",
  "threats": {
   "posts": [
    {
@@ -54,13 +54,14 @@
    },
    {
     "title": "rt******ie.ru",
-    "group": "gorgona",
-    "date": "2026-12-16T09:15:10Z",
+    "group": "Gorgona",
+    "date": "2026-12-16T08:22:17Z",
     "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/gorgona",
+    "sector": "Not Found",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/cnQqKioqKippZS5ydUBHb3Jnb25h",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "cc*****l.com",
@@ -314,9 +315,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 170,
+  "week_total": 169,
   "week_capped": true,
-  "sample": 170,
+  "sample": 169,
   "groups": [
    {
     "name": "brain cipher",
@@ -517,11 +518,11 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "FLOA Bank : les IBAN de clients de la filiale de BNP Paribas dérobés lors d’une cyberattaque",
+    "title": "FLOA Bank : les IBAN de clients de la filiale de BNP Paribas dérobés par un employé",
     "url": "https://www.cyberattaque.org/floa-bank-les-iban-de-clients-de-la-filiale-de-bnp-paribas-derobes-lors-dune-cyberattaque/",
     "date": "2026-12-15T12:33:09Z",
     "source": "Cyberattaque.org",
-    "summary": "Après la BRED Banque Populaire, Socram Banque et la Banque Delubac, c’est au tour de FLOA, spécialiste du... L’article FLOA Bank : les IBAN de clients de la filiale de BNP Paribas dérobés lors d’une cyberattaque est…",
+    "summary": "Près de 80 000 comptes seraient concernés par une fuite de données personnelles et bancaires chez FLOA, spécialiste... L’article FLOA Bank : les IBAN de clients de la filiale de BNP Paribas dérobés par un employé est…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -799,6 +800,15 @@
      "new": false
     },
     {
+     "title": "Une petite faim ? Vous pouvez commander à manger directement depuis Discord",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG0zQWJJYXIzcUtzN2xJNUlLOGEzQmZHbHR6MmV6dVpyc05DUEdxcDlaTUtCQ092WThTZ0dMdnpYUzdsZDZDWEdGN3FOU3lLTGliaWVTdWdoc0cyUWt6VDNERUFpMDI0VUcwZG1YaUIzU3hLOHQ2c21nRWV5eVU2dEV4ZVVGemFmNzBQMk50bFhBUTZTU3hhUTBKNzJ6SFdnNEZaZUwyT1o?oc=5",
+     "date": "2026-11-23T08:00:00Z",
+     "source": "Gamewave",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "McDonald's lands on Discord to deliver burgers to players mid-game",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2NYaUxyTlo4dGxpbzlGcy0zaVIzSXF3MFMtMTF3dG9HWDVEM2drSWlCTmdKVjdiTnRPaThfZ0J1cU9CV2t6MlhFUktTeXlOUkpSZzJIaU4yX1RpQ3BUMVNsV2NyQUYtMEhLSkFQYkVZQ2I1VEtLNTVpVktTRWRVdlZucWdPdGRLcUtDeVJURUVmMkd4TDJETG1SQzhzbVdxUVE?oc=5",
      "date": "2026-11-21T08:00:00Z",
@@ -808,14 +818,14 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -862,8 +872,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24229,
-    "pushed": "2026-12-16T11:20:36Z",
+    "stars": 24230,
+    "pushed": "2026-12-16T12:24:42Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1175,7 +1185,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190348,
+    "stars": 190350,
     "pushed": "2026-12-16T11:23:09Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1292,7 +1302,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157321,
+    "stars": 157322,
     "pushed": "2026-12-16T04:00:32Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1671,6 +1681,10 @@
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUHI3cmRqN1VkNHpBTm1FWURYTE9Lc2RfaFowOXcxcTlUaXZybFByZUItR2NnNVVlaGVCXzZIRmlRYXFpSmFjSl9ibFNZSnFTVmpMLWViMEc2NEMtRGhkM2VoZmNCaEpjSDRDUXFScy12S2ZBVUE?oc=5"
       },
       {
+       "source": "Meteora Web",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLVg5T1o4V0dPMDM5b0oyVTZBY3pZOUZXMHp4VWE2WmhLZy01WUxoNFFaYWFCY1FQX2lwU2dFR0NJUGtwakM3ZnFXOE50MHFMNzJZYktES0NfdENxdWFNdzJxMkNMd1NBeUNIeWhocDRhWGdadkdKVEc2U0FISGFoY0lIeDlpLUNzamtJaFNkZ0lIdU1OcU1fOVVSNmM1d1E?oc=5"
+      },
+      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iV0xhQTNyR1FXSzRpTjZ0aDhwRFlMaDNBcG9xOTF4WDQyaS1pV08za3FyOHRNNVFoX1NVUHFZcjFadjFqcXdvZUI4djJPTWJ6WmEzRFM3TWhTbUs5TnNqazFxLW1mZw?oc=5"
       },
@@ -1705,6 +1719,10 @@
       {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LUUR1ald1RTNwODktUFF2WFd4SDkxX3pobThJZ3d6WEhyOFZ6QmllaUUybEl0UGR4ZWQ4WDA3dFk5djZfeXdwZGhDWjc4cENQRGJqTGRQa1g1RFRUT1VQSjRsd0xjU0poUWVr?oc=5"
+      },
+      {
+       "source": "Next.ink",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2NkNUZVLVVfZWJSajlIaC1RZzlhc05HQkpqbElrODRtdWNxNVQ0Z25ZbmFrMlFfVjVBMW5HaUI5NkJDYkNVc1RUQWV5NlktYkFaYjdZTmxYMUh4VC0wbkQ5b1BPaTVJa3I3WHhtVmtWZlVfWUxZclp6cy1IQmliTW1zdXVhRHNJdS03V1RPR0lkOEZjZFZZdkVHd1hqMDBHUzl3YnhrblhRTG9lUTJUVXdVYlluVGs?oc=5"
       },
       {
        "source": "The Register",
@@ -1788,7 +1806,7 @@
      "new": false
     }
    ],
-   "news_count": 22,
+   "news_count": 21,
    "links": [
     {
      "label": "Site officiel",
@@ -2549,7 +2567,7 @@
    "repo": "git-for-windows/git",
    "repo_meta": {
     "stars": 9566,
-    "pushed": "2026-12-16T11:22:45Z",
+    "pushed": "2026-12-16T12:15:14Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
    },
@@ -2759,9 +2777,9 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
-     "date": "2026-12-09T18:03:40Z",
-     "source": "The Columbus Dispatch",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3NEcWpOZTlxT2RFVjRuSlViMzR6ZmJNMmV4ZDZlXzIzaUxtQ0NvM1FqUDQ2cEFHUUItT2EwMmNqZUJqXzlDVG5WTk9vSV82UVBTbXNVVkhpTUdyd1lXVlgxU0RRQjFvdk9hbVRRSW0wZG45dXVfT2NvTV9wemNFNGl1c0JjUi02QnpIMkJmYzJ5cDJMTW9uSUYxa0FzUkhDbTJKZFRxWHBORWNLWnUtQ0xOVFNKODNOVlZqdHVPdUU0TjhJalU4UEU1cFl6TEEzRlQ0QlFtcTFXdFZtVUVxWGxUVjQ?oc=5",
+     "date": "2026-12-09T18:10:37Z",
+     "source": "The Detroit News",
      "summary": "",
      "lang": "en",
      "new": false
@@ -3188,7 +3206,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46924,
+    "stars": 46926,
     "pushed": "2026-12-16T10:25:47Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3242,7 +3260,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40908,
+    "stars": 40909,
     "pushed": "2026-12-16T00:27:24Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3520,19 +3538,26 @@
   {
    "name": "Brave",
    "installed": "lastest",
-   "latest_version": "v1.103.45",
+   "latest_version": "v1.103.46",
    "version_status": "latest",
-   "effective_version": "v1.103.45",
+   "effective_version": "v1.103.46",
    "eol": null,
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24501,
-    "pushed": "2026-12-16T12:04:01Z",
+    "pushed": "2026-12-16T12:34:11Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
    "releases": [
+    {
+     "version": "v1.103.46",
+     "tag": "v1.103.46",
+     "date": null,
+     "url": "https://github.com/brave/brave-browser/releases/tag/v1.103.46",
+     "new": true
+    },
     {
      "version": "v1.103.45",
      "tag": "v1.103.45",
@@ -3546,13 +3571,6 @@
      "date": null,
      "url": "https://github.com/brave/brave-browser/releases/tag/v1.103.44",
      "new": true
-    },
-    {
-     "version": "v1.103.43",
-     "tag": "v1.103.43",
-     "date": null,
-     "url": "https://github.com/brave/brave-browser/releases/tag/v1.103.43",
-     "new": false
     }
    ],
    "news": [
@@ -3601,7 +3619,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 2,
+   "new_count": 3,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3619,8 +3637,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7881,
-    "pushed": "2026-12-16T11:51:06Z",
+    "stars": 7882,
+    "pushed": "2026-12-16T12:37:17Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3851,7 +3869,7 @@
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -3946,8 +3964,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 81,
-  "new": 10,
+  "news": 82,
+  "new": 12,
   "releases_week": 7
  },
  "history": {
@@ -4914,6 +4932,7 @@
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNy1LVGRDb2cyaTRHWW9BdURmd2I0M2k5QjVVY3BOMEJfX0xqblhOUW9LSE10eEZ6bVpqSUczMjJ4dzZ3ZHl3Y0o4ZGhDVjJka3JSMDFiN3NZc095a0s5dVZMOHd3WVBzQjF1MHpfNjYzWkE1NnhiVkwxbkVld0RuOFdGaFhLakQ0Unc?oc=5": "2026-12-16",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5": "2026-12-16",
   "https://korben.info/vmware-faille-ransomware-cisa.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-16",
-  "https://github.com/brave/brave-browser/releases/tag/v1.103.45": "2026-12-16"
+  "https://github.com/brave/brave-browser/releases/tag/v1.103.45": "2026-12-16",
+  "https://github.com/brave/brave-browser/releases/tag/v1.103.46": "2026-12-16"
  }
 }
