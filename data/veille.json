@@ -1,24 +1,44 @@
 {
- "generated_at": "2026-12-17T06:07:13Z",
+ "generated_at": "2026-12-17T06:37:12Z",
  "threats": {
   "posts": [
    {
-    "title": "Catalyst MedTech",
-    "group": "vortex",
-    "date": "2026-12-17T03:14:50Z",
+    "title": "Chesterfield Township",
+    "group": "rhysida",
+    "date": "2026-12-17T07:14:29Z",
     "country": null,
     "sector": null,
-    "url": "https://www.ransomlook.io/c/61",
+    "url": "archive.php?company=342",
     "france": false,
     "source": "RansomLook"
    },
    {
-    "title": "Grifols",
-    "group": "vortex",
-    "date": "2026-12-17T03:14:49Z",
+    "title": "rt-pitanie.ru",
+    "group": "gorgona",
+    "date": "2026-12-17T07:14:06Z",
     "country": null,
     "sector": null,
-    "url": "https://www.ransomlook.io/c/62",
+    "url": "https://www.ransomlook.io/group/gorgona",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Measurement Inc",
+    "group": "endzone",
+    "date": "2026-12-17T07:14:04Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/endzone",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "***law.com",
+    "group": "endzone",
+    "date": "2026-12-17T07:14:03Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/endzone",
     "france": false,
     "source": "RansomLook"
    },
@@ -31,6 +51,28 @@
     "url": "https://www.ransomlook.io/49lc034tmlsdfvs354/",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Catalyst MedTech",
+    "group": "Vortex",
+    "date": "2026-12-17T02:28:36Z",
+    "country": null,
+    "sector": "Healthcare",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Q2F0YWx5c3QgTWVkVGVjaEBWb3J0ZXg=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Grifols",
+    "group": "Vortex",
+    "date": "2026-12-17T02:28:03Z",
+    "country": "ES",
+    "sector": "Healthcare",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/R3JpZm9sc0BWb3J0ZXg=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "https://bottomleyfarms.com/",
@@ -283,59 +325,15 @@
     "url": "https://www.ransomware.live/id/cGF0cmlhLmNvbUAyMDI3IERhdGFsZWFrcw==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "ramboll.com",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-16T23:23:02Z",
-    "country": "DK",
-    "sector": "Professional Services",
-    "domain": "ramboll.com",
-    "url": "https://www.ransomware.live/id/cmFtYm9sbC5jb21AMjAyNyBEYXRhbGVha3M=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "rouse.com",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-16T23:22:38Z",
-    "country": "US",
-    "sector": "Retail & E-Commerce",
-    "domain": "rouse.com",
-    "url": "https://www.ransomware.live/id/cm91c2UuY29tQDIwMjcgRGF0YWxlYWtz",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "rwkgoodman.com",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-16T23:22:15Z",
-    "country": "US",
-    "sector": "Not Found",
-    "domain": "rwkgoodman.com",
-    "url": "https://www.ransomware.live/id/cndrZ29vZG1hbi5jb21AMjAyNyBEYXRhbGVha3M=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "schellman.com",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-16T23:21:52Z",
-    "country": "US",
-    "sector": "Professional Services",
-    "domain": "schellman.com",
-    "url": "https://www.ransomware.live/id/c2NoZWxsbWFuLmNvbUAyMDI3IERhdGFsZWFrcw==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 122,
+  "week_total": 124,
   "week_capped": true,
-  "sample": 122,
+  "sample": 124,
   "groups": [
    {
     "name": "2027 dataleaks",
-    "count": 59
+    "count": 57
    },
    {
     "name": "n0n",
@@ -350,20 +348,20 @@
     "count": 5
    },
    {
+    "name": "rhysida",
+    "count": 2
+   },
+   {
+    "name": "endzone",
+    "count": 2
+   },
+   {
     "name": "vortex",
     "count": 2
    },
    {
     "name": "anubis",
     "count": 2
-   },
-   {
-    "name": "genesis",
-    "count": 1
-   },
-   {
-    "name": "termite",
-    "count": 1
    }
   ],
   "france": [
@@ -434,7 +432,7 @@
     "url": "https://www.cyberattaque.org/booking-com-une-cyberattaque-expose-les-pieces-didentite-de-ses-utilisateurs/",
     "date": "2026-12-17T05:36:16Z",
     "source": "Cyberattaque.org",
-    "summary": "Après les données de réservation, ce sont désormais les informations figurant sur les pièces d’identité des utilisateurs de... L’article Booking.com : une cyberattaque expose les pièces d’identité de ses utilisateurs…",
+    "summary": "Cyberattaque.org vous révèle en exclusivité une nouvelle fuite de données chez Booking.com. Après les données de réservation, ce... L’article Booking.com : une cyberattaque expose les pièces d’identité de ses…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -892,8 +890,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24249,
-    "pushed": "2026-12-17T05:21:59Z",
+    "stars": 24252,
+    "pushed": "2026-12-17T06:28:51Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -945,10 +943,6 @@
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXdXQXZXS2JfaUExMXpvWmZVSFVZOUdFa1MwOFRBdVhSdnlJOTIxdlVNUl8xdTBfalNGam1mVV9va3NEbzlOVjZpb1ZtLTFYYmRESk9ucnZsWjcyajhnMXhRMXp6emJpdDRLWmVWVW5TTVpBWE8xZTFrZW5vQjMwdkI1OF8yUkVLb3R6UnNfdExuRTdSNnJjRXNKVi0zVms1ZklNTkFSNkZ6R1FRcHc?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcDJUUlFJSUdNdTUyZ2FPQjgxZ2x1QkI3TXoxN21OQjdpZGdQTlRwQnFkRmVYdF9VdTBtTjlIN0RWMXh6a05ub3ItN0JhVS11UVBkY3J5RlotbE42MWl5UjVKc3BFSGxVX0NYcFZMendmSk16VG9BQnhwY3VGMXZNWl9B?oc=5"
       },
       {
        "source": "Korben",
@@ -1100,6 +1094,15 @@
    "releases": [],
    "news": [
     {
+     "title": "LM Studio relie Bionic 1.2.4 aux services Google",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHhyWXVsRzhLVXh2aFF4Q0ZLUE5uQnFOc3l4ajEyWVFlVUZHWDhlM3pJZVZJdE9yWFRMR3MwRHl5QUdnbXpkamdRVVdJS0ZrTVI5cUR1WGZxWUdoZEVtazNWck1UekZLdTFZNEttVlB4OVh4clN4Vm9ndEY5QlZIbTBJWU1XUQ?oc=5",
+     "date": "2026-12-03T23:04:54Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWgzMTBuR2FtTGdnYXdQWEF0cHVibDZwMm85ZFBMamoyckRERUFrUTZKWjgyMU1nZVRpMHpwSFJBYUJVQ1VaWTN5aFRJdFpVLUZ5NEc3dEtld3VaSW5MUUx0V09ZdEpFWGRYSXU5MlJEMEVXN214MW43SExHRVF5c0x6eXlac1RjVUZfbmpkWDBTNmJ2Ny1ieTdYNzlsclFsa2VLeUpIMGhVell0c3otNA?oc=5",
      "date": "2026-11-22T08:00:00Z",
@@ -1109,7 +1112,7 @@
      "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1209,7 +1212,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190428,
+    "stars": 190430,
     "pushed": "2026-12-17T03:27:36Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1544,7 +1547,7 @@
      "new": false
     }
    ],
-   "news_count": 19,
+   "news_count": 20,
    "links": [
     {
      "label": "Site officiel",
@@ -1716,6 +1719,10 @@
        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iV0xhQTNyR1FXSzRpTjZ0aDhwRFlMaDNBcG9xOTF4WDQyaS1pV08za3FyOHRNNVFoX1NVUHFZcjFadjFqcXdvZUI4djJPTWJ6WmEzRFM3TWhTbUs5TnNqazFxLW1mZw?oc=5"
       },
       {
+       "source": "XenoSpectrum",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YS2l5RW1jTVlsWGFSSFZPVGFfZl9OYXdPZ2FLZGhCSzlmbW44Ym1VbVNrTENkT0tRRGkwMlhRN3dnZUtiTTNKVGR2RldvV3h2ZVZYcWlEWDdvSTQzNUhNWHBwNXJVcHg0ZHZuRFEyRi1jOUlXYkRUbWxB?oc=5"
+      },
+      {
        "source": "Crypto Briefing",
        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aRTE0OXJMYkEtQkd3RHJXNk5abFJlcG5vcmF3b1NZQ0l4OWI5ZmtyejBuRkIzLUp1c1lPM285TDJULXBvclZaeUhNR3hSZ0UxMFIwSTRuOVVwZWY5bjV0N3hBbWp0Z2xETjhvQTlZeEE?oc=5"
       },
@@ -1724,12 +1731,12 @@
        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVbnJtMm12MTFKWVRZcWU4MUhSTkdEZ09vdkJfRXo2X0YzMXhkNjB6WE5qZXlqQnI2U0lIX2VmUkFhMnFabG5HOHRTM1JORzRCdTRlMTVBNWloT0M0Um56TEF1VVI1NU0zWlE?oc=5"
       },
       {
-       "source": "Techzine Global",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSy1nVVFoY0NzcUYxNzZPVlF4LWoxQW92YUVPNzdCMGpQdHZiYlNRVnkwdEtXYnRIcnhESEw0bnFTdU1EcjcxR0k5TkdMS2dLa242dl9OT1JGTTRNUVVocG5HbDdPR0RCdHI4eVd5bEhKM2hVRzRWU1FVV09ZVDJzaUl1c1NmTm9IcERWeWRDRkxVeUpvVDhEUWV4ZU1DOFZSYjN0SUVOMldUSWhvRHotWVRR?oc=5"
-      },
-      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaS1lTm5sM0d1R2czeFFmVkpLcGZoNFRjZkNTQmJSNUNUR2R2bUt2Vml1TGl6NHhEN3JuNUNLbkhtYzl2RU1pMWdSLXhnOTRERlFYdEhMdVJkM2JDdFZkTmdBME8wQ2diVFgtS1NGUzFLWWdPVm9vbmpsUGt5LURHLWhOdTQ1M3pnUVhCWFBwQ1FiT1h5eVE?oc=5"
+      },
+      {
+       "source": "Techzine Global",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSy1nVVFoY0NzcUYxNzZPVlF4LWoxQW92YUVPNzdCMGpQdHZiYlNRVnkwdEtXYnRIcnhESEw0bnFTdU1EcjcxR0k5TkdMS2dLa242dl9OT1JGTTRNUVVocG5HbDdPR0RCdHI4eVd5bEhKM2hVRzRWU1FVV09ZVDJzaUl1c1NmTm9IcERWeWRDRkxVeUpvVDhEUWV4ZU1DOFZSYjN0SUVOMldUSWhvRHotWVRR?oc=5"
       },
       {
        "source": "SOC Prime",
@@ -1818,7 +1825,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2007,12 +2014,6 @@
      "source": "lefilia.fr",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "Dosya Haber",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFlCYzVKM211VFpiZmZJVHdvdVcwSmh5dWRaM0NOc1NZZFBEWnVlOFhsR3pBb1dpTjBLSVYtSmlrMnF1TV9pU0k3bURaWFF4LVFHMUN2eElYMmk4RkxQUWdFWmJHM2xMSTUyLVU1THpxcHpqZy1QNTFncEtQWDJpS0ZUSXNEWU92R25KendOam12aVpaMUJTbjlaUFp3T0gtdXc?oc=5"
-      }
-     ],
      "new": true
     },
     {
@@ -2039,12 +2040,18 @@
      "new": false
     },
     {
-     "title": "Debian 13 with GNOME runs on iPad Pro 2020 (A12Z) via tethered boot exploit",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5",
+     "title": "Debian 13 avec GNOME fonctionne sur un iPad Pro 2020 (A12Z) grâce à un exploit de démarrage par connexion filaire",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUUVkWFJNX2IyY0FvRTlfbzJiM1hUNXREV3ZkZEp3RmZRbHYtLU0tcGdhS09tbEttd19lbXZhd1hXYzhPSGRzRHVMeHl0WkhWUnhxQXRmcmdDRmxIZm5rLXY4bElOeUdKUEQtZDNPS1JrWjZ0OUdDWkMwbzg0QlkwdnA5WktTMkxyNVZrdXkyZ01teUdVcWxuQTdHR3g1Z0lPZ0huVF9zbzMxclJCMHBCdTZBX2VWQVgwb0lxS0dHUjZsTzU3anMyU0dmYVRBaDBISnNuQ1JMdlAzNzg?oc=5",
      "date": "2026-12-13T03:10:45Z",
      "source": "news.lavx.hu",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2191,22 +2198,6 @@
        "url": "https://ubuntu.com//blog/ubuntu-on-nvidia-rtx-spark"
       },
       {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUzZibDNnME1XUGY2OXgwSmlHUDMtX1A5dEZRbkdNT3RRQzI2Rmp0VjdjQTM5QzlpZHFoQ1RfdUNmczNUZTRDQ2ZlbVM1QjUtYkpBTHhsRzQtS3l0OFdadms1eTQtNlNKU2pZNHJacW9uU0lKdXpSR2JSLWVFajItM2hkckJGQWlWNmxWVE1GNGtnYlZx?oc=5"
-      },
-      {
-       "source": "LinkedIn",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcTZzend1SnlVMkNtcmhHdHU3Q3h5QkVtNUdjdHZNbHB5cVFMZjd6M293VnBybDl0UkJON2J5dmRETExEWWM2bXVobWdGQ3huTFNVZmk1YXlkV1B5cWFpMkpKRHhwX3dJY1M1M3kybm9YYlpFc2VqMGpFZFV5ZkpJenFiQk5fZDFQSlVkbF9QSXIybWUzU0dlaXRaWWJOUjVWQmhxbWlwRXY1SDg?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWlORW9sMmdwNVlwSHRYMUtIeUNHOFNQQ1l0ODhCNkdLY0VNRlcyNTBOOWJYNDA3Mk1ZdzdvWFp2MmlIZXM2czkxb2pnZ0dNeFY3ZlhIYlNVbkxiRUpoanJVYUgzdkxESXNBQmxFdElhRkcyN2FwMXFfdGNHamx1U3Fjd2k?oc=5"
-      },
-      {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkl4SzBDczVtRjgyZG9qSEZmeGZwVVhTU2tkdExNcVQxaHlScmdSX01RVlVOYmMyWFVyLTl4X2stYmFLYnhDX2hIMTNWZEcwT0xTdTFPQU5xejNtLWd2aFZaZll5X1hqcG5SSmR6X1N0b01sTkZHOUhTR0lQd1dCallqMDFDcWY5STZtSw?oc=5"
       },
@@ -2219,30 +2210,6 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHZkNXBRcElVMWN2V0pOVTE1VjdtUkNQRU1FVXgzcWRFTU9TeHhodlVoZ1VyOGlIWUJINXdES0o0QnNLYWdaZThMbUo0X2g5bmpQTExBUndHNU9adWZua2N6MXVWeGo2cmhRZE5Zd3R4RXVTa2pnd0wxbDAxVFJZakpGZ2F2U2VacGZRSGowNjFEcW5HbEc1OWVRWXJYNEZycC1wMkZBU0lBWUNHbXloQ1RR?oc=5"
       },
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1VvNjVSZXZhZ1Iwc0N5cm9QVExpeHFMRHJWQmVRSmpLamZrMWdDbGNBdWtwTGhZSEpaNnJadXhzN3pWRGFIcGxCZnpDLWJaemtqLU5FVzJTbmotcFNFSXhFVkY5NnZUeWNjVTk5LUV2Z19wa1FjcS1FYW4zbkdFbTJtOE56RVNPWjhqOTNuZ3dlcEFXVGtZSnlIbU5Sdzg?oc=5"
-      },
-      {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2hxNUhTTGxSTkpYS3p4WF9nR3d5b1ZaYndhejdUT0doZmJ6UEtQZ2tlTU9VVGRzTWdyTXdoZ09OZnFqZERqNExTdDJjTGI5SHNHZFBlOGpSb3ktd3Z0dXR1bXBKcDFFZWFIYy1jaW5fWUREaUtHRGNjRmJHZGhUdWR2QTZqNVJxUGxNMUR2cW9UdHd0b3RSbjlTSQ?oc=5"
-      },
-      {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGwxazAxdU9jTWtrUnl2emRsWk1oNk0zWk1RWU1qRDJ5b0Z6emlSTHpOejdyTDdUZzZURnp6YkVuRHdKT2ZFbFgzUHV5STN6ck5EQzlIRUhjOWFGSGxGbXBqODJuOXlzelY5cmdNWkh6Q3EyRmluTVlFbnZVR1E4dWJJdlhMeWE1d3lPc3liRFV6Q242?oc=5"
-      },
-      {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHptbmRsY3ZXd01FQjAydXV6MjBmMWhkcVlQZnZDYjk1ZHZScm5kSWplVTZURVhkbWY5a3ExNzRSc1lSdnA3dHE5VzlzRDhrUlNleHo0aE1LYnQwTU54YVNTbUFBNEg3SXNPb3A0NFVIV1dxSkp1UEdOdmFpemVIS184bGlEcFQxMWZzeE5CemNmZ1U?oc=5"
-      },
-      {
-       "source": "The Hacker News",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
-      },
-      {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
       },
@@ -2253,18 +2220,6 @@
       {
        "source": "next.ink",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSTBJMnk2MWVxSldNY3pzZlJ3aFhzbGg3MnZZOTIxOW5CR0c1UHhiNDRQanhCNTVVbS1TUVFFOWdkUjhOUllwSkVfaW1XVjBBN1p2RVZFc3o1ZXoycDRRa1JXNnpPcDRmcHlNQ0RBQ2Zlc1VXUThBaV9senlfODZMZDUzVG55Z04zLVE?oc=5"
-      },
-      {
-       "source": "Help Net Security",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZGxiTnd3MjBva0RSdE8zRU9ZNjV2Ym14a1hVdG9tX2lyeDFZNEVRQlRWSGU3eWF2U1hGS05vUE5uTHZjbUJ3RjJVajBvd1lNcjZFWUd5LTREYUN0UGNQbFc0TzVld256eHJpcy1OblVXOTFkWnpwTE1LWGZJcGt4dVJRVTNuRFU?oc=5"
-      },
-      {
-       "source": "Redmondmag.com",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJZY1k4enFiMGRST1R5UFE2MDVCeDNoaDlvTGJENFpXSnMxcndkUEpfa2drY3FFSUFRcFZPRm5UTjUzNDNXc2I1YW5MSVZaZXNyX0dYeHF0VGFlSW1PaExPSW5URHkySnFUNlpMQnBrX2FvTk8wYjMwMWFYUTJWMnpPVVRsOHA2d1Q5MWRpX3E5UVcy?oc=5"
       }
      ],
      "new": false
@@ -2323,7 +2278,7 @@
      "new": false
     }
    ],
-   "news_count": 30,
+   "news_count": 32,
    "links": [
     {
      "label": "Site officiel",
@@ -2750,7 +2705,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -2813,12 +2768,12 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3NEcWpOZTlxT2RFVjRuSlViMzR6ZmJNMmV4ZDZlXzIzaUxtQ0NvM1FqUDQ2cEFHUUItT2EwMmNqZUJqXzlDVG5WTk9vSV82UVBTbXNVVkhpTUdyd1lXVlgxU0RRQjFvdk9hbVRRSW0wZG45dXVfT2NvTV9wemNFNGl1c0JjUi02QnpIMkJmYzJ5cDJMTW9uSUYxa0FzUkhDbTJKZFRxWHBORWNLWnUtQ0xOVFNKODNOVlZqdHVPdUU0TjhJalU4UEU1cFl6TEEzRlQ0QlFtcTFXdFZtVUVxWGxUVjQ?oc=5",
-     "date": "2026-12-09T18:10:37Z",
-     "source": "The Detroit News",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc1lFaTVjbzBicEE2TXRHVXpfSXRCb1Z4c1I0MGxFV25xbHkycmE3V1NWN3Y2MEJ4Z1FNaU5fN0RvNTBncnYtSnFQYWpuWFBnSjdSbE9sWTJVc25aYXJYLTBIY25oVlNqNUlnVHRTUk1LMDhfVGNZOUlzc3JNZDgtcTd4RTFoVUhyaEMwRW9LSXZSOEZwSXhaRXI1TXlRZVZ3b05ReXo2NFpKTmhCTXYwWVpaUUMtWnR2R0xpWEg2d3BLMjhKa3NMd1hJSFVNaDJPa2dpT1oxMWllNmhULVF4TW9zSExZR195eUNVRzhB?oc=5",
+     "date": "2026-12-09T18:02:42Z",
+     "source": "MetroWest Daily News",
      "summary": "",
      "lang": "en",
-     "new": false
+     "new": true
     },
     {
      "title": "Using PowerShell to Track Hyper-V VM Performance Anomalies, Part 2",
@@ -2837,7 +2792,7 @@
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -2996,6 +2951,10 @@
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
       },
       {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3ktazhzUHR2YllSVFBjMDIteHA4U1VNT0Exd2dpamlSNnpIOVdpNFozVmhCMnRqN1lXMnRqd0RMc3d3a1VJYlFZOVh0X3lNWnVqd3dNQTByX0w3dVZsSkZHek9NVU9jUmM4WUhjTlRzMG9ReFhKWVktcnFWRWxQRFJua3k?oc=5"
+      },
+      {
        "source": "VPNCompare",
        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQNmtRUlo4bjlQb2pCVEZnX29DRWFTUWE3RXJrbVVScXdQTDRHQ1hibDcwblNLZHFPVnQ4WElBbmRQTTNGdXM5UDhLUkd5cjRIQXZ2c2doSnBLTkVWaGN3dVptRkUxUTViTEw1NHp4VFAtelpRZDQ3WVB3?oc=5"
       },
@@ -3006,10 +2965,6 @@
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3ktazhzUHR2YllSVFBjMDIteHA4U1VNT0Exd2dpamlSNnpIOVdpNFozVmhCMnRqN1lXMnRqd0RMc3d3a1VJYlFZOVh0X3lNWnVqd3dNQTByX0w3dVZsSkZHek9NVU9jUmM4WUhjTlRzMG9ReFhKWVktcnFWRWxQRFJua3k?oc=5"
       },
       {
        "source": "news.lavx.hu",
@@ -3232,7 +3187,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46950,
+    "stars": 46951,
     "pushed": "2026-12-16T21:29:27Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3287,7 +3242,7 @@
    "repo": "tailscale/tailscale",
    "repo_meta": {
     "stars": 40953,
-    "pushed": "2026-12-17T05:46:43Z",
+    "pushed": "2026-12-17T06:26:32Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3618,7 +3573,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7883,
+    "stars": 7884,
     "pushed": "2026-12-17T05:38:19Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3981,8 +3936,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 80,
-  "new": 3,
+  "news": 81,
+  "new": 4,
   "releases_week": 10
  },
  "history": {
