@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:37:10Z",
+ "generated_at": "2026-12-17T22:07:09Z",
  "threats": {
   "posts": [
    {
@@ -83,36 +83,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "lonsmith.com",
-    "group": "lockbit5",
-    "date": "2026-12-17T19:13:05Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/post/75a0bd2518977f9ef806825590124afe",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "mommyhappy.com",
-    "group": "lockbit5",
-    "date": "2026-12-17T19:13:04Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/post/76493a0c1b56f22d5a90d785c4d21ccc",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "aumund.com",
-    "group": "lockbit5",
-    "date": "2026-12-17T19:13:03Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/post/947c5dc948a54a34fc24426dcbf81df9",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "Union Gap School District",
     "group": "aoqin leaks",
     "date": "2026-12-17T19:12:38Z",
@@ -131,6 +101,39 @@
     "url": "https://www.ransomlook.io/company/basaxae/",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "lonsmith.com",
+    "group": "lockbit5",
+    "date": "2026-12-17T17:43:19Z",
+    "country": "GB",
+    "sector": "Not Found",
+    "domain": "lonsmith.com",
+    "url": "https://www.ransomware.live/id/bG9uc21pdGguY29tQGxvY2tiaXQ1",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "mommyhappy.com",
+    "group": "lockbit5",
+    "date": "2026-12-17T17:42:39Z",
+    "country": null,
+    "sector": "Retail & E-Commerce",
+    "domain": "mommyhappy.com",
+    "url": "https://www.ransomware.live/id/bW9tbXloYXBweS5jb21AbG9ja2JpdDU=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "aumund.com",
+    "group": "lockbit5",
+    "date": "2026-12-17T17:41:16Z",
+    "country": "DE",
+    "sector": "Manufacturing",
+    "domain": "aumund.com",
+    "url": "https://www.ransomware.live/id/YXVtdW5kLmNvbUBsb2NrYml0NQ==",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Union Gap School District",
@@ -311,9 +314,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 191,
+  "week_total": 188,
   "week_capped": true,
-  "sample": 191,
+  "sample": 188,
   "groups": [
    {
     "name": "bavacai",
@@ -344,8 +347,8 @@
     "count": 3
    },
    {
-    "name": "memory hole",
-    "count": 3
+    "name": "ailock",
+    "count": 2
    }
   ],
   "france": [
@@ -875,7 +878,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24266,
+    "stars": 24267,
     "pushed": "2026-12-17T20:21:04Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1084,7 +1087,7 @@
    "category": "IA locale",
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
-    "stars": 5502,
+    "stars": 5501,
     "pushed": "2026-12-03T15:49:37Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
@@ -1201,8 +1204,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190519,
-    "pushed": "2026-12-17T21:34:33Z",
+    "stars": 190523,
+    "pushed": "2026-12-17T22:04:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1318,7 +1321,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157355,
+    "stars": 157356,
     "pushed": "2026-12-17T21:08:57Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -2203,6 +2206,10 @@
       {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUZtRE9vWnRBNE5qN2tFQTNkNWtpSmZWZHpuenp0MHNSSldDWTN3emY1Qkw4XzRVa1FjdE1iN3FWaEFDMVJrcW9TM3hEdjNaclNuNWZ4RDRSVzdmTXBfTjBkalJXb1ZwQWRGaEsxRzBvaHVYOVpkaWtzajdxMk9SRTU5MXBfWU9BQjdkNg?oc=5"
+      },
+      {
+       "source": "www.embedded.com",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZE9DbTNpMk80dDh3QnZ0ekxXLUROTGxNMmFqNUFNYkg2MkhuWlFaSVd1YXdxY2NZQk1TMnJUb1dxa0IzRlhvVGpFZWpQQzZwSTZURm5GWDRXZjlaaWNVbngySkRodmtOOGVSVFJIOXZRZkZBTGdMWlR4eUl1aFBpeDZVbw?oc=5"
       }
      ],
      "new": true
@@ -2794,12 +2801,12 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3NEcWpOZTlxT2RFVjRuSlViMzR6ZmJNMmV4ZDZlXzIzaUxtQ0NvM1FqUDQ2cEFHUUItT2EwMmNqZUJqXzlDVG5WTk9vSV82UVBTbXNVVkhpTUdyd1lXVlgxU0RRQjFvdk9hbVRRSW0wZG45dXVfT2NvTV9wemNFNGl1c0JjUi02QnpIMkJmYzJ5cDJMTW9uSUYxa0FzUkhDbTJKZFRxWHBORWNLWnUtQ0xOVFNKODNOVlZqdHVPdUU0TjhJalU4UEU1cFl6TEEzRlQ0QlFtcTFXdFZtVUVxWGxUVjQ?oc=5",
-     "date": "2026-12-09T18:10:37Z",
-     "source": "The Detroit News",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc1lFaTVjbzBicEE2TXRHVXpfSXRCb1Z4c1I0MGxFV25xbHkycmE3V1NWN3Y2MEJ4Z1FNaU5fN0RvNTBncnYtSnFQYWpuWFBnSjdSbE9sWTJVc25aYXJYLTBIY25oVlNqNUlnVHRTUk1LMDhfVGNZOUlzc3JNZDgtcTd4RTFoVUhyaEMwRW9LSXZSOEZwSXhaRXI1TXlRZVZ3b05ReXo2NFpKTmhCTXYwWVpaUUMtWnR2R0xpWEg2d3BLMjhKa3NMd1hJSFVNaDJPa2dpT1oxMWllNmhULVF4TW9zSExZR195eUNVRzhB?oc=5",
+     "date": "2026-12-09T18:02:42Z",
+     "source": "MetroWest Daily News",
      "summary": "",
      "lang": "en",
-     "new": false
+     "new": true
     },
     {
      "title": "Using PowerShell to Track Hyper-V VM Performance Anomalies, Part 2",
@@ -2818,7 +2825,7 @@
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -2894,7 +2901,7 @@
    "cve_total": 54,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 27,
+   "cves_cna": 26,
    "kev": []
   },
   {
@@ -3253,8 +3260,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41020,
-    "pushed": "2026-12-17T21:14:28Z",
+    "stars": 41021,
+    "pushed": "2026-12-17T21:54:26Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3685,7 +3692,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5034,
+    "stars": 5035,
     "pushed": "2026-12-12T17:43:15Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3915,8 +3922,8 @@
   "exploited": 5,
   "cves_critical": 27,
   "news": 82,
-  "new": 13,
-  "releases_week": 10
+  "new": 14,
+  "releases_week": 9
  },
  "history": {
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tOFNBWFhYQXZqOXgybnhfa2FTU1h2aU5XdEVjX25wTkdEVTA1R3ZOWk1UNmFVSkNETlEtWkhzNUVtTFRaQnBLLUc1TzY2N2JvSENXVzhHMkVldw?oc=5": "2026-11-04",
