@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-17T01:07:09Z",
+ "generated_at": "2026-12-17T01:37:07Z",
  "threats": {
   "posts": [
+   {
+    "title": "https://bottomleyfarms.com/",
+    "group": "termite",
+    "date": "2026-12-17T02:15:31Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/6b2322bfd40f57d90c214067",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "kmkconsultinginc.com",
     "group": "2027 dataleaks",
@@ -245,22 +255,24 @@
    {
     "title": "Braip",
     "group": "rhysida",
-    "date": "2026-12-16T22:15:30Z",
-    "country": null,
-    "sector": null,
-    "url": "archive.php?company=341",
+    "date": "2026-12-16T21:09:42Z",
+    "country": "BR",
+    "sector": "Technology",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/QnJhaXBAcmh5c2lkYQ==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Rhode Island Novelty",
     "group": "play",
-    "date": "2026-12-16T21:15:10Z",
-    "country": null,
-    "sector": null,
-    "url": "topic.php?id=uUVVpvjiATXkQO",
+    "date": "2026-12-16T21:08:40Z",
+    "country": "US",
+    "sector": "Retail & E-Commerce",
+    "domain": "www.rinovelty.com",
+    "url": "https://www.ransomware.live/id/UmhvZGUgSXNsYW5kIE5vdmVsdHlAcGxheQ==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "FreedomSoft 303, LLC",
@@ -292,22 +304,11 @@
     "url": "https://www.ransomware.live/id/Ui4gUy4gJiBBc3NvY2lhdGVzLCBDUEEtUFNDQGFudWJpcw==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "IRCCS Ospedale San Raffaele",
-    "group": "anubis",
-    "date": "2026-12-16T19:37:56Z",
-    "country": "IT",
-    "sector": "Healthcare",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/SVJDQ1MgT3NwZWRhbGUgU2FuIFJhZmZhZWxlQGFudWJpcw==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 145,
+  "week_total": 143,
   "week_capped": true,
-  "sample": 145,
+  "sample": 143,
   "groups": [
    {
     "name": "2027 dataleaks",
@@ -334,11 +335,11 @@
     "count": 3
    },
    {
-    "name": "tempest",
-    "count": 3
+    "name": "anubis",
+    "count": 2
    },
    {
-    "name": "anubis",
+    "name": "tempest",
     "count": 2
    }
   ],
@@ -744,10 +745,19 @@
    "releases": [],
    "news": [
     {
+     "title": "Discord Minecraft",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
+     "date": "2026-12-14T21:25:05Z",
+     "source": "Minecraft-France",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
      "date": "2026-12-14T11:08:06Z",
-     "source": "next.ink",
+     "source": "Next.ink",
      "summary": "",
      "lang": "fr",
      "also": [
@@ -797,25 +807,16 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "McDonald's lands on Discord to deliver burgers to players mid-game",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2NYaUxyTlo4dGxpbzlGcy0zaVIzSXF3MFMtMTF3dG9HWDVEM2drSWlCTmdKVjdiTnRPaThfZ0J1cU9CV2t6MlhFUktTeXlOUkpSZzJIaU4yX1RpQ3BUMVNsV2NyQUYtMEhLSkFQYkVZQ2I1VEtLNTVpVktTRWRVdlZucWdPdGRLcUtDeVJURUVmMkd4TDJETG1SQzhzbVdxUVE?oc=5",
-     "date": "2026-11-21T08:00:00Z",
-     "source": "French Breaches",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -863,7 +864,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24240,
-    "pushed": "2026-12-17T00:36:14Z",
+    "pushed": "2026-12-17T01:20:27Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1166,7 +1167,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190399,
+    "stars": 190395,
     "pushed": "2026-12-17T00:45:45Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1283,7 +1284,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157337,
+    "stars": 157338,
     "pushed": "2026-12-17T00:24:23Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1762,16 +1763,16 @@
      "new": false
     },
     {
-     "title": "Linux : comment connaître la version du noyau",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2ltQkNLTUZOMHVtbUZOcUNvX2UxSGVsN3ZOSG9EYUpIdnUtYktuOXJ3c1dWMEdkUWp6dXJfT0hKRVU0NS1KTzRCOElQbFBzY2xMdW43NFUzR05nbEZ3Nl9oVGtJLXhrb2thTVdXS1dkbmE2YWNlLUZYWDI5Nk9UMw?oc=5",
-     "date": "2026-12-01T11:36:56Z",
-     "source": "JustGeek",
+     "title": "Linux Kernel: PCIe Patch Speeds Up Initialization by 20%",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEx5YlJ3d1dsWWpyelhQY0JDYVQyQVl1WU9jemx2bE02QU5fUi1nbFlWc0JHTFFaT1A4eU8wcElkTEI1eDItOXFrNExhLTJQOTM2dWZXZHNJbG81UDRVeXphdnFWV3d0YnNxVzVTWXlTeGY0ZFlrOWRmeF9JeHFoYVVKd290VjM4b2c?oc=5",
+     "date": "2026-12-02T05:00:00Z",
+     "source": "igor´sLAB",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "new": false
     }
    ],
-   "news_count": 24,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -1954,13 +1955,19 @@
    ],
    "news": [
     {
-     "title": "Debian 13 is the Linux distro I'd install on any old PC",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPajlIWkdpcWRKME9WZDNJOTVGV1NoS0Nqd3oyY1FvY1FwQjY2Z0NuRS0yMHNKbWUwR0E5WEh6aV9ucEt1Qk9IN21NaUhyX2ZPTXNOQUt1NVBqRHBYTWVSeHVjV3VITHVlZEdBZ2t5SUkwYjc3anZJTkFnbTFtUVB2Q1hzUTFRUmN0?oc=5",
-     "date": "2026-12-16T13:00:15Z",
-     "source": "How-To Geek",
+     "title": "Herizon Linux, une distribution Debian avec chatbot local sur deux cœurs CPU, prometteuse mais imparfaite",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMThPZWhTdVdUTkR4OE5Ua0FhR3RFckE2bUMzTk4zOGpBanF6LXBDWFFpaGhaQnZxbmIyS3FDYjF1c20wWGZyZDdpMmhGLURtVFAyNWJwNWNQWnNCV2RScEdTZlJrc1FEUHdxUGNiZGItWEN0WTJ4NHhPVFliUlN0a2phT3h2ak9lWUdKSUJPT0lQd19QTklobE1VRzhjZUZjY1hlQXV3VG01NExzN0t0WDdLVkRYYzV6eEhaZzNDd2I5dkFubFFvRDVOdWtCdGtuZDk2MmdUQTZkdw?oc=5",
+     "date": "2026-12-16T20:32:15Z",
+     "source": "lefilia.fr",
      "summary": "",
-     "lang": "en",
-     "new": false
+     "lang": "fr",
+     "also": [
+      {
+       "source": "Dosya Haber",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFlCYzVKM211VFpiZmZJVHdvdVcwSmh5dWRaM0NOc1NZZFBEWnVlOFhsR3pBb1dpTjBLSVYtSmlrMnF1TV9pU0k3bURaWFF4LVFHMUN2eElYMmk4RkxQUWdFWmJHM2xMSTUyLVU1THpxcHpqZy1QNTFncEtQWDJpS0ZUSXNEWU92R25KendOam12aVpaMUJTbjlaUFp3T0gtdXc?oc=5"
+      }
+     ],
+     "new": true
     },
     {
      "title": "Debian 14 Aims To Release Sooner, Sets Initial Freeze Dates",
@@ -2066,7 +2073,7 @@
      "url": "https://www.debian.org/News/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -2144,6 +2151,18 @@
        "url": "https://ubuntu.com//blog/ubuntu-on-nvidia-rtx-spark"
       },
       {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUzZibDNnME1XUGY2OXgwSmlHUDMtX1A5dEZRbkdNT3RRQzI2Rmp0VjdjQTM5QzlpZHFoQ1RfdUNmczNUZTRDQ2ZlbVM1QjUtYkpBTHhsRzQtS3l0OFdadms1eTQtNlNKU2pZNHJacW9uU0lKdXpSR2JSLWVFajItM2hkckJGQWlWNmxWVE1GNGtnYlZx?oc=5"
+      },
+      {
+       "source": "LinkedIn",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWlORW9sMmdwNVlwSHRYMUtIeUNHOFNQQ1l0ODhCNkdLY0VNRlcyNTBOOWJYNDA3Mk1ZdzdvWFp2MmlIZXM2czkxb2pnZ0dNeFY3ZlhIYlNVbkxiRUpoanJVYUgzdkxESXNBQmxFdElhRkcyN2FwMXFfdGNHamx1U3Fjd2k?oc=5"
+      },
+      {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkl4SzBDczVtRjgyZG9qSEZmeGZwVVhTU2tkdExNcVQxaHlScmdSX01RVlVOYmMyWFVyLTl4X2stYmFLYnhDX2hIMTNWZEcwT0xTdTFPQU5xejNtLWd2aFZaZll5X1hqcG5SSmR6X1N0b01sTkZHOUhTR0lQd1dCallqMDFDcWY5STZtSw?oc=5"
       },
@@ -2154,6 +2173,26 @@
       {
        "source": "igor´sLAB",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHZkNXBRcElVMWN2V0pOVTE1VjdtUkNQRU1FVXgzcWRFTU9TeHhodlVoZ1VyOGlIWUJINXdES0o0QnNLYWdaZThMbUo0X2g5bmpQTExBUndHNU9adWZua2N6MXVWeGo2cmhRZE5Zd3R4RXVTa2pnd0wxbDAxVFJZakpGZ2F2U2VacGZRSGowNjFEcW5HbEc1OWVRWXJYNEZycC1wMkZBU0lBWUNHbXloQ1RR?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2hxNUhTTGxSTkpYS3p4WF9nR3d5b1ZaYndhejdUT0doZmJ6UEtQZ2tlTU9VVGRzTWdyTXdoZ09OZnFqZERqNExTdDJjTGI5SHNHZFBlOGpSb3ktd3Z0dXR1bXBKcDFFZWFIYy1jaW5fWUREaUtHRGNjRmJHZGhUdWR2QTZqNVJxUGxNMUR2cW9UdHd0b3RSbjlTSQ?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGwxazAxdU9jTWtrUnl2emRsWk1oNk0zWk1RWU1qRDJ5b0Z6emlSTHpOejdyTDdUZzZURnp6YkVuRHdKT2ZFbFgzUHV5STN6ck5EQzlIRUhjOWFGSGxGbXBqODJuOXlzelY5cmdNWkh6Q3EyRmluTVlFbnZVR1E4dWJJdlhMeWE1d3lPc3liRFV6Q242?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHptbmRsY3ZXd01FQjAydXV6MjBmMWhkcVlQZnZDYjk1ZHZScm5kSWplVTZURVhkbWY5a3ExNzRSc1lSdnA3dHE5VzlzRDhrUlNleHo0aE1LYnQwTU54YVNTbUFBNEg3SXNPb3A0NFVIV1dxSkp1UEdOdmFpemVIS184bGlEcFQxMWZzeE5CemNmZ1U?oc=5"
+      },
+      {
+       "source": "The Hacker News",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
       },
       {
        "source": "Foro3D",
@@ -2224,7 +2263,7 @@
      "new": false
     }
    ],
-   "news_count": 32,
+   "news_count": 31,
    "links": [
     {
      "label": "Site officiel",
@@ -2438,7 +2477,7 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BaW5vOXlsdnFCc1paQndiVDFrZkxWemtWelhZRWlRblFYcm5iVWJPVW1PQ1RoTzQ3eGZRS19GVE9LYW8zLVZ0NDR3dFNXbVpwYUlGSFA3WE0xR0gxckY2a2ptRTNkYUZ2c2E4?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -2498,7 +2537,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9566,
+    "stars": 9567,
     "pushed": "2026-12-16T19:33:21Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -3133,7 +3172,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46942,
+    "stars": 46944,
     "pushed": "2026-12-16T21:29:27Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3187,7 +3226,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40938,
+    "stars": 40939,
     "pushed": "2026-12-17T00:45:32Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3887,7 +3926,7 @@
   "exploited": 5,
   "cves_critical": 28,
   "news": 80,
-  "new": 1,
+  "new": 3,
   "releases_week": 10
  },
  "history": {
@@ -4867,6 +4906,7 @@
   "https://github.com/tailscale/tailscale/releases/tag/v1.106.7": "2026-12-16",
   "https://korben.info/virtualbox-oracle-fin.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-16",
   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5": "2026-12-17",
-  "https://github.com/ollama/ollama/releases/tag/v0.40.23": "2026-12-17"
+  "https://github.com/ollama/ollama/releases/tag/v0.40.23": "2026-12-17",
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMThPZWhTdVdUTkR4OE5Ua0FhR3RFckE2bUMzTk4zOGpBanF6LXBDWFFpaGhaQnZxbmIyS3FDYjF1c20wWGZyZDdpMmhGLURtVFAyNWJwNWNQWnNCV2RScEdTZlJrc1FEUHdxUGNiZGItWEN0WTJ4NHhPVFliUlN0a2phT3h2ak9lWUdKSUJPT0lQd19QTklobE1VRzhjZUZjY1hlQXV3VG01NExzN0t0WDdLVkRYYzV6eEhaZzNDd2I5dkFubFFvRDVOdWtCdGtuZDk2MmdUQTZkdw?oc=5": "2026-12-17"
  }
 }
