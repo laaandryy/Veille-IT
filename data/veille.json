@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:37:11Z",
+ "generated_at": "2026-12-17T19:07:14Z",
  "threats": {
   "posts": [
    {
@@ -94,13 +94,14 @@
    },
    {
     "title": "Digitec Galaxus",
-    "group": "syntax",
-    "date": "2026-12-17T15:14:35Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/publications/digitec-galaxus",
+    "group": "Syntax",
+    "date": "2026-12-17T14:28:03Z",
+    "country": "CH",
+    "sector": "Retail & E-Commerce",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/RGlnaXRlYyBHYWxheHVzQFN5bnRheA==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Vision Products",
@@ -305,24 +306,28 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 196,
+  "week_total": 194,
   "week_capped": true,
-  "sample": 196,
+  "sample": 194,
   "groups": [
    {
     "name": "bavacai",
     "count": 81
    },
    {
-    "name": "medusalocker",
-    "count": 80
-   },
-   {
     "name": "2027 dataleaks",
-    "count": 7
+    "count": 43
    },
    {
     "name": "n0n",
+    "count": 29
+   },
+   {
+    "name": "memory hole",
+    "count": 7
+   },
+   {
+    "name": "thegentlemen",
     "count": 5
    },
    {
@@ -336,28 +341,54 @@
    {
     "name": "ailock",
     "count": 2
-   },
-   {
-    "name": "endzone",
-    "count": 2
    }
   ],
   "france": [
    {
-    "title": "Total",
-    "group": "medusalocker",
-    "date": "2026-12-17T12:14:32Z",
+    "title": "Quadient Neopost",
+    "group": "thegentlemen",
+    "date": "2026-12-17T00:40:11Z",
     "country": "FR",
-    "sector": "Energy & Utilities",
+    "sector": "Professional Services",
+    "domain": "quadient.com",
+    "url": "https://www.ransomware.live/id/UXVhZGllbnQgTmVvcG9zdEB0aGVnZW50bGVtZW4=",
+    "france": true,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Ardian",
+    "group": "Whitearmor",
+    "date": "2026-12-16T19:36:43Z",
+    "country": "FR",
+    "sector": "Financial Services",
     "domain": "",
-    "url": "https://www.ransomware.live/id/VG90YWxAbWVkdXNhbG9ja2Vy",
+    "url": "https://www.ransomware.live/id/QXJkaWFuQFdoaXRlYXJtb3I=",
+    "france": true,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Company #401",
+    "group": "N0n",
+    "date": "2026-12-16T18:06:23Z",
+    "country": "FR",
+    "sector": "Not Found",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDAxQE4wbg==",
     "france": true,
     "source": "ransomware.live"
    }
   ],
   "france_sectors": [
    [
-    "Energy & Utilities",
+    "Professional Services",
+    1
+   ],
+   [
+    "Financial Services",
+    1
+   ],
+   [
+    "Not Found",
     1
    ]
   ],
@@ -988,7 +1019,7 @@
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
     "stars": 933,
-    "pushed": "2026-12-17T17:46:16Z",
+    "pushed": "2026-12-17T18:42:37Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
    },
@@ -1158,8 +1189,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190503,
-    "pushed": "2026-12-17T18:28:47Z",
+    "stars": 190507,
+    "pushed": "2026-12-17T19:02:18Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1398,7 +1429,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72392,
+    "stars": 72393,
     "pushed": "2026-12-16T14:54:55Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1620,7 +1651,7 @@
      "lang": "en",
      "also": [
       {
-       "source": "Next.ink",
+       "source": "next.ink",
        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVVQTkRXM3ZVTTY3cExNZldoMEgxNGViaE1WSmFjSXUyUFRrWmJGSDE2TWlkMkZPMkd0eXY5RUVPOWlxTzBQdlF2TVhfRER3MGg1emlhcTl1SmF5YXJHcG5mclF5U3NvRkJFSWx0WVBnVkItMDZkeHMyUEExXzlnVWdwcElDYWgySDZlQ0pzYlpVeUg3Vy1lTGlVUjk?oc=5"
       },
       {
@@ -2221,7 +2252,7 @@
      "new": false
     }
    ],
-   "news_count": 32,
+   "news_count": 33,
    "links": [
     {
      "label": "Site officiel",
@@ -2435,12 +2466,12 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTndHVml6eUFwcGp0ZE5ySDRFZUNQX1ZYX3JxOW1XcGdVMmt0SFBzWTMxMGZ1V2ZhXzlEcDVCVC1odm1Jd2t1N0oxRkpvRFA3blRZYUVVeFFlNVVPSE4zaTMwWTNBdXRJSGg4?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     }
    ],
    "news_count": 2,
@@ -2450,7 +2481,7 @@
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2711,12 +2742,12 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc1lFaTVjbzBicEE2TXRHVXpfSXRCb1Z4c1I0MGxFV25xbHkycmE3V1NWN3Y2MEJ4Z1FNaU5fN0RvNTBncnYtSnFQYWpuWFBnSjdSbE9sWTJVc25aYXJYLTBIY25oVlNqNUlnVHRTUk1LMDhfVGNZOUlzc3JNZDgtcTd4RTFoVUhyaEMwRW9LSXZSOEZwSXhaRXI1TXlRZVZ3b05ReXo2NFpKTmhCTXYwWVpaUUMtWnR2R0xpWEg2d3BLMjhKa3NMd1hJSFVNaDJPa2dpT1oxMWllNmhULVF4TW9zSExZR195eUNVRzhB?oc=5",
-     "date": "2026-12-09T18:02:42Z",
-     "source": "MetroWest Daily News",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3NEcWpOZTlxT2RFVjRuSlViMzR6ZmJNMmV4ZDZlXzIzaUxtQ0NvM1FqUDQ2cEFHUUItT2EwMmNqZUJqXzlDVG5WTk9vSV82UVBTbXNVVkhpTUdyd1lXVlgxU0RRQjFvdk9hbVRRSW0wZG45dXVfT2NvTV9wemNFNGl1c0JjUi02QnpIMkJmYzJ5cDJMTW9uSUYxa0FzUkhDbTJKZFRxWHBORWNLWnUtQ0xOVFNKODNOVlZqdHVPdUU0TjhJalU4UEU1cFl6TEEzRlQ0QlFtcTFXdFZtVUVxWGxUVjQ?oc=5",
+     "date": "2026-12-09T18:10:37Z",
+     "source": "The Detroit News",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "Using PowerShell to Track Hyper-V VM Performance Anomalies, Part 2",
@@ -2735,7 +2766,7 @@
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -2752,7 +2783,7 @@
      "percentile": 0.19709
     },
     {
-     "status": "cna",
+     "status": "confirmed",
      "affects": null,
      "id": "CVE-2026-144370",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144370",
@@ -2766,7 +2797,7 @@
      "percentile": 0.05546
     },
     {
-     "status": "cna",
+     "status": "confirmed",
      "affects": null,
      "id": "CVE-2026-144371",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144371",
@@ -2780,7 +2811,7 @@
      "percentile": 0.75503
     },
     {
-     "status": "cna",
+     "status": "confirmed",
      "affects": null,
      "id": "CVE-2026-144372",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144372",
@@ -2811,7 +2842,7 @@
    "cve_total": 54,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 37,
+   "cves_cna": 33,
    "kev": []
   },
   {
@@ -2906,12 +2937,12 @@
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5"
       },
       {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0VvWnVBRll6RTRZMXJndS0xbTJkeWhsZHQ0Mzh5OTdrMzFkd2NYSnJxdXJVYmM5LTJKZ3NoU01WTXVCQjdnUm9tYUhqQzl0S1VuTndWSXFmUzh6dURvMnY0eHNKLUFMRW16WG5OS1h4UkxmdDI0Q2ZSMmdPQ3pfWmlTd3R6N0pPOG55anBTOFJMNHdDX0NFNzFUd1lfRlNZS2pXWA?oc=5"
-      },
-      {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3ktazhzUHR2YllSVFBjMDIteHA4U1VNT0Exd2dpamlSNnpIOVdpNFozVmhCMnRqN1lXMnRqd0RMc3d3a1VJYlFZOVh0X3lNWnVqd3dNQTByX0w3dVZsSkZHek9NVU9jUmM4WUhjTlRzMG9ReFhKWVktcnFWRWxQRFJua3k?oc=5"
+      },
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0VvWnVBRll6RTRZMXJndS0xbTJkeWhsZHQ0Mzh5OTdrMzFkd2NYSnJxdXJVYmM5LTJKZ3NoU01WTXVCQjdnUm9tYUhqQzl0S1VuTndWSXFmUzh6dURvMnY0eHNKLUFMRW16WG5OS1h4UkxmdDI0Q2ZSMmdPQ3pfWmlTd3R6N0pPOG55anBTOFJMNHdDX0NFNzFUd1lfRlNZS2pXWA?oc=5"
       },
       {
        "source": "MLQ.ai",
@@ -2993,7 +3024,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27780,
+    "stars": 27781,
     "pushed": "2026-12-17T14:20:03Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3184,8 +3215,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41008,
-    "pushed": "2026-12-17T18:35:56Z",
+    "stars": 41010,
+    "pushed": "2026-12-17T18:58:54Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3448,6 +3479,15 @@
    ],
    "news": [
     {
+     "title": "From chat to plan: Introducing Boards in Ask Brave",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wc2MxSGd1MWVNV2xYbnBtTnR0ZllOeVRzNjVnNllFV25RX1ZTcVgwdnVhTndVTmdsaFIxU2hScG5OS3c4MXVEblJFRVk4ay1VLWc?oc=5",
+     "date": "2026-12-17T17:33:09Z",
+     "source": "Brave",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "Retrait de médias de l’index Brave Search : quatre journaux américains introuvables",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlFYTzNTMVY4UXA0cVB0REhiMEpydTVjSjJKYXktcmhDeHFxZVdCUmFHUm4xN3VXbXdIa0FTb0FxOUppVi1JSUFCZVpSTVhNOHBVbUR6RFh1ODN5ZExWekZjVm5lbi1EdWRuOGtJVk13YWM0VnJCMHB0ZHFmU2RHMFREUXJsOFhZZjJrVWlKT1NqUGpmWlZ2NVFRS2VSMU1yYXkyd0ZjdmoxNXc?oc=5",
      "date": "2026-12-08T20:35:44Z",
@@ -3481,7 +3521,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3492,7 +3532,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3840,8 +3880,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 27,
-  "news": 80,
-  "new": 14,
+  "news": 81,
+  "new": 13,
   "releases_week": 10
  },
  "history": {
@@ -4841,6 +4881,7 @@
   "https://tailscale.com/blog/rune-remote-workspace-tsnet": "2026-12-17",
   "https://www.docker.com/blog/docker-sandboxes-built-in-inference/": "2026-12-17",
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVVQTkRXM3ZVTTY3cExNZldoMEgxNGViaE1WSmFjSXUyUFRrWmJGSDE2TWlkMkZPMkd0eXY5RUVPOWlxTzBQdlF2TVhfRER3MGg1emlhcTl1SmF5YXJHcG5mclF5U3NvRkJFSWx0WVBnVkItMDZkeHMyUEExXzlnVWdwcElDYWgySDZlQ0pzYlpVeUg3Vy1lTGlVUjk?oc=5": "2026-12-17",
-  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0s4QXdpRWZQZXozbjdHSVJVUFVnR2JPdm56S0pvN055aFpkVjc5T3ZpQV9mQjBld29CM0pmZ01HRTl0UVRvTzJzOEZDMmNXQUJQcFo3ZXlTVUlLbzEtRi0wcnVncjVmUU9nSmJvbWkwMUZPSUtGY2kwazZwOUtCdno4NkltaUk?oc=5": "2026-12-17"
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0s4QXdpRWZQZXozbjdHSVJVUFVnR2JPdm56S0pvN055aFpkVjc5T3ZpQV9mQjBld29CM0pmZ01HRTl0UVRvTzJzOEZDMmNXQUJQcFo3ZXlTVUlLbzEtRi0wcnVncjVmUU9nSmJvbWkwMUZPSUtGY2kwazZwOUtCdno4NkltaUk?oc=5": "2026-12-17",
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wc2MxSGd1MWVNV2xYbnBtTnR0ZllOeVRzNjVnNllFV25RX1ZTcVgwdnVhTndVTmdsaFIxU2hScG5OS3c4MXVEblJFRVk4ay1VLWc?oc=5": "2026-12-17"
  }
 }
