@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-17T07:07:09Z",
+ "generated_at": "2026-12-17T07:37:17Z",
  "threats": {
   "posts": [
+   {
+    "title": "FTI · UHNW FIDUCIARY",
+    "group": "sanguis",
+    "date": "2026-12-17T08:14:59Z",
+    "country": null,
+    "sector": null,
+    "url": "fti/",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Chesterfield Township",
     "group": "rhysida",
@@ -314,22 +324,11 @@
     "url": "https://www.ransomware.live/id/cGFya2hpbGwuY29tQDIwMjcgRGF0YWxlYWtz",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "patria.com",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-16T23:23:25Z",
-    "country": "MX",
-    "sector": "Government & Defense",
-    "domain": "patria.com",
-    "url": "https://www.ransomware.live/id/cGF0cmlhLmNvbUAyMDI3IERhdGFsZWFrcw==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 124,
+  "week_total": 125,
   "week_capped": true,
-  "sample": 124,
+  "sample": 125,
   "groups": [
    {
     "name": "2027 dataleaks",
@@ -419,6 +418,15 @@
   ],
   "news": [
    {
+    "title": "Omega piraté : des années d’historique d’achats de montres de luxe exposées",
+    "url": "https://www.cyberattaque.org/omega-pirate-des-annees-dhistorique-dachats-de-montres-de-luxe-exposees/",
+    "date": "2026-12-17T07:21:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Même les clients des plus prestigieuses maisons horlogères ne sont plus à l’abri des fuites de données. Omega,... L’article Omega piraté : des années d’historique d’achats de montres de luxe exposées est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "La marque française Coucou Suzette aussi touchée par la cyberattaque Yotpo",
     "url": "https://www.cyberattaque.org/la-marque-francaise-coucou-suzette-aussi-touchee-par-la-cyberattaque-yotpo/",
     "date": "2026-12-17T05:41:35Z",
@@ -505,15 +513,6 @@
     "date": "2026-12-16T16:45:00Z",
     "source": "Cyberattaque.org",
     "summary": "Ce n’est plus seulement l’identité des titulaires de comptes bancaires qui est compromise, mais une partie de leur... L’article Cyberattaque chez Linxo : les soldes et transactions bancaires de 400 000 utilisateurs en…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Command and Control (C2): Nukerat – C2 for Advanced Red Team Operations",
-    "url": "https://hackers-arise.com/command-and-control-c2-nukerat-c2-for-advanced-red-team-operations/",
-    "date": "2026-12-16T15:33:45Z",
-    "source": "Hackers-Arise",
-    "summary": "We covered Nukerat, a new Command and Control (C2) framework featuring BOFs, AI assistance, and an MCP server. The post Command and Control (C2): Nukerat – C2 for Advanced Red Team Operations first appeared on Hackers…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -945,6 +944,10 @@
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXdXQXZXS2JfaUExMXpvWmZVSFVZOUdFa1MwOFRBdVhSdnlJOTIxdlVNUl8xdTBfalNGam1mVV9va3NEbzlOVjZpb1ZtLTFYYmRESk9ucnZsWjcyajhnMXhRMXp6emJpdDRLWmVWVW5TTVpBWE8xZTFrZW5vQjMwdkI1OF8yUkVLb3R6UnNfdExuRTdSNnJjRXNKVi0zVms1ZklNTkFSNkZ6R1FRcHc?oc=5"
       },
       {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcDJUUlFJSUdNdTUyZ2FPQjgxZ2x1QkI3TXoxN21OQjdpZGdQTlRwQnFkRmVYdF9VdTBtTjlIN0RWMXh6a05ub3ItN0JhVS11UVBkY3J5RlotbE42MWl5UjVKc3BFSGxVX0NYcFZMendmSk16VG9BQnhwY3VGMXZNWl9B?oc=5"
+      },
+      {
        "source": "Korben",
        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vSkZDY0xQX2k4N2lTSXN0RVNzSktxWmZPZzJ6Y1VwT3NUXzNuTmpvbnZNaWRoN2l0OXlfWHJ3eks1cnFyTnM1ZjZOcWliRml2WHZuNVlPQkdaNVFkR0JR?oc=5"
       },
@@ -1094,15 +1097,6 @@
    "releases": [],
    "news": [
     {
-     "title": "LM Studio relie Bionic 1.2.4 aux services Google",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHhyWXVsRzhLVXh2aFF4Q0ZLUE5uQnFOc3l4ajEyWVFlVUZHWDhlM3pJZVZJdE9yWFRMR3MwRHl5QUdnbXpkamdRVVdJS0ZrTVI5cUR1WGZxWUdoZEVtazNWck1UekZLdTFZNEttVlB4OVh4clN4Vm9ndEY5QlZIbTBJWU1XUQ?oc=5",
-     "date": "2026-12-03T23:04:54Z",
-     "source": "Brief IA",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWgzMTBuR2FtTGdnYXdQWEF0cHVibDZwMm85ZFBMamoyckRERUFrUTZKWjgyMU1nZVRpMHpwSFJBYUJVQ1VaWTN5aFRJdFpVLUZ5NEc3dEtld3VaSW5MUUx0V09ZdEpFWGRYSXU5MlJEMEVXN214MW43SExHRVF5c0x6eXlac1RjVUZfbmpkWDBTNmJ2Ny1ieTdYNzlsclFsa2VLeUpIMGhVell0c3otNA?oc=5",
      "date": "2026-11-22T08:00:00Z",
@@ -1112,7 +1106,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -1212,7 +1206,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190432,
+    "stars": 190437,
     "pushed": "2026-12-17T06:54:17Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1816,16 +1810,16 @@
      "new": false
     },
     {
-     "title": "Linux : comment connaître la version du noyau",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2ltQkNLTUZOMHVtbUZOcUNvX2UxSGVsN3ZOSG9EYUpIdnUtYktuOXJ3c1dWMEdkUWp6dXJfT0hKRVU0NS1KTzRCOElQbFBzY2xMdW43NFUzR05nbEZ3Nl9oVGtJLXhrb2thTVdXS1dkbmE2YWNlLUZYWDI5Nk9UMw?oc=5",
-     "date": "2026-12-01T11:36:56Z",
-     "source": "JustGeek",
+     "title": "Linux Kernel: PCIe Patch Speeds Up Initialization by 20%",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEx5YlJ3d1dsWWpyelhQY0JDYVQyQVl1WU9jemx2bE02QU5fUi1nbFlWc0JHTFFaT1A4eU8wcElkTEI1eDItOXFrNExhLTJQOTM2dWZXZHNJbG81UDRVeXphdnFWV3d0YnNxVzVTWXlTeGY0ZFlrOWRmeF9JeHFoYVVKd290VjM4b2c?oc=5",
+     "date": "2026-12-02T05:00:00Z",
+     "source": "igor´sLAB",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "new": false
     }
    ],
-   "news_count": 24,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -2040,18 +2034,12 @@
      "new": false
     },
     {
-     "title": "Debian 13 avec GNOME fonctionne sur un iPad Pro 2020 (A12Z) grâce à un exploit de démarrage par connexion filaire",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUUVkWFJNX2IyY0FvRTlfbzJiM1hUNXREV3ZkZEp3RmZRbHYtLU0tcGdhS09tbEttd19lbXZhd1hXYzhPSGRzRHVMeHl0WkhWUnhxQXRmcmdDRmxIZm5rLXY4bElOeUdKUEQtZDNPS1JrWjZ0OUdDWkMwbzg0QlkwdnA5WktTMkxyNVZrdXkyZ01teUdVcWxuQTdHR3g1Z0lPZ0huVF9zbzMxclJCMHBCdTZBX2VWQVgwb0lxS0dHUjZsTzU3anMyU0dmYVRBaDBISnNuQ1JMdlAzNzg?oc=5",
+     "title": "Debian 13 with GNOME runs on iPad Pro 2020 (A12Z) via tethered boot exploit",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5",
      "date": "2026-12-13T03:10:45Z",
      "source": "news.lavx.hu",
      "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5"
-      }
-     ],
+     "lang": "en",
      "new": false
     },
     {
@@ -2210,14 +2198,6 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHZkNXBRcElVMWN2V0pOVTE1VjdtUkNQRU1FVXgzcWRFTU9TeHhodlVoZ1VyOGlIWUJINXdES0o0QnNLYWdaZThMbUo0X2g5bmpQTExBUndHNU9adWZua2N6MXVWeGo2cmhRZE5Zd3R4RXVTa2pnd0wxbDAxVFJZakpGZ2F2U2VacGZRSGowNjFEcW5HbEc1OWVRWXJYNEZycC1wMkZBU0lBWUNHbXloQ1RR?oc=5"
       },
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1VvNjVSZXZhZ1Iwc0N5cm9QVExpeHFMRHJWQmVRSmpLamZrMWdDbGNBdWtwTGhZSEpaNnJadXhzN3pWRGFIcGxCZnpDLWJaemtqLU5FVzJTbmotcFNFSXhFVkY5NnZUeWNjVTk5LUV2Z19wa1FjcS1FYW4zbkdFbTJtOE56RVNPWjhqOTNuZ3dlcEFXVGtZSnlIbU5Sdzg?oc=5"
-      },
-      {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
       },
@@ -2228,18 +2208,6 @@
       {
        "source": "next.ink",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSTBJMnk2MWVxSldNY3pzZlJ3aFhzbGg3MnZZOTIxOW5CR0c1UHhiNDRQanhCNTVVbS1TUVFFOWdkUjhOUllwSkVfaW1XVjBBN1p2RVZFc3o1ZXoycDRRa1JXNnpPcDRmcHlNQ0RBQ2Zlc1VXUThBaV9senlfODZMZDUzVG55Z04zLVE?oc=5"
-      },
-      {
-       "source": "Help Net Security",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZGxiTnd3MjBva0RSdE8zRU9ZNjV2Ym14a1hVdG9tX2lyeDFZNEVRQlRWSGU3eWF2U1hGS05vUE5uTHZjbUJ3RjJVajBvd1lNcjZFWUd5LTREYUN0UGNQbFc0TzVld256eHJpcy1OblVXOTFkWnpwTE1LWGZJcGt4dVJRVTNuRFU?oc=5"
-      },
-      {
-       "source": "Redmondmag.com",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJZY1k4enFiMGRST1R5UFE2MDVCeDNoaDlvTGJENFpXSnMxcndkUEpfa2drY3FFSUFRcFZPRm5UTjUzNDNXc2I1YW5MSVZaZXNyX0dYeHF0VGFlSW1PaExPSW5URHkySnFUNlpMQnBrX2FvTk8wYjMwMWFYUTJWMnpPVVRsOHA2d1Q5MWRpX3E5UVcy?oc=5"
       }
      ],
      "new": false
@@ -2512,7 +2480,7 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BaW5vOXlsdnFCc1paQndiVDFrZkxWemtWelhZRWlRblFYcm5iVWJPVW1PQ1RoTzQ3eGZRS19GVE9LYW8zLVZ0NDR3dFNXbVpwYUlGSFA3WE0xR0gxckY2a2ptRTNkYUZ2c2E4?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -2725,7 +2693,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2788,12 +2756,12 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3NEcWpOZTlxT2RFVjRuSlViMzR6ZmJNMmV4ZDZlXzIzaUxtQ0NvM1FqUDQ2cEFHUUItT2EwMmNqZUJqXzlDVG5WTk9vSV82UVBTbXNVVkhpTUdyd1lXVlgxU0RRQjFvdk9hbVRRSW0wZG45dXVfT2NvTV9wemNFNGl1c0JjUi02QnpIMkJmYzJ5cDJMTW9uSUYxa0FzUkhDbTJKZFRxWHBORWNLWnUtQ0xOVFNKODNOVlZqdHVPdUU0TjhJalU4UEU1cFl6TEEzRlQ0QlFtcTFXdFZtVUVxWGxUVjQ?oc=5",
-     "date": "2026-12-09T18:10:37Z",
-     "source": "The Detroit News",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc1lFaTVjbzBicEE2TXRHVXpfSXRCb1Z4c1I0MGxFV25xbHkycmE3V1NWN3Y2MEJ4Z1FNaU5fN0RvNTBncnYtSnFQYWpuWFBnSjdSbE9sWTJVc25aYXJYLTBIY25oVlNqNUlnVHRTUk1LMDhfVGNZOUlzc3JNZDgtcTd4RTFoVUhyaEMwRW9LSXZSOEZwSXhaRXI1TXlRZVZ3b05ReXo2NFpKTmhCTXYwWVpaUUMtWnR2R0xpWEg2d3BLMjhKa3NMd1hJSFVNaDJPa2dpT1oxMWllNmhULVF4TW9zSExZR195eUNVRzhB?oc=5",
+     "date": "2026-12-09T18:02:42Z",
+     "source": "MetroWest Daily News",
      "summary": "",
      "lang": "en",
-     "new": false
+     "new": true
     },
     {
      "title": "Using PowerShell to Track Hyper-V VM Performance Anomalies, Part 2",
@@ -2812,7 +2780,7 @@
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -2983,12 +2951,12 @@
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5"
       },
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3ktazhzUHR2YllSVFBjMDIteHA4U1VNT0Exd2dpamlSNnpIOVdpNFozVmhCMnRqN1lXMnRqd0RMc3d3a1VJYlFZOVh0X3lNWnVqd3dNQTByX0w3dVZsSkZHek9NVU9jUmM4WUhjTlRzMG9ReFhKWVktcnFWRWxQRFJua3k?oc=5"
-      },
-      {
        "source": "news.lavx.hu",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0VvWnVBRll6RTRZMXJndS0xbTJkeWhsZHQ0Mzh5OTdrMzFkd2NYSnJxdXJVYmM5LTJKZ3NoU01WTXVCQjdnUm9tYUhqQzl0S1VuTndWSXFmUzh6dURvMnY0eHNKLUFMRW16WG5OS1h4UkxmdDI0Q2ZSMmdPQ3pfWmlTd3R6N0pPOG55anBTOFJMNHdDX0NFNzFUd1lfRlNZS2pXWA?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3ktazhzUHR2YllSVFBjMDIteHA4U1VNT0Exd2dpamlSNnpIOVdpNFozVmhCMnRqN1lXMnRqd0RMc3d3a1VJYlFZOVh0X3lNWnVqd3dNQTByX0w3dVZsSkZHek9NVU9jUmM4WUhjTlRzMG9ReFhKWVktcnFWRWxQRFJua3k?oc=5"
       },
       {
        "source": "MLQ.ai",
@@ -3207,7 +3175,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46954,
+    "stars": 46957,
     "pushed": "2026-12-17T06:57:24Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3594,7 +3562,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7884,
-    "pushed": "2026-12-17T05:38:19Z",
+    "pushed": "2026-12-17T07:33:52Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3699,7 +3667,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5026,
+    "stars": 5028,
     "pushed": "2026-12-12T17:43:15Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3816,17 +3784,13 @@
      "new": false
     },
     {
-     "title": "SteamOS 0.5 : la plus grosse mise à jour à ce jour pour le Steam Frame!",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQmhwdmhHajMybGdTLVNSNGE3OC1nNFdnZGNWTmwyTzV3VDQteXVTdUdyMnBtWENDOFhzcnVDZnozM1Z6Mml0R2gyS0tmd2FHWGxhUkhwQ2JfQkN5eXF5N2tVeEIyMVMxcjdCVFpXQi1DaGlicGdSQUtWUHBxR2VrLUE0UklPcWdUcWZFeS1Lb05BWEN0WGhnaHFEcmRNdjYtUzY5ZnV3?oc=5",
-     "date": "2026-12-03T09:43:22Z",
-     "source": "realite-virtuelle.com",
+     "title": "Steam Frame : la mise à jour SteamOS 0.5 apporte 48 améliorations au casque VR de Valve",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTlhZSXVFM0pfSWNWbDlCZHlNNzVHSlJ5eDJ1YUEzQ3JGMTNEMDk5bDVUVUJrUmp5S0FjMmxrY1NrdEhkVHh1a0c5cnFIZ1BJOC01eEdVLVVjV2I1aTFWQUdrM3pPZ09pQ0NYVU0zWTlMUWczTmllbmVwTXlLZlRRdVZEVFJnTWlkSDkxU0ZHMng?oc=5",
+     "date": "2026-12-02T15:51:34Z",
+     "source": "big-n.fr",
      "summary": "",
      "lang": "fr",
      "also": [
-      {
-       "source": "big-n.fr",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTlhZSXVFM0pfSWNWbDlCZHlNNzVHSlJ5eDJ1YUEzQ3JGMTNEMDk5bDVUVUJrUmp5S0FjMmxrY1NrdEhkVHh1a0c5cnFIZ1BJOC01eEdVLVVjV2I1aTFWQUdrM3pPZ09pQ0NYVU0zWTlMUWczTmllbmVwTXlLZlRRdVZEVFJnTWlkSDkxU0ZHMng?oc=5"
-      },
       {
        "source": "SpiritGamer",
        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tYzlhZ0ZWSUxtVHNTSlBDNEd6UXloQ24wbURobXBzVTFGZDN3Rk9oRGhEd1FlWnBFbGkzSjFMSjFvbWwwa25Rd1FxbWNBM0hxcGJXQjlndmRjM1pZUm10UjhOMHNNUXktQ1UxWFB5R1pJTHU2NHFFb0FsSlM?oc=5"
@@ -3960,8 +3924,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 81,
-  "new": 3,
+  "news": 80,
+  "new": 4,
   "releases_week": 10
  },
  "history": {
