@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:07:20Z",
+ "generated_at": "2026-12-17T20:37:15Z",
  "threats": {
   "posts": [
    {
@@ -63,16 +63,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "PWX Solutions",
-    "group": "morpheus",
-    "date": "2026-12-17T17:15:47Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/morpheus",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "Gateway Medical Associates",
     "group": "booba team",
     "date": "2026-12-17T17:15:23Z",
@@ -81,6 +71,17 @@
     "url": "https://www.ransomlook.io/group/booba%20team",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "PWX Solutions",
+    "group": "morpheus",
+    "date": "2026-12-17T16:18:09Z",
+    "country": "US",
+    "sector": "Other",
+    "domain": "pwxsolutions.com",
+    "url": "https://www.ransomware.live/id/UFdYIFNvbHV0aW9uc0Btb3JwaGV1cw==",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Prima Assicurazioni",
@@ -308,9 +309,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 192,
+  "week_total": 191,
   "week_capped": true,
-  "sample": 192,
+  "sample": 191,
   "groups": [
    {
     "name": "bavacai",
@@ -325,11 +326,11 @@
     "count": 28
    },
    {
-    "name": "memory hole",
-    "count": 6
+    "name": "thegentlemen",
+    "count": 5
    },
    {
-    "name": "thegentlemen",
+    "name": "memory hole",
     "count": 5
    },
    {
@@ -399,6 +400,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Les commandes des clients de Bonsoirs exposées dans une fuite de données",
+    "url": "https://www.cyberattaque.org/les-commandes-des-clients-de-bonsoirs-exposees-dans-une-fuite-de-donnees/",
+    "date": "2026-12-17T20:08:06Z",
+    "source": "Cyberattaque.org",
+    "summary": "La cyberattaque visant Yotpo continue de faire de nouvelles victimes parmi les enseignes françaises. Bonsoirs, marque spécialisée dans... L’article Les commandes des clients de Bonsoirs exposées dans une fuite de…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "AlphaTango : un pirate revendique la fuite de 1,7 million de données liées aux drones français",
     "url": "https://www.cyberattaque.org/alpha-tango-aviation-civile-un-pirate-revendique-la-fuite-de-17-million-de-donnees-liees-aux-drones-francais/",
@@ -524,15 +534,6 @@
     "summary": "La cyberattaque visant Yotpo continue de faire de nouvelles victimes parmi les marques françaises. Cette fois, c’est Coucou... L’article La marque française Coucou Suzette aussi touchée par la cyberattaque Yotpo est…",
     "reference": true,
     "ref_kind": "cyber"
-   },
-   {
-    "title": "Booking.com : une cyberattaque expose les pièces d’identité de ses utilisateurs",
-    "url": "https://www.cyberattaque.org/booking-com-une-cyberattaque-expose-les-pieces-didentite-de-ses-utilisateurs/",
-    "date": "2026-12-17T05:36:16Z",
-    "source": "Cyberattaque.org",
-    "summary": "Cyberattaque.org vous révèle en exclusivité une nouvelle fuite de données concernant les utilisateurs de Booking.com. Après les données... L’article Booking.com : une cyberattaque expose les pièces d’identité de ses…",
-    "reference": true,
-    "ref_kind": "cyber"
    }
   ],
   "kev": [
@@ -560,6 +561,18 @@
     "due": "2026-12-20",
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+    "tech": null
+   },
+   {
+    "id": "CVE-2026-133146",
+    "vendor": "Ping Identity",
+    "product": "PingAM",
+    "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+    "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects…",
+    "added": "2026-12-17",
+    "due": "2026-12-20",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
     "tech": null
    },
    {
@@ -729,20 +742,6 @@
     "epss": 0.98807,
     "percentile": 0.99927,
     "tech": null
-   },
-   {
-    "id": "CVE-2025-4388",
-    "vendor": "Liferay",
-    "product": "Portal and DXP",
-    "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-    "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-    "added": "2026-12-16",
-    "due": "2026-12-19",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
-    "epss": 0.16557,
-    "percentile": 0.97152,
-    "tech": null
    }
   ]
  },
@@ -865,8 +864,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24265,
-    "pushed": "2026-12-17T18:21:28Z",
+    "stars": 24266,
+    "pushed": "2026-12-17T20:21:04Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1191,8 +1190,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190511,
-    "pushed": "2026-12-17T20:00:21Z",
+    "stars": 190512,
+    "pushed": "2026-12-17T20:13:49Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1309,7 +1308,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157355,
-    "pushed": "2026-12-17T19:57:31Z",
+    "pushed": "2026-12-17T20:32:24Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1431,7 +1430,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72393,
+    "stars": 72394,
     "pushed": "2026-12-16T14:54:55Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -2199,8 +2198,24 @@
        "url": "https://ubuntu.com//blog/ubuntu-on-nvidia-rtx-spark"
       },
       {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUzZibDNnME1XUGY2OXgwSmlHUDMtX1A5dEZRbkdNT3RRQzI2Rmp0VjdjQTM5QzlpZHFoQ1RfdUNmczNUZTRDQ2ZlbVM1QjUtYkpBTHhsRzQtS3l0OFdadms1eTQtNlNKU2pZNHJacW9uU0lKdXpSR2JSLWVFajItM2hkckJGQWlWNmxWVE1GNGtnYlZx?oc=5"
+      },
+      {
+       "source": "LinkedIn",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcTZzend1SnlVMkNtcmhHdHU3Q3h5QkVtNUdjdHZNbHB5cVFMZjd6M293VnBybDl0UkJON2J5dmRETExEWWM2bXVobWdGQ3huTFNVZmk1YXlkV1B5cWFpMkpKRHhwX3dJY1M1M3kybm9YYlpFc2VqMGpFZFV5ZkpJenFiQk5fZDFQSlVkbF9QSXIybWUzU0dlaXRaWWJOUjVWQmhxbWlwRXY1SDg?oc=5"
+      },
+      {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkl4SzBDczVtRjgyZG9qSEZmeGZwVVhTU2tkdExNcVQxaHlScmdSX01RVlVOYmMyWFVyLTl4X2stYmFLYnhDX2hIMTNWZEcwT0xTdTFPQU5xejNtLWd2aFZaZll5X1hqcG5SSmR6X1N0b01sTkZHOUhTR0lQd1dCallqMDFDcWY5STZtSw?oc=5"
+      },
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkdYV3NIWWtsbW04QnNKOWNXaEJxT0NRZ2MxZXFPc2xkelJvN0JqRDRReHdNa1hGTExxU3ExdlB0UG5qMk5UMjF3TUFBMjZpQVhnVjhNY3o5OU9aY0hKSTVKaHVhaGNpSzRDZDZxNUlCMXNTTDcwTV9kOFAtODdfd1VOMkVueGdfU2c?oc=5"
       },
       {
        "source": "9to5Linux",
@@ -2209,6 +2224,26 @@
       {
        "source": "igor´sLAB",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHZkNXBRcElVMWN2V0pOVTE1VjdtUkNQRU1FVXgzcWRFTU9TeHhodlVoZ1VyOGlIWUJINXdES0o0QnNLYWdaZThMbUo0X2g5bmpQTExBUndHNU9adWZua2N6MXVWeGo2cmhRZE5Zd3R4RXVTa2pnd0wxbDAxVFJZakpGZ2F2U2VacGZRSGowNjFEcW5HbEc1OWVRWXJYNEZycC1wMkZBU0lBWUNHbXloQ1RR?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2hxNUhTTGxSTkpYS3p4WF9nR3d5b1ZaYndhejdUT0doZmJ6UEtQZ2tlTU9VVGRzTWdyTXdoZ09OZnFqZERqNExTdDJjTGI5SHNHZFBlOGpSb3ktd3Z0dXR1bXBKcDFFZWFIYy1jaW5fWUREaUtHRGNjRmJHZGhUdWR2QTZqNVJxUGxNMUR2cW9UdHd0b3RSbjlTSQ?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGwxazAxdU9jTWtrUnl2emRsWk1oNk0zWk1RWU1qRDJ5b0Z6emlSTHpOejdyTDdUZzZURnp6YkVuRHdKT2ZFbFgzUHV5STN6ck5EQzlIRUhjOWFGSGxGbXBqODJuOXlzelY5cmdNWkh6Q3EyRmluTVlFbnZVR1E4dWJJdlhMeWE1d3lPc3liRFV6Q242?oc=5"
+      },
+      {
+       "source": "OMG! Ubuntu",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56NGs4cTlEWWlmWHJYMlM4c3R0aVlQc3gxZW9pa2pHMDZaZFJ4UGdFUlNVZ1hOV01QNGMtWEdrOGdCRVVnQXlMM0tmWFpjSmFlSzc5NWozSFdHUGxydDdNNHVic0ZfMTZiZFEteXE2TUlUSncyOTJfSDZ30gF_QVVfeXFMT202bFpHa1JFM1ZfSk11TlJXeG5jTTlqTDBsaFdUbzVxVkFGWHcyb09UdHlOQTlPMnV4M3JLdWR2TEFoczduU1NCeU1EMy1ETkl4VjRSeEc0TWM1QTVZb01LR05oTlVYNnk2YjROZ3htOWx1UXhkTU1oX0hDejhhTQ?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHptbmRsY3ZXd01FQjAydXV6MjBmMWhkcVlQZnZDYjk1ZHZScm5kSWplVTZURVhkbWY5a3ExNzRSc1lSdnA3dHE5VzlzRDhrUlNleHo0aE1LYnQwTU54YVNTbUFBNEg3SXNPb3A0NFVIV1dxSkp1UEdOdmFpemVIS184bGlEcFQxMWZzeE5CemNmZ1U?oc=5"
+      },
+      {
+       "source": "The Hacker News",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
       },
       {
        "source": "Foro3D",
@@ -2254,7 +2289,7 @@
      "new": false
     }
    ],
-   "news_count": 33,
+   "news_count": 32,
    "links": [
     {
      "label": "Site officiel",
@@ -2994,26 +3029,12 @@
      "new": false,
      "epss": 0.0066,
      "percentile": 0.53214
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-130865",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130865",
-     "date": "2026-11-17T20:17:52Z",
-     "severity": "MEDIUM",
-     "score": 5.3,
-     "exploited": false,
-     "summary": "wireguard_webadmin before 0.9981 contains a missing authorization vulnerability in scheduler/views.py that allows low-privilege authenticated users to manage peer schedules without Peer Manager level. View Only or Debugging Analyst users can create, modify,…",
-     "new": false,
-     "epss": 0.00386,
-     "percentile": 0.34646
     }
    ],
-   "cve_total": 3,
+   "cve_total": 2,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 3,
+   "cves_cna": 2,
    "kev": []
   },
   {
@@ -3026,7 +3047,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27784,
+    "stars": 27783,
     "pushed": "2026-12-17T14:20:03Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3217,8 +3238,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41014,
-    "pushed": "2026-12-17T19:48:25Z",
+    "stars": 41015,
+    "pushed": "2026-12-17T20:36:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3466,13 +3487,13 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24514,
-    "pushed": "2026-12-17T20:02:31Z",
+    "pushed": "2026-12-17T20:31:36Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
    "releases": [
     {
-     "version": "Release v1.101.66 (Chromium 159.0.8154.107) \n\n",
+     "version": "Release v1.101.66 (Chromium 159.0.8154.107) ",
      "tag": "v1.101.66",
      "date": "2026-12-16T06:05:07Z",
      "url": "https://github.com/brave/brave-browser/releases/tag/v1.101.66",
@@ -3553,7 +3574,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7883,
-    "pushed": "2026-12-17T19:44:39Z",
+    "pushed": "2026-12-17T20:15:25Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3781,7 +3802,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -3872,7 +3893,7 @@
  ],
  "stats": {
   "technologies": 29,
-  "cves": 44,
+  "cves": 43,
   "to_update": 1,
   "eol_ended": 0,
   "cves_affecting": 0,
