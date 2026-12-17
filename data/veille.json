@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-17T17:07:12Z",
+ "generated_at": "2026-12-17T17:37:15Z",
  "threats": {
   "posts": [
+   {
+    "title": "Goods And Services Network Gstn",
+    "group": "bavacai",
+    "date": "2026-12-17T18:10:55Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/company/basaxae/",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Prima Assicurazioni",
     "group": "n0n",
@@ -54,23 +64,25 @@
    },
    {
     "title": "Vision Products",
-    "group": "ailock",
-    "date": "2026-12-17T14:15:11Z",
+    "group": "AiLock",
+    "date": "2026-12-17T13:20:35Z",
     "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/ailock",
+    "sector": "Technology",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/VmlzaW9uIFByb2R1Y3RzQEFpTG9jaw==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "LanzaTech",
-    "group": "ailock",
-    "date": "2026-12-17T14:15:10Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/ailock",
+    "group": "AiLock",
+    "date": "2026-12-17T13:20:15Z",
+    "country": "NZ",
+    "sector": "Energy & Utilities",
+    "domain": "lanzatech.com",
+    "url": "https://www.ransomware.live/id/TGFuemFUZWNoQEFpTG9jaw==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "batafav",
@@ -291,25 +303,15 @@
     "url": "https://www.ransomlook.io/company/bapayaa/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "baranah",
-    "group": "bavacai",
-    "date": "2026-12-17T13:15:13Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/baranah/",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 198,
+  "week_total": 196,
   "week_capped": true,
-  "sample": 198,
+  "sample": 196,
   "groups": [
    {
     "name": "bavacai",
-    "count": 80
+    "count": 81
    },
    {
     "name": "medusalocker",
@@ -317,11 +319,11 @@
    },
    {
     "name": "n0n",
-    "count": 10
+    "count": 9
    },
    {
     "name": "2027 dataleaks",
-    "count": 9
+    "count": 7
    },
    {
     "name": "qilin",
@@ -365,6 +367,24 @@
   ],
   "news": [
    {
+    "title": "Ledger : les commandes de ses clients en fuite après une cyberattaque",
+    "url": "https://www.cyberattaque.org/ledger-les-commandes-de-ses-clients-en-fuite-apres-une-cyberattaque/",
+    "date": "2026-12-17T17:33:03Z",
+    "source": "Cyberattaque.org",
+    "summary": "À seulement trois jours d’intervalle, deux des plus grands fabricants de portefeuilles matériels pour cryptomonnaies confirment une fuite... L’article Ledger : les commandes de ses clients en fuite après une…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
+    "url": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
+    "date": "2026-12-17T17:08:28Z",
+    "source": "Zataz",
+    "summary": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises. Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Genève : les données des clients des SIG, fournisseur d’eau et d’électricité du canton, en fuite",
     "url": "https://www.cyberattaque.org/geneve-les-donnees-des-clients-des-sig-fournisseur-deau-et-delectricite-du-canton-en-fuite/",
     "date": "2026-12-17T16:39:02Z",
@@ -397,6 +417,15 @@
     "date": "2026-12-17T15:08:39Z",
     "source": "Hackers-Arise",
     "summary": "Scanopy automatically maps network infrastructure and visualizes network topology across physical, logical, and application layers. The post Scanner: Building Network Topology with Scanopy first appeared on Hackers…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Ce que l’IA change dans le métier d’expert en cybersécurité",
+    "url": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
+    "date": "2026-12-17T15:00:09Z",
+    "source": "Zataz",
+    "summary": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences. Cet article Ce que l’IA change dans le métier d’expert en cybersécurité est apparu en premier sur…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -471,36 +500,35 @@
     "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a…",
     "reference": true,
     "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
-    "date": "2026-12-17T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
-    "date": "2026-12-17T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
-    "date": "2026-12-17T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure…",
-    "reference": true,
-    "ref_kind": "cyber"
    }
   ],
   "kev": [
+   {
+    "id": "CVE-2026-151754",
+    "vendor": "Barracuda Networks",
+    "product": "Email Security Gateway (ESG)",
+    "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+    "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation…",
+    "added": "2026-12-17",
+    "due": "2026-12-20",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+    "epss": 0.01145,
+    "percentile": 0.68357,
+    "tech": null
+   },
+   {
+    "id": "CVE-2026-154269",
+    "vendor": "Drupal",
+    "product": "Core",
+    "name": "Drupal Core Missing Authorization Vulnerability",
+    "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to…",
+    "added": "2026-12-17",
+    "due": "2026-12-20",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+    "tech": null
+   },
    {
     "id": "CVE-2022-32793",
     "vendor": "Apple",
@@ -682,34 +710,6 @@
     "epss": 0.16557,
     "percentile": 0.97152,
     "tech": null
-   },
-   {
-    "id": "CVE-2025-46337",
-    "vendor": "ADOdb",
-    "product": "ADOdb",
-    "name": "ADOdb SQL Injection Vulnerability",
-    "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
-    "added": "2026-12-16",
-    "due": "2026-12-19",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-    "epss": 0.01365,
-    "percentile": 0.73252,
-    "tech": null
-   },
-   {
-    "id": "CVE-2024-38474",
-    "vendor": "Apache",
-    "product": "HTTP Server",
-    "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-    "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL,…",
-    "added": "2026-12-16",
-    "due": "2026-12-19",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-    "epss": 0.04115,
-    "percentile": 0.91256,
-    "tech": null
    }
   ]
  },
@@ -837,7 +837,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24264,
-    "pushed": "2026-12-17T16:21:35Z",
+    "pushed": "2026-12-17T17:20:55Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -992,7 +992,7 @@
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
     "stars": 933,
-    "pushed": "2026-12-16T19:23:18Z",
+    "pushed": "2026-12-17T17:28:14Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
    },
@@ -1162,8 +1162,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190489,
-    "pushed": "2026-12-17T17:03:27Z",
+    "stars": 190492,
+    "pushed": "2026-12-17T17:36:05Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1279,8 +1279,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157352,
-    "pushed": "2026-12-17T16:56:54Z",
+    "stars": 157354,
+    "pushed": "2026-12-17T17:34:39Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1446,7 +1446,7 @@
      "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
      "date": "2026-12-17T16:30:00Z",
      "source": "docker.com",
-     "summary": "Docker Sandboxes now offer built-in inference: open-weight models, no API keys, and a new sbx+ plan that bundles isolation, compute, and inference.",
+     "summary": "Developers can now directly access leading open-weight models with no API keys to configure and no external inference accounts to manage.",
      "official": true,
      "new": true
     },
@@ -1791,7 +1791,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2062,12 +2062,12 @@
      "official": true,
      "also": [
       {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVBCaTA5QzRqVmFnSzNNaHlVckU4MUtKV2RtMG5KNWkyMFVVWHNPZ0V5aFM5d1d5SDN1YW5RRW9yLU9oTlpKQ0tZSENQYjd2TTdKWmhsSnpYWWN6TjFmVVlvWElmOHV1cGIzWGVvZmxnZmM5blJNbTRYbkVjSnlid2IwNXZDVzg1YkVLa2VvWE5rTV9icG0tWg?oc=5"
-      },
-      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nM3dsR1E1Z25CWU9oMnA3RFgxNzE5QUlQblVUWDRxVV9VcDhpTFNNTWdrM0lIT1d3X2ktcHBRRmhyTFNqaWswMVdQbGtjM1dOcGtXVld5OUxwdEFkSzU4?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVBCaTA5QzRqVmFnSzNNaHlVckU4MUtKV2RtMG5KNWkyMFVVWHNPZ0V5aFM5d1d5SDN1YW5RRW9yLU9oTlpKQ0tZSENQYjd2TTdKWmhsSnpYWWN6TjFmVVlvWElmOHV1cGIzWGVvZmxnZmM5blJNbTRYbkVjSnlid2IwNXZDVzg1YkVLa2VvWE5rTV9icG0tWg?oc=5"
       }
      ],
      "new": false
@@ -2095,26 +2095,12 @@
      "new": false,
      "epss": 0.00841,
      "percentile": 0.59667
-    },
-    {
-     "status": "cna",
-     "affects": false,
-     "id": "CVE-2026-129246",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129246",
-     "date": "2026-11-17T17:18:02Z",
-     "severity": "HIGH",
-     "score": 7.8,
-     "exploited": false,
-     "summary": "Due to a Debian-specific patch, the directory used to share data between the LightDM and the users logging in was writable by the lightdm user of the unprivileged greeter process. A process running under the lightdm identity could leverage write access to…",
-     "new": false,
-     "epss": 0.00174,
-     "percentile": 0.06831
     }
    ],
-   "cve_total": 2,
+   "cve_total": 1,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 2,
+   "cves_cna": 1,
    "kev": []
   },
   {
@@ -2421,7 +2407,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -2459,12 +2445,12 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTndHVml6eUFwcGp0ZE5ySDRFZUNQX1ZYX3JxOW1XcGdVMmt0SFBzWTMxMGZ1V2ZhXzlEcDVCVC1odm1Jd2t1N0oxRkpvRFA3blRZYUVVeFFlNVVPSE4zaTMwWTNBdXRJSGg4?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
      "lang": "en",
-     "new": false
+     "new": true
     }
    ],
    "news_count": 2,
@@ -2474,7 +2460,7 @@
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3154,7 +3140,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46975,
+    "stars": 46977,
     "pushed": "2026-12-17T06:57:24Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3208,8 +3194,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41005,
-    "pushed": "2026-12-17T17:02:05Z",
+    "stars": 41007,
+    "pushed": "2026-12-17T17:22:42Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3852,14 +3838,14 @@
  ],
  "stats": {
   "technologies": 29,
-  "cves": 45,
+  "cves": 44,
   "to_update": 1,
   "eol_ended": 0,
   "cves_affecting": 0,
   "exploited": 5,
-  "cves_critical": 28,
+  "cves_critical": 27,
   "news": 80,
-  "new": 12,
+  "new": 13,
   "releases_week": 10
  },
  "history": {
