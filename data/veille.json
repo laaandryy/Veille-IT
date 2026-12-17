@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:37:13Z",
+ "generated_at": "2026-12-17T06:07:13Z",
  "threats": {
   "posts": [
    {
@@ -421,6 +421,15 @@
   ],
   "news": [
    {
+    "title": "La marque française Coucou Suzette aussi touchée par la cyberattaque Yotpo",
+    "url": "https://www.cyberattaque.org/la-marque-francaise-coucou-suzette-aussi-touchee-par-la-cyberattaque-yotpo/",
+    "date": "2026-12-17T05:41:35Z",
+    "source": "Cyberattaque.org",
+    "summary": "La cyberattaque visant Yotpo continue de faire de nouvelles victimes parmi les marques françaises. Cette fois, c’est Coucou... L’article La marque française Coucou Suzette aussi touchée par la cyberattaque Yotpo est…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Booking.com : une cyberattaque expose les pièces d’identité de ses utilisateurs",
     "url": "https://www.cyberattaque.org/booking-com-une-cyberattaque-expose-les-pieces-didentite-de-ses-utilisateurs/",
     "date": "2026-12-17T05:36:16Z",
@@ -543,15 +552,6 @@
     "date": "2026-12-16T11:26:34Z",
     "source": "Cyberattaque.org",
     "summary": "La liste des enseignes françaises touchées par la cyberattaque visant Yotpo continue de s’allonger. Après Darjeeling, c’est au... L’article Oh My Cream : les achats de ses clients en fuite après la cyberattaque de…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Oracle24Shell : une faille critique passée inaperçue pendant 24 ans permet de pirater les serveurs Oracle sans mot de passe",
-    "url": "https://www.cyberattaque.org/oracle24shell-cve-2026-127507-faille-critique-oracle/",
-    "date": "2026-12-16T10:45:59Z",
-    "source": "Cyberattaque.org",
-    "summary": "Il aura fallu 24 ans pour découvrir une vulnérabilité critique permettant de prendre le contrôle à distance d’un... L’article Oracle24Shell : une faille critique passée inaperçue pendant 24 ans permet de pirater les…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -783,6 +783,15 @@
    "releases": [],
    "news": [
     {
+     "title": "Discord Minecraft",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
+     "date": "2026-12-14T21:25:05Z",
+     "source": "Minecraft-France",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
      "date": "2026-12-14T11:08:06Z",
@@ -829,14 +838,14 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -1200,7 +1209,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190425,
+    "stars": 190428,
     "pushed": "2026-12-17T03:27:36Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1317,7 +1326,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157342,
+    "stars": 157341,
     "pushed": "2026-12-17T00:24:23Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1450,7 +1459,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72390,
+    "stars": 72391,
     "pushed": "2026-12-16T14:54:55Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1800,12 +1809,12 @@
      "new": false
     },
     {
-     "title": "Linux : comment connaître la version du noyau",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2ltQkNLTUZOMHVtbUZOcUNvX2UxSGVsN3ZOSG9EYUpIdnUtYktuOXJ3c1dWMEdkUWp6dXJfT0hKRVU0NS1KTzRCOElQbFBzY2xMdW43NFUzR05nbEZ3Nl9oVGtJLXhrb2thTVdXS1dkbmE2YWNlLUZYWDI5Nk9UMw?oc=5",
-     "date": "2026-12-01T11:36:56Z",
-     "source": "JustGeek",
+     "title": "Linux Kernel: PCIe Patch Speeds Up Initialization by 20%",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEx5YlJ3d1dsWWpyelhQY0JDYVQyQVl1WU9jemx2bE02QU5fUi1nbFlWc0JHTFFaT1A4eU8wcElkTEI1eDItOXFrNExhLTJQOTM2dWZXZHNJbG81UDRVeXphdnFWV3d0YnNxVzVTWXlTeGY0ZFlrOWRmeF9JeHFoYVVKd290VjM4b2c?oc=5",
+     "date": "2026-12-02T05:00:00Z",
+     "source": "igor´sLAB",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "new": false
     }
    ],
@@ -2182,6 +2191,22 @@
        "url": "https://ubuntu.com//blog/ubuntu-on-nvidia-rtx-spark"
       },
       {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUzZibDNnME1XUGY2OXgwSmlHUDMtX1A5dEZRbkdNT3RRQzI2Rmp0VjdjQTM5QzlpZHFoQ1RfdUNmczNUZTRDQ2ZlbVM1QjUtYkpBTHhsRzQtS3l0OFdadms1eTQtNlNKU2pZNHJacW9uU0lKdXpSR2JSLWVFajItM2hkckJGQWlWNmxWVE1GNGtnYlZx?oc=5"
+      },
+      {
+       "source": "LinkedIn",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcTZzend1SnlVMkNtcmhHdHU3Q3h5QkVtNUdjdHZNbHB5cVFMZjd6M293VnBybDl0UkJON2J5dmRETExEWWM2bXVobWdGQ3huTFNVZmk1YXlkV1B5cWFpMkpKRHhwX3dJY1M1M3kybm9YYlpFc2VqMGpFZFV5ZkpJenFiQk5fZDFQSlVkbF9QSXIybWUzU0dlaXRaWWJOUjVWQmhxbWlwRXY1SDg?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWlORW9sMmdwNVlwSHRYMUtIeUNHOFNQQ1l0ODhCNkdLY0VNRlcyNTBOOWJYNDA3Mk1ZdzdvWFp2MmlIZXM2czkxb2pnZ0dNeFY3ZlhIYlNVbkxiRUpoanJVYUgzdkxESXNBQmxFdElhRkcyN2FwMXFfdGNHamx1U3Fjd2k?oc=5"
+      },
+      {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkl4SzBDczVtRjgyZG9qSEZmeGZwVVhTU2tkdExNcVQxaHlScmdSX01RVlVOYmMyWFVyLTl4X2stYmFLYnhDX2hIMTNWZEcwT0xTdTFPQU5xejNtLWd2aFZaZll5X1hqcG5SSmR6X1N0b01sTkZHOUhTR0lQd1dCallqMDFDcWY5STZtSw?oc=5"
       },
@@ -2200,6 +2225,22 @@
       {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1VvNjVSZXZhZ1Iwc0N5cm9QVExpeHFMRHJWQmVRSmpLamZrMWdDbGNBdWtwTGhZSEpaNnJadXhzN3pWRGFIcGxCZnpDLWJaemtqLU5FVzJTbmotcFNFSXhFVkY5NnZUeWNjVTk5LUV2Z19wa1FjcS1FYW4zbkdFbTJtOE56RVNPWjhqOTNuZ3dlcEFXVGtZSnlIbU5Sdzg?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2hxNUhTTGxSTkpYS3p4WF9nR3d5b1ZaYndhejdUT0doZmJ6UEtQZ2tlTU9VVGRzTWdyTXdoZ09OZnFqZERqNExTdDJjTGI5SHNHZFBlOGpSb3ktd3Z0dXR1bXBKcDFFZWFIYy1jaW5fWUREaUtHRGNjRmJHZGhUdWR2QTZqNVJxUGxNMUR2cW9UdHd0b3RSbjlTSQ?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGwxazAxdU9jTWtrUnl2emRsWk1oNk0zWk1RWU1qRDJ5b0Z6emlSTHpOejdyTDdUZzZURnp6YkVuRHdKT2ZFbFgzUHV5STN6ck5EQzlIRUhjOWFGSGxGbXBqODJuOXlzelY5cmdNWkh6Q3EyRmluTVlFbnZVR1E4dWJJdlhMeWE1d3lPc3liRFV6Q242?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHptbmRsY3ZXd01FQjAydXV6MjBmMWhkcVlQZnZDYjk1ZHZScm5kSWplVTZURVhkbWY5a3ExNzRSc1lSdnA3dHE5VzlzRDhrUlNleHo0aE1LYnQwTU54YVNTbUFBNEg3SXNPb3A0NFVIV1dxSkp1UEdOdmFpemVIS184bGlEcFQxMWZzeE5CemNmZ1U?oc=5"
+      },
+      {
+       "source": "The Hacker News",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
       },
       {
        "source": "Foro3D",
@@ -2282,7 +2323,7 @@
      "new": false
     }
    ],
-   "news_count": 31,
+   "news_count": 30,
    "links": [
     {
      "label": "Site officiel",
@@ -2694,10 +2735,6 @@
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFJkcV9wLXpUTnNqa1cxTS1lOXUyb2FiNFAzQ2RjODMtMlE3VlR4ZkhIQmlCM05kUzJlbzE1WmZUb1pfQWFEdl9vdk9SZ0dHTldWcUJoYnlibEUyVUxPNTZod09UWHhkM0hxQ0lpTFlJQXdNdng5c09Eb2NpdEVkVF9lTjJ6RTlMT2VPVzln?oc=5"
       },
       {
-       "source": "Help Net Security",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2pYbTFpMjVsaUNMU0VmSVFUZnk4dXBkQ1FSRXJpVzVsTGZrcjJscVVsanRRRDJvclhBbXljU1g5Q3VBWS1XQm9rNnB6anJWSHpvSXBWdDVyVFFtOEdQTmpZSE5mTjlHMjhRUFhUR2JEYzJqdExxSklxUkJ6SHp3R0RPVU96d202NHlCWWV2WkZLd2xXZWhfR2RiT3hmeEFLa1E?oc=5"
-      },
-      {
        "source": "StorageReview.com",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQTVWa2lMRkFJb0hfb3FCalJ5UnJQeG1SZkduUUJwT0RYZk93ckZzcm9jc1JoaEJoTlh1ZnFXbW12NUc2QnZOSVl3ZVF0aTdwRjB1WkFfYzFFOFE1SkdvNjZ2a1FlV3o5STIwRnVGSUMwVUxVeC04N0Y5QURORkpuYzd2Sm5SNENsb0tnd2lJSjJtTkZ6MGVIaEd30gGfAUFVX3lxTE84QTZFeThDQ1B1aHhWdm1PNVNhRE1qQzRRTF92SVgxaHhrYmt0OFl1a3NsNFhkR3ZEbDJYSjl1cXhQZGdDR2RPal9mSzRib2hXcVluVzdYc1Y4SXVuMVhyOFRLQ09GemhndThWWTlkRVVVMDU2RU1XcmVpd1Mzb0REQmViT1FvZkNKc2FDWGVZQy1IeG1wcHV1dFFoZjJuZw?oc=5"
       },
@@ -2713,7 +2750,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2776,12 +2813,12 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUWRzaEdNWHFROWlWYU5SN1FJbVdQMG1ZLTRxUDN6TXFuUlQ1d1hRR1NlOVo5UEtDMFhsLTZTTS1pN2c3Yi1KYWVNNE5rT3Y1SV85QzVOYkh5T3R0b0FpUGcyZnFvclhROHNWT2cybG9iZTBDaC1VaHJ3SzVuOHFqaXhfZmp4OXFrbG04bDZocnZZZmRqaFpkeFJUazBSN1p6TmlvcnVUdHNBTmFmekhLSGd5OENrMC1MWE01bzNIa1dXQldXaDhneTdEaEs2eUxoajl3NXlVT0t6dTNueThzTE1lRFdHMGs?oc=5",
-     "date": "2026-12-09T18:02:21Z",
-     "source": "The Clarion-Ledger",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3NEcWpOZTlxT2RFVjRuSlViMzR6ZmJNMmV4ZDZlXzIzaUxtQ0NvM1FqUDQ2cEFHUUItT2EwMmNqZUJqXzlDVG5WTk9vSV82UVBTbXNVVkhpTUdyd1lXVlgxU0RRQjFvdk9hbVRRSW0wZG45dXVfT2NvTV9wemNFNGl1c0JjUi02QnpIMkJmYzJ5cDJMTW9uSUYxa0FzUkhDbTJKZFRxWHBORWNLWnUtQ0xOVFNKODNOVlZqdHVPdUU0TjhJalU4UEU1cFl6TEEzRlQ0QlFtcTFXdFZtVUVxWGxUVjQ?oc=5",
+     "date": "2026-12-09T18:10:37Z",
+     "source": "The Detroit News",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "Using PowerShell to Track Hyper-V VM Performance Anomalies, Part 2",
@@ -2800,7 +2837,7 @@
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -2971,12 +3008,12 @@
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5"
       },
       {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0VvWnVBRll6RTRZMXJndS0xbTJkeWhsZHQ0Mzh5OTdrMzFkd2NYSnJxdXJVYmM5LTJKZ3NoU01WTXVCQjdnUm9tYUhqQzl0S1VuTndWSXFmUzh6dURvMnY0eHNKLUFMRW16WG5OS1h4UkxmdDI0Q2ZSMmdPQ3pfWmlTd3R6N0pPOG55anBTOFJMNHdDX0NFNzFUd1lfRlNZS2pXWA?oc=5"
-      },
-      {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3ktazhzUHR2YllSVFBjMDIteHA4U1VNT0Exd2dpamlSNnpIOVdpNFozVmhCMnRqN1lXMnRqd0RMc3d3a1VJYlFZOVh0X3lNWnVqd3dNQTByX0w3dVZsSkZHek9NVU9jUmM4WUhjTlRzMG9ReFhKWVktcnFWRWxQRFJua3k?oc=5"
+      },
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0VvWnVBRll6RTRZMXJndS0xbTJkeWhsZHQ0Mzh5OTdrMzFkd2NYSnJxdXJVYmM5LTJKZ3NoU01WTXVCQjdnUm9tYUhqQzl0S1VuTndWSXFmUzh6dURvMnY0eHNKLUFMRW16WG5OS1h4UkxmdDI0Q2ZSMmdPQ3pfWmlTd3R6N0pPOG55anBTOFJMNHdDX0NFNzFUd1lfRlNZS2pXWA?oc=5"
       },
       {
        "source": "MLQ.ai",
@@ -3195,7 +3232,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46949,
+    "stars": 46950,
     "pushed": "2026-12-16T21:29:27Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3249,8 +3286,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40951,
-    "pushed": "2026-12-17T05:07:47Z",
+    "stars": 40953,
+    "pushed": "2026-12-17T05:46:43Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3582,7 +3619,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7883,
-    "pushed": "2026-12-17T05:15:04Z",
+    "pushed": "2026-12-17T05:38:19Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3944,7 +3981,7 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 79,
+  "news": 80,
   "new": 3,
   "releases_week": 10
  },
