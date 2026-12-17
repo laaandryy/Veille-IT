@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:07:17Z",
+ "generated_at": "2026-12-17T04:37:10Z",
  "threats": {
   "posts": [
    {
@@ -41,6 +41,17 @@
     "url": "https://www.ransomlook.io/post/6b2322bfd40f57d90c214067",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "NORR Group",
+    "group": "thegentlemen",
+    "date": "2026-12-17T00:35:58Z",
+    "country": "SE",
+    "sector": "Professional Services",
+    "domain": "norrgroup.com",
+    "url": "https://www.ransomware.live/id/Tk9SUiBHcm91cEB0aGVnZW50bGVtZW4=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "kmkconsultinginc.com",
@@ -316,17 +327,6 @@
     "url": "https://www.ransomware.live/id/QnJhaXBAcmh5c2lkYQ==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Rhode Island Novelty",
-    "group": "play",
-    "date": "2026-12-16T21:08:40Z",
-    "country": "US",
-    "sector": "Retail & E-Commerce",
-    "domain": "www.rinovelty.com",
-    "url": "https://www.ransomware.live/id/UmhvZGUgSXNsYW5kIE5vdmVsdHlAcGxheQ==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 122,
@@ -335,7 +335,7 @@
   "groups": [
    {
     "name": "2027 dataleaks",
-    "count": 64
+    "count": 63
    },
    {
     "name": "n0n",
@@ -362,7 +362,7 @@
     "count": 1
    },
    {
-    "name": "rhysida",
+    "name": "thegentlemen",
     "count": 1
    }
   ],
@@ -406,137 +406,137 @@
   ],
   "news": [
    {
-    "title": "Asnières-sur-Seine : la mairie coupe son site internet après une cyberattaque",
-    "url": "https://www.cyberattaque.org/asnieres-sur-seine-la-mairie-coupe-son-site-internet-apres-une-cyberattaque/",
-    "date": "2026-12-16T22:38:37Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le site internet officiel d’Asnières-sur-Seine, commune des Hauts-de-Seine comptant près de 94 000 habitants, a été mis hors... L’article Asnières-sur-Seine : la mairie coupe son site internet après une cyberattaque…",
+    "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+    "date": "2026-12-16T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "PHP lance une nouvelle alerte : des failles critiques seront dévoilées ce jeudi",
-    "url": "https://www.cyberattaque.org/php-lance-une-nouvelle-alerte-des-failles-critiques-seront-devoilees-ce-jeudi/",
-    "date": "2026-12-16T21:52:54Z",
-    "source": "Cyberattaque.org",
-    "summary": "Les hébergeurs web et les administrateurs systèmes sont prévenus : PHP s’apprête à dévoiler de nouvelles vulnérabilités critiques.... L’article PHP lance une nouvelle alerte : des failles critiques seront dévoilées ce…",
+    "title": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+    "date": "2026-12-16T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le…",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Ardian : des dossiers d’investissement et des documents financiers confidentiels en fuite",
-    "url": "https://www.cyberattaque.org/ardian-des-dossiers-dinvestissement-et-des-documents-financiers-confidentiels-en-fuite/",
-    "date": "2026-12-16T21:25:44Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le groupe de cybercriminels WhiteArmor a revendiqué, ce mercredi 16 décembre 2026, une cyberattaque contre Ardian, l’une des... L’article Ardian : des dossiers d’investissement et des documents financiers confidentiels…",
+    "title": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
+    "url": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
+    "date": "2026-12-15T15:00:04Z",
+    "source": "Zataz",
+    "summary": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Thomas Brioche : le fabricant vendéen visé par une cyberattaque, près de 39 000 fichiers en fuite",
-    "url": "https://www.cyberattaque.org/thomas-brioche-le-fabricant-vendeen-vise-par-une-cyberattaque-pres-de-39-000-fichiers-en-fuite/",
-    "date": "2026-12-16T21:03:10Z",
-    "source": "Cyberattaque.org",
-    "summary": "Thomas Brioche, fabricant historique de brioches vendéennes, est visé par une cyberattaque revendiquée ce mercredi 16 décembre 2026... L’article Thomas Brioche : le fabricant vendéen visé par une cyberattaque, près de…",
+    "title": "NIS2 et fuites de données : ce que change le texte",
+    "url": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
+    "date": "2026-12-15T10:41:15Z",
+    "source": "Zataz",
+    "summary": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données. Cet article NIS2 et fuites de données : ce que change le texte est apparu en premier sur…",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Simba Sleep a quitté la France, mais les données de ses anciens clients français sont en fuite",
-    "url": "https://www.cyberattaque.org/simba-sleep-a-quitte-la-france-mais-les-donnees-de-ses-anciens-clients-francais-sont-en-fuite/",
-    "date": "2026-12-16T20:49:26Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le spécialiste britannique de la literie Simba Sleep alerte ses clients après une cyberattaque visant Yotpo, son prestataire... L’article Simba Sleep a quitté la France, mais les données de ses anciens clients français…",
+    "title": "Une vidéo pornographique publiée sur l’ENT d’un collège",
+    "url": "https://www.zataz.com/ecole-outil-video/",
+    "date": "2026-12-15T10:16:54Z",
+    "source": "Zataz",
+    "summary": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! Cet article Une vidéo pornographique publiée sur l’ENT d’un collège est apparu…",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Atida Santédiscount : le géant français de la parapharmacie en ligne confirme une cyberattaque",
-    "url": "https://www.cyberattaque.org/atida-santediscount-le-geant-francais-de-la-parapharmacie-en-ligne-confirme-une-cyberattaque/",
-    "date": "2026-12-16T17:10:35Z",
-    "source": "Cyberattaque.org",
-    "summary": "La vague de fuites de données qui touche actuellement le commerce en ligne français atteint désormais l’un des... L’article Atida Santédiscount : le géant français de la parapharmacie en ligne confirme une cyberattaque…",
+    "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+    "date": "2026-12-15T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Quad Lock : les achats de ses clients en fuite après une cyberattaque chez Yotpo",
-    "url": "https://www.cyberattaque.org/quad-lock-les-achats-de-ses-clients-en-fuite-apres-une-cyberattaque-chez-yotpo/",
-    "date": "2026-12-16T16:56:58Z",
-    "source": "Cyberattaque.org",
-    "summary": "La cyberattaque visant Yotpo continue de faire de nouvelles victimes à travers le monde. Cette fois, c’est Quad... L’article Quad Lock : les achats de ses clients en fuite après une cyberattaque chez Yotpo est apparu…",
+    "title": "Rançongiciel Akira, une opération vise ses hébergeurs",
+    "url": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/",
+    "date": "2026-12-14T17:44:50Z",
+    "source": "Zataz",
+    "summary": "L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis. Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Cyberattaque chez Linxo : les soldes et transactions bancaires de 400 000 utilisateurs en fuite",
-    "url": "https://www.cyberattaque.org/cyberattaque-chez-linxo-les-soldes-et-transactions-bancaires-des-utilisateurs-en-fuite/",
-    "date": "2026-12-16T16:45:00Z",
-    "source": "Cyberattaque.org",
-    "summary": "Ce n’est plus seulement l’identité des titulaires de comptes bancaires qui est compromise, mais une partie de leur... L’article Cyberattaque chez Linxo : les soldes et transactions bancaires de 400 000 utilisateurs en…",
+    "title": "Main Square d’Arras, gare aux arnaques",
+    "url": "https://www.zataz.com/main-square-darras-gare-aux-arnaques/",
+    "date": "2026-12-14T14:01:04Z",
+    "source": "Zataz",
+    "summary": "Main Square d’Arras, gare aux arnaques. ZATAZ vous décortique la conversation entre un escroc et une maman qui souhaite des billets. Cet article Main Square d’Arras, gare aux arnaques est apparu en premier sur…",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Command and Control (C2): Nukerat – C2 for Advanced Red Team Operations",
-    "url": "https://hackers-arise.com/command-and-control-c2-nukerat-c2-for-advanced-red-team-operations/",
-    "date": "2026-12-16T15:33:45Z",
-    "source": "Hackers-Arise",
-    "summary": "We covered Nukerat, a new Command and Control (C2) framework featuring BOFs, AI assistance, and an MCP server. The post Command and Control (C2): Nukerat – C2 for Advanced Red Team Operations first appeared on Hackers…",
+    "title": "Réseaux sociaux avant 15 ans : le projet français relancé",
+    "url": "https://www.zataz.com/reseaux-sociaux-avant-15-ans-le-projet-francais-relance/",
+    "date": "2026-12-14T13:18:49Z",
+    "source": "Zataz",
+    "summary": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans. Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Cyberattaque : le spécialiste des cadeaux CadoMaestro alerte ses clients",
-    "url": "https://www.cyberattaque.org/cyberattaque-le-specialiste-des-cadeaux-cadomaestro-alerte-ses-clients/",
-    "date": "2026-12-16T13:36:37Z",
-    "source": "Cyberattaque.org",
-    "summary": "En pleine période d’achats de Noël, le spécialiste français des cadeaux originaux CadoMaestro alerte ses clients sur une... L’article Cyberattaque : le spécialiste des cadeaux CadoMaestro alerte ses clients est apparu…",
+    "title": "Des jeux vidéo pour ralentir les cyberattaques par agent IA",
+    "url": "https://www.zataz.com/agent-ia-jeu-video/",
+    "date": "2026-12-14T11:14:17Z",
+    "source": "Zataz",
+    "summary": "Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin. Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Redis victime d’une cyberattaque : les chercheurs recommandent de suspendre les mises à jour automatiques",
-    "url": "https://www.cyberattaque.org/redis-victime-dune-cyberattaque-les-chercheurs-recommandent-de-suspendre-les-mises-a-jour-automatiques/",
-    "date": "2026-12-16T13:19:54Z",
-    "source": "Cyberattaque.org",
-    "summary": "Après HashiCorp, c’est au tour de Redis, l’un des systèmes de gestion de données les plus utilisés au... L’article Redis victime d’une cyberattaque : les chercheurs recommandent de suspendre les mises à jour…",
+    "title": "Piratage de l’OM et du RN : le pirate était déjà en prison !",
+    "url": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/",
+    "date": "2026-12-14T09:27:11Z",
+    "source": "Zataz",
+    "summary": "Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées. Cet article Piratage de l’OM et du RN : le pirate était déjà en prison ! est apparu en premier sur…",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Les transports de Lausanne victimes d’une cyberattaque",
-    "url": "https://www.cyberattaque.org/les-transports-de-lausanne-victimes-dune-cyberattaque/",
-    "date": "2026-12-16T11:35:07Z",
-    "source": "Cyberattaque.org",
-    "summary": "Trois semaines après avoir lancé un appel d’offres pour renforcer la sécurité de leurs systèmes d’information, les Transports... L’article Les transports de Lausanne victimes d’une cyberattaque est apparu en premier…",
+    "title": "France / Algérie : un pirate revendique des vols de données",
+    "url": "https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/",
+    "date": "2026-12-14T08:47:54Z",
+    "source": "Zataz",
+    "summary": "Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud. Cet article France / Algérie : un pirate revendique des vols de données est apparu en premier…",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Oh My Cream : les achats de ses clients en fuite après la cyberattaque de Yotpo",
-    "url": "https://www.cyberattaque.org/oh-my-cream-les-achats-de-ses-clients-en-fuite-apres-la-cyberattaque-de-yotpo/",
-    "date": "2026-12-16T11:26:34Z",
-    "source": "Cyberattaque.org",
-    "summary": "La liste des enseignes françaises touchées par la cyberattaque visant Yotpo continue de s’allonger. Après Darjeeling, c’est au... L’article Oh My Cream : les achats de ses clients en fuite après la cyberattaque de…",
+    "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le…",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Oracle24Shell : une faille critique passée inaperçue pendant 24 ans permet de pirater les serveurs Oracle sans mot de passe",
-    "url": "https://www.cyberattaque.org/oracle24shell-cve-2026-127507-faille-critique-oracle/",
-    "date": "2026-12-16T10:45:59Z",
-    "source": "Cyberattaque.org",
-    "summary": "Il aura fallu 24 ans pour découvrir une vulnérabilité critique permettant de prendre le contrôle à distance d’un... L’article Oracle24Shell : une faille critique passée inaperçue pendant 24 ans permet de pirater les…",
+    "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Cyberattaque chez Scalingo : les clés d’accès aux services de ses clients dérobées",
-    "url": "https://www.cyberattaque.org/cyberattaque-chez-scalingo-les-cles-dacces-aux-services-de-ses-clients-derobees/",
-    "date": "2026-12-16T07:08:46Z",
-    "source": "Cyberattaque.org",
-    "summary": "Quatre mois après une première cyberattaque ayant exposé les données de 90 000 personnes, l’hébergeur cloud français Scalingo... L’article Cyberattaque chez Scalingo : les clés d’accès aux services de ses clients…",
+    "title": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+    "url": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+    "date": "2026-12-13T07:32:24Z",
+    "source": "Zataz",
+    "summary": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -768,15 +768,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Discord Minecraft",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
-     "date": "2026-12-14T21:25:05Z",
-     "source": "Minecraft-France",
-     "summary": "",
-     "lang": "fr",
-     "new": true
-    },
-    {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
      "date": "2026-12-14T11:08:06Z",
@@ -823,14 +814,14 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -878,7 +869,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24247,
-    "pushed": "2026-12-17T03:20:56Z",
+    "pushed": "2026-12-17T04:22:18Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -930,6 +921,10 @@
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXdXQXZXS2JfaUExMXpvWmZVSFVZOUdFa1MwOFRBdVhSdnlJOTIxdlVNUl8xdTBfalNGam1mVV9va3NEbzlOVjZpb1ZtLTFYYmRESk9ucnZsWjcyajhnMXhRMXp6emJpdDRLWmVWVW5TTVpBWE8xZTFrZW5vQjMwdkI1OF8yUkVLb3R6UnNfdExuRTdSNnJjRXNKVi0zVms1ZklNTkFSNkZ6R1FRcHc?oc=5"
+      },
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcDJUUlFJSUdNdTUyZ2FPQjgxZ2x1QkI3TXoxN21OQjdpZGdQTlRwQnFkRmVYdF9VdTBtTjlIN0RWMXh6a05ub3ItN0JhVS11UVBkY3J5RlotbE42MWl5UjVKc3BFSGxVX0NYcFZMendmSk16VG9BQnhwY3VGMXZNWl9B?oc=5"
       },
       {
        "source": "Korben",
@@ -1190,7 +1185,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190417,
+    "stars": 190419,
     "pushed": "2026-12-17T03:27:36Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1307,7 +1302,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157340,
+    "stars": 157341,
     "pushed": "2026-12-17T00:24:23Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1988,6 +1983,12 @@
      "source": "lefilia.fr",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "Dosya Haber",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFlCYzVKM211VFpiZmZJVHdvdVcwSmh5dWRaM0NOc1NZZFBEWnVlOFhsR3pBb1dpTjBLSVYtSmlrMnF1TV9pU0k3bURaWFF4LVFHMUN2eElYMmk4RkxQUWdFWmJHM2xMSTUyLVU1THpxcHpqZy1QNTFncEtQWDJpS0ZUSXNEWU92R25KendOam12aVpaMUJTbjlaUFp3T0gtdXc?oc=5"
+      }
+     ],
      "new": true
     },
     {
@@ -2182,10 +2183,6 @@
        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
       },
       {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1VvNjVSZXZhZ1Iwc0N5cm9QVExpeHFMRHJWQmVRSmpLamZrMWdDbGNBdWtwTGhZSEpaNnJadXhzN3pWRGFIcGxCZnpDLWJaemtqLU5FVzJTbmotcFNFSXhFVkY5NnZUeWNjVTk5LUV2Z19wa1FjcS1FYW4zbkdFbTJtOE56RVNPWjhqOTNuZ3dlcEFXVGtZSnlIbU5Sdzg?oc=5"
-      },
-      {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
       },
@@ -2196,18 +2193,6 @@
       {
        "source": "next.ink",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSTBJMnk2MWVxSldNY3pzZlJ3aFhzbGg3MnZZOTIxOW5CR0c1UHhiNDRQanhCNTVVbS1TUVFFOWdkUjhOUllwSkVfaW1XVjBBN1p2RVZFc3o1ZXoycDRRa1JXNnpPcDRmcHlNQ0RBQ2Zlc1VXUThBaV9senlfODZMZDUzVG55Z04zLVE?oc=5"
-      },
-      {
-       "source": "Help Net Security",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZGxiTnd3MjBva0RSdE8zRU9ZNjV2Ym14a1hVdG9tX2lyeDFZNEVRQlRWSGU3eWF2U1hGS05vUE5uTHZjbUJ3RjJVajBvd1lNcjZFWUd5LTREYUN0UGNQbFc0TzVld256eHJpcy1OblVXOTFkWnpwTE1LWGZJcGt4dVJRVTNuRFU?oc=5"
-      },
-      {
-       "source": "Redmondmag.com",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJZY1k4enFiMGRST1R5UFE2MDVCeDNoaDlvTGJENFpXSnMxcndkUEpfa2drY3FFSUFRcFZPRm5UTjUzNDNXc2I1YW5MSVZaZXNyX0dYeHF0VGFlSW1PaExPSW5URHkySnFUNlpMQnBrX2FvTk8wYjMwMWFYUTJWMnpPVVRsOHA2d1Q5MWRpX3E5UVcy?oc=5"
       }
      ],
      "new": false
@@ -2397,15 +2382,6 @@
      "new": false
     },
     {
-     "title": "Arch Linux Releases December 2026 ISO Powered by Linux Kernel 7.3.6",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazJZOVd0QTlKbERHMmJLcjNjR2JKTUt4OUtxMkVaN1R5dE0tVlBvd0F5NnRJOXpzVFFUVjN2N1hDTzNSbVNjNklvVjFrNGxaa0UtNUlsdkNaUUR2RXlyamwwUmQ3Z2w0S2dwM0Y3VTVwZUlGMzdyQjAtQ2hicXdkaThUdXJEakk2WTVOWGtwMEVKeU0?oc=5",
-     "date": "2026-12-01T08:00:00Z",
-     "source": "Linuxiac",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Installer Arch Linux avec archinstall et le maintenir à jour",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkRQaGdmdXlkTk55X1pLM3JnbXdiQ2k2WGFjZ01nM2htMmc5Zjdzd19ZRTZrd0MzZGl3bWtjOVlpellTTzFUajMweTdEX0J0bEtQTjdDX19HVVJjRk1nQ0tQWWdiMzJFYnVweDEtalp0Rk5hMklaWExvRGcyUWh3RTRnaDlaR2JPeHExcElqbHJfdFU?oc=5",
      "date": "2026-12-01T08:00:00Z",
@@ -2442,7 +2418,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2693,7 +2669,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3229,7 +3205,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 40943,
+    "stars": 40944,
     "pushed": "2026-12-17T04:05:19Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3561,7 +3537,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7883,
+    "stars": 7884,
     "pushed": "2026-12-17T03:12:39Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3924,8 +3900,8 @@
   "cves_affecting": 0,
   "exploited": 5,
   "cves_critical": 28,
-  "news": 80,
-  "new": 4,
+  "news": 78,
+  "new": 3,
   "releases_week": 10
  },
  "history": {
