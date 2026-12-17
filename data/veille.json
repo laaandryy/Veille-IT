@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:37:15Z",
+ "generated_at": "2026-12-17T17:07:12Z",
  "threats": {
   "posts": [
    {
@@ -49,16 +49,6 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/publications/digitec-galaxus",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Marshall Municipal Utilities",
-    "group": "qilin",
-    "date": "2026-12-17T14:15:41Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=a2cf35c5-3c57-4097-a107-1eb3834d777c",
     "france": false,
     "source": "RansomLook"
    },
@@ -301,6 +291,16 @@
     "url": "https://www.ransomlook.io/company/bapayaa/",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "baranah",
+    "group": "bavacai",
+    "date": "2026-12-17T13:15:13Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/company/baranah/",
+    "france": false,
+    "source": "RansomLook"
    }
   ],
   "week_total": 198,
@@ -312,20 +312,16 @@
     "count": 80
    },
    {
-    "name": "2027 dataleaks",
-    "count": 42
-   },
-   {
     "name": "medusalocker",
-    "count": 37
+    "count": 80
    },
    {
     "name": "n0n",
     "count": 10
    },
    {
-    "name": "thegentlemen",
-    "count": 5
+    "name": "2027 dataleaks",
+    "count": 9
    },
    {
     "name": "qilin",
@@ -337,6 +333,10 @@
    },
    {
     "name": "endzone",
+    "count": 2
+   },
+   {
+    "name": "vortex",
     "count": 2
    }
   ],
@@ -351,26 +351,11 @@
     "url": "https://www.ransomware.live/id/VG90YWxAbWVkdXNhbG9ja2Vy",
     "france": true,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Quadient Neopost",
-    "group": "thegentlemen",
-    "date": "2026-12-17T00:40:11Z",
-    "country": "FR",
-    "sector": "Professional Services",
-    "domain": "quadient.com",
-    "url": "https://www.ransomware.live/id/UXVhZGllbnQgTmVvcG9zdEB0aGVnZW50bGVtZW4=",
-    "france": true,
-    "source": "ransomware.live"
    }
   ],
   "france_sectors": [
    [
     "Energy & Utilities",
-    1
-   ],
-   [
-    "Professional Services",
     1
    ]
   ],
@@ -380,11 +365,20 @@
   ],
   "news": [
    {
-    "title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à Marie-Agnès Poussier-Winsback",
-    "url": "https://www.zataz.com/49111-2/",
+    "title": "Genève : les données des clients des SIG, fournisseur d’eau et d’électricité du canton, en fuite",
+    "url": "https://www.cyberattaque.org/geneve-les-donnees-des-clients-des-sig-fournisseur-deau-et-delectricite-du-canton-en-fuite/",
+    "date": "2026-12-17T16:39:02Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les Services industriels de Genève (SIG), entreprise publique suisse chargée notamment de la distribution d’eau potable, de gaz... L’article Genève : les données des clients des SIG, fournisseur d’eau et d’électricité…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
+    "url": "https://www.zataz.com/nis2-victimes-cyberattaques/",
     "date": "2026-12-17T16:28:19Z",
     "source": "Zataz",
-    "summary": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à Marie-Agnès…",
+    "summary": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -502,15 +496,6 @@
     "date": "2026-12-17T00:00:00Z",
     "source": "CERT-FR",
     "summary": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Asnières-sur-Seine : la mairie coupe son site internet après une cyberattaque",
-    "url": "https://www.cyberattaque.org/asnieres-sur-seine-la-mairie-coupe-son-site-internet-apres-une-cyberattaque/",
-    "date": "2026-12-16T22:38:37Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le site internet officiel d’Asnières-sur-Seine, commune des Hauts-de-Seine comptant près de 94 000 habitants, a été mis hors... L’article Asnières-sur-Seine : la mairie coupe son site internet après une cyberattaque…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1178,7 +1163,7 @@
    "repo": "ollama/ollama",
    "repo_meta": {
     "stars": 190489,
-    "pushed": "2026-12-17T16:35:03Z",
+    "pushed": "2026-12-17T17:03:27Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1294,8 +1279,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157351,
-    "pushed": "2026-12-17T16:32:04Z",
+    "stars": 157352,
+    "pushed": "2026-12-17T16:56:54Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1669,6 +1654,10 @@
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUHI3cmRqN1VkNHpBTm1FWURYTE9Lc2RfaFowOXcxcTlUaXZybFByZUItR2NnNVVlaGVCXzZIRmlRYXFpSmFjSl9ibFNZSnFTVmpMLWViMEc2NEMtRGhkM2VoZmNCaEpjSDRDUXFScy12S2ZBVUE?oc=5"
       },
       {
+       "source": "TechRitual",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Jb3dRVWpDN2FmSGZ3YnFPRS1wY0dmdnZkbG9wUHctMnpMX1VqNFpJaW1JeUJaNFFmVTlVdDRlSXBQSGxCUDdBN3NhaGo4ellZVHNjOFdHeXJWTVdrOGlOMzdYOVlJYkx5SW03SE01QTIxOXllUDQ0?oc=5"
+      },
+      {
        "source": "CCB Belgium",
        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUNCUUZPRXpPYWVmbHJERjVkaTdwRVpCQVo2cTNEUG9fbU5ZRFNEVkxSVmp4MFF5RGg4MGRNWDlxV2Rra0JyVUJEbGUyVF9jV0xDMEQ1dkZZa1RjdXVlWm9sUVpVZTF5cDhUWnQxTmtURXN2T0sxaE5zN1Z6REprTFRmeEVTZmRlTUpIZkdUcnVGTnZjZzlJLUNDUDZwSWJLQ01oVFRuZmJMaWlzWDBWc0JZbDhtdTk1?oc=5"
       },
@@ -1802,7 +1791,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -2470,12 +2459,12 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTndHVml6eUFwcGp0ZE5ySDRFZUNQX1ZYX3JxOW1XcGdVMmt0SFBzWTMxMGZ1V2ZhXzlEcDVCVC1odm1Jd2t1N0oxRkpvRFA3blRZYUVVeFFlNVVPSE4zaTMwWTNBdXRJSGg4?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     }
    ],
    "news_count": 2,
@@ -2485,7 +2474,7 @@
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2746,12 +2735,12 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc1lFaTVjbzBicEE2TXRHVXpfSXRCb1Z4c1I0MGxFV25xbHkycmE3V1NWN3Y2MEJ4Z1FNaU5fN0RvNTBncnYtSnFQYWpuWFBnSjdSbE9sWTJVc25aYXJYLTBIY25oVlNqNUlnVHRTUk1LMDhfVGNZOUlzc3JNZDgtcTd4RTFoVUhyaEMwRW9LSXZSOEZwSXhaRXI1TXlRZVZ3b05ReXo2NFpKTmhCTXYwWVpaUUMtWnR2R0xpWEg2d3BLMjhKa3NMd1hJSFVNaDJPa2dpT1oxMWllNmhULVF4TW9zSExZR195eUNVRzhB?oc=5",
-     "date": "2026-12-09T18:02:42Z",
-     "source": "MetroWest Daily News",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3NEcWpOZTlxT2RFVjRuSlViMzR6ZmJNMmV4ZDZlXzIzaUxtQ0NvM1FqUDQ2cEFHUUItT2EwMmNqZUJqXzlDVG5WTk9vSV82UVBTbXNVVkhpTUdyd1lXVlgxU0RRQjFvdk9hbVRRSW0wZG45dXVfT2NvTV9wemNFNGl1c0JjUi02QnpIMkJmYzJ5cDJMTW9uSUYxa0FzUkhDbTJKZFRxWHBORWNLWnUtQ0xOVFNKODNOVlZqdHVPdUU0TjhJalU4UEU1cFl6TEEzRlQ0QlFtcTFXdFZtVUVxWGxUVjQ?oc=5",
+     "date": "2026-12-09T18:10:37Z",
+     "source": "The Detroit News",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "Using PowerShell to Track Hyper-V VM Performance Anomalies, Part 2",
@@ -2770,7 +2759,7 @@
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -3028,7 +3017,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27778,
+    "stars": 27779,
     "pushed": "2026-12-17T14:20:03Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3165,7 +3154,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46974,
+    "stars": 46975,
     "pushed": "2026-12-17T06:57:24Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3219,8 +3208,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41004,
-    "pushed": "2026-12-17T15:02:37Z",
+    "stars": 41005,
+    "pushed": "2026-12-17T17:02:05Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3309,7 +3298,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -3642,7 +3631,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5032,
+    "stars": 5033,
     "pushed": "2026-12-12T17:43:15Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3772,7 +3761,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -3870,7 +3859,7 @@
   "exploited": 5,
   "cves_critical": 28,
   "news": 80,
-  "new": 14,
+  "new": 12,
   "releases_week": 10
  },
  "history": {
