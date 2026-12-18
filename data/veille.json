@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-18T06:07:14Z",
+ "generated_at": "2026-12-18T06:37:13Z",
  "threats": {
   "posts": [
+   {
+    "title": "TeamInc",
+    "group": "vortex",
+    "date": "2026-12-18T07:11:54Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/c/63",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Caliburn",
+    "group": "vortex",
+    "date": "2026-12-18T07:11:53Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/c/64",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Pepsi-Cola Products Philippines, Inc. (PCPPI)",
     "group": "soul",
@@ -23,14 +43,15 @@
     "source": "RansomLook"
    },
    {
-    "title": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
-    "group": "hyflock",
-    "date": "2026-12-18T03:08:19Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/blog/view/1797558980519945269_dld4YvS8",
+    "title": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic...",
+    "group": "HYFLOCK",
+    "date": "2026-12-18T02:22:01Z",
+    "country": "ES",
+    "sector": "Government & Defense",
+    "domain": "aecid.es",
+    "url": "https://www.ransomware.live/id/QUVDSUQgPSBTcGFuaXNoIEFnZW5jeSBmb3IgSW50ZXJuYXRpb25hbCBEZXZlbG9wbWVudCBDb29wZXJhdGlvbiAoQUVDSUQpIEVsIFNhbHZhZG9yIE9mZmljLi4uQEhZRkxPQ0s=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Runergy USA Inc.",
@@ -294,37 +315,15 @@
     "url": "https://www.ransomware.live/id/SGFsbGNvbkBxaWxpbg==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "MTW Solutions",
-    "group": "play",
-    "date": "2026-12-17T20:49:25Z",
-    "country": "DE",
-    "sector": "Not Found",
-    "domain": "www.mtwsolutions.com",
-    "url": "https://www.ransomware.live/id/TVRXIFNvbHV0aW9uc0BwbGF5",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Tridus",
-    "group": "play",
-    "date": "2026-12-17T20:48:52Z",
-    "country": null,
-    "sector": "Technology",
-    "domain": "www.tridus.com",
-    "url": "https://www.ransomware.live/id/VHJpZHVzQHBsYXk=",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 176,
+  "week_total": 175,
   "week_capped": true,
-  "sample": 176,
+  "sample": 175,
   "groups": [
    {
     "name": "bavacai",
-    "count": 67
+    "count": 65
    },
    {
     "name": "2027 dataleaks",
@@ -343,12 +342,12 @@
     "count": 5
    },
    {
-    "name": "n0n",
+    "name": "thegentlemen",
     "count": 5
    },
    {
-    "name": "thegentlemen",
-    "count": 5
+    "name": "vortex",
+    "count": 4
    },
    {
     "name": "emperador",
@@ -377,17 +376,6 @@
     "url": "https://www.ransomware.live/id/QXJkaWFuQFdoaXRlYXJtb3I=",
     "france": true,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Company #401",
-    "group": "N0n",
-    "date": "2026-12-16T18:06:23Z",
-    "country": "FR",
-    "sector": "Not Found",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDAxQE4wbg==",
-    "france": true,
-    "source": "ransomware.live"
    }
   ],
   "france_sectors": [
@@ -398,10 +386,6 @@
    [
     "Financial Services",
     1
-   ],
-   [
-    "Not Found",
-    1
    ]
   ],
   "sources": [
@@ -409,6 +393,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Enseignement catholique : des milliers de CV et diplômes en fuite",
+    "url": "https://www.cyberattaque.org/enseignement-catholique-des-milliers-de-cv-et-diplomes-en-fuite/",
+    "date": "2026-12-18T06:13:18Z",
+    "source": "Cyberattaque.org",
+    "summary": "L’Enseignement catholique français est visé par une revendication de fuite de données publiée le 17 décembre 2026 sur... L’article Enseignement catholique : des milliers de CV et diplômes en fuite est apparu en premier…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Laboratoires Texinfine : près de 28 000 comptes clients en fuite après une cyberattaque",
     "url": "https://www.cyberattaque.org/laboratoires-texinfine-pres-de-28-000-comptes-clients-en-fuite-apres-une-cyberattaque/",
@@ -532,15 +525,6 @@
     "date": "2026-12-17T11:15:14Z",
     "source": "Cyberattaque.org",
     "summary": "Pseudonymes, photographies de profil, numéros de téléphone et coordonnées GPS : Jacquie et Michel serait confronté à une... L’article Jacquie et Michel : les données de 176 000 membres revendiquées par un hacker est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Omega piraté : des années d’historique d’achats de montres de luxe exposées",
-    "url": "https://www.cyberattaque.org/omega-pirate-des-annees-dhistorique-dachats-de-montres-de-luxe-exposees/",
-    "date": "2026-12-17T07:21:00Z",
-    "source": "Cyberattaque.org",
-    "summary": "Même les clients des plus prestigieuses maisons horlogères ne sont plus à l’abri des fuites de données. Omega,... L’article Omega piraté : des années d’historique d’achats de montres de luxe exposées est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -883,7 +867,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24271,
-    "pushed": "2026-12-18T04:22:40Z",
+    "pushed": "2026-12-18T06:28:22Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1215,6 +1199,13 @@
    },
    "releases": [
     {
+     "version": "v0.40.24",
+     "tag": "v0.40.24",
+     "date": "2026-12-17T22:05:01Z",
+     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+     "new": true
+    },
+    {
      "version": "v0.40.23",
      "tag": "v0.40.23",
      "date": "2026-12-14T20:48:44Z",
@@ -1226,13 +1217,6 @@
      "tag": "v0.40.22",
      "date": "2026-12-05T16:41:42Z",
      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-     "new": false
-    },
-    {
-     "version": "v0.40.21",
-     "tag": "v0.40.21",
-     "date": "2026-12-04T03:20:31Z",
-     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
      "new": false
     }
    ],
@@ -1307,7 +1291,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2201,6 +2185,10 @@
       {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUZtRE9vWnRBNE5qN2tFQTNkNWtpSmZWZHpuenp0MHNSSldDWTN3emY1Qkw4XzRVa1FjdE1iN3FWaEFDMVJrcW9TM3hEdjNaclNuNWZ4RDRSVzdmTXBfTjBkalJXb1ZwQWRGaEsxRzBvaHVYOVpkaWtzajdxMk9SRTU5MXBfWU9BQjdkNg?oc=5"
+      },
+      {
+       "source": "www.embedded.com",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZE9DbTNpMk80dDh3QnZ0ekxXLUROTGxNMmFqNUFNYkg2MkhuWlFaSVd1YXdxY2NZQk1TMnJUb1dxa0IzRlhvVGpFZWpQQzZwSTZURm5GWDRXZjlaaWNVbngySkRodmtOOGVSVFJIOXZRZkZBTGdMWlR4eUl1aFBpeDZVbw?oc=5"
       }
      ],
      "new": false
@@ -2302,7 +2290,7 @@
      "new": false
     }
    ],
-   "news_count": 30,
+   "news_count": 31,
    "links": [
     {
      "label": "Site officiel",
@@ -2516,7 +2504,7 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTndHVml6eUFwcGp0ZE5ySDRFZUNQX1ZYX3JxOW1XcGdVMmt0SFBzWTMxMGZ1V2ZhXzlEcDVCVC1odm1Jd2t1N0oxRkpvRFA3blRZYUVVeFFlNVVPSE4zaTMwWTNBdXRJSGg4?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -2576,7 +2564,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9568,
+    "stars": 9569,
     "pushed": "2026-12-17T18:13:20Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -3188,8 +3176,8 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 46994,
-    "pushed": "2026-12-17T06:57:24Z",
+    "stars": 46996,
+    "pushed": "2026-12-18T06:30:54Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
    },
@@ -3242,7 +3230,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41045,
+    "stars": 41052,
     "pushed": "2026-12-18T05:11:37Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3477,7 +3465,7 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24519,
-    "pushed": "2026-12-18T04:04:08Z",
+    "pushed": "2026-12-18T06:19:05Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3563,7 +3551,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7883,
+    "stars": 7884,
     "pushed": "2026-12-18T03:08:44Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3894,7 +3882,7 @@
   "exploited": 2,
   "cves_critical": 25,
   "news": 82,
-  "new": 1,
+  "new": 2,
   "releases_week": 9
  },
  "history": {
@@ -4899,6 +4887,7 @@
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUJGaV9DRGo1dl9sU01CNFJ3dUIzcWVhSGI3SzFERm5TSHB0RUwzZDVjX0FYMjdrMnJjZlZoTC1UdzB0MWc4TEpTZHBDeHFENFhWSUVsQlNDeF8zUGhiQ1ZGRGRaYWlEbktMR194WHpoNjktM1ZHWmZsVU1UV295ZmFWSFlTekc3THdjODZROUd6YUJEX2ZaOXNLRTZhQ0ZfczNwV09KaVVBR2RPTzVnXw?oc=5": "2026-12-18",
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNamwwMlV2ZGI0YlotWnJNeG45WEI2S2VBeTdkQUtObmtvVW4zOWpaTnVOM19ZakR3ODljUllWVkNndWtwb3dmUjMwWHljYVctTnYtQzZfd191NDVIM2h5a3N5V0tBMy1Vd2hTVGpmckp4OTZWZjIwbHl0bFBwdnhKYk9Dai1wWGw5enFab1ByNA?oc=5": "2026-12-18",
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTHBGVHVCWWVQbnR0NmJ0SkF0U2dURGZGNHJGMVNvRHdCLWZJaHZRU2JTejJMUFNUSXNmWFduNXE4RE5Ccm0xZEx2emVTcEhvVkM1YmtNLWVsR1hVY2RMZEhxVC1mcHZMN3JpOWVBSEprMG53TU84c0plM1hPVDR6QVFjbUdfRHNPaGtFdGNtZlREcDl5OEhrMVVHSVFHLU9UVG5KTmJ6dDlaZnlvYTVvbVNGT3Z4UXNBZmZkX1RuQQ?oc=5": "2026-12-18",
-  "https://endoflife.date/proxmox-ve": "2026-12-18"
+  "https://endoflife.date/proxmox-ve": "2026-12-18",
+  "https://github.com/ollama/ollama/releases/tag/v0.40.24": "2026-12-18"
  }
 }
