@@ -1,7 +1,39 @@
 {
- "generated_at": "2026-12-18T17:07:14Z",
+ "generated_at": "2026-12-18T17:37:15Z",
  "threats": {
   "posts": [
+   {
+    "title": "City And County Of Honolulu",
+    "group": "shiba",
+    "date": "2026-12-18T18:19:26Z",
+    "country": null,
+    "sector": null,
+    "url": "http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/?company=95b8025d-eb37-4d59-8fc6-ef0879507b50",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "VAST Data",
+    "group": "Handsome Boy Hacking Club",
+    "date": "2026-12-18T13:23:16Z",
+    "country": "IL",
+    "sector": "Technology",
+    "domain": "vastdata.com",
+    "url": "https://www.ransomware.live/id/VkFTVCBEYXRhQEhhbmRzb21lIEJveSBIYWNraW5nIENsdWI=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "knightsplc.com",
+    "group": "2027 Dataleaks",
+    "date": "2026-12-18T13:20:26Z",
+    "country": "GB",
+    "sector": "Financial Services",
+    "domain": "knightsplc.com",
+    "url": "https://www.ransomware.live/id/a25pZ2h0c3BsYy5jb21AMjAyNyBEYXRhbGVha3M=",
+    "france": false,
+    "source": "ransomware.live"
+   },
    {
     "title": "Response regarding the recent CloudSEK article",
     "group": "whitearmor",
@@ -275,41 +307,11 @@
     "url": "https://www.ransomlook.io/company/babasaa/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "IT system and network configuration files",
-    "group": "bavacai",
-    "date": "2026-12-18T08:05:12Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/aayabaz/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "IT configuration and server files",
-    "group": "bavacai",
-    "date": "2026-12-18T08:05:11Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bagaoab/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "IT network logs",
-    "group": "bavacai",
-    "date": "2026-12-18T08:05:10Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bacasab/",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 190,
+  "week_total": 191,
   "week_capped": true,
-  "sample": 190,
+  "sample": 191,
   "groups": [
    {
     "name": "bavacai",
@@ -317,7 +319,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 35
+    "count": 34
    },
    {
     "name": "medusalocker",
@@ -780,18 +782,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Une petite faim ? Vous pouvez commander à manger directement depuis Discord",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG0zQWJJYXIzcUtzN2xJNUlLOGEzQmZHbHR6MmV6dVpyc05DUEdxcDlaTUtCQ092WThTZ0dMdnpYUzdsZDZDWEdGN3FOU3lLTGliaWVTdWdoc0cyUWt6VDNERUFpMDI0VUcwZG1YaUIzU3hLOHQ2c21nRWV5eVU2dEV4ZVVGemFmNzBQMk50bFhBUTZTU3hhUTBKNzJ6SFdnNEZaZUwyT1o?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Gamewave",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -1171,8 +1164,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190625,
-    "pushed": "2026-12-18T17:04:16Z",
+    "stars": 190630,
+    "pushed": "2026-12-18T17:31:07Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1208,15 +1201,6 @@
      "summary": "",
      "lang": "fr",
      "new": true
-    },
-    {
-     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
-     "date": "2026-12-10T18:50:37Z",
-     "source": "news.lavx.hu",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     },
     {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
@@ -1267,7 +1251,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1297,7 +1281,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157373,
-    "pushed": "2026-12-18T16:45:47Z",
+    "pushed": "2026-12-18T17:36:43Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1324,18 +1308,8 @@
      "new": false
     }
    ],
-   "news": [
-    {
-     "title": "Langflow OSS 1.13.1 Fixes 29 CVEs Including Unauthenticated RCE CVE-2026-120068: Update Now",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjVJOG1VYzZuNzJac2xvcUE0NVRhODlNRWlnQTVURU5vYlVkWFRycFBwZnBSYkdsMDRTdDdwQzhRcV9WSWF2eE9BbHh5WVgwbzB2WmdvZHhGQ05NQzZYMkZrbGxsTmFfczFQU3JleW9LZVdmU2lXanRTV1hnZUVNTVFWVmdUaFFtY2s4SGRkQl9fdVRiRVZPekM0aHhyeUs4bUhCb2NYYVF2azlXYWN2LU9oeUR1Qnp3WGo0?oc=5",
-     "date": "2026-12-03T07:04:14Z",
-     "source": "Rescana",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    }
-   ],
-   "news_count": 1,
+   "news": [],
+   "news_count": 0,
    "links": [
     {
      "label": "Site officiel",
@@ -1440,7 +1414,7 @@
    "repo": "moby/moby",
    "repo_meta": {
     "stars": 72403,
-    "pushed": "2026-12-18T16:11:31Z",
+    "pushed": "2026-12-18T17:07:31Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
    },
@@ -1468,6 +1442,15 @@
     }
    ],
    "news": [
+    {
+     "title": "What we shipped on Docker Hub in 2026",
+     "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
+     "date": "2026-12-18T17:00:00Z",
+     "source": "docker.com",
+     "summary": "Docker Hub is the world's largest container registry, serving more than 20 billion pulls a month. It is the default upstream source for teams building with containers, including those running production environments…",
+     "official": true,
+     "new": true
+    },
     {
      "title": "Docker Sandboxes Now Come with Built-in Inference",
      "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
@@ -1506,15 +1489,6 @@
      "new": false
     },
     {
-     "title": "Announcing Docker VMM GA",
-     "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
-     "date": "2026-12-01T14:07:23Z",
-     "source": "docker.com",
-     "summary": "Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.",
-     "official": true,
-     "new": false
-    },
-    {
      "title": "Docker patches Java4Shell and the NGINX HTTP/2 with Docker Hardened Images",
      "url": "https://www.docker.com/blog/docker-patches-java4shell-and-the-nginx-http-2-with-docker-hardened-images/",
      "date": "2026-11-19T17:38:08Z",
@@ -1535,7 +1509,7 @@
      "url": "https://github.com/moby/moby"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -1665,10 +1639,6 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnE4ZkFLd1I2RmxFR2x0a2FZUFBVbFB5bXZaa2VrMGQ4V3R3OTNSYzJPUFlxUWtIOEV4RnA0WHViREtwN1VvZHIzZEJIcEZwZXB4WFJZRmJzVTRsM1Eyb3FpTmcwWWtCV0hzMGJvNzJrTC1rdXpULTJaclBMemVNVlAyUUMyV2MxLUJ4WUpMZHlabnRNdXRfLQ?oc=5"
       },
       {
-       "source": "SOC Prime",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0s4QXdpRWZQZXozbjdHSVJVUFVnR2JPdm56S0pvN055aFpkVjc5T3ZpQV9mQjBld29CM0pmZ01HRTl0UVRvTzJzOEZDMmNXQUJQcFo3ZXlTVUlLbzEtRi0wcnVncjVmUU9nSmJvbWkwMUZPSUtGY2kwazZwOUtCdno4NkltaUk?oc=5"
-      },
-      {
        "source": "Next.ink",
        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVVQTkRXM3ZVTTY3cExNZldoMEgxNGViaE1WSmFjSXUyUFRrWmJGSDE2TWlkMkZPMkd0eXY5RUVPOWlxTzBQdlF2TVhfRER3MGg1emlhcTl1SmF5YXJHcG5mclF5U3NvRkJFSWx0WVBnVkItMDZkeHMyUEExXzlnVWdwcElDYWgySDZlQ0pzYlpVeUg3Vy1lTGlVUjk?oc=5"
       },
@@ -1691,6 +1661,10 @@
       {
        "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUHI3cmRqN1VkNHpBTm1FWURYTE9Lc2RfaFowOXcxcTlUaXZybFByZUItR2NnNVVlaGVCXzZIRmlRYXFpSmFjSl9ibFNZSnFTVmpMLWViMEc2NEMtRGhkM2VoZmNCaEpjSDRDUXFScy12S2ZBVUE?oc=5"
+      },
+      {
+       "source": "SOC Prime",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0s4QXdpRWZQZXozbjdHSVJVUFVnR2JPdm56S0pvN055aFpkVjc5T3ZpQV9mQjBld29CM0pmZ01HRTl0UVRvTzJzOEZDMmNXQUJQcFo3ZXlTVUlLbzEtRi0wcnVncjVmUU9nSmJvbWkwMUZPSUtGY2kwazZwOUtCdno4NkltaUk?oc=5"
       },
       {
        "source": "TechRitual",
@@ -2305,12 +2279,16 @@
        "url": "https://ubuntu.com//blog/ubuntu-on-nvidia-rtx-spark"
       },
       {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkl4SzBDczVtRjgyZG9qSEZmeGZwVVhTU2tkdExNcVQxaHlScmdSX01RVlVOYmMyWFVyLTl4X2stYmFLYnhDX2hIMTNWZEcwT0xTdTFPQU5xejNtLWd2aFZaZll5X1hqcG5SSmR6X1N0b01sTkZHOUhTR0lQd1dCallqMDFDcWY5STZtSw?oc=5"
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUzZibDNnME1XUGY2OXgwSmlHUDMtX1A5dEZRbkdNT3RRQzI2Rmp0VjdjQTM5QzlpZHFoQ1RfdUNmczNUZTRDQ2ZlbVM1QjUtYkpBTHhsRzQtS3l0OFdadms1eTQtNlNKU2pZNHJacW9uU0lKdXpSR2JSLWVFajItM2hkckJGQWlWNmxWVE1GNGtnYlZx?oc=5"
       },
       {
        "source": "LinkedIn",
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkl4SzBDczVtRjgyZG9qSEZmeGZwVVhTU2tkdExNcVQxaHlScmdSX01RVlVOYmMyWFVyLTl4X2stYmFLYnhDX2hIMTNWZEcwT0xTdTFPQU5xejNtLWd2aFZaZll5X1hqcG5SSmR6X1N0b01sTkZHOUhTR0lQd1dCallqMDFDcWY5STZtSw?oc=5"
       },
       {
        "source": "Notebookcheck.fr",
@@ -3154,7 +3132,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27787,
+    "stars": 27789,
     "pushed": "2026-12-18T14:59:03Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3345,7 +3323,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41096,
+    "stars": 41097,
     "pushed": "2026-12-18T17:02:55Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3580,7 +3558,7 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24525,
-    "pushed": "2026-12-18T16:04:05Z",
+    "pushed": "2026-12-18T17:18:38Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3763,8 +3741,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5040,
-    "pushed": "2026-12-18T09:42:39Z",
+    "stars": 5041,
+    "pushed": "2026-12-18T17:32:02Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
@@ -4040,8 +4018,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 85,
-  "new": 6,
+  "news": 82,
+  "new": 7,
   "releases_week": 9
  },
  "history": {
@@ -5054,6 +5032,7 @@
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXBWX0UzSDgxU2tDVktfLUZOU2NSYUJMUHo0akpkTkp3N3AzNzh1U0hGLUluNjlSbVZaU3BLRXRRSWxwbjlMcjVXY2dhS0ROeGs0Q2I4dGNnYjhySFprbmRLbE85Z0ExWnpDRkRWck9ESFRFSGhPdFVjamNBR2g3V1A4M3ZGWnUzOE05TUYxVFBtalJ1RlYw?oc=5": "2026-12-18",
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5": "2026-12-18",
   "https://ubuntu.com//blog/introducing-ubuntu-images-optimized-for-google-cloud-accelerator-optimized-machine-family-powered-by-nvidia-gpus": "2026-12-18",
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/": "2026-12-18"
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/": "2026-12-18",
+  "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/": "2026-12-18"
  }
 }
