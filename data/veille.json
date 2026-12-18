@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-18T15:07:16Z",
+ "generated_at": "2026-12-18T15:38:16Z",
  "threats": {
   "posts": [
+   {
+    "title": "Response regarding the recent CloudSEK article",
+    "group": "whitearmor",
+    "date": "2026-12-18T12:15:07Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/response-regarding-the-recent-cloudsek-article",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Shelby County, Indiana",
+    "group": "rhysida",
+    "date": "2026-12-18T12:15:04Z",
+    "country": null,
+    "sector": null,
+    "url": "archive.php?company=346",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "I****p",
     "group": "payoutsking",
@@ -53,26 +73,24 @@
     "source": "RansomLook"
    },
    {
-    "title": "Response regarding the recent CloudSEK article",
-    "group": "Whitearmor",
-    "date": "2026-12-18T10:38:59Z",
+    "title": "Théâtre français de Toronto",
+    "group": "wallstreet",
+    "date": "2026-12-18T11:05:28Z",
     "country": null,
-    "sector": "Not Found",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/UmVzcG9uc2UgcmVnYXJkaW5nIHRoZSByZWNlbnQgQ2xvdWRTRUsgYXJ0aWNsZUBXaGl0ZWFybW9y",
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/wallstreet",
     "france": false,
-    "source": "ransomware.live"
+    "source": "RansomLook"
    },
    {
-    "title": "Shelby County, Indiana",
+    "title": "Nanc Contabilidade",
     "group": "rhysida",
-    "date": "2026-12-18T09:10:27Z",
-    "country": "US",
-    "sector": "Government & Defense",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/U2hlbGJ5IENvdW50eSwgSW5kaWFuYUByaHlzaWRh",
+    "date": "2026-12-18T09:10:49Z",
+    "country": null,
+    "sector": null,
+    "url": "archive.php?company=345",
     "france": false,
-    "source": "ransomware.live"
+    "source": "RansomLook"
    },
    {
     "title": "kreiskrankenhaus-greiz.de",
@@ -113,39 +131,6 @@
     "url": "https://www.ransomlook.io/p/b55cea36-6ad6-4a3c-ad8d-3329ccf269fc/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Théâtre français de Toronto",
-    "group": "Wallstreet",
-    "date": "2026-12-18T08:33:24Z",
-    "country": "CA",
-    "sector": "Other",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/VGjDqcOidHJlIGZyYW7Dp2FpcyBkZSBUb3JvbnRvQFdhbGxzdHJlZXQ=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Nanc Contabilidade",
-    "group": "rhysida",
-    "date": "2026-12-18T08:14:04Z",
-    "country": "BR",
-    "sector": "Professional Services",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/TmFuYyBDb250YWJpbGlkYWRlQHJoeXNpZGE=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "issep.be",
-    "group": "incransom",
-    "date": "2026-12-18T08:11:06Z",
-    "country": "BE",
-    "sector": "Education",
-    "domain": "issep.be",
-    "url": "https://www.ransomware.live/id/aXNzZXAuYmVAaW5jcmFuc29t",
-    "france": false,
-    "source": "ransomware.live"
    },
    {
     "title": "Lpo Jean Moulin Beziers",
@@ -306,84 +291,79 @@
     "url": "https://www.ransomlook.io/company/bacarab/",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Telecom channel operations archive",
+    "group": "bavacai",
+    "date": "2026-12-18T08:05:08Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/company/bacavab/",
+    "france": false,
+    "source": "RansomLook"
    }
   ],
-  "week_total": 188,
+  "week_total": 100,
   "week_capped": true,
-  "sample": 188,
+  "sample": 100,
   "groups": [
    {
     "name": "bavacai",
     "count": 77
    },
    {
-    "name": "2027 dataleaks",
-    "count": 33
-   },
-   {
-    "name": "medusalocker",
-    "count": 15
-   },
-   {
     "name": "nightspire",
     "count": 6
    },
    {
-    "name": "play",
-    "count": 5
+    "name": "rhysida",
+    "count": 2
    },
    {
-    "name": "rhysida",
-    "count": 4
+    "name": "inc ransom",
+    "count": 2
+   },
+   {
+    "name": "climax",
+    "count": 2
    },
    {
     "name": "vortex",
-    "count": 4
+    "count": 2
    },
    {
-    "name": "emperador",
-    "count": 4
-   }
-  ],
-  "france": [
-   {
-    "title": "Lpo Jean Moulin Beziers",
-    "group": "medusalocker",
-    "date": "2026-12-18T07:44:50Z",
-    "country": "FR",
-    "sector": "Education",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/THBvIEplYW4gTW91bGluIEJlemllcnNAbWVkdXNhbG9ja2Vy",
-    "france": true,
-    "source": "ransomware.live"
+    "name": "qilin",
+    "count": 2
    },
    {
-    "title": "Quadient Neopost",
-    "group": "thegentlemen",
-    "date": "2026-12-17T00:40:11Z",
-    "country": "FR",
-    "sector": "Professional Services",
-    "domain": "quadient.com",
-    "url": "https://www.ransomware.live/id/UXVhZGllbnQgTmVvcG9zdEB0aGVnZW50bGVtZW4=",
-    "france": true,
-    "source": "ransomware.live"
+    "name": "whitearmor",
+    "count": 1
    }
   ],
-  "france_sectors": [
-   [
-    "Education",
-    1
-   ],
-   [
-    "Professional Services",
-    1
-   ]
-  ],
+  "france": [],
+  "france_sectors": [],
   "sources": [
-   "RansomLook",
-   "ransomware.live"
+   "RansomLook"
   ],
   "news": [
+   {
+    "title": "Booking.com : alerte sur les données d’identité",
+    "url": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
+    "date": "2026-12-18T15:25:28Z",
+    "source": "Zataz",
+    "summary": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
+    "url": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
+    "date": "2026-12-18T15:10:38Z",
+    "source": "Zataz",
+    "summary": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies. Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Passage du Désir : les achats intimes de ses clients exposés après une cyberattaque",
     "url": "https://www.cyberattaque.org/passage-du-desir-les-achats-intimes-de-ses-clients-exposes-apres-une-cyberattaque/",
@@ -399,6 +379,15 @@
     "date": "2026-12-18T14:40:40Z",
     "source": "Hackers-Arise",
     "summary": "ForensiX can help you investigate Google Chrome artifacts faster and easier The post Digital Forensics: Analyzing Chrome Artifacts with ForensiX first appeared on Hackers Arise .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Paiement en ligne : cloisonner pour mieux se protéger",
+    "url": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
+    "date": "2026-12-18T13:31:00Z",
+    "source": "Zataz",
+    "summary": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -489,33 +478,6 @@
     "date": "2026-12-17T20:08:06Z",
     "source": "Cyberattaque.org",
     "summary": "La cyberattaque visant Yotpo continue de faire de nouvelles victimes parmi les enseignes françaises. Bonsoirs, marque spécialisée dans... L’article Les commandes des clients de Bonsoirs exposées dans une fuite de…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "AlphaTango : un pirate revendique la fuite de 1,7 million de données liées aux drones français",
-    "url": "https://www.cyberattaque.org/alpha-tango-aviation-civile-un-pirate-revendique-la-fuite-de-17-million-de-donnees-liees-aux-drones-francais/",
-    "date": "2026-12-17T17:40:00Z",
-    "source": "Cyberattaque.org",
-    "summary": "Des identités, des coordonnées, des dates de naissance, des numéros de série d’aéronefs et plus de 110 000... L’article AlphaTango : un pirate revendique la fuite de 1,7 million de données liées aux drones français est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Ledger : les commandes de ses clients en fuite après une cyberattaque",
-    "url": "https://www.cyberattaque.org/ledger-les-commandes-de-ses-clients-en-fuite-apres-une-cyberattaque/",
-    "date": "2026-12-17T17:33:03Z",
-    "source": "Cyberattaque.org",
-    "summary": "À seulement trois jours d’intervalle, deux des plus grands fabricants de portefeuilles matériels pour cryptomonnaies confirment une fuite... L’article Ledger : les commandes de ses clients en fuite après une…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
-    "url": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
-    "date": "2026-12-17T17:08:28Z",
-    "source": "Zataz",
-    "summary": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises. Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -852,8 +814,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24277,
-    "pushed": "2026-12-18T14:21:37Z",
+    "stars": 24278,
+    "pushed": "2026-12-18T15:20:42Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1178,8 +1140,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190612,
-    "pushed": "2026-12-18T14:40:17Z",
+    "stars": 190617,
+    "pushed": "2026-12-18T15:34:15Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1303,7 +1265,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157373,
+    "stars": 157374,
     "pushed": "2026-12-18T14:17:14Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1521,7 +1483,7 @@
      "new": false
     }
    ],
-   "news_count": 20,
+   "news_count": 19,
    "links": [
     {
      "label": "Site officiel",
@@ -2157,29 +2119,6 @@
    ],
    "news": [
     {
-     "title": "Linux Mint 27 Released, Based On Ubuntu 26.04 LTS + Good Wayland Support",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5",
-     "date": "2026-12-18T12:48:00Z",
-     "source": "Phoronix",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Notebookcheck.fr",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUURycFFnQlJoVlJzS0tpVVJTQUcycEpjZEpLb2FEclFWUHRHLU8yNDVLN2hYYmlFRzBIdHVkR09KVnpGYjNESmhqR3prcmxxOGV1QWdMc1FjU2pjNWZodVV2WEpTMkhQdDNOZ3FZYXhRMWIxblppb3lCY1ZJNWdGeHltd0hycUQ3XzlqZjNOVzhISHpWME5XTzdtQ0RkYmZxRWRta1JyOA?oc=5"
-      },
-      {
-       "source": "Notebookcheck",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkxxeE5VVl9ucFdjX3o0MnRGXzgybE80ZER0UGd4Ylp1WHR4VW9pT1J5ZGdyNkJTNk56RUJrdENSa28tdVA4dXh5Q0paeDdPQVNMUjI3OVkwcmpMSFJKaG5QbmhVYkJvOGh3cjhFZTA3ekVYdDcwRU9PSDVrNnNTUjd1VHZPQXdhcjlaalk4ZXVXb2o3NU9uSWp6YnVnaGszVmc?oc=5"
-      },
-      {
-       "source": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkdYV3NIWWtsbW04QnNKOWNXaEJxT0NRZ2MxZXFPc2xkelJvN0JqRDRReHdNa1hGTExxU3ExdlB0UG5qMk5UMjF3TUFBMjZpQVhnVjhNY3o5OU9aY0hKSTVKaHVhaGNpSzRDZDZxNUlCMXNTTDcwTV9kOFAtODdfd1VOMkVueGdfU2c?oc=5"
-      }
-     ],
-     "new": true
-    },
-    {
      "title": "Ubuntu for robotics demo part 2: how to manage robot fleets and updates on Ubuntu",
      "url": "https://ubuntu.com//blog/ubuntu-for-robotics-demo-part-2-how-to-manage-robot-fleets-and-updates-on-ubuntu",
      "date": "2026-12-17T07:57:26Z",
@@ -2227,6 +2166,15 @@
      "new": false
     },
     {
+     "title": "Faille Linux CVE-2026-52910 : paquets Ubuntu corrigés",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZk92Y29UVjVHdVl1aktPT0xmeEhLdko3UjdzRzEyTHBWYzhJbG1xQ1lpWThEa2ctQkJxc3FQWFZzU0dCZkhzZXdXQlM2N1VhR1ZYeHFvZEc4WGRBSEhaNHBFTlBpSVg1OTUxX2M5bnIySkhlTEVwcVRFUkdGVExueTlHOGh0SHVmQ003NFpiYVFfeEVw?oc=5",
+     "date": "2026-12-16T18:25:36Z",
+     "source": "NeoTeo",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Introducing Ubuntu images optimized for Google Cloud Accelerator-optimized machine family, powered by NVIDIA GPUs",
      "url": "https://ubuntu.com//blog/introducing-ubuntu-images-optimized-for-google-cloud-accelerator-optimized-machine-family-powered-by-nvidia-gpus",
      "date": "2026-12-16T16:45:26Z",
@@ -2242,6 +2190,100 @@
      "source": "ubuntu.com",
      "summary": "Ubuntu Summit 26.10 is a wrap. Here’s to 27.04 in 2027! Automated exoplanet hunting with a dash of Python? Yes! Scaling a hobby notification project to 4 million pushes a day? Done! Talking to your computer to describe…",
      "official": true,
+     "also": [
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5"
+      },
+      {
+       "source": "ubuntu.com",
+       "url": "https://ubuntu.com//blog/openstack-support-cloud-modernization"
+      },
+      {
+       "source": "ubuntu.com",
+       "url": "https://ubuntu.com//blog/ubuntu-on-nvidia-rtx-spark"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUzZibDNnME1XUGY2OXgwSmlHUDMtX1A5dEZRbkdNT3RRQzI2Rmp0VjdjQTM5QzlpZHFoQ1RfdUNmczNUZTRDQ2ZlbVM1QjUtYkpBTHhsRzQtS3l0OFdadms1eTQtNlNKU2pZNHJacW9uU0lKdXpSR2JSLWVFajItM2hkckJGQWlWNmxWVE1GNGtnYlZx?oc=5"
+      },
+      {
+       "source": "LinkedIn",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkl4SzBDczVtRjgyZG9qSEZmeGZwVVhTU2tkdExNcVQxaHlScmdSX01RVlVOYmMyWFVyLTl4X2stYmFLYnhDX2hIMTNWZEcwT0xTdTFPQU5xejNtLWd2aFZaZll5X1hqcG5SSmR6X1N0b01sTkZHOUhTR0lQd1dCallqMDFDcWY5STZtSw?oc=5"
+      },
+      {
+       "source": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUURycFFnQlJoVlJzS0tpVVJTQUcycEpjZEpLb2FEclFWUHRHLU8yNDVLN2hYYmlFRzBIdHVkR09KVnpGYjNESmhqR3prcmxxOGV1QWdMc1FjU2pjNWZodVV2WEpTMkhQdDNOZ3FZYXhRMWIxblppb3lCY1ZJNWdGeHltd0hycUQ3XzlqZjNOVzhISHpWME5XTzdtQ0RkYmZxRWRta1JyOA?oc=5"
+      },
+      {
+       "source": "Notebookcheck",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkxxeE5VVl9ucFdjX3o0MnRGXzgybE80ZER0UGd4Ylp1WHR4VW9pT1J5ZGdyNkJTNk56RUJrdENSa28tdVA4dXh5Q0paeDdPQVNMUjI3OVkwcmpMSFJKaG5QbmhVYkJvOGh3cjhFZTA3ekVYdDcwRU9PSDVrNnNTUjd1VHZPQXdhcjlaalk4ZXVXb2o3NU9uSWp6YnVnaGszVmc?oc=5"
+      },
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkdYV3NIWWtsbW04QnNKOWNXaEJxT0NRZ2MxZXFPc2xkelJvN0JqRDRReHdNa1hGTExxU3ExdlB0UG5qMk5UMjF3TUFBMjZpQVhnVjhNY3o5OU9aY0hKSTVKaHVhaGNpSzRDZDZxNUlCMXNTTDcwTV9kOFAtODdfd1VOMkVueGdfU2c?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR09pRG1kXzNnOVduSERhNFpKRmg1TTBUc1EzU0ZHMnJLWFFjeVoyWjNyTG41eTF1aWVYNkxqRjlIU0hFb0MwOElfeEZQcEpIQ3lnT2FRYjRfd1JkRUN3ck1CMU41SDJ5UmFGVHBHaExHOFVzdExrQTVyNmwwREdvaWlCRHJaSzlGWGtqUlpBc0h6bzd5QzZLSm9sX1dfRE5U?oc=5"
+      },
+      {
+       "source": "igor´sLAB",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHZkNXBRcElVMWN2V0pOVTE1VjdtUkNQRU1FVXgzcWRFTU9TeHhodlVoZ1VyOGlIWUJINXdES0o0QnNLYWdaZThMbUo0X2g5bmpQTExBUndHNU9adWZua2N6MXVWeGo2cmhRZE5Zd3R4RXVTa2pnd0wxbDAxVFJZakpGZ2F2U2VacGZRSGowNjFEcW5HbEc1OWVRWXJYNEZycC1wMkZBU0lBWUNHbXloQ1RR?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1VvNjVSZXZhZ1Iwc0N5cm9QVExpeHFMRHJWQmVRSmpLamZrMWdDbGNBdWtwTGhZSEpaNnJadXhzN3pWRGFIcGxCZnpDLWJaemtqLU5FVzJTbmotcFNFSXhFVkY5NnZUeWNjVTk5LUV2Z19wa1FjcS1FYW4zbkdFbTJtOE56RVNPWjhqOTNuZ3dlcEFXVGtZSnlIbU5Sdzg?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2hxNUhTTGxSTkpYS3p4WF9nR3d5b1ZaYndhejdUT0doZmJ6UEtQZ2tlTU9VVGRzTWdyTXdoZ09OZnFqZERqNExTdDJjTGI5SHNHZFBlOGpSb3ktd3Z0dXR1bXBKcDFFZWFIYy1jaW5fWUREaUtHRGNjRmJHZGhUdWR2QTZqNVJxUGxNMUR2cW9UdHd0b3RSbjlTSQ?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGwxazAxdU9jTWtrUnl2emRsWk1oNk0zWk1RWU1qRDJ5b0Z6emlSTHpOejdyTDdUZzZURnp6YkVuRHdKT2ZFbFgzUHV5STN6ck5EQzlIRUhjOWFGSGxGbXBqODJuOXlzelY5cmdNWkh6Q3EyRmluTVlFbnZVR1E4dWJJdlhMeWE1d3lPc3liRFV6Q242?oc=5"
+      },
+      {
+       "source": "OMG! Ubuntu",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56NGs4cTlEWWlmWHJYMlM4c3R0aVlQc3gxZW9pa2pHMDZaZFJ4UGdFUlNVZ1hOV01QNGMtWEdrOGdCRVVnQXlMM0tmWFpjSmFlSzc5NWozSFdHUGxydDdNNHVic0ZfMTZiZFEteXE2TUlUSncyOTJfSDZ30gF_QVVfeXFMT202bFpHa1JFM1ZfSk11TlJXeG5jTTlqTDBsaFdUbzVxVkFGWHcyb09UdHlOQTlPMnV4M3JLdWR2TEFoczduU1NCeU1EMy1ETkl4VjRSeEc0TWM1QTVZb01LR05oTlVYNnk2YjROZ3htOWx1UXhkTU1oX0hDejhhTQ?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHptbmRsY3ZXd01FQjAydXV6MjBmMWhkcVlQZnZDYjk1ZHZScm5kSWplVTZURVhkbWY5a3ExNzRSc1lSdnA3dHE5VzlzRDhrUlNleHo0aE1LYnQwTU54YVNTbUFBNEg3SXNPb3A0NFVIV1dxSkp1UEdOdmFpemVIS184bGlEcFQxMWZzeE5CemNmZ1U?oc=5"
+      },
+      {
+       "source": "The Hacker News",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
+      },
+      {
+       "source": "Foro3D",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
+      },
+      {
+       "source": "OMG! Ubuntu",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LekkzRWp0MXN3NmNDMWFsb0RDUEpvSzVXcm85cDlQNklod3BSQmRFdXpJS0REcGd4Si1ONEhpbWdVQXM5TnpnX3Z5UnRyNkxHbVFFQVVuQ2F3RXNRUmc2SldwY3duVUwtTl9laDdiZ09BSGtVOUHSAXtBVV95cUxQZXFMVDE5cGRHWkVxWTNYNkotdHNqV1dIR0dLY0F3QmZzYzkxWWFPeHdqU0lyMFVzSlVyU25IdlpxeVNVTW5sTEh1ZjVFdUE4NUFyZVpXV1FTLXRsVUMxTDNsTzl3QUFpRWNSRnlDYzVxb0oyaG9XRFh5ejg?oc=5"
+      },
+      {
+       "source": "next.ink",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSTBJMnk2MWVxSldNY3pzZlJ3aFhzbGg3MnZZOTIxOW5CR0c1UHhiNDRQanhCNTVVbS1TUVFFOWdkUjhOUllwSkVfaW1XVjBBN1p2RVZFc3o1ZXoycDRRa1JXNnpPcDRmcHlNQ0RBQ2Zlc1VXUThBaV9senlfODZMZDUzVG55Z04zLVE?oc=5"
+      },
+      {
+       "source": "Help Net Security",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZGxiTnd3MjBva0RSdE8zRU9ZNjV2Ym14a1hVdG9tX2lyeDFZNEVRQlRWSGU3eWF2U1hGS05vUE5uTHZjbUJ3RjJVajBvd1lNcjZFWUd5LTREYUN0UGNQbFc0TzVld256eHJpcy1OblVXOTFkWnpwTE1LWGZJcGt4dVJRVTNuRFU?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2264,14 +2306,14 @@
      "new": false
     }
    ],
-   "news_count": 32,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://ubuntu.com/blog"
     }
    ],
-   "new_count": 2,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3160,7 +3202,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47015,
+    "stars": 47017,
     "pushed": "2026-12-18T14:47:41Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3214,8 +3256,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41089,
-    "pushed": "2026-12-18T15:03:47Z",
+    "stars": 41091,
+    "pushed": "2026-12-18T15:37:21Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3536,7 +3578,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7887,
-    "pushed": "2026-12-18T15:06:50Z",
+    "pushed": "2026-12-18T15:11:39Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3797,6 +3839,10 @@
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQW10UEdOYTluY3lWLUpNeTB4cXFpSEFrR3pKVVMzXzhtdllqQ1BORmN6dXIwMEhIRjFMQktudzdMRGFfWHd3RXY5bnlTR1FEdGxPXzNZNHFJdXRuNDd1RDNtSWQ2UEdTNjNWYmx2LVJVY080XzhKWEVRSjhYQm5fcGxselVjWW1tSlhYWmtXbjRnVVV0ZmVPQkZ4MXRWN2hzbWVKdHl3?oc=5"
       },
       {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlLekNBb0ZGMmFwSlYyUy1yRElZM1NPQ2U0UFVmQ3FUaFR2b3hGMHZabHpQaXJ1cXIzYmRJZUJlRkh4RzFuTE5FQktEcjFvZjhKOExfbUQ3eHc2d1NLbENLZFgwa3o3TVhNQ05Fa01NTW9CUl9jV3FjMG1JZlhjQUYzcw?oc=5"
+      },
+      {
        "source": "jeu.video",
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NeENXN3NCZ2lTcTVqUEVGRzFpMkl1MUV1S25LeGY0Wnc0T3pwN0pPRDljcDQ0UFZwNmR6OUxEYWJCdm9EMk1Rc0kzVVg0TE1OYTBxejBaMUZUSVpPbWtIRkdRSQ?oc=5"
       },
@@ -3906,7 +3952,7 @@
   "exploited": 2,
   "cves_critical": 24,
   "news": 82,
-  "new": 6,
+  "new": 5,
   "releases_week": 9
  },
  "history": {
