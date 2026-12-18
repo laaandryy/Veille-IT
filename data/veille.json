@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:37:29Z",
+ "generated_at": "2026-12-18T22:07:23Z",
  "threats": {
   "posts": [
    {
@@ -410,6 +410,15 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Digital Forensics: Analyzing Chrome Artifacts with ForensiX",
+    "url": "https://hackers-arise.com/digital-forensics-analyzing-chrome-artifacts-with-forensix/",
+    "date": "2026-12-18T14:40:40Z",
+    "source": "Hackers-Arise",
+    "summary": "ForensiX can help you investigate Google Chrome artifacts faster and easier The post Digital Forensics: Analyzing Chrome Artifacts with ForensiX first appeared on Hackers Arise .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Paiement en ligne : cloisonner pour mieux se protéger",
     "url": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
     "date": "2026-12-18T13:31:00Z",
@@ -487,15 +496,6 @@
     "date": "2026-12-18T05:01:38Z",
     "source": "Cyberattaque.org",
     "summary": "Le hacker Chimera a diffusé ce vendredi 18 décembre 2026 une importante base de données attribuée aux laboratoires... L’article Laboratoires Texinfine : près de 28 000 comptes clients en fuite après une cyberattaque…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
-    "date": "2026-12-18T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -734,6 +734,10 @@
       {
        "source": "fr.qz.com",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRE9iNXRiRzlaby1fT1RJZWFtUmc1ZE16VjdSNmxRQ1pmV2pfRHNvbEVwSjkxVTNuR29menZXNEtWaVRTbVUyWlh0YVJqT2NaNTlPeGFQbE5LcVY1azZrZ1ZQU0dGTXlBVW9XbHRIU0hBYU53Ukl1Y2hobmZHVWRWT2pkOENFQ3VjWGlpaUhlZWpkQVo3by1IN3l5NnVUY0QwT3FoYXFGSzdpRXhDOHQ4RWl1N0xXamNLSmVEdEF2dw?oc=5"
       }
      ],
      "new": false
@@ -820,7 +824,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24287,
+    "stars": 24288,
     "pushed": "2026-12-18T21:21:10Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1030,7 +1034,7 @@
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
     "stars": 5502,
-    "pushed": "2026-12-17T22:40:24Z",
+    "pushed": "2026-12-18T22:03:10Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
    },
@@ -1146,7 +1150,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190644,
+    "stars": 190646,
     "pushed": "2026-12-18T21:27:16Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1183,15 +1187,6 @@
      "summary": "",
      "lang": "fr",
      "new": true
-    },
-    {
-     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
-     "date": "2026-12-10T18:50:37Z",
-     "source": "news.lavx.hu",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     },
     {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
@@ -1242,7 +1237,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1299,8 +1294,18 @@
      "new": false
     }
    ],
-   "news": [],
-   "news_count": 0,
+   "news": [
+    {
+     "title": "Langflow OSS 1.13.1 Fixes 29 CVEs Including Unauthenticated RCE CVE-2026-120068: Update Now",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjVJOG1VYzZuNzJac2xvcUE0NVRhODlNRWlnQTVURU5vYlVkWFRycFBwZnBSYkdsMDRTdDdwQzhRcV9WSWF2eE9BbHh5WVgwbzB2WmdvZHhGQ05NQzZYMkZrbGxsTmFfczFQU3JleW9LZVdmU2lXanRTV1hnZUVNTVFWVmdUaFFtY2s4SGRkQl9fdVRiRVZPekM0aHhyeUs4bUhCb2NYYVF2azlXYWN2LU9oeUR1Qnp3WGo0?oc=5",
+     "date": "2026-12-03T07:04:14Z",
+     "source": "Rescana",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    }
+   ],
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -1489,7 +1494,7 @@
      "new": false
     }
    ],
-   "news_count": 20,
+   "news_count": 19,
    "links": [
     {
      "label": "Site officiel",
@@ -1630,7 +1635,7 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnE4ZkFLd1I2RmxFR2x0a2FZUFBVbFB5bXZaa2VrMGQ4V3R3OTNSYzJPUFlxUWtIOEV4RnA0WHViREtwN1VvZHIzZEJIcEZwZXB4WFJZRmJzVTRsM1Eyb3FpTmcwWWtCV0hzMGJvNzJrTC1rdXpULTJaclBMemVNVlAyUUMyV2MxLUJ4WUpMZHlabnRNdXRfLQ?oc=5"
       },
       {
-       "source": "Next.ink",
+       "source": "next.ink",
        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVVQTkRXM3ZVTTY3cExNZldoMEgxNGViaE1WSmFjSXUyUFRrWmJGSDE2TWlkMkZPMkd0eXY5RUVPOWlxTzBQdlF2TVhfRER3MGg1emlhcTl1SmF5YXJHcG5mclF5U3NvRkJFSWx0WVBnVkItMDZkeHMyUEExXzlnVWdwcElDYWgySDZlQ0pzYlpVeUg3Vy1lTGlVUjk?oc=5"
       },
       {
@@ -1706,14 +1711,6 @@
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEJSYWxiODVsVDdPejE1akVmdWt1TkVXVTNTa3pjQ1c1eF9jTWRQWlJEVkg3NmhwSXJrMHVYNm0zOE0xTVZ1TW1lMzBYOVRZUEowYVQyX0N6VzU1eV9DMUdnOVg1TmJWQW9LOWZ3cy1jbXh3N1RVSnN2RHVXcEJzdmJCUklOTU9NckdNM0NDTDJaTFpsT2kxS3B6RQ?oc=5"
       },
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96YXhLOTN1MmVSQ1FsWUMwU0pHVDNjM2J6SmFST0RhVkFiM3BQZ3dPYThkS2pCQ1Q5NDBOMEFvcVlRZVNORElROWxmM2w4eDdmQUR4N2xrWGxxZHB6QTZBZ1BHcUxFXzRiZFRnaExsZWgteFJLdzFULTBEWk90Q28?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnBQREFfeDViTS1RWU5tN3ZpbURiaTBtYkRpWmRkMjc2bExYQlRWNnhKbVYtaVpFQUZkR0VfVGJVNHpjVUJBM3QzU1hKV3BvQlFSdUxESUJ0dGt5cHd3c0JJdWJ1bU1McmF6RENibFdIWEhqQXluNVk0aElCU0I0eVJaSDFjcjBYTVRudQ?oc=5"
-      },
-      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaS1lTm5sM0d1R2czeFFmVkpLcGZoNFRjZkNTQmJSNUNUR2R2bUt2Vml1TGl6NHhEN3JuNUNLbkhtYzl2RU1pMWdSLXhnOTRERlFYdEhMdVJkM2JDdFZkTmdBME8wQ2diVFgtS1NGUzFLWWdPVm9vbmpsUGt5LURHLWhOdTQ1M3pnUVhCWFBwQ1FiT1h5eVE?oc=5"
       },
@@ -1738,40 +1735,12 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWpRbENET01jNHdkWDBYSVBVVTFWdmtVYWhmRFR5MWJscjZGc3VIbFlkWld6aC03OU9lU0wzSmN6TWVwcVc5Mm16YUJCOUNaTjRpdk1fb1NSclItSVBkbDQzNzlPV0g2RjNJeGNhalBKb3VBbGllYktiTUwzSjBxbC12N1BOM3BwMTNUdGQtd0drTVBRWmRGcw?oc=5"
       },
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODRhYmg4SEF2d3JPaldyRFpURDZZZVBUamxFZ0N0VjhlY0ZtcEVOUVdsSW1FaVhEYVE3bHdhM3ZreG45ZXllbmxJOXBMelhmWVJWMUcxS2VQTGpMX1VuN1U4bUhlLVF1eEd6clM0QmVHV29RZjlyUDNweXFiUmVtSlRwUUsyRGRxRWx3RmRn?oc=5"
-      },
-      {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeXhwZE1LSmNMWHhKY3pUd3Q5SW9FdU1OODJvQU14aFh0SzFiZXN5QzZBcnEyYWN2eDdkN1lqZnpWUTA5SUU5anl4TFhjUnhtUFFUYXB1RUtGOGs2SWphOGpncGpUT1JjUVF2ZUx5UG54ZWNDODBFR2gtN0VRSjVhc0dUSQ?oc=5"
       },
       {
-       "source": "GIGAZINE",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRWxDV1dxNmdub0p2aG9qOXptUXMxX3FDWUJaWFJCNk1YVm9uMHl6OVlQWUx1YXVzdjJrN2RDSnUwLUJRQXVodGRydjlCeVk5NW5WdE51MjdqOXNBaDVPOWszZDJoOFF4NjlUSVdkYTVEcGl1Z0JiT21qOEdpQThiSEVqbw?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdFE5UFdVdGNjUFlPUU9QZExwbnRqdU9vdzBoMkJWMWpDdkhLUklCRTZFSVlGSHQ4aFRyazhURDVZb2NwUHRVU3E2eWpWcktFLWlvM2p6aF9YY2t1aXNNbk1LUjNjdmJ1T1dQVnA3cndDSzlSUFFtZk9lVmtWSHhxLUpGMTNkN3F0TjFkN3pTc3o?oc=5"
-      },
-      {
-       "source": "GIGAZINE",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6aFF4UlBoN2pXdnF2N2pUUlBrZUJ0RjdHdV9jbzNweDUzV0JEN1RranU4RUpGLUZqeW95Zms5MG90UGRFMzlUYmhnUGFFOFJEWXhxQUlWTjBqN3JwdDcyUA?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnA3ZVJkWUNLTTN6a3BPVjNaTHRqZ3Q1X0ZYcno0aldXVUhERzJ5LUdtLUdwY0xXR3puaVY5a0Q3NTNjVHRtT1YyN3JCN05fT3BsR29VcWdiRjdUTFhOSkFqRkdMYVUwMGc0MHc3TTlnWFVyMmV3V3AzaWFTX0hZWDFSUDhKVXZ2M0QxamdzNlZlZVVKeWpiTThDdlcwbUlpcDlNVER5a2pfRDRfOVpOZC1IYTg4bGlJNTFVS093?oc=5"
-      },
-      {
-       "source": "GoodTechInfo",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OZ0Q0dnd4VHVSYS1rUXZmN2wyTzJ0YVJYNTBJdmFvbEw2cnp5QnFyWmRwQ1pWenJmR21LdDVzV1J5WjIzU0lZUDFXUldWcU56emllX2dRZndmeGpmcUhLME1IRE9HSTRnbnBEeTBXcXhiVnpxNldBSFlB?oc=5"
-      },
-      {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90YkZtMkJ6VE95Q2dDamw0RGgxZ3YxWXJYWXAtWVpDNTZvdWUtMUFvSGRUVEV1b3M1R3pYbWRaQ2hzVU9nLUxBMEVnZEFtUWtacVNOVmFHSW9lS2lMcWdxRDNmR01POFMweEZnRVNPNkZzTExHTGtlQUFaSQ?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaE5rQUowalBJeG5fU3d2TlpyRFRvUFNZbzFudW9ubkJpYTg1aFpydVctSVhUSnB1U1NDVXZYNjUyY2k2em1FOTA5cGhwOThrbHgwbEZjWEVvdHQ1azVvbzlWc1NyMGo0UlJHeFBXZWV6UXJZeHpHUGZ5ckFobGZUUHVNTks4RUZPMTVVdTV5XzI4ZUMyWGJWOWdGTXE0djEzSGZsLUlZOThmazVOU2N2YVNB?oc=5"
       }
      ],
      "new": true
@@ -1827,6 +1796,10 @@
       {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGlNZGJsZzA1eEtINHdxdHBPWmlzSnNhcHRYN1hnOXIyRC1ZRGZHQUJlSzNzb1llcXhyRXh5dmNfa2Rka242R2tzUDdfVVpwT1RFNjZxVlRqNWxpRDR4ckVSTUgzZlhILVpNN1RTYlFtVGpGOUlFQzNvRGNwWUhXZ21PSEw4T2gySC10cURxeVl3STFUX1VN?oc=5"
+      },
+      {
+       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFJ2VDZ3MWhBemV6SndPMTZwTUFIZnRWN3R6a0g3Z0RJYXJsVnNaR2xURllSX2ExT2Fra1ItUWdjb1FqUmx6VHZLQVFIYVlxeHFHeEluMmczLUdNY2RYOHRWNEt2dG53Nkg0S2xLdGxkU2VJa2x2NXJkM1VKM0l4VVRzb2ZZMS16N3pkSXMyQU9IbS14TlQySE5R?oc=5"
       },
       {
        "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
@@ -1923,7 +1896,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
@@ -2408,7 +2381,7 @@
      "new": false
     }
    ],
-   "news_count": 30,
+   "news_count": 31,
    "links": [
     {
      "label": "Site officiel",
@@ -3098,10 +3071,6 @@
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0VvWnVBRll6RTRZMXJndS0xbTJkeWhsZHQ0Mzh5OTdrMzFkd2NYSnJxdXJVYmM5LTJKZ3NoU01WTXVCQjdnUm9tYUhqQzl0S1VuTndWSXFmUzh6dURvMnY0eHNKLUFMRW16WG5OS1h4UkxmdDI0Q2ZSMmdPQ3pfWmlTd3R6N0pPOG55anBTOFJMNHdDX0NFNzFUd1lfRlNZS2pXWA?oc=5"
       },
       {
-       "source": "App Developer Magazine",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVBkb29uOE5aRnAzU2RfTEcxRk5PNF9DWmZnS1V4d0ZxXzcybnJzTVlPRWpMYlc0TDdrbmd3bWhKaGVlV2VLZ2U5RHpheGpFaWZ3U1lCRGlIa1hEU2JKbVZfTzgxTURna0pjME9feklMaUQzMjkyc0FseTdRcW53bHQzcWNzOXJvYWROdFJtUzRUemt4X3ZaWmpRWHk?oc=5"
-      },
-      {
        "source": "MLQ.ai",
        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVpDYm9wTUZMb3hJc3pCTnEtaEYtNFZOVkFGS2JQM0twYXo0aVJMRHpCWHNHRnJ6MW01NkhEbXV2SXpiOHRleVA5bEJ4VFd6RFhLamVDTjVnVHZKcUFYemlzeVlGdU9RVUxrTE9wMGNIemI3ZU1oN1lXVWxGSzlDdkh1aFZwODhoRmllNGJiRQ?oc=5"
       },
@@ -3358,8 +3327,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41103,
-    "pushed": "2026-12-18T21:25:30Z",
+    "stars": 41105,
+    "pushed": "2026-12-18T22:04:40Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3448,7 +3417,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -3626,7 +3595,7 @@
     {
      "title": "Retrait de médias de l’index Brave Search : quatre journaux américains introuvables",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlFYTzNTMVY4UXA0cVB0REhiMEpydTVjSjJKYXktcmhDeHFxZVdCUmFHUm4xN3VXbXdIa0FTb0FxOUppVi1JSUFCZVpSTVhNOHBVbUR6RFh1ODN5ZExWekZjVm5lbi1EdWRuOGtJVk13YWM0VnJCMHB0ZHFmU2RHMFREUXJsOFhZZjJrVWlKT1NqUGpmWlZ2NVFRS2VSMU1yYXkyd0ZjdmoxNXc?oc=5",
-     "date": "2026-12-08T08:00:00Z",
+     "date": "2026-12-08T20:35:44Z",
      "source": "EmarketerZ",
      "summary": "",
      "lang": "fr",
