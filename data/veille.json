@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-17T23:37:12Z",
+ "generated_at": "2026-12-18T00:07:08Z",
  "threats": {
   "posts": [
+   {
+    "title": "Tectone Global İthalat İhracat ve Pazarlama A.Ş.",
+    "group": "nightspire",
+    "date": "2026-12-18T01:07:08Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/nightspire",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "bakazac",
     "group": "bavacai",
@@ -302,17 +312,6 @@
     "url": "https://www.ransomware.live/id/VmlzaW9uIFByb2R1Y3RzQEFpTG9jaw==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "LanzaTech",
-    "group": "AiLock",
-    "date": "2026-12-17T13:20:15Z",
-    "country": "NZ",
-    "sector": "Energy & Utilities",
-    "domain": "lanzatech.com",
-    "url": "https://www.ransomware.live/id/TGFuemFUZWNoQEFpTG9jaw==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 187,
@@ -321,7 +320,7 @@
   "groups": [
    {
     "name": "bavacai",
-    "count": 75
+    "count": 74
    },
    {
     "name": "2027 dataleaks",
@@ -771,7 +770,7 @@
      "source": "Minecraft-France",
      "summary": "",
      "lang": "fr",
-     "new": true
+     "new": false
     },
     {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
@@ -832,7 +831,7 @@
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -915,7 +914,7 @@
      "source": "How-To Geek",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "As Notion Circles the Drain, This is Why Obsidian Still Wins for Me | by Michael Swengel | Dec, 2026",
@@ -973,7 +972,7 @@
      "url": null
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1205,8 +1204,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190527,
-    "pushed": "2026-12-17T23:36:35Z",
+    "stars": 190532,
+    "pushed": "2026-12-17T23:53:26Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1216,7 +1215,7 @@
      "tag": "v0.40.23",
      "date": "2026-12-14T20:48:44Z",
      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
-     "new": true
+     "new": false
     },
     {
      "version": "v0.40.22",
@@ -1243,57 +1242,9 @@
      "reference": true,
      "ref_kind": "it",
      "new": false
-    },
-    {
-     "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
-     "date": "2026-12-10T15:10:57Z",
-     "source": "KDnuggets",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Local LLM on a MacBook Pro: Ollama setup guide",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLUtVTzNsT1hjemdUQnZyRVhvaG9xUnFMR1JtTlA2YlZ6TU9RcUNGUGF1NHJkaVBSQmVpSDNKVUJxaXVQYkp4WUR0WVdyTFl0bXUtR1NpbmkydVVmVHl2VXlUU1dXaDZ4VU9jRnNSX25tUVNUUGJDY2FMY2NUSjhSY1hWUQ?oc=5",
-     "date": "2026-12-07T12:59:34Z",
-     "source": "NeoTeo",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "Coder avec une IA locale gratuite : Qwen, Ollama et OpenCode peuvent-ils remplacer Claude Code",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUNQTi1yQmFnX083b3lNTHZzTUhoeE9jSWFHY25WVzBpYXkxS2prSGd4ckxrTUNHR1ljVjBaYVk5aWdVY05GX3VVNWlTX1RmTmIxN3ZLU2w4dUtjOXhIMGRTNThPUWdXckdRbllqamVhOXVoeTZyLU9teWJ3NXh0T19VTUxnN3FPQmVaNlp0Y055NE5rd0JmOTc0ZTZLd2VNa3gwNGZlSkVBc3Z4RndSa3VYVGxtc1YxME9SSnFoOWxIWng0UlVQdU5ja2c?oc=5",
-     "date": "2026-11-24T08:00:00Z",
-     "source": "ZDNET",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Hostinger",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Hostinger",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YQTNvMksza0pMaEJJN1kxRFRicGtNMjhEYXlpZU1ZNzZLVlF5ZVUwdUoxbkJrNFpRSjFJbDFtOUhvT3NReHJIRlBSTEVOT2RTbFJEUGtmcUpieXJBWE5ZWFk1RDJlbk9OSjdz?oc=5"
-      }
-     ],
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -1304,7 +1255,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1322,8 +1273,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157358,
-    "pushed": "2026-12-17T23:23:37Z",
+    "stars": 157359,
+    "pushed": "2026-12-18T00:05:31Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1481,7 +1432,7 @@
      "source": "docker.com",
      "summary": "Developers can now directly access leading open-weight models with no API keys to configure and no external inference accounts to manage.",
      "official": true,
-     "new": true
+     "new": false
     },
     {
      "title": "OpenMRS - Le dossier médical libre des cliniques et des hôpitaux",
@@ -1530,7 +1481,7 @@
      "new": false
     }
    ],
-   "news_count": 20,
+   "news_count": 21,
    "links": [
     {
      "label": "Site officiel",
@@ -1541,7 +1492,7 @@
      "url": "https://github.com/moby/moby"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1767,7 +1718,7 @@
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90YkZtMkJ6VE95Q2dDamw0RGgxZ3YxWXJYWXAtWVpDNTZvdWUtMUFvSGRUVEV1b3M1R3pYbWRaQ2hzVU9nLUxBMEVnZEFtUWtacVNOVmFHSW9lS2lMcWdxRDNmR01POFMweEZnRVNPNkZzTExHTGtlQUFaSQ?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Ubuntu fixes POSIX locks flaws in the Linux kernel",
@@ -1776,7 +1727,7 @@
      "source": "Observatorio Blockchain",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "SteamOS 3.10.2 Preview fixes Steam Deck gaming issues, improves Wi-Fi, and updates Linux kernel",
@@ -1839,7 +1790,7 @@
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 2,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1942,45 +1893,6 @@
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-46300",
      "epss": 0.23562,
      "percentile": 0.97899
-    },
-    {
-     "id": "CVE-2025-39964",
-     "vendor": "Linux",
-     "product": "Kernel",
-     "name": "Linux Kernel Race Condition Vulnerability",
-     "summary": "Linux Kernel contains a race condition vulnerability which allows concurrent writes to the same AF_ALG socket causing data to be unpredictably interleaved and creating inconsistencies in the socket's internal state.",
-     "added": "2026-09-18",
-     "due": "2026-09-21",
-     "ransomware": false,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-39964",
-     "epss": 0.01597,
-     "percentile": 0.77031
-    },
-    {
-     "id": "CVE-2026-53266",
-     "vendor": "Linux",
-     "product": "Kernel",
-     "name": "Linux Kernel Out-of-Bounds Write Vulnerability",
-     "summary": "Linux Kernel contains an out-of-bounds write vulnerability in the ebtables SNAT target which allows an ARP sender hardware address rewrite to write directly into a nonlinear socket-buffer fragment backed by a splice-imported file page.…",
-     "added": "2026-09-18",
-     "due": "2026-09-21",
-     "ransomware": false,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53266",
-     "epss": 0.00934,
-     "percentile": 0.62501
-    },
-    {
-     "id": "CVE-2025-39682",
-     "vendor": "Linux",
-     "product": "Kernel",
-     "name": "Linux Kernel Improper Check for Unusual or Exceptional Conditions Vulnerability",
-     "summary": "Linux Kernel contains an improper check for unusual or exceptional conditions vulnerability in the TLS receive path which allows a zero-length record retrieved from the rx_list to bypass the intended recvmsg() record-type handling,…",
-     "added": "2026-09-18",
-     "due": "2026-09-21",
-     "ransomware": false,
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-39682",
-     "epss": 0.03234,
-     "percentile": 0.889
     }
    ]
   },
@@ -2015,45 +1927,22 @@
    ],
    "news": [
     {
-     "title": "Debian-Based BunsenLabs Carbon 2 Released with Out-of-the-Box Wayland Support",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdEx2UE16aEFaWVVwbURQZ1l2UF9ZUDRLeTgxWldCMTdIRHA5Rmh3b081dmR3dVVuRWNXVjRDNnd6OFg2ek5pbVdrT3ZQWEIxemlvelV0VnBjY3F5SXllSVc2U0NheWlVWThnY21hTHVmQXJibk5pTjVmdkpCRlYwOEN4bkJyRlE5Wl9rblI4d0s2bUdYeThSY2YteTFDcVZt?oc=5",
-     "date": "2026-12-17T11:48:43Z",
-     "source": "9to5Linux",
+     "title": "Herizon Linux, une distribution Debian avec chatbot local sur deux cœurs CPU, prometteuse mais imparfaite",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMThPZWhTdVdUTkR4OE5Ua0FhR3RFckE2bUMzTk4zOGpBanF6LXBDWFFpaGhaQnZxbmIyS3FDYjF1c20wWGZyZDdpMmhGLURtVFAyNWJwNWNQWnNCV2RScEdTZlJrc1FEUHdxUGNiZGItWEN0WTJ4NHhPVFliUlN0a2phT3h2ak9lWUdKSUJPT0lQd19QTklobE1VRzhjZUZjY1hlQXV3VG01NExzN0t0WDdLVkRYYzV6eEhaZzNDd2I5dkFubFFvRDVOdWtCdGtuZDk2MmdUQTZkdw?oc=5",
+     "date": "2026-12-16T20:32:15Z",
+     "source": "lefilia.fr",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Debian ouvre le vote pour le thème graphique par défaut de Debian 14 Forky",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUJGaV9DRGo1dl9sU01CNFJ3dUIzcWVhSGI3SzFERm5TSHB0RUwzZDVjX0FYMjdrMnJjZlZoTC1UdzB0MWc4TEpTZHBDeHFENFhWSUVsQlNDeF8zUGhiQ1ZGRGRaYWlEbktMR194WHpoNjktM1ZHWmZsVU1UV295ZmFWSFlTekc3THdjODZROUd6YUJEX2ZaOXNLRTZhQ0ZfczNwV09KaVVBR2RPTzVnXw?oc=5",
+     "date": "2026-12-16T03:51:08Z",
+     "source": "Foro3D",
+     "summary": "",
+     "lang": "fr",
      "new": true
-    },
-    {
-     "title": "Debian 14 Aims To Release Sooner, Sets Initial Freeze Dates",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRYUdPWloydlMwRXIwdzZIc3U2Mm50eHpiYnpiNUhwY1BRZTJldTUyM0ZZVUJYUzFHRDRzX0dtQVpMY09rRFIzMzRFOXR1bm9TMlBxYlVwUmU5Q1pSY2hSRFd3?oc=5",
-     "date": "2026-12-15T10:55:00Z",
-     "source": "Phoronix",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTnhqSFQwN3VXSWYwYjljSkIwenZBdS1iS1ItM3pGMXF1RjlTYWpXeHJvenpMc21YTGx5djNCbXZwWFJPdTZGQ2xYNC1mTmJHSUhoVFRzN0RqaXpTTGxRUkUtWUcyQjNvSXdhYXd0Wmo5ZDVRSS1JaWVaelB2OVpibUNIZFZuZUpNZ3c?oc=5"
-      },
-      {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUJGaV9DRGo1dl9sU01CNFJ3dUIzcWVhSGI3SzFERm5TSHB0RUwzZDVjX0FYMjdrMnJjZlZoTC1UdzB0MWc4TEpTZHBDeHFENFhWSUVsQlNDeF8zUGhiQ1ZGRGRaYWlEbktMR194WHpoNjktM1ZHWmZsVU1UV295ZmFWSFlTekc3THdjODZROUd6YUJEX2ZaOXNLRTZhQ0ZfczNwV09KaVVBR2RPTzVnXw?oc=5"
-      },
-      {
-       "source": "How-To Geek",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUpqZFlNZGRaSlR3N3RycFdKZ3FMVlFJcVJmQTMzdHdHcU1LR2o4X3NoQ3RkZTQ3WjFLVW04MUgwNzg0bmowamxIcWtuSkxJREJBak9GTlRBNDNiOEZTR2taUkdiVjRocGdXX1BLTEp2N24ycEQzWkJGWWtUcWg0dUtmSU5ncGc0R2xmdk1TSkI3enpfdENVaWZkY0JITzdhSmtz?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "Debian 13 with GNOME runs on iPad Pro 2020 (A12Z) via tethered boot exploit",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5",
-     "date": "2026-12-13T03:10:45Z",
-     "source": "news.lavx.hu",
-     "summary": "",
-     "lang": "en",
-     "new": false
     },
     {
      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
@@ -2072,27 +1961,22 @@
      "new": false
     },
     {
-     "title": "CVE-2026-136270: 26-year-old bug in glibc gives root access to Ubuntu and Debian",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jblZZUVR0MEtTTUR1Y2dEUXowU3NtSDZJVFdpSGdiOHFmbWtDU0lrLWVzeVlIcUVvcEhoejRkX3V3WEVFRWpIekhDczZLWmozV0pNNE04Q0xsMnJMRzQ0MDZxQmc0VmNuYU9NazJuM3l0aXk1MEpiUVBxaThfMGs?oc=5",
-     "date": "2026-12-10T06:55:54Z",
-     "source": "SecNews.gr",
+     "title": "MODICIA O.S., Linux pour les créatifs avec base Debian et environnement maCinnamon",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWWJxZGp3MC1VSFhQS1Y5V3N0RG9WZWFKT3p4aWt0TWI3N1ZyYWRiRnBtdk5QbVQxdW95c3VKdzJfTlRUNnV3OEkwNU83Z2pvWE0zR1RwTUYyYXdXQmxBMXo4dHB0R3lwb0NQNWdfMzRWX1RaMUE5YVBXeDRVTXlXcFdTM3lIblFPUkFkWFhVMWVVT01PbXlhLUZ0cnpMU1QzdUd1R0tQVGFOM2QyQmFn?oc=5",
+     "date": "2026-12-09T19:23:05Z",
+     "source": "Foro3D",
      "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "LinkedIn",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
-      },
-      {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2hxNUhTTGxSTkpYS3p4WF9nR3d5b1ZaYndhejdUT0doZmJ6UEtQZ2tlTU9VVGRzTWdyTXdoZ09OZnFqZERqNExTdDJjTGI5SHNHZFBlOGpSb3ktd3Z0dXR1bXBKcDFFZWFIYy1jaW5fWUREaUtHRGNjRmJHZGhUdWR2QTZqNVJxUGxNMUR2cW9UdHd0b3RSbjlTSQ?oc=5"
-      },
-      {
-       "source": "The Hacker News",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
-      }
-     ],
+     "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Debian 14 sur Steam Deck : test communautaire",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNamwwMlV2ZGI0YlotWnJNeG45WEI2S2VBeTdkQUtObmtvVW4zOWpaTnVOM19ZakR3ODljUllWVkNndWtwb3dmUjMwWHljYVctTnYtQzZfd191NDVIM2h5a3N5V0tBMy1Vd2hTVGpmckp4OTZWZjIwbHl0bFBwdnhKYk9Dai1wWGw5enFab1ByNA?oc=5",
+     "date": "2026-11-30T08:00:00Z",
+     "source": "NeoTeo",
+     "summary": "",
+     "lang": "fr",
+     "new": true
     },
     {
      "title": "Updated Debian 13: 13.8 released",
@@ -2101,27 +1985,17 @@
      "source": "debian.org",
      "summary": "The Debian project is pleased to announce the eighth update of its stable distribution Debian 13 (codename trixie ). This point release mainly adds corrections for security issues, along with a few adjustments for…",
      "official": true,
-     "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVBCaTA5QzRqVmFnSzNNaHlVckU4MUtKV2RtMG5KNWkyMFVVWHNPZ0V5aFM5d1d5SDN1YW5RRW9yLU9oTlpKQ0tZSENQYjd2TTdKWmhsSnpYWWN6TjFmVVlvWElmOHV1cGIzWGVvZmxnZmM5blJNbTRYbkVjSnlid2IwNXZDVzg1YkVLa2VvWE5rTV9icG0tWg?oc=5"
-      },
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nM3dsR1E1Z25CWU9oMnA3RFgxNzE5QUlQblVUWDRxVV9VcDhpTFNNTWdrM0lIT1d3X2ktcHBRRmhyTFNqaWswMVdQbGtjM1dOcGtXVld5OUxwdEFkSzU4?oc=5"
-      }
-     ],
      "new": false
     }
    ],
-   "news_count": 21,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.debian.org/News/"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [
     {
      "status": "cna",
@@ -2209,7 +2083,7 @@
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUZtRE9vWnRBNE5qN2tFQTNkNWtpSmZWZHpuenp0MHNSSldDWTN3emY1Qkw4XzRVa1FjdE1iN3FWaEFDMVJrcW9TM3hEdjNaclNuNWZ4RDRSVzdmTXBfTjBkalJXb1ZwQWRGaEsxRzBvaHVYOVpkaWtzajdxMk9SRTU5MXBfWU9BQjdkNg?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Faille Linux CVE-2026-52910 : paquets Ubuntu corrigés",
@@ -2218,7 +2092,7 @@
      "source": "NeoTeo",
      "summary": "",
      "lang": "fr",
-     "new": true
+     "new": false
     },
     {
      "title": "Ubuntu Summit 26.10 is a wrap. Here’s to 27.04!",
@@ -2308,14 +2182,14 @@
      "new": false
     }
    ],
-   "news_count": 32,
+   "news_count": 31,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://ubuntu.com/blog"
     }
    ],
-   "new_count": 2,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2519,18 +2393,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Hostinger",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -2671,6 +2536,15 @@
      "new": false
     },
     {
+     "title": "Installer Home Assistant OS sur un Mini PC ou Proxmox en local",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0VmpLZUZKSk1WYVMwR1FxMkVGSWdFMFVoenZMZFp0U1Q1VzdoV2t3RzNFS2N3cE41UTlZaEJNc051SVJUcVpiWERRNkFsdWJYX05EMXBzd3JrbmJfNG95aXJzQW53SnpTaGwxblF3QkRGc2VRdlJ5b0lNWHRfc2s?oc=5",
+     "date": "2026-12-15T07:23:14Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Proxmox VE : créer un modèle Windows Server 2025 avec Sysprep et Cloudbase-Init",
      "url": "https://www.it-connect.fr/proxmox-modele-windows-server-cloudbase-init/",
      "date": "2026-12-14T17:00:00Z",
@@ -2694,15 +2568,6 @@
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
      "date": "2026-12-07T09:55:00Z",
      "source": "SecurityBrief UK",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Leaving VMware: Backups as the Bridge to Proxmox VE",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb254NElqNVlkQzYxYTRUNjVld19oTWo4YjB6cTdIUVUzN3lBUzFyUm5ubVlQcVdVWEdhX0hZcTlGdEYyWWRSLTNudl9IaFJqR2h0SEt1RUpsZTY5SnZxM1B0MWotZ3dLTm5BelpPVXVDYUZPWE53d0xJMlFkUFZiejJqZGQwVWRwZy1VM05BOWhaMFZRd1ZLWmln?oc=5",
-     "date": "2026-12-02T09:23:40Z",
-     "source": "Cloudmagazin",
      "summary": "",
      "lang": "en",
      "new": false
@@ -2735,7 +2600,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -2798,12 +2663,12 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc1lFaTVjbzBicEE2TXRHVXpfSXRCb1Z4c1I0MGxFV25xbHkycmE3V1NWN3Y2MEJ4Z1FNaU5fN0RvNTBncnYtSnFQYWpuWFBnSjdSbE9sWTJVc25aYXJYLTBIY25oVlNqNUlnVHRTUk1LMDhfVGNZOUlzc3JNZDgtcTd4RTFoVUhyaEMwRW9LSXZSOEZwSXhaRXI1TXlRZVZ3b05ReXo2NFpKTmhCTXYwWVpaUUMtWnR2R0xpWEg2d3BLMjhKa3NMd1hJSFVNaDJPa2dpT1oxMWllNmhULVF4TW9zSExZR195eUNVRzhB?oc=5",
-     "date": "2026-12-09T18:02:42Z",
-     "source": "MetroWest Daily News",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3NEcWpOZTlxT2RFVjRuSlViMzR6ZmJNMmV4ZDZlXzIzaUxtQ0NvM1FqUDQ2cEFHUUItT2EwMmNqZUJqXzlDVG5WTk9vSV82UVBTbXNVVkhpTUdyd1lXVlgxU0RRQjFvdk9hbVRRSW0wZG45dXVfT2NvTV9wemNFNGl1c0JjUi02QnpIMkJmYzJ5cDJMTW9uSUYxa0FzUkhDbTJKZFRxWHBORWNLWnUtQ0xOVFNKODNOVlZqdHVPdUU0TjhJalU4UEU1cFl6TEEzRlQ0QlFtcTFXdFZtVUVxWGxUVjQ?oc=5",
+     "date": "2026-12-09T18:10:37Z",
+     "source": "The Detroit News",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "Using PowerShell to Track Hyper-V VM Performance Anomalies, Part 2",
@@ -2822,7 +2687,7 @@
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -3257,8 +3122,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41023,
-    "pushed": "2026-12-17T23:36:04Z",
+    "stars": 41025,
+    "pushed": "2026-12-18T00:03:32Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3293,7 +3158,7 @@
      "source": "tailscale.com",
      "summary": "Rune 1.4 opens workspaces over your tailnet, so you can close that laptop.",
      "official": true,
-     "new": true
+     "new": false
     },
     {
      "title": "Secret Agent Men: How three friends vibe-coded \"Attic\"",
@@ -3358,7 +3223,7 @@
      "url": "https://github.com/tailscale/tailscale"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3492,7 +3357,7 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24514,
-    "pushed": "2026-12-17T20:45:53Z",
+    "pushed": "2026-12-18T00:03:58Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3513,7 +3378,7 @@
      "source": "Brave",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "Retrait de médias de l’index Brave Search : quatre journaux américains introuvables",
@@ -3560,7 +3425,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3744,7 +3609,7 @@
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oY1JsdEcyaGFtb1IteVgyeEhxYjE3bUtKWldBU3hnYnUyMnV3azFhbXpSZm84M2pPbVpvejlnUFY1dVVTNENRdkFNaWd2ODBaWUtGUU13aWxZcWs2bVBFYW5lTVBqc1RjUzdYUFRwaG5jMkZhbUE?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "SteamOS 0.5.12 : suivi oculaire, manettes et Remote Play améliorés sur Steam Frame",
@@ -3767,7 +3632,7 @@
        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTUduTUpmT2F1Tkt1ZHl5Qy1la2pTZl9kVDVhNGRfTHd2Q2pBXzY4TlZPVTF1YS01YUdvSHBtZVBoZkN2NEg2MUZiNEdnYnZ2R0RjaGxCQTJld09TR2d2dXYyb2hmVTVMS0dGUkFGcHpyeWZPTnhZSVp2MnU5NEh6bnB5QzVkM2NkWHV1YVlzMDFsclpCbzRYTHV6MGRQZnEy?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Mise à jour SteamOS 3.10.2 : correctifs Preview",
@@ -3814,7 +3679,7 @@
      "url": "https://store.steampowered.com/news/collection/steam"
     }
    ],
-   "new_count": 2,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -3902,10 +3767,10 @@
   "to_update": 1,
   "eol_ended": 0,
   "cves_affecting": 0,
-  "exploited": 5,
+  "exploited": 2,
   "cves_critical": 26,
-  "news": 82,
-  "new": 14,
+  "news": 77,
+  "new": 2,
   "releases_week": 9
  },
  "history": {
@@ -4906,6 +4771,8 @@
   "https://www.docker.com/blog/docker-sandboxes-built-in-inference/": "2026-12-17",
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVVQTkRXM3ZVTTY3cExNZldoMEgxNGViaE1WSmFjSXUyUFRrWmJGSDE2TWlkMkZPMkd0eXY5RUVPOWlxTzBQdlF2TVhfRER3MGg1emlhcTl1SmF5YXJHcG5mclF5U3NvRkJFSWx0WVBnVkItMDZkeHMyUEExXzlnVWdwcElDYWgySDZlQ0pzYlpVeUg3Vy1lTGlVUjk?oc=5": "2026-12-17",
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0s4QXdpRWZQZXozbjdHSVJVUFVnR2JPdm56S0pvN055aFpkVjc5T3ZpQV9mQjBld29CM0pmZ01HRTl0UVRvTzJzOEZDMmNXQUJQcFo3ZXlTVUlLbzEtRi0wcnVncjVmUU9nSmJvbWkwMUZPSUtGY2kwazZwOUtCdno4NkltaUk?oc=5": "2026-12-17",
-  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wc2MxSGd1MWVNV2xYbnBtTnR0ZllOeVRzNjVnNllFV25RX1ZTcVgwdnVhTndVTmdsaFIxU2hScG5OS3c4MXVEblJFRVk4ay1VLWc?oc=5": "2026-12-17"
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wc2MxSGd1MWVNV2xYbnBtTnR0ZllOeVRzNjVnNllFV25RX1ZTcVgwdnVhTndVTmdsaFIxU2hScG5OS3c4MXVEblJFRVk4ay1VLWc?oc=5": "2026-12-17",
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUJGaV9DRGo1dl9sU01CNFJ3dUIzcWVhSGI3SzFERm5TSHB0RUwzZDVjX0FYMjdrMnJjZlZoTC1UdzB0MWc4TEpTZHBDeHFENFhWSUVsQlNDeF8zUGhiQ1ZGRGRaYWlEbktMR194WHpoNjktM1ZHWmZsVU1UV295ZmFWSFlTekc3THdjODZROUd6YUJEX2ZaOXNLRTZhQ0ZfczNwV09KaVVBR2RPTzVnXw?oc=5": "2026-12-18",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNamwwMlV2ZGI0YlotWnJNeG45WEI2S2VBeTdkQUtObmtvVW4zOWpaTnVOM19ZakR3ODljUllWVkNndWtwb3dmUjMwWHljYVctTnYtQzZfd191NDVIM2h5a3N5V0tBMy1Vd2hTVGpmckp4OTZWZjIwbHl0bFBwdnhKYk9Dai1wWGw5enFab1ByNA?oc=5": "2026-12-18"
  }
 }
