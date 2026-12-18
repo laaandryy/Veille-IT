@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:37:25Z",
+ "generated_at": "2026-12-18T12:07:16Z",
  "threats": {
   "posts": [
    {
@@ -313,11 +313,11 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 42
+    "count": 38
    },
    {
     "name": "medusalocker",
-    "count": 10
+    "count": 15
    },
    {
     "name": "nightspire",
@@ -342,6 +342,17 @@
   ],
   "france": [
    {
+    "title": "Lpo Jean Moulin Beziers",
+    "group": "medusalocker",
+    "date": "2026-12-18T07:44:50Z",
+    "country": "FR",
+    "sector": "Education",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/THBvIEplYW4gTW91bGluIEJlemllcnNAbWVkdXNhbG9ja2Vy",
+    "france": true,
+    "source": "ransomware.live"
+   },
+   {
     "title": "Quadient Neopost",
     "group": "thegentlemen",
     "date": "2026-12-17T00:40:11Z",
@@ -355,6 +366,10 @@
   ],
   "france_sectors": [
    [
+    "Education",
+    1
+   ],
+   [
     "Professional Services",
     1
    ]
@@ -364,6 +379,24 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "IKEA : une cyberattaque mondiale menace les données de ses clients",
+    "url": "https://www.cyberattaque.org/ikea-une-cyberattaque-mondiale-menace-les-donnees-de-ses-clients/",
+    "date": "2026-12-18T12:00:22Z",
+    "source": "Cyberattaque.org",
+    "summary": "Enquête exclusive de Cyberattaque.org. La cyberattaque visant Yotpo, l’un des principaux prestataires mondiaux de gestion des avis clients,... L’article IKEA : une cyberattaque mondiale menace les données de ses…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Cyberattaque au ministère de la Santé : des signalements sensibles exposés",
+    "url": "https://www.cyberattaque.org/cyberattaque-au-ministere-de-la-sante-des-signalements-sensibles-exposes/",
+    "date": "2026-12-18T11:40:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Ce sont désormais les informations confiées par les citoyens aux services publics dans le cadre de réclamations et... L’article Cyberattaque au ministère de la Santé : des signalements sensibles exposés est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "alwaysdata : l’intégralité des données hébergées exposée après une cyberattaque",
     "url": "https://www.cyberattaque.org/alwaysdata-lintegralite-des-donnees-hebergees-exposee-apres-une-cyberattaque/",
@@ -478,24 +511,6 @@
     "date": "2026-12-17T15:17:40Z",
     "source": "Cyberattaque.org",
     "summary": "Moins de quatre mois après une première fuite de données liée à l’un de ses prestataires, Ultra Premium... L’article Ultra Premium Direct : deuxième fuite de données clients en moins de quatre mois est apparu en…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Scanner: Building Network Topology with Scanopy",
-    "url": "https://hackers-arise.com/scanner-building-network-topology-with-scanopy/",
-    "date": "2026-12-17T15:08:39Z",
-    "source": "Hackers-Arise",
-    "summary": "Scanopy automatically maps network infrastructure and visualizes network topology across physical, logical, and application layers. The post Scanner: Building Network Topology with Scanopy first appeared on Hackers…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Ce que l’IA change dans le métier d’expert en cybersécurité",
-    "url": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
-    "date": "2026-12-17T15:00:09Z",
-    "source": "Zataz",
-    "summary": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences. Cet article Ce que l’IA change dans le métier d’expert en cybersécurité est apparu en premier sur…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -828,7 +843,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24273,
+    "stars": 24274,
     "pushed": "2026-12-18T11:20:45Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1154,7 +1169,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190588,
+    "stars": 190589,
     "pushed": "2026-12-18T09:59:26Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1270,7 +1285,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157372,
+    "stars": 157373,
     "pushed": "2026-12-18T03:52:40Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1783,36 +1798,12 @@
       {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LUUR1ald1RTNwODktUFF2WFd4SDkxX3pobThJZ3d6WEhyOFZ6QmllaUUybEl0UGR4ZWQ4WDA3dFk5djZfeXdwZGhDWjc4cENQRGJqTGRQa1g1RFRUT1VQSjRsd0xjU0poUWVr?oc=5"
-      },
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaFUtWVljcWpfeUxmWlB3SkV5TjlHRi1LY3FrYzUxbkRzSGFXbUdrdkh3a1VqWUNHQ2YtT0JyVzF6SW5UYUxtdlRONTVXY3RRUVJqR1gyS0FUTkFvRUE1eXI1VVBFcDJS?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHNReXRsLTcyR0RIOVJ2bW5OM0taX0ZmbTRkYkFkQlVLUERTSjZINXhvV2xJaU1xZmNGb082dzc1UnlTMjFuV182dDFuUXJTX1VDQ2lhZVhwdFVOdDNoNUg0VWhSYnNPLWtZbUFoSTk1M01KT25pNTROMjNadUhibkpB?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2NQSWZUUG9PaTRSZVpvN3pkOVVWVmxpb1RraGNzQjBneG1pQU9KQXpHZGQ3bjhMSXhNUmhYNmpMVk9VYW0zcm9oakVDMWwyd2N3ejg2cUdrNzhpczJMUUpLbXZGelhZZWl3UU56cHAzbGJ6TVZnVm5DeUtfVUZRdXpocnk0YWRGSHpnb2xqcVo5Tm1pUy1KdXZyX0lzLXRKREdiQQ?oc=5"
-      },
-      {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVk9OckRiSkVsVDNYUzNKbWdERkh5NFppY3MxMTNvUC0yVlU4ZnFWek1WekQxQlBfaFlXNS1zc1ViQzlUNnVwSFdTX2FKejU0T1V3WUZTRXd2UUFJRnNKdVhfTkt4NnY3bzZIOVc4SmJVVFFHS09xbjBKN2RZMV80dFB5Q1NuZFU?oc=5"
-      },
-      {
-       "source": "GoodTechInfo",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mSmItU3BkVnFTU3VVaGNrWXZ5VUdvR1N4QTNLZVRSZ3ZsbERMYXFkV2dCb1JFbjgwUUpqTkVUMkYtb2NwX1hTQTV3SHVMcFlkdThyQkdaS0E0NWtBamEteDNfWWtVUGstOTFxb094Qmo1dk40?oc=5"
-      },
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZjV2cjVZdGF2VFJod1hlNVpNUFREUFNTWjJEckFnYXRSSkpMdFNWdVhZX2dmYWhlY09MaFB4ZFdjWEFIV0VHLXNpRldZMzJfUjhRVjN0YlU3bmJHUmN4YWRFZ09yZ3pH?oc=5"
       }
      ],
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2423,7 +2414,7 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTndHVml6eUFwcGp0ZE5ySDRFZUNQX1ZYX3JxOW1XcGdVMmt0SFBzWTMxMGZ1V2ZhXzlEcDVCVC1odm1Jd2t1N0oxRkpvRFA3blRZYUVVeFFlNVVPSE4zaTMwWTNBdXRJSGg4?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -2591,19 +2582,25 @@
      "new": false
     },
     {
+     "title": "Proxmox Datacenter Manager 1.2 Released with Integrated Guest Consoles",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNelEyc3phUm9ZM2g4MFMzb3BFMEpCT2M4Q1dibHVRdzFqVklKZG9YUEhYLUxuYjYtQWo4bF9sNzlxS0lpTzFBcC1oN1pwNVJ0a2pJNXNGV0NUdEtlRkU5VzlhUzVWY1VFRnJ6TlRFQS1reG9VVVdnVDFTanE0M2ZqT2JsblZIRlUtOWFzTV9pU01FZDVhbjJn?oc=5",
+     "date": "2026-12-02T14:23:43Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Leaving VMware: Backups as the Bridge to Proxmox VE",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb254NElqNVlkQzYxYTRUNjVld19oTWo4YjB6cTdIUVUzN3lBUzFyUm5ubVlQcVdVWEdhX0hZcTlGdEYyWWRSLTNudl9IaFJqR2h0SEt1RUpsZTY5SnZxM1B0MWotZ3dLTm5BelpPVXVDYUZPWE53d0xJMlFkUFZiejJqZGQwVWRwZy1VM05BOWhaMFZRd1ZLWmln?oc=5",
      "date": "2026-12-02T09:23:40Z",
      "source": "Cloudmagazin",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Proxmox and TrueNAS Partner on Native Storage Integration",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5",
-     "date": "2026-12-01T08:00:00Z",
-     "source": "Linuxiac",
      "summary": "",
      "lang": "en",
      "new": false
@@ -3006,7 +3003,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11865,
+    "stars": 11866,
     "pushed": "2026-12-18T08:22:01Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3090,7 +3087,7 @@
    "repo": "juanfont/headscale",
    "repo_meta": {
     "stars": 47013,
-    "pushed": "2026-12-18T06:30:54Z",
+    "pushed": "2026-12-18T12:07:02Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
    },
@@ -3143,7 +3140,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41075,
+    "stars": 41076,
     "pushed": "2026-12-18T05:11:37Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3378,7 +3375,7 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24523,
-    "pushed": "2026-12-18T06:19:05Z",
+    "pushed": "2026-12-18T12:03:59Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3465,7 +3462,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7886,
-    "pushed": "2026-12-18T10:56:24Z",
+    "pushed": "2026-12-18T12:01:25Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3728,6 +3725,10 @@
       {
        "source": "Gamereactor France",
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQW10UEdOYTluY3lWLUpNeTB4cXFpSEFrR3pKVVMzXzhtdllqQ1BORmN6dXIwMEhIRjFMQktudzdMRGFfWHd3RXY5bnlTR1FEdGxPXzNZNHFJdXRuNDd1RDNtSWQ2UEdTNjNWYmx2LVJVY080XzhKWEVRSjhYQm5fcGxselVjWW1tSlhYWmtXbjRnVVV0ZmVPQkZ4MXRWN2hzbWVKdHl3?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlLekNBb0ZGMmFwSlYyUy1yRElZM1NPQ2U0UFVmQ3FUaFR2b3hGMHZabHpQaXJ1cXIzYmRJZUJlRkh4RzFuTE5FQktEcjFvZjhKOExfbUQ3eHc2d1NLbENLZFgwa3o3TVhNQ05Fa01NTW9CUl9jV3FjMG1JZlhjQUYzcw?oc=5"
       },
       {
        "source": "jeu.video",
