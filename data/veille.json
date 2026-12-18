@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T04:37:11Z",
+ "generated_at": "2026-12-18T05:07:15Z",
  "threats": {
   "posts": [
    {
@@ -410,6 +410,15 @@
   ],
   "news": [
    {
+    "title": "Laboratoires Texinfine : près de 28 000 comptes clients en fuite après une cyberattaque",
+    "url": "https://www.cyberattaque.org/laboratoires-texinfine-pres-de-28-000-comptes-clients-en-fuite-apres-une-cyberattaque/",
+    "date": "2026-12-18T05:01:38Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le hacker Chimera a diffusé ce vendredi 18 décembre 2026 une importante base de données attribuée aux laboratoires... L’article Laboratoires Texinfine : près de 28 000 comptes clients en fuite après une cyberattaque…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Les commandes des clients de Bonsoirs exposées dans une fuite de données",
     "url": "https://www.cyberattaque.org/les-commandes-des-clients-de-bonsoirs-exposees-dans-une-fuite-de-donnees/",
     "date": "2026-12-17T20:08:06Z",
@@ -532,15 +541,6 @@
     "date": "2026-12-17T07:21:00Z",
     "source": "Cyberattaque.org",
     "summary": "Même les clients des plus prestigieuses maisons horlogères ne sont plus à l’abri des fuites de données. Omega,... L’article Omega piraté : des années d’historique d’achats de montres de luxe exposées est apparu en…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "La marque française Coucou Suzette aussi touchée par la cyberattaque Yotpo",
-    "url": "https://www.cyberattaque.org/la-marque-francaise-coucou-suzette-aussi-touchee-par-la-cyberattaque-yotpo/",
-    "date": "2026-12-17T05:41:35Z",
-    "source": "Cyberattaque.org",
-    "summary": "La cyberattaque visant Yotpo continue de faire de nouvelles victimes parmi les marques françaises. Cette fois, c’est Coucou... L’article La marque française Coucou Suzette aussi touchée par la cyberattaque Yotpo est…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -882,7 +882,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24270,
+    "stars": 24271,
     "pushed": "2026-12-18T04:22:40Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1208,7 +1208,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190549,
+    "stars": 190551,
     "pushed": "2026-12-18T02:59:01Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1296,7 +1296,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1761,6 +1761,10 @@
        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZmtBNkNZdG9obFh2NDRhdW53d0JnQnJZMUhLODhwQU5NeTFkY2tiVXZ1UldGQmtIRFlaZmMybFV6ZHcteWRRUUJWOVFfZDlCRktRUVhUMnhRbzl3cmNvbFhVLWZfNXJmNWdIeVNSMFBYbmFJVTZZbklJcVctNVh2VHh1RFVhSzhhWC1MVEdabjEzbkRZSzQyRnhNbzE1SjRNN3NaU1dOX3JpZEYtRXBIZS1vTGtvdnVDQlZqZzd4cjg0enhobDF0Q2M2bjVJNkZl?oc=5"
       },
       {
+       "source": "Technology Org",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORHZTMUR4MmwzZU1LT1Qxd2pZYU5uRVlJSHJoTlhocDBLd1NUTVh5dW12MWtOMGljVTUtNy0yNDRqaVVQX2hScFlpRGc2ZlNsVDNpNWxuNTVpNzExY1NVNUZ2N1BqTDVOSUlBM0h2NzFVRktfVzhLcmp4YWFyRlNETXdlR1VfZlhsRnNYRzRvT3BYZEpxTDBNeDh6WXpxLTljUzN1OU1oWTVveHFyZXc?oc=5"
+      },
+      {
        "source": "MLQ.ai",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUkZuZUxIUHVpYVBJX3ZTcDFQTm5UbjhoRGdDSE9vaFNzelJfb1JDNWJnUWNkY3laR0F5YU5GWU5uTk1ta0FJMmdpdHN5OUVlYVI3WnhQb3lqQk45aTR1bWY5Tmp2UXdRa2pfLVRVSjBKQWhDOTF3NTVBTzk4cHItR2U1dGhTUi0zVDZLNmJoa201VE0?oc=5"
       },
@@ -1861,7 +1865,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -2513,9 +2517,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Kali Linux tutorial: Manage tools and run security tests",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTndHVml6eUFwcGp0ZE5ySDRFZUNQX1ZYX3JxOW1XcGdVMmt0SFBzWTMxMGZ1V2ZhXzlEcDVCVC1odm1Jd2t1N0oxRkpvRFA3blRZYUVVeFFlNVVPSE4zaTMwWTNBdXRJSGg4?oc=5",
+     "date": "2026-11-23T08:00:00Z",
+     "source": "Hostinger",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -2640,8 +2653,8 @@
      "version": "9.3",
      "tag": "9.3",
      "date": "2026-11-25T00:00:00Z",
-     "url": "https://endoflife.date/proxmox-ve",
-     "new": true
+     "url": "https://pve.proxmox.com/wiki/Roadmap#Proxmox_VE_9.3",
+     "new": false
     }
    ],
    "news": [
@@ -2727,7 +2740,7 @@
      "url": "https://www.proxmox.com/en/about/company-details/press-releases"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3227,7 +3240,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41039,
+    "stars": 41040,
     "pushed": "2026-12-18T01:58:57Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3878,8 +3891,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 25,
-  "news": 81,
-  "new": 2,
+  "news": 82,
+  "new": 1,
   "releases_week": 9
  },
  "history": {
