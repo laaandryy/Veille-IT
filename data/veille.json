@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:37:15Z",
+ "generated_at": "2026-12-18T11:07:14Z",
  "threats": {
   "posts": [
    {
@@ -365,6 +365,15 @@
   ],
   "news": [
    {
+    "title": "Leocare : les données personnelles de ses assurés dérobés lors d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/leocare-les-donnees-personnelles-de-ses-assures-derobes-lors-dune-cyberattaque/",
+    "date": "2026-12-18T11:05:36Z",
+    "source": "Cyberattaque.org",
+    "summary": "La néo-assurance française Leocare confirme avoir été victime d’une cyberattaque ayant entraîné le vol de données personnelles et... L’article Leocare : les données personnelles de ses assurés dérobés lors d’une…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
     "url": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
     "date": "2026-12-18T10:06:09Z",
@@ -487,15 +496,6 @@
     "date": "2026-12-17T14:23:17Z",
     "source": "Cyberattaque.org",
     "summary": "Exécution de code à distance, injection de commandes, injection SQL et corruption de la mémoire : PHP vient... L’article PHP corrige 15 failles de sécurité, dont 5 critiques : toutes les versions maintenues sont…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vestiaire Collective : fuite de données d’anciens clients",
-    "url": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
-    "date": "2026-12-17T13:34:28Z",
-    "source": "Zataz",
-    "summary": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs. Cet article Vestiaire Collective : fuite de données d’anciens clients est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -828,7 +828,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24272,
+    "stars": 24273,
     "pushed": "2026-12-18T10:20:55Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1154,7 +1154,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190579,
+    "stars": 190583,
     "pushed": "2026-12-18T09:59:26Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1217,15 +1217,6 @@
      "new": false
     },
     {
-     "title": "Coder avec une IA locale gratuite : Qwen, Ollama et OpenCode peuvent-ils remplacer Claude Code",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUNQTi1yQmFnX083b3lNTHZzTUhoeE9jSWFHY25WVzBpYXkxS2prSGd4ckxrTUNHR1ljVjBaYVk5aWdVY05GX3VVNWlTX1RmTmIxN3ZLU2w4dUtjOXhIMGRTNThPUWdXckdRbllqamVhOXVoeTZyLU9teWJ3NXh0T19VTUxnN3FPQmVaNlp0Y055NE5rd0JmOTc0ZTZLd2VNa3gwNGZlSkVBc3Z4RndSa3VYVGxtc1YxME9SSnFoOWxIWng0UlVQdU5ja2c?oc=5",
-     "date": "2026-11-24T08:00:00Z",
-     "source": "ZDNET",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5",
      "date": "2026-11-23T08:00:00Z",
@@ -1239,9 +1230,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Inkling 2 Mini Ollama Setup: Mac Requirements and PC Options",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wVy14UUw1RVVadHFrVVhSNHY2Tm1CcHFwU3lFam0zYVM4Z3hJNnRZZ3ZIbFhzZTF5YVBsR0RoLXRMOTBlUTctcF9aTktFeXNCQ21EdWx0UWJUd0ZzQmxKWjhzNWhITW1qRVNzT0o1dw?oc=5",
+     "date": "2026-11-22T08:00:00Z",
+     "source": "GitHub",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1270,7 +1270,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157369,
+    "stars": 157371,
     "pushed": "2026-12-18T03:52:40Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1675,10 +1675,6 @@
        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aRTE0OXJMYkEtQkd3RHJXNk5abFJlcG5vcmF3b1NZQ0l4OWI5ZmtyejBuRkIzLUp1c1lPM285TDJULXBvclZaeUhNR3hSZ0UxMFIwSTRuOVVwZWY5bjV0N3hBbWp0Z2xETjhvQTlZeEE?oc=5"
       },
       {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iV0xhQTNyR1FXSzRpTjZ0aDhwRFlMaDNBcG9xOTF4WDQyaS1pV08za3FyOHRNNVFoX1NVUHFZcjFadjFqcXdvZUI4djJPTWJ6WmEzRFM3TWhTbUs5TnNqazFxLW1mZw?oc=5"
-      },
-      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmZvWG0zbENscjZyeEFraXZHZEN0RTdRTDVoMUJ2cEQ5U3d4WlNlUF9tV3UxbU91aXJ5TnlHYWs5WWsxT0U1VGhKSHZCa2JnWDF6TTZHR0x4VTRkRWoxUHpFenN6WV80ZzBLLWpzS1BtVFMwamJKSGNxM0theVBtT0twQlRRN095S01oQThB?oc=5"
       },
@@ -1693,10 +1689,6 @@
       {
        "source": "Techzine Global",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSy1nVVFoY0NzcUYxNzZPVlF4LWoxQW92YUVPNzdCMGpQdHZiYlNRVnkwdEtXYnRIcnhESEw0bnFTdU1EcjcxR0k5TkdMS2dLa242dl9OT1JGTTRNUVVocG5HbDdPR0RCdHI4eVd5bEhKM2hVRzRWU1FVV09ZVDJzaUl1c1NmTm9IcERWeWRDRkxVeUpvVDhEUWV4ZU1DOFZSYjN0SUVOMldUSWhvRHotWVRR?oc=5"
-      },
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZmtBNkNZdG9obFh2NDRhdW53d0JnQnJZMUhLODhwQU5NeTFkY2tiVXZ1UldGQmtIRFlaZmMybFV6ZHcteWRRUUJWOVFfZDlCRktRUVhUMnhRbzl3cmNvbFhVLWZfNXJmNWdIeVNSMFBYbmFJVTZZbklJcVctNVh2VHh1RFVhSzhhWC1MVEdabjEzbkRZSzQyRnhNbzE1SjRNN3NaU1dOX3JpZEYtRXBIZS1vTGtvdnVDQlZqZzd4cjg0enhobDF0Q2M2bjVJNkZl?oc=5"
       },
       {
        "source": "Technology Org",
@@ -1791,12 +1783,36 @@
       {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LUUR1ald1RTNwODktUFF2WFd4SDkxX3pobThJZ3d6WEhyOFZ6QmllaUUybEl0UGR4ZWQ4WDA3dFk5djZfeXdwZGhDWjc4cENQRGJqTGRQa1g1RFRUT1VQSjRsd0xjU0poUWVr?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaFUtWVljcWpfeUxmWlB3SkV5TjlHRi1LY3FrYzUxbkRzSGFXbUdrdkh3a1VqWUNHQ2YtT0JyVzF6SW5UYUxtdlRONTVXY3RRUVJqR1gyS0FUTkFvRUE1eXI1VVBFcDJS?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHNReXRsLTcyR0RIOVJ2bW5OM0taX0ZmbTRkYkFkQlVLUERTSjZINXhvV2xJaU1xZmNGb082dzc1UnlTMjFuV182dDFuUXJTX1VDQ2lhZVhwdFVOdDNoNUg0VWhSYnNPLWtZbUFoSTk1M01KT25pNTROMjNadUhibkpB?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2NQSWZUUG9PaTRSZVpvN3pkOVVWVmxpb1RraGNzQjBneG1pQU9KQXpHZGQ3bjhMSXhNUmhYNmpMVk9VYW0zcm9oakVDMWwyd2N3ejg2cUdrNzhpczJMUUpLbXZGelhZZWl3UU56cHAzbGJ6TVZnVm5DeUtfVUZRdXpocnk0YWRGSHpnb2xqcVo5Tm1pUy1KdXZyX0lzLXRKREdiQQ?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVk9OckRiSkVsVDNYUzNKbWdERkh5NFppY3MxMTNvUC0yVlU4ZnFWek1WekQxQlBfaFlXNS1zc1ViQzlUNnVwSFdTX2FKejU0T1V3WUZTRXd2UUFJRnNKdVhfTkt4NnY3bzZIOVc4SmJVVFFHS09xbjBKN2RZMV80dFB5Q1NuZFU?oc=5"
+      },
+      {
+       "source": "GoodTechInfo",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mSmItU3BkVnFTU3VVaGNrWXZ5VUdvR1N4QTNLZVRSZ3ZsbERMYXFkV2dCb1JFbjgwUUpqTkVUMkYtb2NwX1hTQTV3SHVMcFlkdThyQkdaS0E0NWtBamEteDNfWWtVUGstOTFxb094Qmo1dk40?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZjV2cjVZdGF2VFJod1hlNVpNUFREUFNTWjJEckFnYXRSSkpMdFNWdVhZX2dmYWhlY09MaFB4ZFdjWEFIV0VHLXNpRldZMzJfUjhRVjN0YlU3bmJHUmN4YWRFZ09yZ3pH?oc=5"
       }
      ],
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2132,6 +2148,10 @@
       {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUZtRE9vWnRBNE5qN2tFQTNkNWtpSmZWZHpuenp0MHNSSldDWTN3emY1Qkw4XzRVa1FjdE1iN3FWaEFDMVJrcW9TM3hEdjNaclNuNWZ4RDRSVzdmTXBfTjBkalJXb1ZwQWRGaEsxRzBvaHVYOVpkaWtzajdxMk9SRTU5MXBfWU9BQjdkNg?oc=5"
+      },
+      {
+       "source": "www.embedded.com",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZE9DbTNpMk80dDh3QnZ0ekxXLUROTGxNMmFqNUFNYkg2MkhuWlFaSVd1YXdxY2NZQk1TMnJUb1dxa0IzRlhvVGpFZWpQQzZwSTZURm5GWDRXZjlaaWNVbngySkRodmtOOGVSVFJIOXZRZkZBTGdMWlR4eUl1aFBpeDZVbw?oc=5"
       }
      ],
      "new": false
@@ -2152,96 +2172,6 @@
      "source": "ubuntu.com",
      "summary": "Ubuntu Summit 26.10 is a wrap. Here’s to 27.04 in 2027! Automated exoplanet hunting with a dash of Python? Yes! Scaling a hobby notification project to 4 million pushes a day? Done! Talking to your computer to describe…",
      "official": true,
-     "also": [
-      {
-       "source": "ubuntu.com",
-       "url": "https://ubuntu.com//blog/openstack-support-cloud-modernization"
-      },
-      {
-       "source": "ubuntu.com",
-       "url": "https://ubuntu.com//blog/ubuntu-on-nvidia-rtx-spark"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUzZibDNnME1XUGY2OXgwSmlHUDMtX1A5dEZRbkdNT3RRQzI2Rmp0VjdjQTM5QzlpZHFoQ1RfdUNmczNUZTRDQ2ZlbVM1QjUtYkpBTHhsRzQtS3l0OFdadms1eTQtNlNKU2pZNHJacW9uU0lKdXpSR2JSLWVFajItM2hkckJGQWlWNmxWVE1GNGtnYlZx?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkl4SzBDczVtRjgyZG9qSEZmeGZwVVhTU2tkdExNcVQxaHlScmdSX01RVlVOYmMyWFVyLTl4X2stYmFLYnhDX2hIMTNWZEcwT0xTdTFPQU5xejNtLWd2aFZaZll5X1hqcG5SSmR6X1N0b01sTkZHOUhTR0lQd1dCallqMDFDcWY5STZtSw?oc=5"
-      },
-      {
-       "source": "LinkedIn",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
-      },
-      {
-       "source": "Notebookcheck.fr",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUURycFFnQlJoVlJzS0tpVVJTQUcycEpjZEpLb2FEclFWUHRHLU8yNDVLN2hYYmlFRzBIdHVkR09KVnpGYjNESmhqR3prcmxxOGV1QWdMc1FjU2pjNWZodVV2WEpTMkhQdDNOZ3FZYXhRMWIxblppb3lCY1ZJNWdGeHltd0hycUQ3XzlqZjNOVzhISHpWME5XTzdtQ0RkYmZxRWRta1JyOA?oc=5"
-      },
-      {
-       "source": "Notebookcheck",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkxxeE5VVl9ucFdjX3o0MnRGXzgybE80ZER0UGd4Ylp1WHR4VW9pT1J5ZGdyNkJTNk56RUJrdENSa28tdVA4dXh5Q0paeDdPQVNMUjI3OVkwcmpMSFJKaG5QbmhVYkJvOGh3cjhFZTA3ekVYdDcwRU9PSDVrNnNTUjd1VHZPQXdhcjlaalk4ZXVXb2o3NU9uSWp6YnVnaGszVmc?oc=5"
-      },
-      {
-       "source": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkdYV3NIWWtsbW04QnNKOWNXaEJxT0NRZ2MxZXFPc2xkelJvN0JqRDRReHdNa1hGTExxU3ExdlB0UG5qMk5UMjF3TUFBMjZpQVhnVjhNY3o5OU9aY0hKSTVKaHVhaGNpSzRDZDZxNUlCMXNTTDcwTV9kOFAtODdfd1VOMkVueGdfU2c?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR09pRG1kXzNnOVduSERhNFpKRmg1TTBUc1EzU0ZHMnJLWFFjeVoyWjNyTG41eTF1aWVYNkxqRjlIU0hFb0MwOElfeEZQcEpIQ3lnT2FRYjRfd1JkRUN3ck1CMU41SDJ5UmFGVHBHaExHOFVzdExrQTVyNmwwREdvaWlCRHJaSzlGWGtqUlpBc0h6bzd5QzZLSm9sX1dfRE5U?oc=5"
-      },
-      {
-       "source": "igor´sLAB",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHZkNXBRcElVMWN2V0pOVTE1VjdtUkNQRU1FVXgzcWRFTU9TeHhodlVoZ1VyOGlIWUJINXdES0o0QnNLYWdaZThMbUo0X2g5bmpQTExBUndHNU9adWZua2N6MXVWeGo2cmhRZE5Zd3R4RXVTa2pnd0wxbDAxVFJZakpGZ2F2U2VacGZRSGowNjFEcW5HbEc1OWVRWXJYNEZycC1wMkZBU0lBWUNHbXloQ1RR?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1VvNjVSZXZhZ1Iwc0N5cm9QVExpeHFMRHJWQmVRSmpLamZrMWdDbGNBdWtwTGhZSEpaNnJadXhzN3pWRGFIcGxCZnpDLWJaemtqLU5FVzJTbmotcFNFSXhFVkY5NnZUeWNjVTk5LUV2Z19wa1FjcS1FYW4zbkdFbTJtOE56RVNPWjhqOTNuZ3dlcEFXVGtZSnlIbU5Sdzg?oc=5"
-      },
-      {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2hxNUhTTGxSTkpYS3p4WF9nR3d5b1ZaYndhejdUT0doZmJ6UEtQZ2tlTU9VVGRzTWdyTXdoZ09OZnFqZERqNExTdDJjTGI5SHNHZFBlOGpSb3ktd3Z0dXR1bXBKcDFFZWFIYy1jaW5fWUREaUtHRGNjRmJHZGhUdWR2QTZqNVJxUGxNMUR2cW9UdHd0b3RSbjlTSQ?oc=5"
-      },
-      {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGwxazAxdU9jTWtrUnl2emRsWk1oNk0zWk1RWU1qRDJ5b0Z6emlSTHpOejdyTDdUZzZURnp6YkVuRHdKT2ZFbFgzUHV5STN6ck5EQzlIRUhjOWFGSGxGbXBqODJuOXlzelY5cmdNWkh6Q3EyRmluTVlFbnZVR1E4dWJJdlhMeWE1d3lPc3liRFV6Q242?oc=5"
-      },
-      {
-       "source": "OMG! Ubuntu",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56NGs4cTlEWWlmWHJYMlM4c3R0aVlQc3gxZW9pa2pHMDZaZFJ4UGdFUlNVZ1hOV01QNGMtWEdrOGdCRVVnQXlMM0tmWFpjSmFlSzc5NWozSFdHUGxydDdNNHVic0ZfMTZiZFEteXE2TUlUSncyOTJfSDZ30gF_QVVfeXFMT202bFpHa1JFM1ZfSk11TlJXeG5jTTlqTDBsaFdUbzVxVkFGWHcyb09UdHlOQTlPMnV4M3JLdWR2TEFoczduU1NCeU1EMy1ETkl4VjRSeEc0TWM1QTVZb01LR05oTlVYNnk2YjROZ3htOWx1UXhkTU1oX0hDejhhTQ?oc=5"
-      },
-      {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHptbmRsY3ZXd01FQjAydXV6MjBmMWhkcVlQZnZDYjk1ZHZScm5kSWplVTZURVhkbWY5a3ExNzRSc1lSdnA3dHE5VzlzRDhrUlNleHo0aE1LYnQwTU54YVNTbUFBNEg3SXNPb3A0NFVIV1dxSkp1UEdOdmFpemVIS184bGlEcFQxMWZzeE5CemNmZ1U?oc=5"
-      },
-      {
-       "source": "The Hacker News",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
-      },
-      {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
-      },
-      {
-       "source": "OMG! Ubuntu",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LekkzRWp0MXN3NmNDMWFsb0RDUEpvSzVXcm85cDlQNklod3BSQmRFdXpJS0REcGd4Si1ONEhpbWdVQXM5TnpnX3Z5UnRyNkxHbVFFQVVuQ2F3RXNRUmc2SldwY3duVUwtTl9laDdiZ09BSGtVOUHSAXtBVV95cUxQZXFMVDE5cGRHWkVxWTNYNkotdHNqV1dIR0dLY0F3QmZzYzkxWWFPeHdqU0lyMFVzSlVyU25IdlpxeVNVTW5sTEh1ZjVFdUE4NUFyZVpXV1FTLXRsVUMxTDNsTzl3QUFpRWNSRnlDYzVxb0oyaG9XRFh5ejg?oc=5"
-      },
-      {
-       "source": "next.ink",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSTBJMnk2MWVxSldNY3pzZlJ3aFhzbGg3MnZZOTIxOW5CR0c1UHhiNDRQanhCNTVVbS1TUVFFOWdkUjhOUllwSkVfaW1XVjBBN1p2RVZFc3o1ZXoycDRRa1JXNnpPcDRmcHlNQ0RBQ2Zlc1VXUThBaV9senlfODZMZDUzVG55Z04zLVE?oc=5"
-      },
-      {
-       "source": "Help Net Security",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZGxiTnd3MjBva0RSdE8zRU9ZNjV2Ym14a1hVdG9tX2lyeDFZNEVRQlRWSGU3eWF2U1hGS05vUE5uTHZjbUJ3RjJVajBvd1lNcjZFWUd5LTREYUN0UGNQbFc0TzVld256eHJpcy1OblVXOTFkWnpwTE1LWGZJcGt4dVJRVTNuRFU?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -2273,7 +2203,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 32,
    "links": [
     {
      "label": "Site officiel",
@@ -2670,12 +2600,18 @@
      "new": false
     },
     {
-     "title": "Leaving VMware: Backups as the Bridge to Proxmox VE",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb254NElqNVlkQzYxYTRUNjVld19oTWo4YjB6cTdIUVUzN3lBUzFyUm5ubVlQcVdVWEdhX0hZcTlGdEYyWWRSLTNudl9IaFJqR2h0SEt1RUpsZTY5SnZxM1B0MWotZ3dLTm5BelpPVXVDYUZPWE53d0xJMlFkUFZiejJqZGQwVWRwZy1VM05BOWhaMFZRd1ZLWmln?oc=5",
-     "date": "2026-12-02T09:23:40Z",
-     "source": "Cloudmagazin",
+     "title": "Proxmox Datacenter Manager 1.2 Released with Integrated Guest Consoles",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNelEyc3phUm9ZM2g4MFMzb3BFMEpCT2M4Q1dibHVRdzFqVklKZG9YUEhYLUxuYjYtQWo4bF9sNzlxS0lpTzFBcC1oN1pwNVJ0a2pJNXNGV0NUdEtlRkU5VzlhUzVWY1VFRnJ6TlRFQS1reG9VVVdnVDFTanE0M2ZqT2JsblZIRlUtOWFzTV9pU01FZDVhbjJn?oc=5",
+     "date": "2026-12-02T14:23:43Z",
+     "source": "Linuxiac",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -3023,7 +2959,7 @@
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
     "stars": 27786,
-    "pushed": "2026-12-18T08:36:06Z",
+    "pushed": "2026-12-18T10:40:21Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
    },
@@ -3213,7 +3149,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41073,
+    "stars": 41074,
     "pushed": "2026-12-18T05:11:37Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3535,7 +3471,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7886,
-    "pushed": "2026-12-18T10:30:26Z",
+    "pushed": "2026-12-18T10:56:24Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
