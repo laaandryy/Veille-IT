@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:38:16Z",
+ "generated_at": "2026-12-18T16:07:14Z",
  "threats": {
   "posts": [
    {
@@ -9,16 +9,6 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/post/response-regarding-the-recent-cloudsek-article",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Shelby County, Indiana",
-    "group": "rhysida",
-    "date": "2026-12-18T12:15:04Z",
-    "country": null,
-    "sector": null,
-    "url": "archive.php?company=346",
     "france": false,
     "source": "RansomLook"
    },
@@ -73,6 +63,17 @@
     "source": "RansomLook"
    },
    {
+    "title": "Wilshire Law Firm",
+    "group": "Sub-Rosa",
+    "date": "2026-12-18T11:25:18Z",
+    "country": "US",
+    "sector": "Professional Services",
+    "domain": "wilshirelawfirm.com",
+    "url": "https://www.ransomware.live/id/V2lsc2hpcmUgTGF3IEZpcm1AU3ViLVJvc2E=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
     "title": "Théâtre français de Toronto",
     "group": "wallstreet",
     "date": "2026-12-18T11:05:28Z",
@@ -83,14 +84,15 @@
     "source": "RansomLook"
    },
    {
-    "title": "Nanc Contabilidade",
+    "title": "Shelby County, Indiana",
     "group": "rhysida",
-    "date": "2026-12-18T09:10:49Z",
-    "country": null,
-    "sector": null,
-    "url": "archive.php?company=345",
+    "date": "2026-12-18T09:10:27Z",
+    "country": "US",
+    "sector": "Government & Defense",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/U2hlbGJ5IENvdW50eSwgSW5kaWFuYUByaHlzaWRh",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "kreiskrankenhaus-greiz.de",
@@ -131,6 +133,28 @@
     "url": "https://www.ransomlook.io/p/b55cea36-6ad6-4a3c-ad8d-3329ccf269fc/",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Nanc Contabilidade",
+    "group": "rhysida",
+    "date": "2026-12-18T08:14:04Z",
+    "country": "BR",
+    "sector": "Professional Services",
+    "domain": "nanc.com.br",
+    "url": "https://www.ransomware.live/id/TmFuYyBDb250YWJpbGlkYWRlQHJoeXNpZGE=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "issep.be",
+    "group": "incransom",
+    "date": "2026-12-18T08:11:06Z",
+    "country": "BE",
+    "sector": "Education",
+    "domain": "issep.be",
+    "url": "https://www.ransomware.live/id/aXNzZXAuYmVAaW5jcmFuc29t",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Lpo Jean Moulin Beziers",
@@ -281,69 +305,67 @@
     "url": "https://www.ransomlook.io/company/bacasab/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "System logs archive",
-    "group": "bavacai",
-    "date": "2026-12-18T08:05:09Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bacarab/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Telecom channel operations archive",
-    "group": "bavacai",
-    "date": "2026-12-18T08:05:08Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bacavab/",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 100,
+  "week_total": 190,
   "week_capped": true,
-  "sample": 100,
+  "sample": 190,
   "groups": [
    {
     "name": "bavacai",
     "count": 77
    },
    {
+    "name": "2027 dataleaks",
+    "count": 35
+   },
+   {
+    "name": "medusalocker",
+    "count": 14
+   },
+   {
     "name": "nightspire",
     "count": 6
    },
    {
+    "name": "play",
+    "count": 5
+   },
+   {
     "name": "rhysida",
-    "count": 2
-   },
-   {
-    "name": "inc ransom",
-    "count": 2
-   },
-   {
-    "name": "climax",
-    "count": 2
+    "count": 4
    },
    {
     "name": "vortex",
-    "count": 2
+    "count": 4
    },
    {
-    "name": "qilin",
-    "count": 2
-   },
-   {
-    "name": "whitearmor",
-    "count": 1
+    "name": "emperador",
+    "count": 4
    }
   ],
-  "france": [],
-  "france_sectors": [],
+  "france": [
+   {
+    "title": "Quadient Neopost",
+    "group": "thegentlemen",
+    "date": "2026-12-17T00:40:11Z",
+    "country": "FR",
+    "sector": "Professional Services",
+    "domain": "quadient.com",
+    "url": "https://www.ransomware.live/id/UXVhZGllbnQgTmVvcG9zdEB0aGVnZW50bGVtZW4=",
+    "france": true,
+    "source": "ransomware.live"
+   }
+  ],
+  "france_sectors": [
+   [
+    "Professional Services",
+    1
+   ]
+  ],
   "sources": [
-   "RansomLook"
+   "RansomLook",
+   "ransomware.live"
   ],
   "news": [
    {
@@ -351,7 +373,7 @@
     "url": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
     "date": "2026-12-18T15:25:28Z",
     "source": "Zataz",
-    "summary": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM .",
+    "summary": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ?",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -360,7 +382,7 @@
     "url": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
     "date": "2026-12-18T15:10:38Z",
     "source": "Zataz",
-    "summary": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies. Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en premier sur ZATAZ.COM .",
+    "summary": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies.",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -387,7 +409,7 @@
     "url": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
     "date": "2026-12-18T13:31:00Z",
     "source": "Zataz",
-    "summary": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM .",
+    "summary": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude.",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -432,7 +454,7 @@
     "url": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
     "date": "2026-12-18T10:06:09Z",
     "source": "Zataz",
-    "summary": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en premier sur ZATAZ.COM .",
+    "summary": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie.",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -464,20 +486,20 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+    "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
     "date": "2026-12-18T00:00:00Z",
     "source": "CERT-FR",
-    "summary": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de…",
+    "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Les commandes des clients de Bonsoirs exposées dans une fuite de données",
-    "url": "https://www.cyberattaque.org/les-commandes-des-clients-de-bonsoirs-exposees-dans-une-fuite-de-donnees/",
-    "date": "2026-12-17T20:08:06Z",
-    "source": "Cyberattaque.org",
-    "summary": "La cyberattaque visant Yotpo continue de faire de nouvelles victimes parmi les enseignes françaises. Bonsoirs, marque spécialisée dans... L’article Les commandes des clients de Bonsoirs exposées dans une fuite de…",
+    "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+    "date": "2026-12-18T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -758,9 +780,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Une petite faim ? Vous pouvez commander à manger directement depuis Discord",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG0zQWJJYXIzcUtzN2xJNUlLOGEzQmZHbHR6MmV6dVpyc05DUEdxcDlaTUtCQ092WThTZ0dMdnpYUzdsZDZDWEdGN3FOU3lLTGliaWVTdWdoc0cyUWt6VDNERUFpMDI0VUcwZG1YaUIzU3hLOHQ2c21nRWV5eVU2dEV4ZVVGemFmNzBQMk50bFhBUTZTU3hhUTBKNzJ6SFdnNEZaZUwyT1o?oc=5",
+     "date": "2026-11-23T08:00:00Z",
+     "source": "Gamewave",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -814,7 +845,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24278,
+    "stars": 24279,
     "pushed": "2026-12-18T15:20:42Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1140,7 +1171,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190617,
+    "stars": 190621,
     "pushed": "2026-12-18T15:34:15Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1177,15 +1208,6 @@
      "summary": "",
      "lang": "fr",
      "new": true
-    },
-    {
-     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
-     "date": "2026-12-10T18:50:37Z",
-     "source": "news.lavx.hu",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     },
     {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
@@ -1266,7 +1288,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157374,
-    "pushed": "2026-12-18T14:17:14Z",
+    "pushed": "2026-12-18T16:00:14Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1672,6 +1694,10 @@
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcjdMWmMyT3k5bldYX1d3UTNJekpXa2U1Ti1FSkdpTjcyS19xWEc5OVBvaXI5dTI3NzMxamUtVktYSHFkYVpRWnBzR1NZLUdOVnVhbXBTTzVyQnNCbi1PWlhhbnpjanlRRjFXbzRFNzgzVW5lbWkwVGpON193akJHR2hMTnBOeUR3Q3dvb0NxS212cUp4WEE?oc=5"
       },
       {
+       "source": "App Developer Magazine",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pTm1yY2xHS3hKbmdDRjNPdExVY0NDZnNhQWhWd1dYcExqbzBxWDZfdGpvY2V0ejJpUVcya2h1TTQ2M0FfbFkyb0htVVU0TmVBbHJTWVlra2FoSzJuZzZaMlFZaWNmUURBeVhYLXBBT0FXWUpIa212UUk1QWhnazQ?oc=5"
+      },
+      {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbTZ4ZXd3NTEzTENjZEZoSmdHcXZNZlV6Q3pJZHFUS3NXaXFYbjU1MmMwQ2ZfTjRnaTNfTUxKUzFNRmFRVVd2V1ZKZlNEY3p5WFg2Q2xMUFlSQlp4NlhJSC1nV3MyT1ZFQTU3S0NiWjZZQzJGLVlmMEF4WnlnT3ZkM3draDRRNllX?oc=5"
       },
@@ -1737,6 +1763,58 @@
       {
        "source": "KarloBag.eu",
        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5"
+      }
+     ],
+     "new": true
+    },
+    {
+     "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+     "date": "2026-12-18T00:00:00Z",
+     "source": "CERT-FR",
+     "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+     "reference": true,
+     "ref_kind": "cyber",
+     "also": [
+      {
+       "source": "CERT-FR",
+       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/"
+      },
+      {
+       "source": "CERT-FR",
+       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/"
+      },
+      {
+       "source": "CERT-FR",
+       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/"
+      },
+      {
+       "source": "CERT-FR",
+       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/"
+      },
+      {
+       "source": "CERT-FR",
+       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/"
+      },
+      {
+       "source": "IT-Connect",
+       "url": "https://www.it-connect.fr/zorin-os-18-2-nouveautes/"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGlNZGJsZzA1eEtINHdxdHBPWmlzSnNhcHRYN1hnOXIyRC1ZRGZHQUJlSzNzb1llcXhyRXh5dmNfa2Rka242R2tzUDdfVVpwT1RFNjZxVlRqNWxpRDR4ckVSTUgzZlhILVpNN1RTYlFtVGpGOUlFQzNvRGNwWUhXZ21PSEw4T2gySC10cURxeVl3STFUX1VN?oc=5"
+      },
+      {
+       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTljcGt2ZGdkN3NNeG81dWpZSmtQQWk1YVFGUmpXY2hqcmNUSlBENkxiNnYtMTlXYnY2TVBHSHhubVUzVG05anpYUVd1MU15Vzl5VlFWcVBXUk9DWnFramY3cEFZVmE1S1k0SDlkOTRENTE2MEpqXzhfc21xMEdDNm1TdmlXdDJFLVFaNmg5enFvNzBDM3dhZl9B?oc=5"
+      },
+      {
+       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmRZTU1fYTBIdXYxbE1XWnFYV24yYWtPeWt0clotd3FoYVEyVzlPYzlsLVVjYUl1Q0VObFk3UGt4ZmdIMTA4Rms0M1E3T1NOdDRyVVFyWC1JNkkzd19IOFVSeUxjc21ZLVJiN2tNenVYS01ROU9TVU04Q2xMQXJWTlM5OEZISGMxdXhjbmpla3dwQ185cXdj?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHUxU0pvYUhzYW1tOEhiUW01SkxGS3lPLVh3T1dEcXUxTTFsdElfUk5zbUdzNW5pWTU2TFR1dXFMQkY1eHJMOWhMektmQnVGX3dfU1VlcVljR2tvYWVLQllyZlVDNG1zanAzNktQZXRVLWVMTzZybDhaUGExY2phX3hxcUp4ZGF3S3ptWUp6QWtHaXhsSHpXSFBTMjhRWDg2ejJCMUpn?oc=5"
       }
      ],
      "new": true
@@ -1828,7 +1906,7 @@
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 2,
+   "new_count": 3,
    "cves": [
     {
      "status": "cna",
@@ -2196,6 +2274,10 @@
        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5"
       },
       {
+       "source": "Next.ink",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
+      },
+      {
        "source": "ubuntu.com",
        "url": "https://ubuntu.com//blog/openstack-support-cloud-modernization"
       },
@@ -2270,10 +2352,6 @@
       {
        "source": "OMG! Ubuntu",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LekkzRWp0MXN3NmNDMWFsb0RDUEpvSzVXcm85cDlQNklod3BSQmRFdXpJS0REcGd4Si1ONEhpbWdVQXM5TnpnX3Z5UnRyNkxHbVFFQVVuQ2F3RXNRUmc2SldwY3duVUwtTl9laDdiZ09BSGtVOUHSAXtBVV95cUxQZXFMVDE5cGRHWkVxWTNYNkotdHNqV1dIR0dLY0F3QmZzYzkxWWFPeHdqU0lyMFVzSlVyU25IdlpxeVNVTW5sTEh1ZjVFdUE4NUFyZVpXV1FTLXRsVUMxTDNsTzl3QUFpRWNSRnlDYzVxb0oyaG9XRFh5ejg?oc=5"
-      },
-      {
-       "source": "next.ink",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
       },
       {
        "source": "NeoTeo",
@@ -2996,10 +3074,6 @@
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0VvWnVBRll6RTRZMXJndS0xbTJkeWhsZHQ0Mzh5OTdrMzFkd2NYSnJxdXJVYmM5LTJKZ3NoU01WTXVCQjdnUm9tYUhqQzl0S1VuTndWSXFmUzh6dURvMnY0eHNKLUFMRW16WG5OS1h4UkxmdDI0Q2ZSMmdPQ3pfWmlTd3R6N0pPOG55anBTOFJMNHdDX0NFNzFUd1lfRlNZS2pXWA?oc=5"
       },
       {
-       "source": "App Developer Magazine",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVBkb29uOE5aRnAzU2RfTEcxRk5PNF9DWmZnS1V4d0ZxXzcybnJzTVlPRWpMYlc0TDdrbmd3bWhKaGVlV2VLZ2U5RHpheGpFaWZ3U1lCRGlIa1hEU2JKbVZfTzgxTURna0pjME9feklMaUQzMjkyc0FseTdRcW53bHQzcWNzOXJvYWROdFJtUzRUemt4X3ZaWmpRWHk?oc=5"
-      },
-      {
        "source": "MLQ.ai",
        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVpDYm9wTUZMb3hJc3pCTnEtaEYtNFZOVkFGS2JQM0twYXo0aVJMRHpCWHNHRnJ6MW01NkhEbXV2SXpiOHRleVA5bEJ4VFd6RFhLamVDTjVnVHZKcUFYemlzeVlGdU9RVUxrTE9wMGNIemI3ZU1oN1lXVWxGSzlDdkh1aFZwODhoRmllNGJiRQ?oc=5"
       },
@@ -3065,7 +3139,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27785,
+    "stars": 27787,
     "pushed": "2026-12-18T14:59:03Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3256,8 +3330,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41091,
-    "pushed": "2026-12-18T15:37:21Z",
+    "stars": 41093,
+    "pushed": "2026-12-18T16:04:32Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3491,7 +3565,7 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24525,
-    "pushed": "2026-12-18T14:08:57Z",
+    "pushed": "2026-12-18T16:04:05Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3951,8 +4025,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 82,
-  "new": 5,
+  "news": 83,
+  "new": 6,
   "releases_week": 9
  },
  "history": {
@@ -4964,6 +5038,7 @@
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZnk2a1ZhU3FCOS12R0oxZU9pZnpadDJabXgzTjJSbmU0UWlpUkJwM19mOGJld3Nla3NYUUVtd3BmNFVsTnN0Wk5oTDZxRlA1dlhoQXk3c2pla084Z3owaklZN0U1TWVXN3VnVlVTdHZfeWpXcVVtWl9kUDg5UXdTUTBabHY4M01QREl3SGJZVFlJUlJXXzZjTThnLUVrOFlzSGJGUFhB?oc=5": "2026-12-18",
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXBWX0UzSDgxU2tDVktfLUZOU2NSYUJMUHo0akpkTkp3N3AzNzh1U0hGLUluNjlSbVZaU3BLRXRRSWxwbjlMcjVXY2dhS0ROeGs0Q2I4dGNnYjhySFprbmRLbE85Z0ExWnpDRkRWck9ESFRFSGhPdFVjamNBR2g3V1A4M3ZGWnUzOE05TUYxVFBtalJ1RlYw?oc=5": "2026-12-18",
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5": "2026-12-18",
-  "https://ubuntu.com//blog/introducing-ubuntu-images-optimized-for-google-cloud-accelerator-optimized-machine-family-powered-by-nvidia-gpus": "2026-12-18"
+  "https://ubuntu.com//blog/introducing-ubuntu-images-optimized-for-google-cloud-accelerator-optimized-machine-family-powered-by-nvidia-gpus": "2026-12-18",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/": "2026-12-18"
  }
 }
