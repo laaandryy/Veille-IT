@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-18T09:37:18Z",
+ "generated_at": "2026-12-18T10:07:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "Théâtre français de Toronto",
+    "group": "wallstreet",
+    "date": "2026-12-18T11:05:28Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/wallstreet",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Nanc Contabilidade",
     "group": "rhysida",
@@ -291,21 +301,11 @@
     "url": "https://www.ransomlook.io/company/aarayay/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Sheraton Photo Express",
-    "group": "bavacai",
-    "date": "2026-12-18T08:04:59Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/aapatay/",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 187,
+  "week_total": 188,
   "week_capped": true,
-  "sample": 187,
+  "sample": 188,
   "groups": [
    {
     "name": "bavacai",
@@ -379,6 +379,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
+    "url": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
+    "date": "2026-12-18T10:06:09Z",
+    "source": "Zataz",
+    "summary": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Cyberattaque au Club Med : les hackers exploitent déjà les données de réservation des clients",
     "url": "https://www.cyberattaque.org/cyberattaque-au-club-med-les-hackers-exploitent-deja-les-donnees-de-reservation-des-clients/",
@@ -502,15 +511,6 @@
     "date": "2026-12-17T13:34:28Z",
     "source": "Zataz",
     "summary": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs. Cet article Vestiaire Collective : fuite de données d’anciens clients est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Adecco : les données bancaires de salariés français exposées après une cyberattaque",
-    "url": "https://www.cyberattaque.org/adecco-akkodis-les-donnees-bancaires-de-salaries-francais-exposees-apres-une-cyberattaque/",
-    "date": "2026-12-17T11:35:55Z",
-    "source": "Cyberattaque.org",
-    "summary": "Après la Belgique, où environ 60 000 personnes sont concernées par une fuite de données, le groupe Adecco... L’article Adecco : les données bancaires de salariés français exposées après une cyberattaque est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -852,7 +852,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24272,
+    "stars": 24273,
     "pushed": "2026-12-18T09:22:07Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1178,8 +1178,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190575,
-    "pushed": "2026-12-18T09:21:39Z",
+    "stars": 190577,
+    "pushed": "2026-12-18T09:59:26Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1215,16 +1215,6 @@
      "summary": "",
      "lang": "fr",
      "new": true
-    },
-    {
-     "title": "Luciole - Le LLM ouvert qui cause français",
-     "url": "https://korben.info/openllm-france-luciole-llm.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-     "date": "2026-12-11T10:00:00Z",
-     "source": "Korben",
-     "summary": "Luciole, la famille de LLM ouverts de LINAGORA et OpenLLM-France, se lance dans Ollama en une commande. Trois tailles entraînées sur Jean Zay, poids, code et données publiés, et un essai sur mon Mac avec les vieux…",
-     "reference": true,
-     "ref_kind": "it",
-     "new": false
     },
     {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
@@ -1275,7 +1265,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1854,7 +1844,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -2245,7 +2235,7 @@
      "new": false
     }
    ],
-   "news_count": 31,
+   "news_count": 30,
    "links": [
     {
      "label": "Site officiel",
@@ -3191,7 +3181,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41070,
+    "stars": 41072,
     "pushed": "2026-12-18T05:11:37Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3513,7 +3503,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7885,
-    "pushed": "2026-12-18T09:28:20Z",
+    "pushed": "2026-12-18T09:46:46Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3610,7 +3600,7 @@
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
     "stars": 5038,
-    "pushed": "2026-12-18T09:08:50Z",
+    "pushed": "2026-12-18T09:42:39Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
@@ -3666,32 +3656,17 @@
    "releases": [],
    "news": [
     {
-     "title": "Une mise à jour du Steam Deck corrige une limitation frustrante du mode hors ligne qui remontait à 2022",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOVRGVEpQdlY4d0Z6R3lEUm1aRWtaSmczYTcwb201WUtubU5SQkJQRUdhN29zS0VxbVlrMmdlT2txTTVlV2kyR1FwOEdseXZpMWtZczhnc0xqbkNYZWUzMEVvRkZJbU01elhPazJxY3VHdFdmLVVtX1NfaTNuN0VnYXhnTVMzVG5qT2FZY2tTRjR3anM0aE1vT2h3aTNVMllUaWs4TXljaFpPdHJEcE1wd0VYTmhnS0pubGxNNnNSbmREUUJnOU1FT0x3X3dJTGRnSnIwSmhxVEwxOGltWFZSUE9B?oc=5",
-     "date": "2026-12-17T13:27:00Z",
-     "source": "Notebookcheck.fr",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "Notebookcheck.fr",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3kybUNtX2tCMTVOM0RsX29GQTFmZ18zRHN2OWdTVTNHaG0xNjNfR2k2c2hFYmJUVDJZV2RoQ3BMRVltTXFZekllcjBNTTFWRTFvZnJmcS1OdzhHTi1oa3VXR1g4dHlaazFoSGFYUjhtZGRkcUpzVHE0MG16a0xiNjE3TmYxQy1XQnB4UWFFVDJfdlpIeUdFX2UtRXZNMjIwZ1BWSkcxTUpjcmE5eEF2RFhLaEhqMm9x?oc=5"
-      },
-      {
-       "source": "Menow",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oY1JsdEcyaGFtb1IteVgyeEhxYjE3bUtKWldBU3hnYnUyMnV3azFhbXpSZm84M2pPbVpvejlnUFY1dVVTNENRdkFNaWd2ODBaWUtGUU13aWxZcWs2bVBFYW5lTVBqc1RjUzdYUFRwaG5jMkZhbUE?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "SteamOS 0.5.12 : suivi oculaire, manettes et Remote Play améliorés sur Steam Frame",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2JyM2dHSDV2T2pMMXlMcldSOVlsMUlQZm1la2N0SG5KMnlmQWNJZFpNQ2R5WWMxdE9fZkoxb2JOeGlZdkZkT0FyMVJLdWRXaE1xbjlzVm1vai1CQk5KQ1BONGhnNGxkYXBuN2d1enVYa05KTmdNcll5cnhfbHhUeldFa2pSTkVrdWF0RTFMRElpODhFOExDZTdqaDR1RjZhM3daNmtkZ1lqaEdQUWdzR3Y3bFY?oc=5",
-     "date": "2026-12-17T11:03:36Z",
+     "title": "De 8 à 353 jeux en cinq mois : le Steam Frame de Valve ne s’arrête plus",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZnk2a1ZhU3FCOS12R0oxZU9pZnpadDJabXgzTjJSbmU0UWlpUkJwM19mOGJld3Nla3NYUUVtd3BmNFVsTnN0Wk5oTDZxRlA1dlhoQXk3c2pla084Z3owaklZN0U1TWVXN3VnVlVTdHZfeWpXcVVtWl9kUDg5UXdTUTBabHY4M01QREl3SGJZVFlJUlJXXzZjTThnLUVrOFlzSGJGUFhB?oc=5",
+     "date": "2026-12-18T09:27:50Z",
      "source": "realite-virtuelle.com",
      "summary": "",
      "lang": "fr",
      "also": [
+      {
+       "source": "realite-virtuelle.com",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2JyM2dHSDV2T2pMMXlMcldSOVlsMUlQZm1la2N0SG5KMnlmQWNJZFpNQ2R5WWMxdE9fZkoxb2JOeGlZdkZkT0FyMVJLdWRXaE1xbjlzVm1vai1CQk5KQ1BONGhnNGxkYXBuN2d1enVYa05KTmdNcll5cnhfbHhUeldFa2pSTkVrdWF0RTFMRElpODhFOExDZTdqaDR1RjZhM3daNmtkZ1lqaEdQUWdzR3Y3bFY?oc=5"
+      },
       {
        "source": "jeu.video",
        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UQ0RiZ1d4MEJOdjRpQmx6TVdqOEdIRjE3U0xhZTlGdnUtZnNVVTNsMzlYLUN5aVV6UkJCWmNoSVdoY2Jxd2Vsd2JrdEpYbk1SODJyT0hrQlM3Qmx6QkFmUFpZUlVORTRYcVE?oc=5"
@@ -3707,6 +3682,29 @@
       {
        "source": "realite-virtuelle.com",
        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTUduTUpmT2F1Tkt1ZHl5Qy1la2pTZl9kVDVhNGRfTHd2Q2pBXzY4TlZPVTF1YS01YUdvSHBtZVBoZkN2NEg2MUZiNEdnYnZ2R0RjaGxCQTJld09TR2d2dXYyb2hmVTVMS0dGUkFGcHpyeWZPTnhZSVp2MnU5NEh6bnB5QzVkM2NkWHV1YVlzMDFsclpCbzRYTHV6MGRQZnEy?oc=5"
+      }
+     ],
+     "new": true
+    },
+    {
+     "title": "Une mise à jour du Steam Deck corrige une limitation frustrante du mode hors ligne qui remontait à 2022",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOVRGVEpQdlY4d0Z6R3lEUm1aRWtaSmczYTcwb201WUtubU5SQkJQRUdhN29zS0VxbVlrMmdlT2txTTVlV2kyR1FwOEdseXZpMWtZczhnc0xqbkNYZWUzMEVvRkZJbU01elhPazJxY3VHdFdmLVVtX1NfaTNuN0VnYXhnTVMzVG5qT2FZY2tTRjR3anM0aE1vT2h3aTNVMllUaWs4TXljaFpPdHJEcE1wd0VYTmhnS0pubGxNNnNSbmREUUJnOU1FT0x3X3dJTGRnSnIwSmhxVEwxOGltWFZSUE9B?oc=5",
+     "date": "2026-12-17T13:27:00Z",
+     "source": "Notebookcheck.fr",
+     "summary": "",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3kybUNtX2tCMTVOM0RsX29GQTFmZ18zRHN2OWdTVTNHaG0xNjNfR2k2c2hFYmJUVDJZV2RoQ3BMRVltTXFZekllcjBNTTFWRTFvZnJmcS1OdzhHTi1oa3VXR1g4dHlaazFoSGFYUjhtZGRkcUpzVHE0MG16a0xiNjE3TmYxQy1XQnB4UWFFVDJfdlpIeUdFX2UtRXZNMjIwZ1BWSkcxTUpjcmE5eEF2RFhLaEhqMm9x?oc=5"
+      },
+      {
+       "source": "Menow",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oY1JsdEcyaGFtb1IteVgyeEhxYjE3bUtKWldBU3hnYnUyMnV3azFhbXpSZm84M2pPbVpvejlnUFY1dVVTNENRdkFNaWd2ODBaWUtGUU13aWxZcWs2bVBFYW5lTVBqc1RjUzdYUFRwaG5jMkZhbUE?oc=5"
+      },
+      {
+       "source": "pro-gamer.fr",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rQTAtSUVoSDdLbWN6ay13dHltS1NKXzhmcGhrUm9CTE9hN3hNbVZZbFVpWk5aV29wNEl4bU1UWHJ3b1RkSHlLcXZpLURIc2dGS1dsY0V6X2ZldUxZbDBnOVNaM1ZLOTls?oc=5"
       }
      ],
      "new": false
@@ -3749,14 +3747,14 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://store.steampowered.com/news/collection/steam"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3846,8 +3844,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 83,
-  "new": 4,
+  "news": 82,
+  "new": 5,
   "releases_week": 9
  },
  "history": {
@@ -4855,6 +4853,7 @@
   "https://endoflife.date/proxmox-ve": "2026-12-18",
   "https://github.com/ollama/ollama/releases/tag/v0.40.24": "2026-12-18",
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5": "2026-12-18",
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb2steTZFMVExVDRNNlB0SEZCTjhjVEFHT3ZFbkdZWENTN1dWNjdTNUNTYzhXMDJNUVl1UnAzRlhZYWVoX19GSGVDQVRxb2VreUxkeW5IUXQxeWp3d3RMWmxaNnZCTWs0SkxERU5NVUpjNDBOSi1MOHhnajZNdFZpUDJWT2dwaWdFOVNnaVBST2FFMHJIc3NZckJZSmI?oc=5": "2026-12-18"
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb2steTZFMVExVDRNNlB0SEZCTjhjVEFHT3ZFbkdZWENTN1dWNjdTNUNTYzhXMDJNUVl1UnAzRlhZYWVoX19GSGVDQVRxb2VreUxkeW5IUXQxeWp3d3RMWmxaNnZCTWs0SkxERU5NVUpjNDBOSi1MOHhnajZNdFZpUDJWT2dwaWdFOVNnaVBST2FFMHJIc3NZckJZSmI?oc=5": "2026-12-18",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZnk2a1ZhU3FCOS12R0oxZU9pZnpadDJabXgzTjJSbmU0UWlpUkJwM19mOGJld3Nla3NYUUVtd3BmNFVsTnN0Wk5oTDZxRlA1dlhoQXk3c2pla084Z3owaklZN0U1TWVXN3VnVlVTdHZfeWpXcVVtWl9kUDg5UXdTUTBabHY4M01QREl3SGJZVFlJUlJXXzZjTThnLUVrOFlzSGJGUFhB?oc=5": "2026-12-18"
  }
 }
