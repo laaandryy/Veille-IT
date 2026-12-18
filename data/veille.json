@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-18T18:07:15Z",
+ "generated_at": "2026-12-18T18:37:12Z",
  "threats": {
   "posts": [
+   {
+    "title": "[DISCLOSED]Shanghai Pharmaceuticals (SPH)",
+    "group": "ransomhouse",
+    "date": "2026-12-18T19:18:50Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/r/1ae7206871f91a9f9430916a50304eedbffaaac2",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "[DISCLOSED]OSWALD Elektromotoren GmbH",
+    "group": "ransomhouse",
+    "date": "2026-12-18T19:18:49Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/r/c5f69a5315aed7935acdfdcd49c47de09e84156b",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "City And County Of Honolulu",
     "group": "shiba",
@@ -11,6 +31,17 @@
     "url": "http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/?company=95b8025d-eb37-4d59-8fc6-ef0879507b50",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "iqvia.com",
+    "group": "2027 Dataleaks",
+    "date": "2026-12-18T14:20:26Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "iqvia.com",
+    "url": "https://www.ransomware.live/id/aXF2aWEuY29tQDIwMjcgRGF0YWxlYWtz",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "VAST Data",
@@ -277,41 +308,11 @@
     "url": "https://www.ransomlook.io/company/bapahat/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Sales and Shipping Documentation Archive",
-    "group": "bavacai",
-    "date": "2026-12-18T08:05:16Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bawayah/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Brazilian company document dump",
-    "group": "bavacai",
-    "date": "2026-12-18T08:05:14Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/batadah/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Suzhou Minghao Sensing Technology",
-    "group": "bavacai",
-    "date": "2026-12-18T08:05:13Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/babasaa/",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 191,
+  "week_total": 193,
   "week_capped": true,
-  "sample": 191,
+  "sample": 193,
   "groups": [
    {
     "name": "bavacai",
@@ -370,6 +371,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Belgique : le fisc victime d’une nouvelle cyberattaque, des données personnelles et bancaires dérobées",
+    "url": "https://www.cyberattaque.org/belgique-le-fisc-victime-dune-nouvelle-cyberattaque-des-donnees-personnelles-et-bancaires-derobees/",
+    "date": "2026-12-18T18:08:50Z",
+    "source": "Cyberattaque.org",
+    "summary": "Moins de deux mois après une première cyberattaque, l’administration fiscale belge est de nouveau victime d’un piratage informatique.... L’article Belgique : le fisc victime d’une nouvelle cyberattaque, des données…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Bitstack : les IBAN et soldes de comptes de ses clients menacés après un incident chez Xpollens",
     "url": "https://www.cyberattaque.org/bitstack-les-iban-et-soldes-de-comptes-de-ses-clients-menaces-apres-un-incident-chez-xpollens/",
@@ -493,15 +503,6 @@
     "date": "2026-12-18T05:01:38Z",
     "source": "Cyberattaque.org",
     "summary": "Le hacker Chimera a diffusé ce vendredi 18 décembre 2026 une importante base de données attribuée aux laboratoires... L’article Laboratoires Texinfine : près de 28 000 comptes clients en fuite après une cyberattaque…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
-    "date": "2026-12-18T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -731,69 +732,8 @@
    "repo": null,
    "repo_meta": null,
    "releases": [],
-   "news": [
-    {
-     "title": "Discord Minecraft",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
-     "date": "2026-12-14T21:25:05Z",
-     "source": "Minecraft-France",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
-     "date": "2026-12-14T11:08:06Z",
-     "source": "Next.ink",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVY1TFJ6Y0thYXR4eklySDFjQ253SklxNDBzZTdyZUJHQWQwZlVMdUdvbS1waWsyS1RidkFnWTRHWXhVVzZXWEdkWlFaRGNmQWdueW90bWhxZTllM0tYR2l5TTgyYjRoUG43bi1LRGhleXFhT0hlaURDdU4zUEpsWUt5ZF93aFc0ME9kVjdWOUdGSUhrSXFjYmdObjRpYXhmaTBXYTlMLWJQaWFocldFRzVDQlNKRmw2aEpyQXF1dw?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "McDonald's débarque sur Discord pour livrer des burgers aux joueurs en pleine partie",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFNITHY1MmpOZmViR1c2ZGRVUmRVam9XV0NmOWhvVzBuWDlBUXRac3VsRnRSY0xlWDZrTzYxbVltbnFwQTI2TnJRQ1ZoOVNFZEFwa2dzSEhlS1MxMzlXX1Axa3U1QmhldjRfWk55OGJyWGpEUzhDVmtNaUl1OVVFX1A4NHhzWThqaXQyM2xDczJkbWdKQ3oxR3prbGNoVXdNM3czTFo3S1NFanhHelJPaGFvM1ZxQQ?oc=5",
-     "date": "2026-12-13T08:00:00Z",
-     "source": "FrenchBreaches",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "War Thunder ferme son forum officiel et bascule sur Discord",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYkw1Z2FaNzhlOVRMMG5vNFN0WDFKNTJIeEJXMUVsWkE5Ui1CSTJFV1lWM3JEaU8tRG9wM1ZFcHRydkVCSnFEeERCLUZET1ZWSDZONm95RW5rSV9MamJPSEk3eUpiSHY3UVNfTFNfaktiS3dQSHlXNlRB?oc=5",
-     "date": "2026-12-08T08:00:00Z",
-     "source": "Always For Keyboard",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Présentation des nouvelles fonctionnalités sociales et intégration de Discord sur MTG Arena",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFFxZXd3aUlJSEYyV1pyRWFaRUJfXzY1UGNVN0NzRkdBZ2p1WS1xUk1PNEE2V3JKZUZmcUV2ZGdhcWc3SnhPeGtCZ0pJOXZNdU9QRWUwak5FdkdzNUZ6NjNWZC1XTjZ3c3dZSHZYbDZRZUdpSDNIRkRycGFlT0NfMnJIdThlWVpXdkE?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "Magic: The Gathering",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Une petite faim ? Vous pouvez commander à manger directement depuis Discord",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG0zQWJJYXIzcUtzN2xJNUlLOGEzQmZHbHR6MmV6dVpyc05DUEdxcDlaTUtCQ092WThTZ0dMdnpYUzdsZDZDWEdGN3FOU3lLTGliaWVTdWdoc0cyUWt6VDNERUFpMDI0VUcwZG1YaUIzU3hLOHQ2c21nRWV5eVU2dEV4ZVVGemFmNzBQMk50bFhBUTZTU3hhUTBKNzJ6SFdnNEZaZUwyT1o?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Gamewave",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    }
-   ],
-   "news_count": 6,
+   "news": [],
+   "news_count": 0,
    "links": [
     {
      "label": "Site officiel",
@@ -848,7 +788,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24282,
-    "pushed": "2026-12-18T16:20:33Z",
+    "pushed": "2026-12-18T18:23:09Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1173,8 +1113,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190628,
-    "pushed": "2026-12-18T18:06:06Z",
+    "stars": 190631,
+    "pushed": "2026-12-18T18:33:58Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1299,7 +1239,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157375,
-    "pushed": "2026-12-18T18:01:33Z",
+    "pushed": "2026-12-18T18:12:03Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1326,18 +1266,8 @@
      "new": false
     }
    ],
-   "news": [
-    {
-     "title": "Langflow OSS 1.13.1 Fixes 29 CVEs Including Unauthenticated RCE CVE-2026-120068: Update Now",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjVJOG1VYzZuNzJac2xvcUE0NVRhODlNRWlnQTVURU5vYlVkWFRycFBwZnBSYkdsMDRTdDdwQzhRcV9WSWF2eE9BbHh5WVgwbzB2WmdvZHhGQ05NQzZYMkZrbGxsTmFfczFQU3JleW9LZVdmU2lXanRTV1hnZUVNTVFWVmdUaFFtY2s4SGRkQl9fdVRiRVZPekM0aHhyeUs4bUhCb2NYYVF2azlXYWN2LU9oeUR1Qnp3WGo0?oc=5",
-     "date": "2026-12-03T07:04:14Z",
-     "source": "Rescana",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    }
-   ],
-   "news_count": 1,
+   "news": [],
+   "news_count": 0,
    "links": [
     {
      "label": "Site officiel",
@@ -1526,7 +1456,7 @@
      "new": false
     }
    ],
-   "news_count": 19,
+   "news_count": 20,
    "links": [
     {
      "label": "Site officiel",
@@ -1685,6 +1615,10 @@
       {
        "source": "KarloBag.eu",
        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHVWTXVLVXBERWJabk9LbU1SQ2lnNGotTGhVeVRDUW5XWTdVcExZZ3FRY3ozZzM2ajhpRmN1N0RuTTY0dTRNRnBmWjVGWThwQVdoRmtjWmVYMW1MeXFOdjIxRUpsVk50TnhkeWh1aEZwTHdTRTFFS2lsUERaY0NZbmY0UFlKR0RmZDBvNThkd0d3bUpwUGNWd0F0VTlFazNlSGRXZDlCUGlYdEVrTC0wS3R4T1lKbzZuRXlWUg?oc=5"
+      },
+      {
+       "source": "TechRitual",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYeEdZUTlQN3Z1bXVmdy10YXdTN0FLcnFHQVd4c1Mwamw3UHlENnFqa084bVlkSXR3YUpuVE9kM3pwOWRyeVU2VDQ1T0VuT3RrWWFfYVNWX25RTlltVXhBYU1kcnlkWUhCMy1Db3MzbW5iSTRlVXdr?oc=5"
       },
       {
        "source": "BigGo Finance",
@@ -2405,7 +2339,7 @@
      "new": false
     }
    ],
-   "news_count": 30,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
@@ -2829,10 +2763,6 @@
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFJkcV9wLXpUTnNqa1cxTS1lOXUyb2FiNFAzQ2RjODMtMlE3VlR4ZkhIQmlCM05kUzJlbzE1WmZUb1pfQWFEdl9vdk9SZ0dHTldWcUJoYnlibEUyVUxPNTZod09UWHhkM0hxQ0lpTFlJQXdNdng5c09Eb2NpdEVkVF9lTjJ6RTlMT2VPVzln?oc=5"
       },
       {
-       "source": "Help Net Security",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2pYbTFpMjVsaUNMU0VmSVFUZnk4dXBkQ1FSRXJpVzVsTGZrcjJscVVsanRRRDJvclhBbXljU1g5Q3VBWS1XQm9rNnB6anJWSHpvSXBWdDVyVFFtOEdQTmpZSE5mTjlHMjhRUFhUR2JEYzJqdExxSklxUkJ6SHp3R0RPVU96d202NHlCWWV2WkZLd2xXZWhfR2RiT3hmeEFLa1E?oc=5"
-      },
-      {
        "source": "StorageReview.com",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQTVWa2lMRkFJb0hfb3FCalJ5UnJQeG1SZkduUUJwT0RYZk93ckZzcm9jc1JoaEJoTlh1ZnFXbW12NUc2QnZOSVl3ZVF0aTdwRjB1WkFfYzFFOFE1SkdvNjZ2a1FlV3o5STIwRnVGSUMwVUxVeC04N0Y5QURORkpuYzd2Sm5SNENsb0tnd2lJSjJtTkZ6MGVIaEd30gGfAUFVX3lxTE84QTZFeThDQ1B1aHhWdm1PNVNhRE1qQzRRTF92SVgxaHhrYmt0OFl1a3NsNFhkR3ZEbDJYSjl1cXhQZGdDR2RPal9mSzRib2hXcVluVzdYc1Y4SXVuMVhyOFRLQ09GemhndThWWTlkRVVVMDU2RU1XcmVpd1Mzb0REQmViT1FvZkNKc2FDWGVZQy1IeG1wcHV1dFFoZjJuZw?oc=5"
       },
@@ -3097,6 +3027,10 @@
       {
        "source": "news.lavx.hu",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0VvWnVBRll6RTRZMXJndS0xbTJkeWhsZHQ0Mzh5OTdrMzFkd2NYSnJxdXJVYmM5LTJKZ3NoU01WTXVCQjdnUm9tYUhqQzl0S1VuTndWSXFmUzh6dURvMnY0eHNKLUFMRW16WG5OS1h4UkxmdDI0Q2ZSMmdPQ3pfWmlTd3R6N0pPOG55anBTOFJMNHdDX0NFNzFUd1lfRlNZS2pXWA?oc=5"
+      },
+      {
+       "source": "App Developer Magazine",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVBkb29uOE5aRnAzU2RfTEcxRk5PNF9DWmZnS1V4d0ZxXzcybnJzTVlPRWpMYlc0TDdrbmd3bWhKaGVlV2VLZ2U5RHpheGpFaWZ3U1lCRGlIa1hEU2JKbVZfTzgxTURna0pjME9feklMaUQzMjkyc0FseTdRcW53bHQzcWNzOXJvYWROdFJtUzRUemt4X3ZaWmpRWHk?oc=5"
       },
       {
        "source": "MLQ.ai",
@@ -3582,9 +3516,9 @@
   {
    "name": "Brave",
    "installed": "lastest",
-   "latest_version": "v1.101.66",
+   "latest_version": "v1.101.67",
    "version_status": "latest",
-   "effective_version": "v1.101.66",
+   "effective_version": "v1.101.67",
    "eol": null,
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
@@ -3595,6 +3529,13 @@
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
    "releases": [
+    {
+     "version": "Release v1.101.67 (Chromium 159.0.8154.113) \n\n",
+     "tag": "v1.101.67",
+     "date": "2026-12-18T07:25:15Z",
+     "url": "https://github.com/brave/brave-browser/releases/tag/v1.101.67",
+     "new": true
+    },
     {
      "version": "Release v1.101.66 (Chromium 159.0.8154.107) ",
      "tag": "v1.101.66",
@@ -3658,7 +3599,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3773,8 +3714,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5042,
-    "pushed": "2026-12-18T17:32:02Z",
+    "stars": 5043,
+    "pushed": "2026-12-18T18:18:27Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
@@ -3930,6 +3871,14 @@
        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tYzlhZ0ZWSUxtVHNTSlBDNEd6UXloQ24wbURobXBzVTFGZDN3Rk9oRGhEd1FlWnBFbGkzSjFMSjFvbWwwa25Rd1FxbWNBM0hxcGJXQjlndmRjM1pZUm10UjhOMHNNUXktQ1UxWFB5R1pJTHU2NHFFb0FsSlM?oc=5"
       },
       {
+       "source": "mobidevices.com",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
+      },
+      {
+       "source": "big-n.fr",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTVydml0UUFfVkYyVnk1Sk9raFZmZVZ1MkdXNlFXOFl2UFB2aHVvaVJXWFFPVi1YMml6UnZIdmZpbHFDVWVqZUlUY2hEc0p2YUVRaHhEWDRzT3dwblVaLWZFSU5UbF93X0V4NGxvUVlpUFFGWGIxbWRyNGVGUmpNWWRR?oc=5"
+      },
+      {
        "source": "Gamewave",
        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNm1mS3F3NUo2NWpqNGJ4cktuMXFodTh4Wm1tak14R3dkb0NqU1E1aDJqT3FGLU4tWWQtZTAtcS1ra0hpbF9Od3hVblpkNkdaQTZTSjJ0REZYN281U29LcEFwRWcxTUFYOUpwM1hTbkZMX2R4a3hSWUt5TFZPNHN2YjQ5Z0FFWGY3SzBPd1RfME1aWXJmZzlWb3NtR3RZTXFQNnQ4RGh2NlNMdw?oc=5"
       },
@@ -3940,6 +3889,10 @@
       {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlLekNBb0ZGMmFwSlYyUy1yRElZM1NPQ2U0UFVmQ3FUaFR2b3hGMHZabHpQaXJ1cXIzYmRJZUJlRkh4RzFuTE5FQktEcjFvZjhKOExfbUQ3eHc2d1NLbENLZFgwa3o3TVhNQ05Fa01NTW9CUl9jV3FjMG1JZlhjQUYzcw?oc=5"
+      },
+      {
+       "source": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNUhOX0ZCNTdhSzF4clpxMFVkRWo5Ul9yenZpN1hCei1udk9LWlJfOG9OLXZyOFZmclE4TWJZQ0V5T3hoWVM3S3ZuaVJteEg5QVJqc0tpc0NodWFodnpMVm02MVRSbEJac1hOellvaGNkdG1aUlgzcWhfYXNPSWNzWDN2Nm9jTTJaZ3M3YTNScHRjVWd0YkRlLW9UT21fZTIzUkxrVzIwaU9sVVlEWld3VWpmc2NhelNtTXk1MVo1QUJFR19uYVVfUXFfN0V3ZE9rQVVEbGliNnp0YlZ0UnBnVWhEVFNIZ0tNSUZTenVwc1N5Rklndml4bjZKS09xOG8?oc=5"
       },
       {
        "source": "jeu.video",
@@ -3953,7 +3906,7 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
@@ -4050,8 +4003,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 85,
-  "new": 7,
+  "news": 78,
+  "new": 8,
   "releases_week": 9
  },
  "history": {
@@ -5065,6 +5018,7 @@
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5": "2026-12-18",
   "https://ubuntu.com//blog/introducing-ubuntu-images-optimized-for-google-cloud-accelerator-optimized-machine-family-powered-by-nvidia-gpus": "2026-12-18",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/": "2026-12-18",
-  "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/": "2026-12-18"
+  "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/": "2026-12-18",
+  "https://github.com/brave/brave-browser/releases/tag/v1.101.67": "2026-12-18"
  }
 }
