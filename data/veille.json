@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:07:16Z",
+ "generated_at": "2026-12-18T12:37:31Z",
  "threats": {
   "posts": [
    {
@@ -83,16 +83,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "Nanc Contabilidade",
-    "group": "rhysida",
-    "date": "2026-12-18T09:10:49Z",
-    "country": null,
-    "sector": null,
-    "url": "archive.php?company=345",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "kreiskrankenhaus-greiz.de",
     "group": "inc ransom",
     "date": "2026-12-18T09:10:26Z",
@@ -131,6 +121,28 @@
     "url": "https://www.ransomlook.io/p/b55cea36-6ad6-4a3c-ad8d-3329ccf269fc/",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Nanc Contabilidade",
+    "group": "rhysida",
+    "date": "2026-12-18T08:14:04Z",
+    "country": "BR",
+    "sector": "Professional Services",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/TmFuYyBDb250YWJpbGlkYWRlQHJoeXNpZGE=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "issep.be",
+    "group": "incransom",
+    "date": "2026-12-18T08:11:06Z",
+    "country": "BE",
+    "sector": "Education",
+    "domain": "issep.be",
+    "url": "https://www.ransomware.live/id/aXNzZXAuYmVAaW5jcmFuc29t",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Lpo Jean Moulin Beziers",
@@ -291,21 +303,11 @@
     "url": "https://www.ransomlook.io/company/bacarab/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Telecom channel operations archive",
-    "group": "bavacai",
-    "date": "2026-12-18T08:05:08Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bacavab/",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 192,
+  "week_total": 191,
   "week_capped": true,
-  "sample": 192,
+  "sample": 191,
   "groups": [
    {
     "name": "bavacai",
@@ -313,7 +315,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 38
+    "count": 36
    },
    {
     "name": "medusalocker",
@@ -844,7 +846,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24274,
-    "pushed": "2026-12-18T11:20:45Z",
+    "pushed": "2026-12-18T12:24:36Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1169,7 +1171,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190589,
+    "stars": 190595,
     "pushed": "2026-12-18T09:59:26Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1286,7 +1288,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157373,
-    "pushed": "2026-12-18T03:52:40Z",
+    "pushed": "2026-12-18T12:36:01Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1798,6 +1800,30 @@
       {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LUUR1ald1RTNwODktUFF2WFd4SDkxX3pobThJZ3d6WEhyOFZ6QmllaUUybEl0UGR4ZWQ4WDA3dFk5djZfeXdwZGhDWjc4cENQRGJqTGRQa1g1RFRUT1VQSjRsd0xjU0poUWVr?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaFUtWVljcWpfeUxmWlB3SkV5TjlHRi1LY3FrYzUxbkRzSGFXbUdrdkh3a1VqWUNHQ2YtT0JyVzF6SW5UYUxtdlRONTVXY3RRUVJqR1gyS0FUTkFvRUE1eXI1VVBFcDJS?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHNReXRsLTcyR0RIOVJ2bW5OM0taX0ZmbTRkYkFkQlVLUERTSjZINXhvV2xJaU1xZmNGb082dzc1UnlTMjFuV182dDFuUXJTX1VDQ2lhZVhwdFVOdDNoNUg0VWhSYnNPLWtZbUFoSTk1M01KT25pNTROMjNadUhibkpB?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2NQSWZUUG9PaTRSZVpvN3pkOVVWVmxpb1RraGNzQjBneG1pQU9KQXpHZGQ3bjhMSXhNUmhYNmpMVk9VYW0zcm9oakVDMWwyd2N3ejg2cUdrNzhpczJMUUpLbXZGelhZZWl3UU56cHAzbGJ6TVZnVm5DeUtfVUZRdXpocnk0YWRGSHpnb2xqcVo5Tm1pUy1KdXZyX0lzLXRKREdiQQ?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVk9OckRiSkVsVDNYUzNKbWdERkh5NFppY3MxMTNvUC0yVlU4ZnFWek1WekQxQlBfaFlXNS1zc1ViQzlUNnVwSFdTX2FKejU0T1V3WUZTRXd2UUFJRnNKdVhfTkt4NnY3bzZIOVc4SmJVVFFHS09xbjBKN2RZMV80dFB5Q1NuZFU?oc=5"
+      },
+      {
+       "source": "GoodTechInfo",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mSmItU3BkVnFTU3VVaGNrWXZ5VUdvR1N4QTNLZVRSZ3ZsbERMYXFkV2dCb1JFbjgwUUpqTkVUMkYtb2NwX1hTQTV3SHVMcFlkdThyQkdaS0E0NWtBamEteDNfWWtVUGstOTFxb094Qmo1dk40?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZjV2cjVZdGF2VFJod1hlNVpNUFREUFNTWjJEckFnYXRSSkpMdFNWdVhZX2dmYWhlY09MaFB4ZFdjWEFIV0VHLXNpRldZMzJfUjhRVjN0YlU3bmJHUmN4YWRFZ09yZ3pH?oc=5"
       }
      ],
      "new": false
@@ -2166,6 +2192,15 @@
      "new": false
     },
     {
+     "title": "Ubuntu USN-9811-1 fixes security vulnerabilities in Wget",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXBWX0UzSDgxU2tDVktfLUZOU2NSYUJMUHo0akpkTkp3N3AzNzh1U0hGLUluNjlSbVZaU3BLRXRRSWxwbjlMcjVXY2dhS0ROeGs0Q2I4dGNnYjhySFprbmRLbE85Z0ExWnpDRkRWck9ESFRFSGhPdFVjamNBR2g3V1A4M3ZGWnUzOE05TUYxVFBtalJ1RlYw?oc=5",
+     "date": "2026-12-16T09:00:00Z",
+     "source": "Observatorio Blockchain",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
      "date": "2026-12-11T00:00:00Z",
@@ -2183,15 +2218,6 @@
      "summary": "Zero-trust security is essential for big data environments to safeguard sensitive datasets from unauthorized access and prevent lateral movement across distributed nodes. Applying zero-trust security to big data…",
      "official": true,
      "new": false
-    },
-    {
-     "title": "Anbox Cloud now supports multiple displays",
-     "url": "https://ubuntu.com//blog/anbox-cloud-now-supports-multiple-displays",
-     "date": "2026-12-08T12:36:01Z",
-     "source": "ubuntu.com",
-     "summary": "One Android instance, many displays Android operating systems (OSs) are capable of handling multiple screens and dispatching apps on each of them. Automotive infotainment systems and industrial applications running on…",
-     "official": true,
-     "new": false
     }
    ],
    "news_count": 32,
@@ -2201,7 +2227,7 @@
      "url": "https://ubuntu.com/blog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2414,7 +2440,7 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTndHVml6eUFwcGp0ZE5ySDRFZUNQX1ZYX3JxOW1XcGdVMmt0SFBzWTMxMGZ1V2ZhXzlEcDVCVC1odm1Jd2t1N0oxRkpvRFA3blRZYUVVeFFlNVVPSE4zaTMwWTNBdXRJSGg4?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -2475,7 +2501,7 @@
    "repo": "git-for-windows/git",
    "repo_meta": {
     "stars": 9569,
-    "pushed": "2026-12-17T18:13:20Z",
+    "pushed": "2026-12-18T12:13:04Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
    },
@@ -2573,6 +2599,15 @@
      "new": false
     },
     {
+     "title": "Catalogic DPX 4.17 ajoute la sauvegarde Nutanix AHV, la restauration instantanée Proxmox et un serveur MCP en lecture seule.",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObHlmdTBRejN2QUJHZFJvaE5vamdocUxEQVp5QlNVRzlLRWVKbzk2UnRRZG43V1pYbjNCOE9raGNObGstVC1faDBQWnhybENyR1p1Nmtsd3RSU3Ffc1AyNDUwM0htVXdIaWJVWWRhSEp1SWlaQ1E1NnVIX09jVldVQlVDRjJSU09tekI5R2d4a1hUSkptcWRFaDFoNGpSemhEQzNZWFdR0gGrAUFVX3lxTE8xZkU2ZlJURHlveTFaZDQwazZscVlSaDhyYlI5bXhsY3JOLWZQZG53S2dOV3RzRGV0NDJjcXhyM1U0N2k0OHNJN0pveFFHRS1SOG1QVERkUnVpaGNwRkZPX19FamJhX0l0aFo1MnQ1dW5oNEc0cHpXRmlPUmdlT2ZGclVJQTdadEY0VWZud2hRMVNfT1JnSk1fNGNzdkZxdzV4eDRhTzR4NUU3MA?oc=5",
+     "date": "2026-12-11T04:41:02Z",
+     "source": "StorageReview.com",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
      "date": "2026-12-07T09:55:00Z",
@@ -2594,15 +2629,6 @@
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
       }
      ],
-     "new": false
-    },
-    {
-     "title": "Leaving VMware: Backups as the Bridge to Proxmox VE",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb254NElqNVlkQzYxYTRUNjVld19oTWo4YjB6cTdIUVUzN3lBUzFyUm5ubVlQcVdVWEdhX0hZcTlGdEYyWWRSLTNudl9IaFJqR2h0SEt1RUpsZTY5SnZxM1B0MWotZ3dLTm5BelpPVXVDYUZPWE53d0xJMlFkUFZiejJqZGQwVWRwZy1VM05BOWhaMFZRd1ZLWmln?oc=5",
-     "date": "2026-12-02T09:23:40Z",
-     "source": "Cloudmagazin",
-     "summary": "",
-     "lang": "en",
      "new": false
     },
     {
@@ -2633,7 +2659,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -2950,7 +2976,7 @@
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
     "stars": 27786,
-    "pushed": "2026-12-18T11:20:24Z",
+    "pushed": "2026-12-18T12:18:34Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
    },
@@ -3086,7 +3112,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47013,
+    "stars": 47014,
     "pushed": "2026-12-18T12:07:02Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3140,7 +3166,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41076,
+    "stars": 41079,
     "pushed": "2026-12-18T05:11:37Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3374,8 +3400,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24523,
-    "pushed": "2026-12-18T12:03:59Z",
+    "stars": 24522,
+    "pushed": "2026-12-18T12:34:00Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3462,7 +3488,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7886,
-    "pushed": "2026-12-18T12:01:25Z",
+    "pushed": "2026-12-18T12:24:28Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3727,10 +3753,6 @@
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQW10UEdOYTluY3lWLUpNeTB4cXFpSEFrR3pKVVMzXzhtdllqQ1BORmN6dXIwMEhIRjFMQktudzdMRGFfWHd3RXY5bnlTR1FEdGxPXzNZNHFJdXRuNDd1RDNtSWQ2UEdTNjNWYmx2LVJVY080XzhKWEVRSjhYQm5fcGxselVjWW1tSlhYWmtXbjRnVVV0ZmVPQkZ4MXRWN2hzbWVKdHl3?oc=5"
       },
       {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlLekNBb0ZGMmFwSlYyUy1yRElZM1NPQ2U0UFVmQ3FUaFR2b3hGMHZabHpQaXJ1cXIzYmRJZUJlRkh4RzFuTE5FQktEcjFvZjhKOExfbUQ3eHc2d1NLbENLZFgwa3o3TVhNQ05Fa01NTW9CUl9jV3FjMG1JZlhjQUYzcw?oc=5"
-      },
-      {
        "source": "jeu.video",
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NeENXN3NCZ2lTcTVqUEVGRzFpMkl1MUV1S25LeGY0Wnc0T3pwN0pPRDljcDQ0UFZwNmR6OUxEYWJCdm9EMk1Rc0kzVVg0TE1OYTBxejBaMUZUSVpPbWtIRkdRSQ?oc=5"
       },
@@ -3840,7 +3862,7 @@
   "exploited": 2,
   "cves_critical": 24,
   "news": 81,
-  "new": 4,
+  "new": 5,
   "releases_week": 9
  },
  "history": {
@@ -4849,6 +4871,7 @@
   "https://github.com/ollama/ollama/releases/tag/v0.40.24": "2026-12-18",
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5": "2026-12-18",
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb2steTZFMVExVDRNNlB0SEZCTjhjVEFHT3ZFbkdZWENTN1dWNjdTNUNTYzhXMDJNUVl1UnAzRlhZYWVoX19GSGVDQVRxb2VreUxkeW5IUXQxeWp3d3RMWmxaNnZCTWs0SkxERU5NVUpjNDBOSi1MOHhnajZNdFZpUDJWT2dwaWdFOVNnaVBST2FFMHJIc3NZckJZSmI?oc=5": "2026-12-18",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZnk2a1ZhU3FCOS12R0oxZU9pZnpadDJabXgzTjJSbmU0UWlpUkJwM19mOGJld3Nla3NYUUVtd3BmNFVsTnN0Wk5oTDZxRlA1dlhoQXk3c2pla084Z3owaklZN0U1TWVXN3VnVlVTdHZfeWpXcVVtWl9kUDg5UXdTUTBabHY4M01QREl3SGJZVFlJUlJXXzZjTThnLUVrOFlzSGJGUFhB?oc=5": "2026-12-18"
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZnk2a1ZhU3FCOS12R0oxZU9pZnpadDJabXgzTjJSbmU0UWlpUkJwM19mOGJld3Nla3NYUUVtd3BmNFVsTnN0Wk5oTDZxRlA1dlhoQXk3c2pla084Z3owaklZN0U1TWVXN3VnVlVTdHZfeWpXcVVtWl9kUDg5UXdTUTBabHY4M01QREl3SGJZVFlJUlJXXzZjTThnLUVrOFlzSGJGUFhB?oc=5": "2026-12-18",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXBWX0UzSDgxU2tDVktfLUZOU2NSYUJMUHo0akpkTkp3N3AzNzh1U0hGLUluNjlSbVZaU3BLRXRRSWxwbjlMcjVXY2dhS0ROeGs0Q2I4dGNnYjhySFprbmRLbE85Z0ExWnpDRkRWck9ESFRFSGhPdFVjamNBR2g3V1A4M3ZGWnUzOE05TUYxVFBtalJ1RlYw?oc=5": "2026-12-18"
  }
 }
