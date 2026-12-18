@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-18T19:07:15Z",
+ "generated_at": "2026-12-18T19:37:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "Carlsberg Polska - 222K",
+    "group": "alduin",
+    "date": "2026-12-18T20:17:55Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/alduin",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "[DISCLOSED]Shanghai Pharmaceuticals (SPH)",
     "group": "ransomhouse",
@@ -298,16 +308,6 @@
     "url": "https://www.ransomlook.io/company/bavajah/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "MCG Impianti Fumari",
-    "group": "bavacai",
-    "date": "2026-12-18T08:05:17Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bapahat/",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 193,
@@ -316,7 +316,7 @@
   "groups": [
    {
     "name": "bavacai",
-    "count": 77
+    "count": 76
    },
    {
     "name": "2027 dataleaks",
@@ -783,18 +783,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Une petite faim ? Vous pouvez commander à manger directement depuis Discord",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG0zQWJJYXIzcUtzN2xJNUlLOGEzQmZHbHR6MmV6dVpyc05DUEdxcDlaTUtCQ092WThTZ0dMdnpYUzdsZDZDWEdGN3FOU3lLTGliaWVTdWdoc0cyUWt6VDNERUFpMDI0VUcwZG1YaUIzU3hLOHQ2c21nRWV5eVU2dEV4ZVVGemFmNzBQMk50bFhBUTZTU3hhUTBKNzJ6SFdnNEZaZUwyT1o?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Gamewave",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -849,7 +840,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24282,
-    "pushed": "2026-12-18T18:23:09Z",
+    "pushed": "2026-12-18T19:20:53Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1057,7 +1048,7 @@
    "category": "IA locale",
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
-    "stars": 5501,
+    "stars": 5502,
     "pushed": "2026-12-17T22:40:24Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
@@ -1174,8 +1165,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190636,
-    "pushed": "2026-12-18T19:05:05Z",
+    "stars": 190637,
+    "pushed": "2026-12-18T19:21:09Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1211,6 +1202,15 @@
      "summary": "",
      "lang": "fr",
      "new": true
+    },
+    {
+     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
+     "date": "2026-12-10T18:50:37Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     },
     {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
@@ -1291,7 +1291,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157375,
-    "pushed": "2026-12-18T18:41:42Z",
+    "pushed": "2026-12-18T19:36:15Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1518,7 +1518,7 @@
      "new": false
     }
    ],
-   "news_count": 20,
+   "news_count": 19,
    "links": [
     {
      "label": "Site officiel",
@@ -1679,10 +1679,6 @@
        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHVWTXVLVXBERWJabk9LbU1SQ2lnNGotTGhVeVRDUW5XWTdVcExZZ3FRY3ozZzM2ajhpRmN1N0RuTTY0dTRNRnBmWjVGWThwQVdoRmtjWmVYMW1MeXFOdjIxRUpsVk50TnhkeWh1aEZwTHdTRTFFS2lsUERaY0NZbmY0UFlKR0RmZDBvNThkd0d3bUpwUGNWd0F0VTlFazNlSGRXZDlCUGlYdEVrTC0wS3R4T1lKbzZuRXlWUg?oc=5"
       },
       {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYeEdZUTlQN3Z1bXVmdy10YXdTN0FLcnFHQVd4c1Mwamw3UHlENnFqa084bVlkSXR3YUpuVE9kM3pwOWRyeVU2VDQ1T0VuT3RrWWFfYVNWX25RTlltVXhBYU1kcnlkWUhCMy1Db3MzbW5iSTRlVXdr?oc=5"
-      },
-      {
        "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUHI3cmRqN1VkNHpBTm1FWURYTE9Lc2RfaFowOXcxcTlUaXZybFByZUItR2NnNVVlaGVCXzZIRmlRYXFpSmFjSl9ibFNZSnFTVmpMLWViMEc2NEMtRGhkM2VoZmNCaEpjSDRDUXFScy12S2ZBVUE?oc=5"
       },
@@ -1823,6 +1819,10 @@
       },
       {
        "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFJ2VDZ3MWhBemV6SndPMTZwTUFIZnRWN3R6a0g3Z0RJYXJsVnNaR2xURllSX2ExT2Fra1ItUWdjb1FqUmx6VHZLQVFIYVlxeHFHeEluMmczLUdNY2RYOHRWNEt2dG53Nkg0S2xLdGxkU2VJa2x2NXJkM1VKM0l4VVRzb2ZZMS16N3pkSXMyQU9IbS14TlQySE5R?oc=5"
+      },
+      {
+       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTljcGt2ZGdkN3NNeG81dWpZSmtQQWk1YVFGUmpXY2hqcmNUSlBENkxiNnYtMTlXYnY2TVBHSHhubVUzVG05anpYUVd1MU15Vzl5VlFWcVBXUk9DWnFramY3cEFZVmE1S1k0SDlkOTRENTE2MEpqXzhfc21xMEdDNm1TdmlXdDJFLVFaNmg5enFvNzBDM3dhZl9B?oc=5"
       },
       {
@@ -1916,7 +1916,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
@@ -3091,6 +3091,10 @@
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0VvWnVBRll6RTRZMXJndS0xbTJkeWhsZHQ0Mzh5OTdrMzFkd2NYSnJxdXJVYmM5LTJKZ3NoU01WTXVCQjdnUm9tYUhqQzl0S1VuTndWSXFmUzh6dURvMnY0eHNKLUFMRW16WG5OS1h4UkxmdDI0Q2ZSMmdPQ3pfWmlTd3R6N0pPOG55anBTOFJMNHdDX0NFNzFUd1lfRlNZS2pXWA?oc=5"
       },
       {
+       "source": "App Developer Magazine",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVBkb29uOE5aRnAzU2RfTEcxRk5PNF9DWmZnS1V4d0ZxXzcybnJzTVlPRWpMYlc0TDdrbmd3bWhKaGVlV2VLZ2U5RHpheGpFaWZ3U1lCRGlIa1hEU2JKbVZfTzgxTURna0pjME9feklMaUQzMjkyc0FseTdRcW53bHQzcWNzOXJvYWROdFJtUzRUemt4X3ZaWmpRWHk?oc=5"
+      },
+      {
        "source": "MLQ.ai",
        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVpDYm9wTUZMb3hJc3pCTnEtaEYtNFZOVkFGS2JQM0twYXo0aVJMRHpCWHNHRnJ6MW01NkhEbXV2SXpiOHRleVA5bEJ4VFd6RFhLamVDTjVnVHZKcUFYemlzeVlGdU9RVUxrTE9wMGNIemI3ZU1oN1lXVWxGSzlDdkh1aFZwODhoRmllNGJiRQ?oc=5"
       },
@@ -3347,8 +3351,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41098,
-    "pushed": "2026-12-18T17:02:55Z",
+    "stars": 41099,
+    "pushed": "2026-12-18T19:17:53Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3437,7 +3441,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -3773,7 +3777,7 @@
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
     "stars": 5043,
-    "pushed": "2026-12-18T18:53:52Z",
+    "pushed": "2026-12-18T19:31:10Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
@@ -3943,6 +3947,10 @@
       {
        "source": "Gamereactor France",
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQW10UEdOYTluY3lWLUpNeTB4cXFpSEFrR3pKVVMzXzhtdllqQ1BORmN6dXIwMEhIRjFMQktudzdMRGFfWHd3RXY5bnlTR1FEdGxPXzNZNHFJdXRuNDd1RDNtSWQ2UEdTNjNWYmx2LVJVY080XzhKWEVRSjhYQm5fcGxselVjWW1tSlhYWmtXbjRnVVV0ZmVPQkZ4MXRWN2hzbWVKdHl3?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlLekNBb0ZGMmFwSlYyUy1yRElZM1NPQ2U0UFVmQ3FUaFR2b3hGMHZabHpQaXJ1cXIzYmRJZUJlRkh4RzFuTE5FQktEcjFvZjhKOExfbUQ3eHc2d1NLbENLZFgwa3o3TVhNQ05Fa01NTW9CUl9jV3FjMG1JZlhjQUYzcw?oc=5"
       },
       {
        "source": "Notebookcheck.fr",
