@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-18T19:37:14Z",
+ "generated_at": "2026-12-18T20:37:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "AidKit",
+    "group": "rhysida",
+    "date": "2026-12-18T21:19:26Z",
+    "country": null,
+    "sector": null,
+    "url": "archive.php?company=344",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Levitt-Safety",
+    "group": "rhysida",
+    "date": "2026-12-18T21:19:25Z",
+    "country": null,
+    "sector": null,
+    "url": "archive.php?company=347",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Carlsberg Polska - 222K",
     "group": "alduin",
@@ -288,26 +308,6 @@
     "url": "https://www.ransomlook.io/company/babanau/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Rumahduit property data export archive",
-    "group": "bavacai",
-    "date": "2026-12-18T08:05:19Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/baragat/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "NPrinting System Logs and Stock Reports",
-    "group": "bavacai",
-    "date": "2026-12-18T08:05:18Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bavajah/",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 193,
@@ -316,7 +316,7 @@
   "groups": [
    {
     "name": "bavacai",
-    "count": 76
+    "count": 74
    },
    {
     "name": "2027 dataleaks",
@@ -327,16 +327,16 @@
     "count": 14
    },
    {
+    "name": "rhysida",
+    "count": 6
+   },
+   {
     "name": "nightspire",
     "count": 6
    },
    {
     "name": "play",
     "count": 5
-   },
-   {
-    "name": "rhysida",
-    "count": 4
    },
    {
     "name": "vortex",
@@ -509,6 +509,130 @@
   ],
   "kev": [
    {
+    "id": "CVE-2026-152070",
+    "vendor": "Acronis",
+    "product": "Acronis Backup",
+    "name": "Acronis Backup Improper Authorization Vulnerability",
+    "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+    "added": "2026-12-18",
+    "due": "2027-01-01",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+    "epss": 0.0014,
+    "percentile": 0.03416,
+    "tech": null
+   },
+   {
+    "id": "CVE-2026-152079",
+    "vendor": "Acronis",
+    "product": "Acronis Backup",
+    "name": "Acronis Backup OS Command Injection Vulnerability",
+    "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+    "added": "2026-12-18",
+    "due": "2027-01-01",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+    "epss": 0.00818,
+    "percentile": 0.59009,
+    "tech": null
+   },
+   {
+    "id": "CVE-2026-146888",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+    "added": "2026-12-18",
+    "due": "2026-12-21",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+    "tech": null
+   },
+   {
+    "id": "CVE-2026-146879",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+    "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality…",
+    "added": "2026-12-18",
+    "due": "2026-12-21",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+    "tech": null
+   },
+   {
+    "id": "CVE-2026-146868",
+    "vendor": "Mitel",
+    "product": "MiCollab and MiVoice",
+    "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker…",
+    "added": "2026-12-18",
+    "due": "2026-12-21",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+    "tech": null
+   },
+   {
+    "id": "CVE-2026-146859",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within…",
+    "added": "2026-12-18",
+    "due": "2026-12-21",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+    "tech": null
+   },
+   {
+    "id": "CVE-2026-146857",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab SQL Injection Vulnerability",
+    "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to…",
+    "added": "2026-12-18",
+    "due": "2026-12-21",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+    "tech": null
+   },
+   {
+    "id": "CVE-2026-155117",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+    "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper…",
+    "added": "2026-12-18",
+    "due": "2026-12-21",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+    "tech": null
+   },
+   {
+    "id": "CVE-2026-155111",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+    "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content…",
+    "added": "2026-12-18",
+    "due": "2026-12-21",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+    "tech": null
+   },
+   {
+    "id": "CVE-2026-155112",
+    "vendor": "Mitel",
+    "product": "MiCollab",
+    "name": "Mitel MiCollab OS Command Injection Vulnerability",
+    "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to…",
+    "added": "2026-12-18",
+    "due": "2026-12-21",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+    "tech": null
+   },
+   {
     "id": "CVE-2026-151754",
     "vendor": "Barracuda Networks",
     "product": "Email Security Gateway (ESG)",
@@ -576,146 +700,6 @@
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
     "epss": 0.028,
     "percentile": 0.87204,
-    "tech": null
-   },
-   {
-    "id": "CVE-2024-3157",
-    "vendor": "Google",
-    "product": "Chromium",
-    "name": "Google Chromium Out-of-Bounds Write Vulnerability",
-    "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This…",
-    "added": "2026-12-16",
-    "due": "2026-12-30",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-    "epss": 0.01849,
-    "percentile": 0.8023,
-    "tech": null
-   },
-   {
-    "id": "CVE-2026-120017",
-    "vendor": "SAP",
-    "product": "NetWeaver AS ABAP and ABAP Platform",
-    "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-    "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users,…",
-    "added": "2026-12-16",
-    "due": "2026-12-19",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-    "epss": 0.0108,
-    "percentile": 0.66842,
-    "tech": null
-   },
-   {
-    "id": "CVE-2025-29927",
-    "vendor": "Vercel",
-    "product": "Next.js",
-    "name": "Vercel Next.js Improper Authorization Vulnerability",
-    "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to…",
-    "added": "2026-12-16",
-    "due": "2026-12-19",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-    "epss": 0.99484,
-    "percentile": 0.99944,
-    "tech": null
-   },
-   {
-    "id": "CVE-2026-86934",
-    "vendor": "Claris",
-    "product": "FileMaker Server",
-    "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-    "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing…",
-    "added": "2026-12-16",
-    "due": "2026-12-19",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-    "epss": 0.10476,
-    "percentile": 0.95971,
-    "tech": null
-   },
-   {
-    "id": "CVE-2026-58072",
-    "vendor": "Veeam",
-    "product": "Service Provider Console",
-    "name": "Veeam Service Provider Console Path Traversal Vulnerability",
-    "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
-    "added": "2026-12-16",
-    "due": "2026-12-19",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-    "epss": 0.01444,
-    "percentile": 0.74671,
-    "tech": null
-   },
-   {
-    "id": "CVE-2026-58073",
-    "vendor": "Veeam",
-    "product": "Service Provider Console",
-    "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-    "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
-    "added": "2026-12-16",
-    "due": "2026-12-19",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-    "epss": 0.0163,
-    "percentile": 0.77521,
-    "tech": null
-   },
-   {
-    "id": "CVE-2026-41225",
-    "vendor": "F5",
-    "product": "BIG-IP",
-    "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-    "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
-    "added": "2026-12-16",
-    "due": "2026-12-19",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-    "epss": 0.0086,
-    "percentile": 0.60328,
-    "tech": null
-   },
-   {
-    "id": "CVE-2025-54249",
-    "vendor": "Adobe",
-    "product": "Experience Manager",
-    "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-    "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
-    "added": "2026-12-16",
-    "due": "2026-12-30",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
-    "epss": 0.25785,
-    "percentile": 0.98061,
-    "tech": null
-   },
-   {
-    "id": "CVE-2025-4576",
-    "vendor": "Liferay",
-    "product": "Portal and DXP",
-    "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-    "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script…",
-    "added": "2026-12-16",
-    "due": "2026-12-19",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
-    "epss": 0.03507,
-    "percentile": 0.89779,
-    "tech": null
-   },
-   {
-    "id": "CVE-2025-4123",
-    "vendor": "Grafana",
-    "product": "Grafana",
-    "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-    "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript…",
-    "added": "2026-12-16",
-    "due": "2026-12-30",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-    "epss": 0.98702,
-    "percentile": 0.99925,
     "tech": null
    }
   ]
@@ -839,8 +823,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24282,
-    "pushed": "2026-12-18T19:20:53Z",
+    "stars": 24285,
+    "pushed": "2026-12-18T20:20:53Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1165,8 +1149,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190637,
-    "pushed": "2026-12-18T19:21:09Z",
+    "stars": 190644,
+    "pushed": "2026-12-18T19:42:29Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1290,8 +1274,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157375,
-    "pushed": "2026-12-18T19:36:15Z",
+    "stars": 157374,
+    "pushed": "2026-12-18T20:31:01Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1318,18 +1302,8 @@
      "new": false
     }
    ],
-   "news": [
-    {
-     "title": "Langflow OSS 1.13.1 Fixes 29 CVEs Including Unauthenticated RCE CVE-2026-120068: Update Now",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjVJOG1VYzZuNzJac2xvcUE0NVRhODlNRWlnQTVURU5vYlVkWFRycFBwZnBSYkdsMDRTdDdwQzhRcV9WSWF2eE9BbHh5WVgwbzB2WmdvZHhGQ05NQzZYMkZrbGxsTmFfczFQU3JleW9LZVdmU2lXanRTV1hnZUVNTVFWVmdUaFFtY2s4SGRkQl9fdVRiRVZPekM0aHhyeUs4bUhCb2NYYVF2azlXYWN2LU9oeUR1Qnp3WGo0?oc=5",
-     "date": "2026-12-03T07:04:14Z",
-     "source": "Rescana",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    }
-   ],
-   "news_count": 1,
+   "news": [],
+   "news_count": 0,
    "links": [
     {
      "label": "Site officiel",
@@ -1434,7 +1408,7 @@
    "repo": "moby/moby",
    "repo_meta": {
     "stars": 72403,
-    "pushed": "2026-12-18T19:02:59Z",
+    "pushed": "2026-12-18T20:13:03Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
    },
@@ -1518,7 +1492,7 @@
      "new": false
     }
    ],
-   "news_count": 19,
+   "news_count": 20,
    "links": [
     {
      "label": "Site officiel",
@@ -1679,6 +1653,10 @@
        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHVWTXVLVXBERWJabk9LbU1SQ2lnNGotTGhVeVRDUW5XWTdVcExZZ3FRY3ozZzM2ajhpRmN1N0RuTTY0dTRNRnBmWjVGWThwQVdoRmtjWmVYMW1MeXFOdjIxRUpsVk50TnhkeWh1aEZwTHdTRTFFS2lsUERaY0NZbmY0UFlKR0RmZDBvNThkd0d3bUpwUGNWd0F0VTlFazNlSGRXZDlCUGlYdEVrTC0wS3R4T1lKbzZuRXlWUg?oc=5"
       },
       {
+       "source": "TechRitual",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYeEdZUTlQN3Z1bXVmdy10YXdTN0FLcnFHQVd4c1Mwamw3UHlENnFqa084bVlkSXR3YUpuVE9kM3pwOWRyeVU2VDQ1T0VuT3RrWWFfYVNWX25RTlltVXhBYU1kcnlkWUhCMy1Db3MzbW5iSTRlVXdr?oc=5"
+      },
+      {
        "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUHI3cmRqN1VkNHpBTm1FWURYTE9Lc2RfaFowOXcxcTlUaXZybFByZUItR2NnNVVlaGVCXzZIRmlRYXFpSmFjSl9ibFNZSnFTVmpMLWViMEc2NEMtRGhkM2VoZmNCaEpjSDRDUXFScy12S2ZBVUE?oc=5"
       },
@@ -1731,6 +1709,14 @@
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEJSYWxiODVsVDdPejE1akVmdWt1TkVXVTNTa3pjQ1c1eF9jTWRQWlJEVkg3NmhwSXJrMHVYNm0zOE0xTVZ1TW1lMzBYOVRZUEowYVQyX0N6VzU1eV9DMUdnOVg1TmJWQW9LOWZ3cy1jbXh3N1RVSnN2RHVXcEJzdmJCUklOTU9NckdNM0NDTDJaTFpsT2kxS3B6RQ?oc=5"
       },
       {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96YXhLOTN1MmVSQ1FsWUMwU0pHVDNjM2J6SmFST0RhVkFiM3BQZ3dPYThkS2pCQ1Q5NDBOMEFvcVlRZVNORElROWxmM2w4eDdmQUR4N2xrWGxxZHB6QTZBZ1BHcUxFXzRiZFRnaExsZWgteFJLdzFULTBEWk90Q28?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnBQREFfeDViTS1RWU5tN3ZpbURiaTBtYkRpWmRkMjc2bExYQlRWNnhKbVYtaVpFQUZkR0VfVGJVNHpjVUJBM3QzU1hKV3BvQlFSdUxESUJ0dGt5cHd3c0JJdWJ1bU1McmF6RENibFdIWEhqQXluNVk0aElCU0I0eVJaSDFjcjBYTVRudQ?oc=5"
+      },
+      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaS1lTm5sM0d1R2czeFFmVkpLcGZoNFRjZkNTQmJSNUNUR2R2bUt2Vml1TGl6NHhEN3JuNUNLbkhtYzl2RU1pMWdSLXhnOTRERlFYdEhMdVJkM2JDdFZkTmdBME8wQ2diVFgtS1NGUzFLWWdPVm9vbmpsUGt5LURHLWhOdTQ1M3pnUVhCWFBwQ1FiT1h5eVE?oc=5"
       },
@@ -1755,12 +1741,40 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWpRbENET01jNHdkWDBYSVBVVTFWdmtVYWhmRFR5MWJscjZGc3VIbFlkWld6aC03OU9lU0wzSmN6TWVwcVc5Mm16YUJCOUNaTjRpdk1fb1NSclItSVBkbDQzNzlPV0g2RjNJeGNhalBKb3VBbGllYktiTUwzSjBxbC12N1BOM3BwMTNUdGQtd0drTVBRWmRGcw?oc=5"
       },
       {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODRhYmg4SEF2d3JPaldyRFpURDZZZVBUamxFZ0N0VjhlY0ZtcEVOUVdsSW1FaVhEYVE3bHdhM3ZreG45ZXllbmxJOXBMelhmWVJWMUcxS2VQTGpMX1VuN1U4bUhlLVF1eEd6clM0QmVHV29RZjlyUDNweXFiUmVtSlRwUUsyRGRxRWx3RmRn?oc=5"
+      },
+      {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeXhwZE1LSmNMWHhKY3pUd3Q5SW9FdU1OODJvQU14aFh0SzFiZXN5QzZBcnEyYWN2eDdkN1lqZnpWUTA5SUU5anl4TFhjUnhtUFFUYXB1RUtGOGs2SWphOGpncGpUT1JjUVF2ZUx5UG54ZWNDODBFR2gtN0VRSjVhc0dUSQ?oc=5"
       },
       {
+       "source": "GIGAZINE",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRWxDV1dxNmdub0p2aG9qOXptUXMxX3FDWUJaWFJCNk1YVm9uMHl6OVlQWUx1YXVzdjJrN2RDSnUwLUJRQXVodGRydjlCeVk5NW5WdE51MjdqOXNBaDVPOWszZDJoOFF4NjlUSVdkYTVEcGl1Z0JiT21qOEdpQThiSEVqbw?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdFE5UFdVdGNjUFlPUU9QZExwbnRqdU9vdzBoMkJWMWpDdkhLUklCRTZFSVlGSHQ4aFRyazhURDVZb2NwUHRVU3E2eWpWcktFLWlvM2p6aF9YY2t1aXNNbk1LUjNjdmJ1T1dQVnA3cndDSzlSUFFtZk9lVmtWSHhxLUpGMTNkN3F0TjFkN3pTc3o?oc=5"
+      },
+      {
+       "source": "GIGAZINE",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6aFF4UlBoN2pXdnF2N2pUUlBrZUJ0RjdHdV9jbzNweDUzV0JEN1RranU4RUpGLUZqeW95Zms5MG90UGRFMzlUYmhnUGFFOFJEWXhxQUlWTjBqN3JwdDcyUA?oc=5"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnA3ZVJkWUNLTTN6a3BPVjNaTHRqZ3Q1X0ZYcno0aldXVUhERzJ5LUdtLUdwY0xXR3puaVY5a0Q3NTNjVHRtT1YyN3JCN05fT3BsR29VcWdiRjdUTFhOSkFqRkdMYVUwMGc0MHc3TTlnWFVyMmV3V3AzaWFTX0hZWDFSUDhKVXZ2M0QxamdzNlZlZVVKeWpiTThDdlcwbUlpcDlNVER5a2pfRDRfOVpOZC1IYTg4bGlJNTFVS093?oc=5"
+      },
+      {
+       "source": "GoodTechInfo",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OZ0Q0dnd4VHVSYS1rUXZmN2wyTzJ0YVJYNTBJdmFvbEw2cnp5QnFyWmRwQ1pWenJmR21LdDVzV1J5WjIzU0lZUDFXUldWcU56emllX2dRZndmeGpmcUhLME1IRE9HSTRnbnBEeTBXcXhiVnpxNldBSFlB?oc=5"
+      },
+      {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90YkZtMkJ6VE95Q2dDamw0RGgxZ3YxWXJYWXAtWVpDNTZvdWUtMUFvSGRUVEV1b3M1R3pYbWRaQ2hzVU9nLUxBMEVnZEFtUWtacVNOVmFHSW9lS2lMcWdxRDNmR01POFMweEZnRVNPNkZzTExHTGtlQUFaSQ?oc=5"
+      },
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaE5rQUowalBJeG5fU3d2TlpyRFRvUFNZbzFudW9ubkJpYTg1aFpydVctSVhUSnB1U1NDVXZYNjUyY2k2em1FOTA5cGhwOThrbHgwbEZjWEVvdHQ1azVvbzlWc1NyMGo0UlJHeFBXZWV6UXJZeHpHUGZ5ckFobGZUUHVNTks4RUZPMTVVdTV5XzI4ZUMyWGJWOWdGTXE0djEzSGZsLUlZOThmazVOU2N2YVNB?oc=5"
       }
      ],
      "new": true
@@ -1816,10 +1830,6 @@
       {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGlNZGJsZzA1eEtINHdxdHBPWmlzSnNhcHRYN1hnOXIyRC1ZRGZHQUJlSzNzb1llcXhyRXh5dmNfa2Rka242R2tzUDdfVVpwT1RFNjZxVlRqNWxpRDR4ckVSTUgzZlhILVpNN1RTYlFtVGpGOUlFQzNvRGNwWUhXZ21PSEw4T2gySC10cURxeVl3STFUX1VN?oc=5"
-      },
-      {
-       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFJ2VDZ3MWhBemV6SndPMTZwTUFIZnRWN3R6a0g3Z0RJYXJsVnNaR2xURllSX2ExT2Fra1ItUWdjb1FqUmx6VHZLQVFIYVlxeHFHeEluMmczLUdNY2RYOHRWNEt2dG53Nkg0S2xLdGxkU2VJa2x2NXJkM1VKM0l4VVRzb2ZZMS16N3pkSXMyQU9IbS14TlQySE5R?oc=5"
       },
       {
        "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
@@ -1916,7 +1926,7 @@
      "new": false
     }
    ],
-   "news_count": 29,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -3297,7 +3307,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47020,
+    "stars": 47026,
     "pushed": "2026-12-18T14:47:41Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3351,7 +3361,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41099,
+    "stars": 41101,
     "pushed": "2026-12-18T19:17:53Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3441,7 +3451,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -3585,8 +3595,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24526,
-    "pushed": "2026-12-18T17:18:38Z",
+    "stars": 24527,
+    "pushed": "2026-12-18T20:10:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3641,6 +3651,15 @@
      "new": false
     },
     {
+     "title": "What is Basic Attention Token (BAT)? | Brave's BAT Guide",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdHhBb0ppX2I4cW1rWmRnMVZhejdGaC1UUXNHWUhGVmdHR1hSN01MWlQ5d2xLTW5rV3ZMQTRUQVpqSGR4X2hFYVFjUFlxcHBJcGt3SVZZdXhyYThDLVBQaTBTZW5sUGZjbWtaZG81RlhLMXZhVWtiRjlqdUExRlV4S2dBLW5YdldDTk1Yb1gtQkhXaWNONjlWZXpXUGJGZ0Nla25VRA?oc=5",
+     "date": "2026-11-22T08:00:00Z",
+     "source": "Bitcoin.com",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "Building a Market Research Agent with Brave Search MCP and AWS Bedrock AgentCore",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OUElUSlYtQ1RwR2REUlM5YUEzWl9yc21nU1FhbEsycXVIeEtWb3NBcGV6OGhtV0FaUEZxdHBjY0RKcW15aDVqVURCNUZZZTZiSzQtWGJGRTNUWXR3cWlhNE5tZFpUNnB0UGc?oc=5",
      "date": "2026-11-19T08:00:00Z",
@@ -3650,7 +3669,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3661,7 +3680,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3680,7 +3699,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7887,
-    "pushed": "2026-12-18T18:58:14Z",
+    "pushed": "2026-12-18T20:12:32Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3777,7 +3796,7 @@
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
     "stars": 5043,
-    "pushed": "2026-12-18T19:31:10Z",
+    "pushed": "2026-12-18T19:59:49Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
@@ -4066,7 +4085,7 @@
   "exploited": 2,
   "cves_critical": 24,
   "news": 84,
-  "new": 8,
+  "new": 9,
   "releases_week": 9
  },
  "history": {
@@ -5081,6 +5100,7 @@
   "https://ubuntu.com//blog/introducing-ubuntu-images-optimized-for-google-cloud-accelerator-optimized-machine-family-powered-by-nvidia-gpus": "2026-12-18",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/": "2026-12-18",
   "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/": "2026-12-18",
-  "https://github.com/brave/brave-browser/releases/tag/v1.101.67": "2026-12-18"
+  "https://github.com/brave/brave-browser/releases/tag/v1.101.67": "2026-12-18",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdHhBb0ppX2I4cW1rWmRnMVZhejdGaC1UUXNHWUhGVmdHR1hSN01MWlQ5d2xLTW5rV3ZMQTRUQVpqSGR4X2hFYVFjUFlxcHBJcGt3SVZZdXhyYThDLVBQaTBTZW5sUGZjbWtaZG81RlhLMXZhVWtiRjlqdUExRlV4S2dBLW5YdldDTk1Yb1gtQkhXaWNONjlWZXpXUGJGZ0Nla25VRA?oc=5": "2026-12-18"
  }
 }
