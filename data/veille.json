@@ -1,17 +1,7 @@
 {
- "generated_at": "2026-12-18T14:37:12Z",
+ "generated_at": "2026-12-18T15:07:16Z",
  "threats": {
   "posts": [
-   {
-    "title": "Response regarding the recent CloudSEK article",
-    "group": "whitearmor",
-    "date": "2026-12-18T12:15:07Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/post/response-regarding-the-recent-cloudsek-article",
-    "france": false,
-    "source": "RansomLook"
-   },
    {
     "title": "I****p",
     "group": "payoutsking",
@@ -61,6 +51,17 @@
     "url": "https://www.ransomlook.io/company/bakaqah/",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Response regarding the recent CloudSEK article",
+    "group": "Whitearmor",
+    "date": "2026-12-18T10:38:59Z",
+    "country": null,
+    "sector": "Not Found",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/UmVzcG9uc2UgcmVnYXJkaW5nIHRoZSByZWNlbnQgQ2xvdWRTRUsgYXJ0aWNsZUBXaGl0ZWFybW9y",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Shelby County, Indiana",
@@ -307,9 +308,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 189,
+  "week_total": 188,
   "week_capped": true,
-  "sample": 189,
+  "sample": 188,
   "groups": [
    {
     "name": "bavacai",
@@ -317,7 +318,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 34
+    "count": 33
    },
    {
     "name": "medusalocker",
@@ -384,11 +385,92 @@
   ],
   "news": [
    {
+    "title": "Passage du Désir : les achats intimes de ses clients exposés après une cyberattaque",
+    "url": "https://www.cyberattaque.org/passage-du-desir-les-achats-intimes-de-ses-clients-exposes-apres-une-cyberattaque/",
+    "date": "2026-12-18T14:48:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "La cyberattaque mondiale qui frappe actuellement de nombreuses enseignes prend une dimension particulièrement préoccupante pour les clients de... L’article Passage du Désir : les achats intimes de ses clients exposés…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Digital Forensics: Analyzing Chrome Artifacts with ForensiX",
+    "url": "https://hackers-arise.com/digital-forensics-analyzing-chrome-artifacts-with-forensix/",
+    "date": "2026-12-18T14:40:40Z",
+    "source": "Hackers-Arise",
+    "summary": "ForensiX can help you investigate Google Chrome artifacts faster and easier The post Digital Forensics: Analyzing Chrome Artifacts with ForensiX first appeared on Hackers Arise .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "IKEA : une cyberattaque mondiale menace les données de ses clients",
+    "url": "https://www.cyberattaque.org/ikea-une-cyberattaque-mondiale-menace-les-donnees-de-ses-clients/",
+    "date": "2026-12-18T12:00:22Z",
+    "source": "Cyberattaque.org",
+    "summary": "Enquête exclusive de Cyberattaque.org. La cyberattaque visant Yotpo, l’un des principaux prestataires mondiaux de gestion des avis clients,... L’article IKEA : une cyberattaque mondiale menace les données de ses…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Cyberattaque au ministère de la Santé : des signalements sensibles exposés",
+    "url": "https://www.cyberattaque.org/cyberattaque-au-ministere-de-la-sante-des-signalements-sensibles-exposes/",
+    "date": "2026-12-18T11:40:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Ce sont désormais les informations confiées par les citoyens aux services publics dans le cadre de réclamations et... L’article Cyberattaque au ministère de la Santé : des signalements sensibles exposés est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "alwaysdata : l’intégralité des données hébergées exposée après une cyberattaque",
+    "url": "https://www.cyberattaque.org/alwaysdata-lintegralite-des-donnees-hebergees-exposee-apres-une-cyberattaque/",
+    "date": "2026-12-18T11:24:18Z",
+    "source": "Cyberattaque.org",
+    "summary": "C’est un scénario particulièrement redouté dans le secteur de l’hébergement web. L’hébergeur français alwaysdata confirme ce vendredi 18... L’article alwaysdata : l’intégralité des données hébergées exposée après une…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Leocare : les données personnelles de ses assurés dérobés lors d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/leocare-les-donnees-personnelles-de-ses-assures-derobes-lors-dune-cyberattaque/",
+    "date": "2026-12-18T11:05:36Z",
+    "source": "Cyberattaque.org",
+    "summary": "La néo-assurance française Leocare confirme avoir été victime d’une cyberattaque ayant entraîné le vol de données personnelles et... L’article Leocare : les données personnelles de ses assurés dérobés lors d’une…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
     "url": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
     "date": "2026-12-18T10:06:09Z",
     "source": "Zataz",
     "summary": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Cyberattaque au Club Med : les hackers exploitent déjà les données de réservation des clients",
+    "url": "https://www.cyberattaque.org/cyberattaque-au-club-med-les-hackers-exploitent-deja-les-donnees-de-reservation-des-clients/",
+    "date": "2026-12-18T08:17:23Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les cybercriminels connaissent déjà la destination, les dates et les références des prochaines vacances de certains clients du... L’article Cyberattaque au Club Med : les hackers exploitent déjà les données de…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Enseignement catholique : des milliers de CV et diplômes en fuite",
+    "url": "https://www.cyberattaque.org/enseignement-catholique-des-milliers-de-cv-et-diplomes-en-fuite/",
+    "date": "2026-12-18T06:13:18Z",
+    "source": "Cyberattaque.org",
+    "summary": "L’Enseignement catholique français est visé par une revendication de fuite de données publiée le 17 décembre 2026 sur... L’article Enseignement catholique : des milliers de CV et diplômes en fuite est apparu en premier…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Laboratoires Texinfine : près de 28 000 comptes clients en fuite après une cyberattaque",
+    "url": "https://www.cyberattaque.org/laboratoires-texinfine-pres-de-28-000-comptes-clients-en-fuite-apres-une-cyberattaque/",
+    "date": "2026-12-18T05:01:38Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le hacker Chimera a diffusé ce vendredi 18 décembre 2026 une importante base de données attribuée aux laboratoires... L’article Laboratoires Texinfine : près de 28 000 comptes clients en fuite après une cyberattaque…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -402,119 +484,38 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Les commandes des clients de Bonsoirs exposées dans une fuite de données",
+    "url": "https://www.cyberattaque.org/les-commandes-des-clients-de-bonsoirs-exposees-dans-une-fuite-de-donnees/",
+    "date": "2026-12-17T20:08:06Z",
+    "source": "Cyberattaque.org",
+    "summary": "La cyberattaque visant Yotpo continue de faire de nouvelles victimes parmi les enseignes françaises. Bonsoirs, marque spécialisée dans... L’article Les commandes des clients de Bonsoirs exposées dans une fuite de…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "AlphaTango : un pirate revendique la fuite de 1,7 million de données liées aux drones français",
+    "url": "https://www.cyberattaque.org/alpha-tango-aviation-civile-un-pirate-revendique-la-fuite-de-17-million-de-donnees-liees-aux-drones-francais/",
+    "date": "2026-12-17T17:40:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Des identités, des coordonnées, des dates de naissance, des numéros de série d’aéronefs et plus de 110 000... L’article AlphaTango : un pirate revendique la fuite de 1,7 million de données liées aux drones français est…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Ledger : les commandes de ses clients en fuite après une cyberattaque",
+    "url": "https://www.cyberattaque.org/ledger-les-commandes-de-ses-clients-en-fuite-apres-une-cyberattaque/",
+    "date": "2026-12-17T17:33:03Z",
+    "source": "Cyberattaque.org",
+    "summary": "À seulement trois jours d’intervalle, deux des plus grands fabricants de portefeuilles matériels pour cryptomonnaies confirment une fuite... L’article Ledger : les commandes de ses clients en fuite après une…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
     "url": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
     "date": "2026-12-17T17:08:28Z",
     "source": "Zataz",
     "summary": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises. Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
-    "url": "https://www.zataz.com/nis2-victimes-cyberattaques/",
-    "date": "2026-12-17T16:28:19Z",
-    "source": "Zataz",
-    "summary": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Scanner: Building Network Topology with Scanopy",
-    "url": "https://hackers-arise.com/scanner-building-network-topology-with-scanopy/",
-    "date": "2026-12-17T15:08:39Z",
-    "source": "Hackers-Arise",
-    "summary": "Scanopy automatically maps network infrastructure and visualizes network topology across physical, logical, and application layers. The post Scanner: Building Network Topology with Scanopy first appeared on Hackers…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Ce que l’IA change dans le métier d’expert en cybersécurité",
-    "url": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
-    "date": "2026-12-17T15:00:09Z",
-    "source": "Zataz",
-    "summary": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences. Cet article Ce que l’IA change dans le métier d’expert en cybersécurité est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vestiaire Collective : fuite de données d’anciens clients",
-    "url": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
-    "date": "2026-12-17T13:34:28Z",
-    "source": "Zataz",
-    "summary": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs. Cet article Vestiaire Collective : fuite de données d’anciens clients est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
-    "date": "2026-12-17T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
-    "date": "2026-12-17T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Keycloak (17 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
-    "date": "2026-12-17T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
-    "date": "2026-12-17T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
-    "date": "2026-12-17T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
-    "date": "2026-12-17T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure Firewall Adaptive Security Appliance (ASA) et de Secure…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Command and Control (C2): Nukerat – C2 for Advanced Red Team Operations",
-    "url": "https://hackers-arise.com/command-and-control-c2-nukerat-c2-for-advanced-red-team-operations/",
-    "date": "2026-12-16T15:33:45Z",
-    "source": "Hackers-Arise",
-    "summary": "We covered Nukerat, a new Command and Control (C2) framework featuring BOFs, AI assistance, and an MCP server. The post Command and Control (C2): Nukerat – C2 for Advanced Red Team Operations first appeared on Hackers…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
-    "date": "2026-12-16T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -795,18 +796,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Une petite faim ? Vous pouvez commander à manger directement depuis Discord",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNG0zQWJJYXIzcUtzN2xJNUlLOGEzQmZHbHR6MmV6dVpyc05DUEdxcDlaTUtCQ092WThTZ0dMdnpYUzdsZDZDWEdGN3FOU3lLTGliaWVTdWdoc0cyUWt6VDNERUFpMDI0VUcwZG1YaUIzU3hLOHQ2c21nRWV5eVU2dEV4ZVVGemFmNzBQMk50bFhBUTZTU3hhUTBKNzJ6SFdnNEZaZUwyT1o?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Gamewave",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -860,7 +852,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24276,
+    "stars": 24277,
     "pushed": "2026-12-18T14:21:37Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1186,8 +1178,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190608,
-    "pushed": "2026-12-18T13:26:27Z",
+    "stars": 190612,
+    "pushed": "2026-12-18T14:40:17Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1222,12 +1214,6 @@
      "source": "Pasquale Pillitteri",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDdwb3Z5bmJFX25RZjc1bEpiLWVfT250RGl3Y0x2Q1VJX2pzYUxIR0JjbDZfbzVORkVxQm1qODlfc0tpQmJtNGNONll6WWhIbndzVzlQdFZHSU9DTEpvWmxNQXFyT0RzeEtra3Q2SEx4bE90Q3BfRjNuYTNjeEdWNDBVUDNLY2c?oc=5"
-      }
-     ],
      "new": true
     },
     {
@@ -1288,7 +1274,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1450,7 +1436,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72401,
+    "stars": 72402,
     "pushed": "2026-12-18T14:04:49Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1873,7 +1859,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2241,13 +2227,13 @@
      "new": false
     },
     {
-     "title": "Faille Linux CVE-2026-52910 : paquets Ubuntu corrigés",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZk92Y29UVjVHdVl1aktPT0xmeEhLdko3UjdzRzEyTHBWYzhJbG1xQ1lpWThEa2ctQkJxc3FQWFZzU0dCZkhzZXdXQlM2N1VhR1ZYeHFvZEc4WGRBSEhaNHBFTlBpSVg1OTUxX2M5bnIySkhlTEVwcVRFUkdGVExueTlHOGh0SHVmQ003NFpiYVFfeEVw?oc=5",
-     "date": "2026-12-16T18:25:36Z",
-     "source": "NeoTeo",
-     "summary": "",
-     "lang": "fr",
-     "new": false
+     "title": "Introducing Ubuntu images optimized for Google Cloud Accelerator-optimized machine family, powered by NVIDIA GPUs",
+     "url": "https://ubuntu.com//blog/introducing-ubuntu-images-optimized-for-google-cloud-accelerator-optimized-machine-family-powered-by-nvidia-gpus",
+     "date": "2026-12-16T16:45:26Z",
+     "source": "ubuntu.com",
+     "summary": "New optimized Ubuntu images for next-generation Google Cloud GPU infrastructure. The combination of Ubuntu Accelerator-optimized OS and Google Cloud Accelerator-optimized VMs delivers breakthrough computing power and…",
+     "official": true,
+     "new": true
     },
     {
      "title": "Ubuntu Summit 26.10 is a wrap. Here’s to 27.04!",
@@ -2285,7 +2271,7 @@
      "url": "https://ubuntu.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2968,6 +2954,10 @@
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0VvWnVBRll6RTRZMXJndS0xbTJkeWhsZHQ0Mzh5OTdrMzFkd2NYSnJxdXJVYmM5LTJKZ3NoU01WTXVCQjdnUm9tYUhqQzl0S1VuTndWSXFmUzh6dURvMnY0eHNKLUFMRW16WG5OS1h4UkxmdDI0Q2ZSMmdPQ3pfWmlTd3R6N0pPOG55anBTOFJMNHdDX0NFNzFUd1lfRlNZS2pXWA?oc=5"
       },
       {
+       "source": "App Developer Magazine",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVBkb29uOE5aRnAzU2RfTEcxRk5PNF9DWmZnS1V4d0ZxXzcybnJzTVlPRWpMYlc0TDdrbmd3bWhKaGVlV2VLZ2U5RHpheGpFaWZ3U1lCRGlIa1hEU2JKbVZfTzgxTURna0pjME9feklMaUQzMjkyc0FseTdRcW53bHQzcWNzOXJvYWROdFJtUzRUemt4X3ZaWmpRWHk?oc=5"
+      },
+      {
        "source": "MLQ.ai",
        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVpDYm9wTUZMb3hJc3pCTnEtaEYtNFZOVkFGS2JQM0twYXo0aVJMRHpCWHNHRnJ6MW01NkhEbXV2SXpiOHRleVA5bEJ4VFd6RFhLamVDTjVnVHZKcUFYemlzeVlGdU9RVUxrTE9wMGNIemI3ZU1oN1lXVWxGSzlDdkh1aFZwODhoRmllNGJiRQ?oc=5"
       },
@@ -3034,7 +3024,7 @@
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
     "stars": 27785,
-    "pushed": "2026-12-18T14:27:28Z",
+    "pushed": "2026-12-18T14:59:03Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
    },
@@ -3171,7 +3161,7 @@
    "repo": "juanfont/headscale",
    "repo_meta": {
     "stars": 47015,
-    "pushed": "2026-12-18T12:07:02Z",
+    "pushed": "2026-12-18T14:47:41Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
    },
@@ -3224,8 +3214,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41087,
-    "pushed": "2026-12-18T05:11:37Z",
+    "stars": 41089,
+    "pushed": "2026-12-18T15:03:47Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3546,7 +3536,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7887,
-    "pushed": "2026-12-18T14:31:43Z",
+    "pushed": "2026-12-18T15:06:50Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3807,10 +3797,6 @@
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQW10UEdOYTluY3lWLUpNeTB4cXFpSEFrR3pKVVMzXzhtdllqQ1BORmN6dXIwMEhIRjFMQktudzdMRGFfWHd3RXY5bnlTR1FEdGxPXzNZNHFJdXRuNDd1RDNtSWQ2UEdTNjNWYmx2LVJVY080XzhKWEVRSjhYQm5fcGxselVjWW1tSlhYWmtXbjRnVVV0ZmVPQkZ4MXRWN2hzbWVKdHl3?oc=5"
       },
       {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlLekNBb0ZGMmFwSlYyUy1yRElZM1NPQ2U0UFVmQ3FUaFR2b3hGMHZabHpQaXJ1cXIzYmRJZUJlRkh4RzFuTE5FQktEcjFvZjhKOExfbUQ3eHc2d1NLbENLZFgwa3o3TVhNQ05Fa01NTW9CUl9jV3FjMG1JZlhjQUYzcw?oc=5"
-      },
-      {
        "source": "jeu.video",
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NeENXN3NCZ2lTcTVqUEVGRzFpMkl1MUV1S25LeGY0Wnc0T3pwN0pPRDljcDQ0UFZwNmR6OUxEYWJCdm9EMk1Rc0kzVVg0TE1OYTBxejBaMUZUSVpPbWtIRkdRSQ?oc=5"
       },
@@ -3919,8 +3905,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 83,
-  "new": 5,
+  "news": 82,
+  "new": 6,
   "releases_week": 9
  },
  "history": {
@@ -4931,6 +4917,7 @@
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb2steTZFMVExVDRNNlB0SEZCTjhjVEFHT3ZFbkdZWENTN1dWNjdTNUNTYzhXMDJNUVl1UnAzRlhZYWVoX19GSGVDQVRxb2VreUxkeW5IUXQxeWp3d3RMWmxaNnZCTWs0SkxERU5NVUpjNDBOSi1MOHhnajZNdFZpUDJWT2dwaWdFOVNnaVBST2FFMHJIc3NZckJZSmI?oc=5": "2026-12-18",
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZnk2a1ZhU3FCOS12R0oxZU9pZnpadDJabXgzTjJSbmU0UWlpUkJwM19mOGJld3Nla3NYUUVtd3BmNFVsTnN0Wk5oTDZxRlA1dlhoQXk3c2pla084Z3owaklZN0U1TWVXN3VnVlVTdHZfeWpXcVVtWl9kUDg5UXdTUTBabHY4M01QREl3SGJZVFlJUlJXXzZjTThnLUVrOFlzSGJGUFhB?oc=5": "2026-12-18",
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXBWX0UzSDgxU2tDVktfLUZOU2NSYUJMUHo0akpkTkp3N3AzNzh1U0hGLUluNjlSbVZaU3BLRXRRSWxwbjlMcjVXY2dhS0ROeGs0Q2I4dGNnYjhySFprbmRLbE85Z0ExWnpDRkRWck9ESFRFSGhPdFVjamNBR2g3V1A4M3ZGWnUzOE05TUYxVFBtalJ1RlYw?oc=5": "2026-12-18",
-  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5": "2026-12-18"
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5": "2026-12-18",
+  "https://ubuntu.com//blog/introducing-ubuntu-images-optimized-for-google-cloud-accelerator-optimized-machine-family-powered-by-nvidia-gpus": "2026-12-18"
  }
 }
