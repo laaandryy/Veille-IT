@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:07:15Z",
+ "generated_at": "2026-12-18T05:37:18Z",
  "threats": {
   "posts": [
    {
@@ -101,6 +101,28 @@
     "url": "https://www.ransomlook.io/company/bavagac/",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Hom Master Equipamentos De Seguranca Ltda",
+    "group": "medusalocker",
+    "date": "2026-12-18T01:10:47Z",
+    "country": "BR",
+    "sector": "Manufacturing",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/SG9tIE1hc3RlciBFcXVpcGFtZW50b3MgRGUgU2VndXJhbmNhIEx0ZGFAbWVkdXNhbG9ja2Vy",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Iti",
+    "group": "medusalocker",
+    "date": "2026-12-18T01:10:16Z",
+    "country": null,
+    "sector": "Government & Defense",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/SXRpQG1lZHVzYWxvY2tlcg==",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Tectone Global İthalat İhracat ve Pazarlama A.Ş.",
@@ -294,28 +316,6 @@
     "url": "https://www.ransomware.live/id/U0xNIEZhY2lsaXRpZXNAcGxheQ==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "U*** F***",
-    "group": "netrunner",
-    "date": "2026-12-17T20:46:52Z",
-    "country": "IN",
-    "sector": "Not Found",
-    "domain": "u*******.c**",
-    "url": "https://www.ransomware.live/id/VSoqKiBGKioqQG5ldHJ1bm5lcg==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "baiayag",
-    "group": "medusalocker",
-    "date": "2026-12-17T20:46:13Z",
-    "country": null,
-    "sector": "Not Found",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/YmFpYXlhZ0BtZWR1c2Fsb2NrZXI=",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 176,
@@ -331,16 +331,16 @@
     "count": 42
    },
    {
+    "name": "medusalocker",
+    "count": 7
+   },
+   {
     "name": "n0n",
-    "count": 9
+    "count": 7
    },
    {
     "name": "nightspire",
     "count": 6
-   },
-   {
-    "name": "medusalocker",
-    "count": 5
    },
    {
     "name": "play",
@@ -1208,8 +1208,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190551,
-    "pushed": "2026-12-18T02:59:01Z",
+    "stars": 190553,
+    "pushed": "2026-12-18T05:32:33Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1296,7 +1296,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1325,7 +1325,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157361,
+    "stars": 157362,
     "pushed": "2026-12-18T03:52:40Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -2688,21 +2688,27 @@
      "new": false
     },
     {
-     "title": "Catalogic DPX 4.17 ajoute la sauvegarde Nutanix AHV, la restauration instantanée Proxmox et un serveur MCP en lecture seule.",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObHlmdTBRejN2QUJHZFJvaE5vamdocUxEQVp5QlNVRzlLRWVKbzk2UnRRZG43V1pYbjNCOE9raGNObGstVC1faDBQWnhybENyR1p1Nmtsd3RSU3Ffc1AyNDUwM0htVXdIaWJVWWRhSEp1SWlaQ1E1NnVIX09jVldVQlVDRjJSU09tekI5R2d4a1hUSkptcWRFaDFoNGpSemhEQzNZWFdR0gGrAUFVX3lxTE8xZkU2ZlJURHlveTFaZDQwazZscVlSaDhyYlI5bXhsY3JOLWZQZG53S2dOV3RzRGV0NDJjcXhyM1U0N2k0OHNJN0pveFFHRS1SOG1QVERkUnVpaGNwRkZPX19FamJhX0l0aFo1MnQ1dW5oNEc0cHpXRmlPUmdlT2ZGclVJQTdadEY0VWZud2hRMVNfT1JnSk1fNGNzdkZxdzV4eDRhTzR4NUU3MA?oc=5",
-     "date": "2026-12-11T04:41:02Z",
-     "source": "StorageReview.com",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
      "date": "2026-12-07T09:55:00Z",
      "source": "SecurityBrief UK",
      "summary": "",
      "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Proxmox Datacenter Manager 1.2 Released with Integrated Guest Consoles",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNelEyc3phUm9ZM2g4MFMzb3BFMEpCT2M4Q1dibHVRdzFqVklKZG9YUEhYLUxuYjYtQWo4bF9sNzlxS0lpTzFBcC1oN1pwNVJ0a2pJNXNGV0NUdEtlRkU5VzlhUzVWY1VFRnJ6TlRFQS1reG9VVVdnVDFTanE0M2ZqT2JsblZIRlUtOWFzTV9pU01FZDVhbjJn?oc=5",
+     "date": "2026-12-02T14:23:43Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -3240,8 +3246,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41040,
-    "pushed": "2026-12-18T01:58:57Z",
+    "stars": 41042,
+    "pushed": "2026-12-18T05:11:37Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3474,7 +3480,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24517,
+    "stars": 24518,
     "pushed": "2026-12-18T04:04:08Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
