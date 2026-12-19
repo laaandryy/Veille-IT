@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:37:14Z",
+ "generated_at": "2026-12-19T13:07:30Z",
  "threats": {
   "posts": [
    {
@@ -365,6 +365,42 @@
   ],
   "news": [
    {
+    "title": "Jacquie et Michel : deux fuites affichées !",
+    "url": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
+    "date": "2026-12-19T13:05:38Z",
+    "source": "Zataz",
+    "summary": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion. Cet article Jacquie et Michel : deux fuites affichées ! est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "NumeriPharm : les traitements et antécédents médicaux de ses clients en fuite",
+    "url": "https://www.cyberattaque.org/numeripharm-les-traitements-et-antecedents-medicaux-de-ses-clients-en-fuite/",
+    "date": "2026-12-19T13:01:08Z",
+    "source": "Cyberattaque.org",
+    "summary": "Traitements médicamenteux, antécédents médicaux, poids, grossesse et historiques d’achat : la pharmacie française en ligne NumeriPharm fait l’objet... L’article NumeriPharm : les traitements et antécédents médicaux de…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Auchan et Waltio : la vengeance d’un pirate informatique",
+    "url": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
+    "date": "2026-12-19T12:51:40Z",
+    "source": "Zataz",
+    "summary": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Rolex confirme une fuite de données de ses clients lors d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/rolex-une-fuite-de-donnees-de-ses-clients-lors-dune-cyberattaque/",
+    "date": "2026-12-19T12:30:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le géant suisse de l’horlogerie Rolex confirme avoir été victime d’une cyberattaque ayant entraîné le vol de données... L’article Rolex confirme une fuite de données de ses clients lors d’une cyberattaque est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Magic Box : quand les pirates jouent à la boîte mystère",
     "url": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
     "date": "2026-12-19T12:29:11Z",
@@ -460,42 +496,6 @@
     "date": "2026-12-18T14:48:00Z",
     "source": "Cyberattaque.org",
     "summary": "La cyberattaque mondiale qui frappe actuellement de nombreuses enseignes prend une dimension particulièrement préoccupante pour les clients de... L’article Passage du Désir : les achats intimes de ses clients exposés…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Digital Forensics: Analyzing Chrome Artifacts with ForensiX",
-    "url": "https://hackers-arise.com/digital-forensics-analyzing-chrome-artifacts-with-forensix/",
-    "date": "2026-12-18T14:40:40Z",
-    "source": "Hackers-Arise",
-    "summary": "ForensiX can help you investigate Google Chrome artifacts faster and easier The post Digital Forensics: Analyzing Chrome Artifacts with ForensiX first appeared on Hackers Arise .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Paiement en ligne : cloisonner pour mieux se protéger",
-    "url": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
-    "date": "2026-12-18T13:31:00Z",
-    "source": "Zataz",
-    "summary": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "IKEA : une cyberattaque mondiale menace les données de ses clients",
-    "url": "https://www.cyberattaque.org/ikea-une-cyberattaque-mondiale-menace-les-donnees-de-ses-clients/",
-    "date": "2026-12-18T12:00:22Z",
-    "source": "Cyberattaque.org",
-    "summary": "Enquête exclusive de Cyberattaque.org. La cyberattaque visant Yotpo, l’un des principaux prestataires mondiaux de gestion des avis clients,... L’article IKEA : une cyberattaque mondiale menace les données de ses…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque au ministère de la Santé : des signalements sensibles exposés",
-    "url": "https://www.cyberattaque.org/cyberattaque-au-ministere-de-la-sante-des-signalements-sensibles-exposes/",
-    "date": "2026-12-18T11:40:00Z",
-    "source": "Cyberattaque.org",
-    "summary": "Ce sont désormais les informations confiées par les citoyens aux services publics dans le cadre de réclamations et... L’article Cyberattaque au ministère de la Santé : des signalements sensibles exposés est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -824,7 +824,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24304,
+    "stars": 24305,
     "pushed": "2026-12-19T12:22:28Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1136,7 +1136,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190698,
+    "stars": 190702,
     "pushed": "2026-12-19T08:04:34Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1595,25 +1595,25 @@
    "repo_meta": null,
    "releases": [
     {
-     "version": "7.3.9 (stable)",
-     "tag": "7.3.9",
-     "date": "2026-12-14T10:19:44Z",
-     "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.9",
-     "new": false
+     "version": "6.18.69 (longterm)",
+     "tag": "6.18.69",
+     "date": "2026-12-19T12:48:48Z",
+     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.69",
+     "new": true
     },
     {
-     "version": "6.18.68 (longterm)",
-     "tag": "6.18.68",
-     "date": "2026-12-14T10:17:25Z",
-     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.68",
-     "new": false
+     "version": "6.12.123 (longterm)",
+     "tag": "6.12.123",
+     "date": "2026-12-19T12:46:16Z",
+     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.123",
+     "new": true
     },
     {
-     "version": "6.12.122 (longterm)",
-     "tag": "6.12.122",
-     "date": "2026-12-14T10:15:14Z",
-     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.122",
-     "new": false
+     "version": "6.6.166 (longterm)",
+     "tag": "6.6.166",
+     "date": "2026-12-19T12:43:50Z",
+     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.166",
+     "new": true
     }
    ],
    "news": [
@@ -1978,7 +1978,7 @@
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 1,
+   "new_count": 4,
    "cves": [
     {
      "status": "cna",
@@ -2214,7 +2214,7 @@
      "new": false
     }
    ],
-   "news_count": 19,
+   "news_count": 18,
    "links": [
     {
      "label": "Site officiel",
@@ -2852,21 +2852,13 @@
      "new": false
     },
     {
-     "title": "Sortie de Proxmox VE 9.3, vue SAN et snapshots LVM prêts pour la production",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQll3eFFmMF9IaWxMOU0tNVp5MGoxZG1teXBhRWkzNC1sVEk1dFFRX25VTW53anV5ZmYzeGVINmhUMWxnRW9zSEVmRndYa0F0b1JwLUFvTmhhejU5OVREMlZuZHdNcU5lWEFVSm1pY19jODdETFVSdExYcmxmQmRHMXc1ZVI0bzQ?oc=5",
+     "title": "Proxmox VE 9.3 released with a SAN view and production LVM snapshots",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFJkcV9wLXpUTnNqa1cxTS1lOXUyb2FiNFAzQ2RjODMtMlE3VlR4ZkhIQmlCM05kUzJlbzE1WmZUb1pfQWFEdl9vdk9SZ0dHTldWcUJoYnlibEUyVUxPNTZod09UWHhkM0hxQ0lpTFlJQXdNdng5c09Eb2NpdEVkVF9lTjJ6RTlMT2VPVzln?oc=5",
      "date": "2026-11-25T08:00:00Z",
      "source": "Pasquale Pillitteri",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "also": [
-      {
-       "source": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFJkcV9wLXpUTnNqa1cxTS1lOXUyb2FiNFAzQ2RjODMtMlE3VlR4ZkhIQmlCM05kUzJlbzE1WmZUb1pfQWFEdl9vdk9SZ0dHTldWcUJoYnlibEUyVUxPNTZod09UWHhkM0hxQ0lpTFlJQXdNdng5c09Eb2NpdEVkVF9lTjJ6RTlMT2VPVzln?oc=5"
-      },
-      {
-       "source": "StorageReview.com",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQTVWa2lMRkFJb0hfb3FCalJ5UnJQeG1SZkduUUJwT0RYZk93ckZzcm9jc1JoaEJoTlh1ZnFXbW12NUc2QnZOSVl3ZVF0aTdwRjB1WkFfYzFFOFE1SkdvNjZ2a1FlV3o5STIwRnVGSUMwVUxVeC04N0Y5QURORkpuYzd2Sm5SNENsb0tnd2lJSjJtTkZ6MGVIaEd30gGfAUFVX3lxTE84QTZFeThDQ1B1aHhWdm1PNVNhRE1qQzRRTF92SVgxaHhrYmt0OFl1a3NsNFhkR3ZEbDJYSjl1cXhQZGdDR2RPal9mSzRib2hXcVluVzdYc1Y4SXVuMVhyOFRLQ09GemhndThWWTlkRVVVMDU2RU1XcmVpd1Mzb0REQmViT1FvZkNKc2FDWGVZQy1IeG1wcHV1dFFoZjJuZw?oc=5"
-      },
       {
        "source": "StorageReview.com",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHhUYkVRZTNwVkVpS3hfX3lGMjQtd3RXd1llNW1VRTJyS0FfOEtNRnZTUjYwUld1clVTUEJJOUlDeVFXaEppc1haNkFuWEtaS3Z6SnU5eVU4UDNlLVhfV1U5OGJYb3dPNVoydVhDVnZSZ0xvZlJxX2RXOXRwd0tFeXlqTGFLMFZkblZYbHdmeUprUWg0M2fSAZsBQVVfeXFMUHVKTXlhanZLampzWTVzTkNOeFRnNVpEdHBkQXM2c3Z2WWh3Y1FWU2pCeWNWWExtcm9KNDdPcDJQSDExOE1mdHd5VF9fSllMNkR5Q1d5emhkUFNweGV6UDB6cGpwYTNzYWJRT3hmS1U4NWZhQ1hzQ3Byck1VUkpMZjRqbHJfQUdhMWxtejB0WVhQdGtUVzlQX3N0QjQ?oc=5"
@@ -3382,7 +3374,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41151,
+    "stars": 41153,
     "pushed": "2026-12-19T01:25:33Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -4094,7 +4086,7 @@
   "exploited": 2,
   "cves_critical": 23,
   "news": 84,
-  "new": 2,
+  "new": 5,
   "releases_week": 8
  },
  "history": {
@@ -5124,6 +5116,9 @@
   "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNQ1hWVF9rT3BYMXdReW9YbThGR0p2RHVSaWo1cHV5c2owanBRZGkwWVFkeXVNX2hxTlk1d2FPLUs0Q0p6cElsQXVsU1VmRHA4OE55X01ka2xtUFV0Qkc3VGY5YVNnMjdRSWV4QkNqbkUxT1JXcXVwZ3FKbHVQWHZFUnJDcExIRnBTTFZILWw3YUo0bkowUVZBVFJsTDZjM1pkZnRMQ1B2bzlYUVVjalpPRkMzUEtxVzlzLWU1b2dva0ZLMWVaSnJZQl9NaFdGMjFhRHlLYTk3WFNmWUpiNHlXTGxqQzc3MUhHQ1NJVWlQc1NIc1J5M3ByR0ZXUUd5MzlaNHNTaW9RcEJWYTdVc1VFNFIwTEJVWTVzT1NlX29Rd1lQSnpmN3hOTTVR?oc=5": "2026-12-19",
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbVNfYm1CTzhOYTEzVWlMVllhemNXTjVCWlRHVWR4UVZEZUs4bmZmYUZTVnNDUGFFZV95aTRBYWtKODRkbkZ3aUVhem1WMXo0ZzdMUEI5Vk1IVHlVd1d5UHZGOEwyeDhtLTNNTzFDX1VuNWVFV3lzZjJabmxKLU5FNXlhdzJhTlFjMnZKTFhhQmVqdUk1ZllpUEd3Y0tSNEszRkhWMWl6Y2FfajlJdmdMdTE3VXNNVU1ZRmc?oc=5": "2026-12-19",
   "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZmhUR3R2ZEgyeEEyb0NqYy1nUlJQa3pYcC0yaF9NNGRSbUZULVBZNXktR2ZNSFpyZGdScnI4dE1qWkt0UWM5QUVtMkdHT3dteXBSWWRINzVqMm1NeGhyenNlZk0weHJHTnFvdWxLN21RVHB1R2tvM29jWVdsMHJ3Z0RFTW9pT3EwcHpNWkdLLVBmaGlCSHNEOFFnTTRscTN4NFpfR21YNGZ6bENvV1RudDRHTXUxaVhoTHNzSlFUcFhxZ3VINkJkcjdqMG5XTmNYZkFWREhwQ29lbUZMV2ZpVzR0QldRdENvYUNTMUhQYV9iNWFtSkFEQ3pCYzNQd3E2aEh4dnFRZy1sVThXdER6bEtvaG5uU2dnSkNDZVJtVVVna0ZGX1N5MW9Reko?oc=5": "2026-12-19",
-  "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQaWFfd0dpRk9QMEtHVS1HaEZYdDZwenJRZUZ5a3lFSU9vT3F3SlV0UGx1dmdMVk02VjczTGxlTE1DZ3AxaFJFc0pKMHc4SVBuajNNY1hiYWZTVXVuSVdxdXNfdXZIWEhwT3M3R1NWNm4xX0NJVkgzbmEydXNCbTBBOUF2dG1vM2VNdk1XYW9IZ2xCRzRlZFJ4LTRSNER3ZmR2dVNCeW9GSjhkYzFSTmdINzZHb1BSUjQ3SG1QUF91RmthWWdVemJqd1B1dE5sNXBrOFo2YnJJaHZxOExNQThsWFVQN0lyVG5xRFlnbFdWU1Q2QUlJb0dqS1h5WXJZUTg1blctOENDVURHUThUU1BjRUgxRGNzb2Q3UkhtT19USl9qRGlzcmp6VkwyU2dsMXVhbVAtZm42aUs?oc=5": "2026-12-19"
+  "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQaWFfd0dpRk9QMEtHVS1HaEZYdDZwenJRZUZ5a3lFSU9vT3F3SlV0UGx1dmdMVk02VjczTGxlTE1DZ3AxaFJFc0pKMHc4SVBuajNNY1hiYWZTVXVuSVdxdXNfdXZIWEhwT3M3R1NWNm4xX0NJVkgzbmEydXNCbTBBOUF2dG1vM2VNdk1XYW9IZ2xCRzRlZFJ4LTRSNER3ZmR2dVNCeW9GSjhkYzFSTmdINzZHb1BSUjQ3SG1QUF91RmthWWdVemJqd1B1dE5sNXBrOFo2YnJJaHZxOExNQThsWFVQN0lyVG5xRFlnbFdWU1Q2QUlJb0dqS1h5WXJZUTg1blctOENDVURHUThUU1BjRUgxRGNzb2Q3UkhtT19USl9qRGlzcmp6VkwyU2dsMXVhbVAtZm42aUs?oc=5": "2026-12-19",
+  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.69": "2026-12-19",
+  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.123": "2026-12-19",
+  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.166": "2026-12-19"
  }
 }
