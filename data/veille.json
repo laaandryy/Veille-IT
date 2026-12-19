@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:07:21Z",
+ "generated_at": "2026-12-19T21:37:17Z",
  "threats": {
   "posts": [
    {
@@ -354,6 +354,15 @@
   ],
   "news": [
    {
+    "title": "Le Journal du Dimanche confirme avoir été victime d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/le-journal-du-dimanche-confirme-avoir-ete-victime-dune-cyberattaque/",
+    "date": "2026-12-19T21:26:55Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le Journal du Dimanche (JDD), hebdomadaire national français appartenant à Lagardère News, a confirmé ce samedi 19 décembre... L’article Le Journal du Dimanche confirme avoir été victime d’une cyberattaque est apparu…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations",
     "url": "https://hackers-arise.com/open-source-intelligence-osint-choosing-the-right-browser-for-your-investigations/",
     "date": "2026-12-19T16:58:17Z",
@@ -476,15 +485,6 @@
     "date": "2026-12-18T18:08:50Z",
     "source": "Cyberattaque.org",
     "summary": "Moins de deux mois après une première cyberattaque, l’administration fiscale belge est de nouveau victime d’un piratage informatique.... L’article Belgique : le fisc victime d’une nouvelle cyberattaque, des données…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Bitstack : les IBAN et soldes de comptes de ses clients menacés après un incident chez Xpollens",
-    "url": "https://www.cyberattaque.org/bitstack-les-iban-et-soldes-de-comptes-de-ses-clients-menaces-apres-un-incident-chez-xpollens/",
-    "date": "2026-12-18T17:59:23Z",
-    "source": "Cyberattaque.org",
-    "summary": "Les utilisateurs de Bitstack, l’application française spécialisée dans l’épargne et l’investissement en bitcoin, sont concernés par un incident... L’article Bitstack : les IBAN et soldes de comptes de ses clients…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -829,8 +829,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24312,
-    "pushed": "2026-12-19T20:21:50Z",
+    "stars": 24313,
+    "pushed": "2026-12-19T21:20:21Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1141,7 +1141,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190759,
+    "stars": 190764,
     "pushed": "2026-12-19T20:14:55Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1488,7 +1488,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -1711,10 +1711,6 @@
       {
        "source": "XenoSpectrum",
        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YS2l5RW1jTVlsWGFSSFZPVGFfZl9OYXdPZ2FLZGhCSzlmbW44Ym1VbVNrTENkT0tRRGkwMlhRN3dnZUtiTTNKVGR2RldvV3h2ZVZYcWlEWDdvSTQzNUhNWHBwNXJVcHg0ZHZuRFEyRi1jOUlXYkRUbWxB?oc=5"
-      },
-      {
-       "source": "SOC Prime",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFNqMGlJN0U2ZllLWl9wZmZ1S0E3QVltanUzMVR5NVZBUGp6YkJDbmJyWEs4blI0MXI0VHl0R2NfNEtTRXdPQ01oT3QxcFNDcjBJVmtlcUl1bHQtQUF0OEpsNlVWUUp0YmlvQldMZnVlekRZVURBcVZuVE45QnhvM2hOYU5TOGJwREZJc0hULURrR0pSTDJDR29uaGFIaUYwQWZwT0lxTjk1RXdSOXc?oc=5"
       },
       {
        "source": "SOC Prime",
@@ -2366,8 +2362,8 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
       },
       {
-       "source": "OMG! Ubuntu",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LekkzRWp0MXN3NmNDMWFsb0RDUEpvSzVXcm85cDlQNklod3BSQmRFdXpJS0REcGd4Si1ONEhpbWdVQXM5TnpnX3Z5UnRyNkxHbVFFQVVuQ2F3RXNRUmc2SldwY3duVUwtTl9laDdiZ09BSGtVOUHSAXtBVV95cUxQZXFMVDE5cGRHWkVxWTNYNkotdHNqV1dIR0dLY0F3QmZzYzkxWWFPeHdqU0lyMFVzSlVyU25IdlpxeVNVTW5sTEh1ZjVFdUE4NUFyZVpXV1FTLXRsVUMxTDNsTzl3QUFpRWNSRnlDYzVxb0oyaG9XRFh5ejg?oc=5"
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDNFVDBnNXRiUV9oNXhwSWs2RkFDLWNVWGpDQkd5T1R1dWxnaGppbHFlR2IybUFfTG5YaVdkcGgxcVNzeGZvYWN6SDRoQ2hMMWlXeW9PbFB5OWRrcG1lT1VTYUlMSjY0bFdKTUJIb3RqX0kxeVd1QzRBcFJQY0NsSg?oc=5"
       },
       {
        "source": "NeoTeo",
@@ -2626,12 +2622,12 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTndHVml6eUFwcGp0ZE5ySDRFZUNQX1ZYX3JxOW1XcGdVMmt0SFBzWTMxMGZ1V2ZhXzlEcDVCVC1odm1Jd2t1N0oxRkpvRFA3blRZYUVVeFFlNVVPSE4zaTMwWTNBdXRJSGg4?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcU1wTVJQdVg5X0xLMmRWY0psNnNyaThZUTQ5dGh6Vm1iT1dFLVczQXFWaWtrWXRaM1pkQXo2a1pWckxBeDdIUVBtS2pwb2NOTW1QeERyTklWbC1RdVF1eDBWWG1TV0Y4SEhF?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
      "lang": "en",
-     "new": false
+     "new": true
     }
    ],
    "news_count": 3,
@@ -2641,7 +2637,7 @@
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3068,12 +3064,12 @@
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
       },
       {
-       "source": "GIGAZINE",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aSk1DYmJvOXZoTDJlUkxQNUEwY3JoQUIxX1ljQ2JLTzhPdW5ib0VocWN3OVJSVXVqaXlmNjF0T2dBbnY2ckxxY2VMbmg5eUhtYXhvcHJrN0o4eHZGQnlnR1NkMng4Yk83eTJYUjZtVmxxMVZUMk5B?oc=5"
-      },
-      {
        "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
+      },
+      {
+       "source": "SC Media",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1JHQ1d3WlkwV205UmNtRVJfNXhCZktTVFdKQjU0MW9JZ0t4ZWZhZU1jWUVLbWpzWG5PMklYZ3Q5YmdSQXNmZFFmUjB6NTVfelBXak5lNlJMTGZXaVp4dVRVN3Q4bk9Ia203N0FmaXJ0U2ZqZkVVWVc5cTNBLXlYX1hFYXRDbFpWbDNSRUFuVVJEZTNhYi1Z?oc=5"
       },
       {
        "source": "news.lavx.hu",
@@ -3129,26 +3125,12 @@
      "new": false,
      "epss": 0.00154,
      "percentile": 0.04543
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-133201",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133201",
-     "date": "2026-11-19T21:18:00Z",
-     "severity": "HIGH",
-     "score": 8.7,
-     "exploited": false,
-     "summary": "A vulnerability was determined in smartalock wireguard-lwip up to cfba91666590e86bd67842c71cedf9a423be823a. Impacted is the function mul of the file src/crypto/refc/x25519.c of the component X25519 Ladder. Executing a manipulation can lead to out-of-bounds…",
-     "new": false,
-     "epss": 0.0066,
-     "percentile": 0.53195
     }
    ],
-   "cve_total": 2,
+   "cve_total": 1,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 2,
+   "cves_cna": 1,
    "kev": []
   },
   {
@@ -3633,6 +3615,15 @@
      "new": false
     },
     {
+     "title": "Brave’s debit card waitlist tops 320,000 sign-ups",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMFJ1emRaeDVudXZHMzM4LWRIb0pTeDVCRGtXdVBrS0NJRE5pNllpRk1lZXVqWEpES1l1Z0dtc2k5S0JDODRmSk9jYUtvVmJSVzFjWkVVYWdhZw?oc=5",
+     "date": "2026-12-02T08:00:00Z",
+     "source": "Cryptonews.net",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "What is Basic Attention Token (BAT)? | Brave's BAT Guide",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdHhBb0ppX2I4cW1rWmRnMVZhejdGaC1UUXNHWUhGVmdHR1hSN01MWlQ5d2xLTW5rV3ZMQTRUQVpqSGR4X2hFYVFjUFlxcHBJcGt3SVZZdXhyYThDLVBQaTBTZW5sUGZjbWtaZG81RlhLMXZhVWtiRjlqdUExRlV4S2dBLW5YdldDTk1Yb1gtQkhXaWNONjlWZXpXUGJGZ0Nla25VRA?oc=5",
      "date": "2026-11-22T08:00:00Z",
@@ -3642,7 +3633,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3653,7 +3644,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3768,7 +3759,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5050,
+    "stars": 5051,
     "pushed": "2026-12-19T10:11:10Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3869,6 +3860,10 @@
       {
        "source": "KarloBag.eu",
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMmlqSTQ5VEJDQmY4WUNuZnZZcFVLdTRKX2p3dFRoTW5zM0JvSmpRX0IzSTc2T2kydVhVbUxSODlGTTMtUkt2aG9TMHFicGwtTngzMnh1bElsRGdHbEpBX1FBNWpuZl9EN3EzbzJjS0NlWVFNeGZZM0FfQkdxam0yTE5lTnpUMndGYjRzaDZiS3UyMHZxS096NDA1Y2p6QUdhbzVLODlVVHBWd1o2SGRzSEtIN1BoRDJIWUtkVU8tMA?oc=5"
+      },
+      {
+       "source": "JeuxVideo.com",
+       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQV2FGVXByQUsxaW9qZmxteldXU3FVdFBzYlZiclFweVRuRl9fTWdlSkRMNzViX3hwMGplSHlOMWQ3UXhfbkl2SVBRNVJwRXB4OEU0WGRxZ0RSakp3dGlNRHBPQTFsY0lTeHRVNE5PMm42cS14RGlmM2RrY25GMU1kTlFsNThhbU5DQVU2Xy04YkNGZ1Vmc19YbWdGeGQyU0dLU25KVHhKRlNyX2NuZ21fU1dDU1A5WXNmU1NhN0ExNjRsZUh0WjNqdUl6RUlyTVlNZVVMb0JOYTZqNU9tUXIxa0tCZm1rYTVLdzZrOHFsU252LU0?oc=5"
       },
       {
        "source": "realite-virtuelle.com",
@@ -4065,14 +4060,14 @@
  ],
  "stats": {
   "technologies": 29,
-  "cves": 40,
+  "cves": 39,
   "to_update": 1,
   "eol_ended": 0,
   "cves_affecting": 0,
   "exploited": 2,
-  "cves_critical": 24,
-  "news": 84,
-  "new": 8,
+  "cves_critical": 23,
+  "news": 85,
+  "new": 10,
   "releases_week": 8
  },
  "history": {
@@ -5112,6 +5107,7 @@
   "https://news.google.com/rss/articles/CBMitgJBVV95cUxPWl9GM1IzTWwtSWZOSzNYN1FZb3JVU3BVR3NjSGxFeUd4bENKOWFiSGFKbEZRQmh1Ykc5RTdoNHdRVWNJOGlzdXlZekpDMTN1dWczMmJfbzYzRWtDNUwxWDdka0pfYVAxc1hfeDVtX0ljVUVscko5bDdQMzdDNV9fTGVDU2N5Xy05Q2sxNDFHN1hmMVdDYjBGOS1MbkM4akVMdHNmUER1bHFXeVRkanZJQWhpR1RzbHZCZ2MyOXV5Mm1JYk93M2xUZkZUcUlseFllUDRITjZmSkFXeDczbFh2QVgzeE1RSjNRbmJMUzZ0X2lzSVZXUkQ0Q2JWajNZeU1nbUszVmk5UWVfRDJFOXBmb0VydkZxSmgwMzc0dmZpNEgwUUFoTFljaEhNRmVGcjNBdldhWE93?oc=5": "2026-12-19",
   "https://news.google.com/rss/articles/CBMisgJBVV95cUxNanNfU1dHRlYxUEVUNDA2czJKVktHY0ROT0ZJLW9BX3pHR3B3czY2Z2xDeXdsbENUVWlDM0h0NVVEeGdodHg4N0lDXzNkMEN4eC1VVUVGdVZsaHhzSjh1ZFEzdWJVN3lOZDRBZFlTRm43d3RZZUstcWdZaXBkc3BjbGpscUo4RnZ5YzdCM19LSktJdTItbTVJb1dGMHV4dXJxY2R0LThqcDJtTnpTZXlGclFEdzhtT3J2N1ZGd0lRanY3RHVsNlhyT3owNHNBamdKdFd2dFJwSG1GZlJDbFZIUlcyVEwzb2x1UEI4UWlUbGtzSFBJTjFHWU1BU2tNb3RXZUsybVFLalhNWnlZbzgwLUo1by1ObmYzRzFkbXg5NXdPU19rMWNKZ19wY3V2cEdmRWc?oc=5": "2026-12-19",
   "https://github.com/ollama/ollama/releases/tag/v0.40.25": "2026-12-19",
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQllfTkcyT01WWGpuUTJDNHhrbDdvYTc0azZtSUE5YkdNdUFKaERWQXloM3VFZnJBYTBfbDllakdiTEc3Tzg2aDdmczZmLXlGS25TUWtvbE5IWlhKRXlWVy1MSzNwcHd6UHlMTTIyQklUaDMxVXhSWFhFUEUzb3lIX1FzV1pyOGZENDNZb2ZoLUhCRlBSZElnZHJFcFZ2RExtcEJDVTNGSkkyaDJtQVpuVHQ0a2RpdjU4RHRSMEZqWVJ6azRoMmV6eDExMVhNZWs?oc=5": "2026-12-19"
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQllfTkcyT01WWGpuUTJDNHhrbDdvYTc0azZtSUE5YkdNdUFKaERWQXloM3VFZnJBYTBfbDllakdiTEc3Tzg2aDdmczZmLXlGS25TUWtvbE5IWlhKRXlWVy1MSzNwcHd6UHlMTTIyQklUaDMxVXhSWFhFUEUzb3lIX1FzV1pyOGZENDNZb2ZoLUhCRlBSZElnZHJFcFZ2RExtcEJDVTNGSkkyaDJtQVpuVHQ0a2RpdjU4RHRSMEZqWVJ6azRoMmV6eDExMVhNZWs?oc=5": "2026-12-19",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMFJ1emRaeDVudXZHMzM4LWRIb0pTeDVCRGtXdVBrS0NJRE5pNllpRk1lZXVqWEpES1l1Z0dtc2k5S0JDODRmSk9jYUtvVmJSVzFjWkVVYWdhZw?oc=5": "2026-12-19"
  }
 }
