@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-19T13:07:30Z",
+ "generated_at": "2026-12-19T13:37:15Z",
  "threats": {
   "posts": [
+   {
+    "title": "Industrial Louvers, Inc.",
+    "group": "barracuda",
+    "date": "2026-12-19T14:18:52Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/barracuda",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Welgen One of Kentucky, LLC",
     "group": "metaencryptor",
@@ -49,16 +59,6 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/company/Beetmann",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Transocean Ltd",
-    "group": "falcon",
-    "date": "2026-12-19T12:18:13Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/falcon",
     "france": false,
     "source": "RansomLook"
    },
@@ -233,16 +233,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "Hilcorp Energy Company",
-    "group": "falcon",
-    "date": "2026-12-19T10:19:28Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/falcon",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "J. & G. Twist (Retail) Limited",
     "group": "bavacai",
     "date": "2026-12-19T10:19:22Z",
@@ -299,6 +289,16 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/company/bacavab/",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Rosado 13 - Comercial De Combustiveis Ltda",
+    "group": "bavacai",
+    "date": "2026-12-19T10:19:16Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/company/bamalad/",
     "france": false,
     "source": "RansomLook"
    }
@@ -825,7 +825,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24305,
-    "pushed": "2026-12-19T12:22:28Z",
+    "pushed": "2026-12-19T13:20:28Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1136,7 +1136,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190702,
+    "stars": 190708,
     "pushed": "2026-12-19T08:04:34Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1208,6 +1208,15 @@
      "new": false
     },
     {
+     "title": "Ollama : cinq scripts Python pour automatiser les tâches locales",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWlzc0IyenY4OV9IdWRaLWxGaTRFd0FUNFhDYVFKQzNsTjF6a3BrRlVxeWxGTVFIVmFEckNuUl9jakwxazBTUkl4eE9fQTlMX0ktVXJmVDF4RVEyRWVraldIVGtxM1BxNTdSZkcySlJJbXBHbXFrNU5xdGtBTndYTUlpU2xTcUtKTTNJOVJPQ3BOZVBHYjIzMA?oc=5",
+     "date": "2026-12-05T10:07:09Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Coder avec une IA locale gratuite : Qwen, Ollama et OpenCode peuvent-ils remplacer Claude Code",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUNQTi1yQmFnX083b3lNTHZzTUhoeE9jSWFHY25WVzBpYXkxS2prSGd4ckxrTUNHR1ljVjBaYVk5aWdVY05GX3VVNWlTX1RmTmIxN3ZLU2w4dUtjOXhIMGRTNThPUWdXckdRbllqamVhOXVoeTZyLU9teWJ3NXh0T19VTUxnN3FPQmVaNlp0Y055NE5rd0JmOTc0ZTZLd2VNa3gwNGZlSkVBc3Z4RndSa3VYVGxtc1YxME9SSnFoOWxIWng0UlVQdU5ja2c?oc=5",
      "date": "2026-11-24T08:00:00Z",
@@ -1215,24 +1224,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Hostinger",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Hostinger",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YQTNvMksza0pMaEJJN1kxRFRicGtNMjhEYXlpZU1ZNzZLVlF5ZVUwdUoxbkJrNFpRSjFJbDFtOUhvT3NReHJIRlBSTEVOT2RTbFJEUGtmcUpieXJBWE5ZWFk1RDJlbk9OSjdz?oc=5"
-      }
-     ],
-     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -1404,7 +1398,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72407,
+    "stars": 72408,
     "pushed": "2026-12-18T21:05:18Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1477,6 +1471,12 @@
      "source": "docker.com",
      "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
      "official": true,
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNXJVTHpGSkdFcmp2WnAzWnBDbkJ3OUpnQjRCXy1DSUg1RkFlRG9BVVRsWURvNjhuN2Y2TW1QWXBUaUdkLURyYVBPUmN0bGc3a1FrT1MxYWRzZjdZRHVlUFhBRzFjRS0yZ0xjcDJVZXdDZlBUZVpWSTdBQzgxbGF2N0hXTnRuMzBHcjZZelllMA?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -1489,7 +1489,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 20,
    "links": [
     {
      "label": "Site officiel",
@@ -1595,6 +1595,13 @@
    "repo_meta": null,
    "releases": [
     {
+     "version": "7.3.10 (stable)",
+     "tag": "7.3.10",
+     "date": "2026-12-19T12:52:04Z",
+     "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.10",
+     "new": true
+    },
+    {
      "version": "6.18.69 (longterm)",
      "tag": "6.18.69",
      "date": "2026-12-19T12:48:48Z",
@@ -1606,13 +1613,6 @@
      "tag": "6.12.123",
      "date": "2026-12-19T12:46:16Z",
      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.123",
-     "new": true
-    },
-    {
-     "version": "6.6.166 (longterm)",
-     "tag": "6.6.166",
-     "date": "2026-12-19T12:43:50Z",
-     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.166",
      "new": true
     }
    ],
@@ -1642,7 +1642,7 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnE4ZkFLd1I2RmxFR2x0a2FZUFBVbFB5bXZaa2VrMGQ4V3R3OTNSYzJPUFlxUWtIOEV4RnA0WHViREtwN1VvZHIzZEJIcEZwZXB4WFJZRmJzVTRsM1Eyb3FpTmcwWWtCV0hzMGJvNzJrTC1rdXpULTJaclBMemVNVlAyUUMyV2MxLUJ4WUpMZHlabnRNdXRfLQ?oc=5"
       },
       {
-       "source": "Next.ink",
+       "source": "next.ink",
        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVVQTkRXM3ZVTTY3cExNZldoMEgxNGViaE1WSmFjSXUyUFRrWmJGSDE2TWlkMkZPMkd0eXY5RUVPOWlxTzBQdlF2TVhfRER3MGg1emlhcTl1SmF5YXJHcG5mclF5U3NvRkJFSWx0WVBnVkItMDZkeHMyUEExXzlnVWdwcElDYWgySDZlQ0pzYlpVeUg3Vy1lTGlVUjk?oc=5"
       },
       {
@@ -2214,7 +2214,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -2410,8 +2410,8 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
       },
       {
-       "source": "OMG! Ubuntu",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LekkzRWp0MXN3NmNDMWFsb0RDUEpvSzVXcm85cDlQNklod3BSQmRFdXpJS0REcGd4Si1ONEhpbWdVQXM5TnpnX3Z5UnRyNkxHbVFFQVVuQ2F3RXNRUmc2SldwY3duVUwtTl9laDdiZ09BSGtVOUHSAXtBVV95cUxQZXFMVDE5cGRHWkVxWTNYNkotdHNqV1dIR0dLY0F3QmZzYzkxWWFPeHdqU0lyMFVzSlVyU25IdlpxeVNVTW5sTEh1ZjVFdUE4NUFyZVpXV1FTLXRsVUMxTDNsTzl3QUFpRWNSRnlDYzVxb0oyaG9XRFh5ejg?oc=5"
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDNFVDBnNXRiUV9oNXhwSWs2RkFDLWNVWGpDQkd5T1R1dWxnaGppbHFlR2IybUFfTG5YaVdkcGgxcVNzeGZvYWN6SDRoQ2hMMWlXeW9PbFB5OWRrcG1lT1VTYUlMSjY0bFdKTUJIb3RqX0kxeVd1QzRBcFJQY0NsSg?oc=5"
       },
       {
        "source": "NeoTeo",
@@ -2641,15 +2641,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
-     "date": "2026-12-06T08:00:00Z",
-     "source": "Pasquale Pillitteri",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Owl OS 1.0 : ce nouveau rival de Kali Linux embarque 275 outils maison sous licence propriétaire",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnVBOWMxUTNFaHRjNE04TVhna0Q4eVQzVC1PdEJuaUpPZG5sUjNmVGpKd0NsLVpIN0dsZk1CWlgtaWY1WFQyd3YtTktBcEw3WHdoMXNsaTVtN2FVanhUcVdrMzZFTFFLcHdZdmo4QkRCcTBhbG5Pc2FvQlV3b3J2bDNWaG5HcE5YNDB6WA?oc=5",
      "date": "2026-11-24T08:00:00Z",
@@ -2660,22 +2651,22 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcU1wTVJQdVg5X0xLMmRWY0psNnNyaThZUTQ5dGh6Vm1iT1dFLVczQXFWaWtrWXRaM1pkQXo2a1pWckxBeDdIUVBtS2pwb2NOTW1QeERyTklWbC1RdVF1eDBWWG1TV0Y4SEhF?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
      "lang": "en",
-     "new": false
+     "new": true
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2852,13 +2843,21 @@
      "new": false
     },
     {
-     "title": "Proxmox VE 9.3 released with a SAN view and production LVM snapshots",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFJkcV9wLXpUTnNqa1cxTS1lOXUyb2FiNFAzQ2RjODMtMlE3VlR4ZkhIQmlCM05kUzJlbzE1WmZUb1pfQWFEdl9vdk9SZ0dHTldWcUJoYnlibEUyVUxPNTZod09UWHhkM0hxQ0lpTFlJQXdNdng5c09Eb2NpdEVkVF9lTjJ6RTlMT2VPVzln?oc=5",
+     "title": "Sortie de Proxmox VE 9.3, vue SAN et snapshots LVM prêts pour la production",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQll3eFFmMF9IaWxMOU0tNVp5MGoxZG1teXBhRWkzNC1sVEk1dFFRX25VTW53anV5ZmYzeGVINmhUMWxnRW9zSEVmRndYa0F0b1JwLUFvTmhhejU5OVREMlZuZHdNcU5lWEFVSm1pY19jODdETFVSdExYcmxmQmRHMXc1ZVI0bzQ?oc=5",
      "date": "2026-11-25T08:00:00Z",
      "source": "Pasquale Pillitteri",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "also": [
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFJkcV9wLXpUTnNqa1cxTS1lOXUyb2FiNFAzQ2RjODMtMlE3VlR4ZkhIQmlCM05kUzJlbzE1WmZUb1pfQWFEdl9vdk9SZ0dHTldWcUJoYnlibEUyVUxPNTZod09UWHhkM0hxQ0lpTFlJQXdNdng5c09Eb2NpdEVkVF9lTjJ6RTlMT2VPVzln?oc=5"
+      },
+      {
+       "source": "StorageReview.com",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQTVWa2lMRkFJb0hfb3FCalJ5UnJQeG1SZkduUUJwT0RYZk93ckZzcm9jc1JoaEJoTlh1ZnFXbW12NUc2QnZOSVl3ZVF0aTdwRjB1WkFfYzFFOFE1SkdvNjZ2a1FlV3o5STIwRnVGSUMwVUxVeC04N0Y5QURORkpuYzd2Sm5SNENsb0tnd2lJSjJtTkZ6MGVIaEd30gGfAUFVX3lxTE84QTZFeThDQ1B1aHhWdm1PNVNhRE1qQzRRTF92SVgxaHhrYmt0OFl1a3NsNFhkR3ZEbDJYSjl1cXhQZGdDR2RPal9mSzRib2hXcVluVzdYc1Y4SXVuMVhyOFRLQ09GemhndThWWTlkRVVVMDU2RU1XcmVpd1Mzb0REQmViT1FvZkNKc2FDWGVZQy1IeG1wcHV1dFFoZjJuZw?oc=5"
+      },
       {
        "source": "StorageReview.com",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHhUYkVRZTNwVkVpS3hfX3lGMjQtd3RXd1llNW1VRTJyS0FfOEtNRnZTUjYwUld1clVTUEJJOUlDeVFXaEppc1haNkFuWEtaS3Z6SnU5eVU4UDNlLVhfV1U5OGJYb3dPNVoydVhDVnZSZ0xvZlJxX2RXOXRwd0tFeXlqTGFLMFZkblZYbHdmeUprUWg0M2fSAZsBQVVfeXFMUHVKTXlhanZLampzWTVzTkNOeFRnNVpEdHBkQXM2c3Z2WWh3Y1FWU2pCeWNWWExtcm9KNDdPcDJQSDExOE1mdHd5VF9fSllMNkR5Q1d5emhkUFNweGV6UDB6cGpwYTNzYWJRT3hmS1U4NWZhQ1hzQ3Byck1VUkpMZjRqbHJfQUdhMWxtejB0WVhQdGtUVzlQX3N0QjQ?oc=5"
@@ -3082,13 +3081,17 @@
      "new": false
     },
     {
-     "title": "Le créateur de WireGuard explore un protocole VPN résistant aux ordinateurs quantiques",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5",
-     "date": "2026-12-04T08:00:00Z",
-     "source": "Notebookcheck.fr",
+     "title": "WireGuard v2 : VPN et cryptographie post-quantique",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
+     "date": "2026-12-05T08:00:00Z",
+     "source": "KarloBag.eu",
      "summary": "",
      "lang": "fr",
      "also": [
+      {
+       "source": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
+      },
       {
        "source": "GIGAZINE",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aSk1DYmJvOXZoTDJlUkxQNUEwY3JoQUIxX1ljQ2JLTzhPdW5ib0VocWN3OVJSVXVqaXlmNjF0T2dBbnY2ckxxY2VMbmg5eUhtYXhvcHJrN0o4eHZGQnlnR1NkMng4Yk83eTJYUjZtVmxxMVZUMk5B?oc=5"
@@ -3126,7 +3129,7 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmVFU0ZESndJQTFTYU43N3o5LUtybjJKSE8zdFQyQ0pleHd1RkVpRGR0YTZ3S0lYLXFaSVBwc00wRDNvOXZySDMzN0ZmcWdiNjZucDRIeTBWdGRWbG1Oa29tRGFzNHdnWVhUVncwN2w0bFVZbUlVMl9ycnBPeXpHOHZ6cVFRVU5KVE1oX0tZeEE5SmZqQ0RVZ1JIRzVMWUMzcVFrTUpZQ01DYU1ad3lHdXhB?oc=5"
       }
      ],
-     "new": false
+     "new": true
     }
    ],
    "news_count": 3,
@@ -3136,7 +3139,7 @@
      "url": "https://www.wireguard.com"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3320,7 +3323,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47042,
+    "stars": 47044,
     "pushed": "2026-12-19T09:44:51Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3693,7 +3696,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7887,
+    "stars": 7888,
     "pushed": "2026-12-19T12:36:09Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3953,6 +3956,10 @@
        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
       },
       {
+       "source": "Always For Keyboard",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEE4ZXhvcmpCZFVHeF9XcUl5R0hLSHhOd3lCaFdkRmk2VW1vZFNkSmJLeERlbkhaaHpKczN6QVBuWEFTT0FRbmpUeE85TXd5dndOcjE5Q0lYVEVsX2d3RHEwM3FBa0cxRU1YUjVtM19KSjhxTkJLUWRPMFRaNU84R0dhMUhMRkk?oc=5"
+      },
+      {
        "source": "big-n.fr",
        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTVydml0UUFfVkYyVnk1Sk9raFZmZVZ1MkdXNlFXOFl2UFB2aHVvaVJXWFFPVi1YMml6UnZIdmZpbHFDVWVqZUlUY2hEc0p2YUVRaHhEWDRzT3dwblVaLWZFSU5UbF93X0V4NGxvUVlpUFFGWGIxbWRyNGVGUmpNWWRR?oc=5"
       },
@@ -4085,8 +4092,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 84,
-  "new": 5,
+  "news": 83,
+  "new": 7,
   "releases_week": 8
  },
  "history": {
@@ -5119,6 +5126,7 @@
   "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQaWFfd0dpRk9QMEtHVS1HaEZYdDZwenJRZUZ5a3lFSU9vT3F3SlV0UGx1dmdMVk02VjczTGxlTE1DZ3AxaFJFc0pKMHc4SVBuajNNY1hiYWZTVXVuSVdxdXNfdXZIWEhwT3M3R1NWNm4xX0NJVkgzbmEydXNCbTBBOUF2dG1vM2VNdk1XYW9IZ2xCRzRlZFJ4LTRSNER3ZmR2dVNCeW9GSjhkYzFSTmdINzZHb1BSUjQ3SG1QUF91RmthWWdVemJqd1B1dE5sNXBrOFo2YnJJaHZxOExNQThsWFVQN0lyVG5xRFlnbFdWU1Q2QUlJb0dqS1h5WXJZUTg1blctOENDVURHUThUU1BjRUgxRGNzb2Q3UkhtT19USl9qRGlzcmp6VkwyU2dsMXVhbVAtZm42aUs?oc=5": "2026-12-19",
   "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.69": "2026-12-19",
   "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.123": "2026-12-19",
-  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.166": "2026-12-19"
+  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.166": "2026-12-19",
+  "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.10": "2026-12-19"
  }
 }
