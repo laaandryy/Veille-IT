@@ -1,17 +1,7 @@
 {
- "generated_at": "2026-12-19T19:07:14Z",
+ "generated_at": "2026-12-19T19:37:31Z",
  "threats": {
   "posts": [
-   {
-    "title": "Cens",
-    "group": "ven0m",
-    "date": "2026-12-19T16:20:33Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/ven0m",
-    "france": false,
-    "source": "RansomLook"
-   },
    {
     "title": "[DISCLOSED]Southwest Recovery Services",
     "group": "ransomhouse",
@@ -21,6 +11,17 @@
     "url": "https://www.ransomlook.io/r/5f3c87a264b70d97c81bd05a674ad724296067f9",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Cens",
+    "group": "ven0m",
+    "date": "2026-12-19T15:13:53Z",
+    "country": "CH",
+    "sector": "Not Found",
+    "domain": "cense.com",
+    "url": "https://www.ransomware.live/id/Q2Vuc0B2ZW4wbQ==",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Industrial Louvers, Inc.",
@@ -308,9 +309,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 188,
+  "week_total": 187,
   "week_capped": false,
-  "sample": 188,
+  "sample": 187,
   "groups": [
    {
     "name": "bavacai",
@@ -325,15 +326,15 @@
     "count": 14
    },
    {
-    "name": "rhysida",
-    "count": 6
-   },
-   {
     "name": "metaencryptor",
     "count": 5
    },
    {
     "name": "qilin",
+    "count": 5
+   },
+   {
+    "name": "rhysida",
     "count": 5
    },
    {
@@ -352,15 +353,6 @@
    "ransomware.live"
   ],
   "news": [
-   {
-    "title": "Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations",
-    "url": "https://hackers-arise.com/open-source-intelligence-osint-choosing-the-right-browser-for-your-investigations/",
-    "date": "2026-12-19T16:58:17Z",
-    "source": "Hackers-Arise",
-    "summary": "In this article, I want to talk about browsers that might help you gather information from open sources The post Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations first appeared on…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
    {
     "title": "Challenge Diffusion : plus de 78 000 adresses email en fuite après une cyberattaque",
     "url": "https://www.cyberattaque.org/challenge-diffusion-plus-de-78-000-adresses-email-en-fuite-apres-une-cyberattaque/",
@@ -484,6 +476,15 @@
     "date": "2026-12-18T17:59:23Z",
     "source": "Cyberattaque.org",
     "summary": "Les utilisateurs de Bitstack, l’application française spécialisée dans l’épargne et l’investissement en bitcoin, sont concernés par un incident... L’article Bitstack : les IBAN et soldes de comptes de ses clients…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Booking.com : alerte sur les données d’identité",
+    "url": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
+    "date": "2026-12-18T15:25:28Z",
+    "source": "Zataz",
+    "summary": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -829,7 +830,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24310,
-    "pushed": "2026-12-19T18:21:41Z",
+    "pushed": "2026-12-19T19:20:33Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1140,7 +1141,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190745,
+    "stars": 190751,
     "pushed": "2026-12-19T08:04:34Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1487,7 +1488,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -1717,6 +1718,10 @@
       },
       {
        "source": "SOC Prime",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFNqMGlJN0U2ZllLWl9wZmZ1S0E3QVltanUzMVR5NVZBUGp6YkJDbmJyWEs4blI0MXI0VHl0R2NfNEtTRXdPQ01oT3QxcFNDcjBJVmtlcUl1bHQtQUF0OEpsNlVWUUp0YmlvQldMZnVlekRZVURBcVZuVE45QnhvM2hOYU5TOGJwREZJc0hULURrR0pSTDJDR29uaGFIaUYwQWZwT0lxTjk1RXdSOXc?oc=5"
+      },
+      {
+       "source": "SOC Prime",
        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXE1cVdaN2twWTNpdnRaa1BtbzhNMzF6VU4wV0pJQWRsWWswZXJ0dFF5NnFpUWpaNURvNDVJVGJRS3dON0NnV2ViNEtiM3R2dTkyZ3FOclZvSXY2UUJ5MWVjM1RKbXluNkFhejVnMnVnVU5ONmQ1Tk9jbWhMZzFseThYZGhjOTRFb21ObVhFUVA1SUE5N2ttOElrQW16SFViTVREQXFGdG1mU2ZBcXdz?oc=5"
       },
       {
@@ -1872,15 +1877,15 @@
       },
       {
        "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFJ2VDZ3MWhBemV6SndPMTZwTUFIZnRWN3R6a0g3Z0RJYXJsVnNaR2xURllSX2ExT2Fra1ItUWdjb1FqUmx6VHZLQVFIYVlxeHFHeEluMmczLUdNY2RYOHRWNEt2dG53Nkg0S2xLdGxkU2VJa2x2NXJkM1VKM0l4VVRzb2ZZMS16N3pkSXMyQU9IbS14TlQySE5R?oc=5"
-      },
-      {
-       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTljcGt2ZGdkN3NNeG81dWpZSmtQQWk1YVFGUmpXY2hqcmNUSlBENkxiNnYtMTlXYnY2TVBHSHhubVUzVG05anpYUVd1MU15Vzl5VlFWcVBXUk9DWnFramY3cEFZVmE1S1k0SDlkOTRENTE2MEpqXzhfc21xMEdDNm1TdmlXdDJFLVFaNmg5enFvNzBDM3dhZl9B?oc=5"
       },
       {
        "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmRZTU1fYTBIdXYxbE1XWnFYV24yYWtPeWt0clotd3FoYVEyVzlPYzlsLVVjYUl1Q0VObFk3UGt4ZmdIMTA4Rms0M1E3T1NOdDRyVVFyWC1JNkkzd19IOFVSeUxjc21ZLVJiN2tNenVYS01ROU9TVU04Q2xMQXJWTlM5OEZISGMxdXhjbmpla3dwQ185cXdj?oc=5"
+      },
+      {
+       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFJ2VDZ3MWhBemV6SndPMTZwTUFIZnRWN3R6a0g3Z0RJYXJsVnNaR2xURllSX2ExT2Fra1ItUWdjb1FqUmx6VHZLQVFIYVlxeHFHeEluMmczLUdNY2RYOHRWNEt2dG53Nkg0S2xLdGxkU2VJa2x2NXJkM1VKM0l4VVRzb2ZZMS16N3pkSXMyQU9IbS14TlQySE5R?oc=5"
       },
       {
        "source": "9to5Linux",
@@ -2401,10 +2406,6 @@
       {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDNFVDBnNXRiUV9oNXhwSWs2RkFDLWNVWGpDQkd5T1R1dWxnaGppbHFlR2IybUFfTG5YaVdkcGgxcVNzeGZvYWN6SDRoQ2hMMWlXeW9PbFB5OWRrcG1lT1VTYUlMSjY0bFdKTUJIb3RqX0kxeVd1QzRBcFJQY0NsSg?oc=5"
       },
       {
        "source": "OMG! Ubuntu",
@@ -3713,7 +3714,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7891,
-    "pushed": "2026-12-19T17:53:28Z",
+    "pushed": "2026-12-19T19:26:40Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3809,7 +3810,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5048,
+    "stars": 5049,
     "pushed": "2026-12-19T10:11:10Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
