@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-19T11:07:23Z",
+ "generated_at": "2026-12-19T11:37:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "Transocean Ltd",
+    "group": "falcon",
+    "date": "2026-12-19T12:18:13Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/falcon",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Revenue",
     "group": "black nevas",
@@ -291,16 +301,6 @@
     "url": "https://www.ransomlook.io/company/bawaxaf/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Hospital de Caridade Santa Rita",
-    "group": "bavacai",
-    "date": "2026-12-19T10:19:10Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/badauah/",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 192,
@@ -365,38 +365,128 @@
   ],
   "news": [
    {
-    "title": "Booking.com : alerte sur les données d’identité",
-    "url": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
-    "date": "2026-12-18T15:25:28Z",
-    "source": "Zataz",
-    "summary": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM .",
+    "title": "E.Leclerc : les données des cartes de fidélité dérobées lors d’une nouvelle cyberattaque",
+    "url": "https://www.cyberattaque.org/e-leclerc-les-cartes-de-fidelite-au-coeur-dune-nouvelle-fuite-de-donnees/",
+    "date": "2026-12-19T10:46:31Z",
+    "source": "Cyberattaque.org",
+    "summary": "Cyberattaque.org vous révèle en exclusivité que le leader français de la grande distribution E.Leclerc confirme un nouvel incident... L’article E.Leclerc : les données des cartes de fidélité dérobées lors d’une…",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
-    "url": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
-    "date": "2026-12-18T15:10:38Z",
-    "source": "Zataz",
-    "summary": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies. Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en premier sur ZATAZ.COM .",
+    "title": "Birkenstock : les données personnelles et les commandes de ses clients dérobées lors d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/birkenstock-les-donnees-personnelles-et-les-commandes-de-ses-clients-derobees-lors-dune-cyberattaque/",
+    "date": "2026-12-19T06:29:11Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les clients de la célèbre marque allemande de chaussures Birkenstock sont à leur tour concernés par un vol... L’article Birkenstock : les données personnelles et les commandes de ses clients dérobées lors d’une…",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Paiement en ligne : cloisonner pour mieux se protéger",
-    "url": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
-    "date": "2026-12-18T13:31:00Z",
-    "source": "Zataz",
-    "summary": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM .",
+    "title": "Patagonia : les achats de ses clients entre les mains de hackers",
+    "url": "https://www.cyberattaque.org/patagonia-les-achats-de-ses-clients-entre-les-mains-de-hackers/",
+    "date": "2026-12-19T06:09:56Z",
+    "source": "Cyberattaque.org",
+    "summary": "La marque américaine de vêtements et d’équipements outdoor Patagonia rejoint à son tour la liste des entreprises touchées... L’article Patagonia : les achats de ses clients entre les mains de hackers est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
-    "url": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
-    "date": "2026-12-18T10:06:09Z",
-    "source": "Zataz",
-    "summary": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en premier sur ZATAZ.COM .",
+    "title": "Belgique : le fisc victime d’une nouvelle cyberattaque, des données personnelles et bancaires dérobées",
+    "url": "https://www.cyberattaque.org/belgique-le-fisc-victime-dune-nouvelle-cyberattaque-des-donnees-personnelles-et-bancaires-derobees/",
+    "date": "2026-12-18T18:08:50Z",
+    "source": "Cyberattaque.org",
+    "summary": "Moins de deux mois après une première cyberattaque, l’administration fiscale belge est de nouveau victime d’un piratage informatique.... L’article Belgique : le fisc victime d’une nouvelle cyberattaque, des données…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Bitstack : les IBAN et soldes de comptes de ses clients menacés après un incident chez Xpollens",
+    "url": "https://www.cyberattaque.org/bitstack-les-iban-et-soldes-de-comptes-de-ses-clients-menaces-apres-un-incident-chez-xpollens/",
+    "date": "2026-12-18T17:59:23Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les utilisateurs de Bitstack, l’application française spécialisée dans l’épargne et l’investissement en bitcoin, sont concernés par un incident... L’article Bitstack : les IBAN et soldes de comptes de ses clients…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Passage du Désir : les achats intimes de ses clients exposés après une cyberattaque",
+    "url": "https://www.cyberattaque.org/passage-du-desir-les-achats-intimes-de-ses-clients-exposes-apres-une-cyberattaque/",
+    "date": "2026-12-18T14:48:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "La cyberattaque mondiale qui frappe actuellement de nombreuses enseignes prend une dimension particulièrement préoccupante pour les clients de... L’article Passage du Désir : les achats intimes de ses clients exposés…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Digital Forensics: Analyzing Chrome Artifacts with ForensiX",
+    "url": "https://hackers-arise.com/digital-forensics-analyzing-chrome-artifacts-with-forensix/",
+    "date": "2026-12-18T14:40:40Z",
+    "source": "Hackers-Arise",
+    "summary": "ForensiX can help you investigate Google Chrome artifacts faster and easier The post Digital Forensics: Analyzing Chrome Artifacts with ForensiX first appeared on Hackers Arise .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "IKEA : une cyberattaque mondiale menace les données de ses clients",
+    "url": "https://www.cyberattaque.org/ikea-une-cyberattaque-mondiale-menace-les-donnees-de-ses-clients/",
+    "date": "2026-12-18T12:00:22Z",
+    "source": "Cyberattaque.org",
+    "summary": "Enquête exclusive de Cyberattaque.org. La cyberattaque visant Yotpo, l’un des principaux prestataires mondiaux de gestion des avis clients,... L’article IKEA : une cyberattaque mondiale menace les données de ses…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Cyberattaque au ministère de la Santé : des signalements sensibles exposés",
+    "url": "https://www.cyberattaque.org/cyberattaque-au-ministere-de-la-sante-des-signalements-sensibles-exposes/",
+    "date": "2026-12-18T11:40:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Ce sont désormais les informations confiées par les citoyens aux services publics dans le cadre de réclamations et... L’article Cyberattaque au ministère de la Santé : des signalements sensibles exposés est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "alwaysdata : l’intégralité des données hébergées exposée après une cyberattaque",
+    "url": "https://www.cyberattaque.org/alwaysdata-lintegralite-des-donnees-hebergees-exposee-apres-une-cyberattaque/",
+    "date": "2026-12-18T11:24:18Z",
+    "source": "Cyberattaque.org",
+    "summary": "C’est un scénario particulièrement redouté dans le secteur de l’hébergement web. L’hébergeur français alwaysdata confirme ce vendredi 18... L’article alwaysdata : l’intégralité des données hébergées exposée après une…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Leocare : les données personnelles de ses assurés dérobés lors d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/leocare-les-donnees-personnelles-de-ses-assures-derobes-lors-dune-cyberattaque/",
+    "date": "2026-12-18T11:05:36Z",
+    "source": "Cyberattaque.org",
+    "summary": "La néo-assurance française Leocare confirme avoir été victime d’une cyberattaque ayant entraîné le vol de données personnelles et... L’article Leocare : les données personnelles de ses assurés dérobés lors d’une…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Cyberattaque au Club Med : les hackers exploitent déjà les données de réservation des clients",
+    "url": "https://www.cyberattaque.org/cyberattaque-au-club-med-les-hackers-exploitent-deja-les-donnees-de-reservation-des-clients/",
+    "date": "2026-12-18T08:17:23Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les cybercriminels connaissent déjà la destination, les dates et les références des prochaines vacances de certains clients du... L’article Cyberattaque au Club Med : les hackers exploitent déjà les données de…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Enseignement catholique : des milliers de CV et diplômes en fuite",
+    "url": "https://www.cyberattaque.org/enseignement-catholique-des-milliers-de-cv-et-diplomes-en-fuite/",
+    "date": "2026-12-18T06:13:18Z",
+    "source": "Cyberattaque.org",
+    "summary": "L’Enseignement catholique français est visé par une revendication de fuite de données publiée le 17 décembre 2026 sur... L’article Enseignement catholique : des milliers de CV et diplômes en fuite est apparu en premier…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Laboratoires Texinfine : près de 28 000 comptes clients en fuite après une cyberattaque",
+    "url": "https://www.cyberattaque.org/laboratoires-texinfine-pres-de-28-000-comptes-clients-en-fuite-apres-une-cyberattaque/",
+    "date": "2026-12-18T05:01:38Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le hacker Chimera a diffusé ce vendredi 18 décembre 2026 une importante base de données attribuée aux laboratoires... L’article Laboratoires Texinfine : près de 28 000 comptes clients en fuite après une cyberattaque…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -406,96 +496,6 @@
     "date": "2026-12-18T00:00:00Z",
     "source": "CERT-FR",
     "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
-    "date": "2026-12-18T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
-    "date": "2026-12-18T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
-    "url": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
-    "date": "2026-12-17T17:08:28Z",
-    "source": "Zataz",
-    "summary": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises. Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
-    "url": "https://www.zataz.com/nis2-victimes-cyberattaques/",
-    "date": "2026-12-17T16:28:19Z",
-    "source": "Zataz",
-    "summary": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Ce que l’IA change dans le métier d’expert en cybersécurité",
-    "url": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
-    "date": "2026-12-17T15:00:09Z",
-    "source": "Zataz",
-    "summary": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences. Cet article Ce que l’IA change dans le métier d’expert en cybersécurité est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vestiaire Collective : fuite de données d’anciens clients",
-    "url": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
-    "date": "2026-12-17T13:34:28Z",
-    "source": "Zataz",
-    "summary": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs. Cet article Vestiaire Collective : fuite de données d’anciens clients est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
-    "date": "2026-12-17T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
-    "date": "2026-12-17T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Keycloak (17 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
-    "date": "2026-12-17T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
-    "date": "2026-12-17T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -732,6 +732,10 @@
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVY1TFJ6Y0thYXR4eklySDFjQ253SklxNDBzZTdyZUJHQWQwZlVMdUdvbS1waWsyS1RidkFnWTRHWXhVVzZXWEdkWlFaRGNmQWdueW90bWhxZTllM0tYR2l5TTgyYjRoUG43bi1LRGhleXFhT0hlaURDdU4zUEpsWUt5ZF93aFc0ME9kVjdWOUdGSUhrSXFjYmdObjRpYXhmaTBXYTlMLWJQaWFocldFRzVDQlNKRmw2aEpyQXF1dw?oc=5"
       },
       {
+       "source": "MacGeneration",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3EyeHBlMnVsX1Z2U2NMb0hWZWdYcG43VHo5bDVlTFd4SXQtNmNSMGc2eVVMSmFpblBlT2FKM29JMDdLd1dDVlU0aUFFRDQ3QkhnS3ZRUV9kRDgwRXFKbWlqUko0S24ySk1YWWozRDh2Ty1kSEExdGVVdjFtOWVSNDNRQkxxcTlrVC1KM3NQT21xS3hRTFJla3M0UExWaVdTdWNtTDdndlpybjNDb1ZRLXMzZXZELXNx?oc=5"
+      },
+      {
        "source": "fr.qz.com",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5"
       },
@@ -825,7 +829,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24303,
-    "pushed": "2026-12-19T10:20:40Z",
+    "pushed": "2026-12-19T11:20:47Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1136,7 +1140,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190690,
+    "stars": 190694,
     "pushed": "2026-12-19T08:04:34Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1208,10 +1212,10 @@
      "new": false
     },
     {
-     "title": "Coder avec une IA locale gratuite : Qwen, Ollama et OpenCode peuvent-ils remplacer Claude Code",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUNQTi1yQmFnX083b3lNTHZzTUhoeE9jSWFHY25WVzBpYXkxS2prSGd4ckxrTUNHR1ljVjBaYVk5aWdVY05GX3VVNWlTX1RmTmIxN3ZLU2w4dUtjOXhIMGRTNThPUWdXckdRbllqamVhOXVoeTZyLU9teWJ3NXh0T19VTUxnN3FPQmVaNlp0Y055NE5rd0JmOTc0ZTZLd2VNa3gwNGZlSkVBc3Z4RndSa3VYVGxtc1YxME9SSnFoOWxIWng0UlVQdU5ja2c?oc=5",
-     "date": "2026-11-24T08:00:00Z",
-     "source": "ZDNET",
+     "title": "Ollama : cinq scripts Python pour automatiser les tâches locales",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWlzc0IyenY4OV9IdWRaLWxGaTRFd0FUNFhDYVFKQzNsTjF6a3BrRlVxeWxGTVFIVmFEckNuUl9jakwxazBTUkl4eE9fQTlMX0ktVXJmVDF4RVEyRWVraldIVGtxM1BxNTdSZkcySlJJbXBHbXFrNU5xdGtBTndYTUlpU2xTcUtKTTNJOVJPQ3BOZVBHYjIzMA?oc=5",
+     "date": "2026-12-05T10:07:09Z",
+     "source": "Brief IA",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -1261,7 +1265,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157384,
+    "stars": 157385,
     "pushed": "2026-12-19T00:21:08Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1734,14 +1738,6 @@
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEJSYWxiODVsVDdPejE1akVmdWt1TkVXVTNTa3pjQ1c1eF9jTWRQWlJEVkg3NmhwSXJrMHVYNm0zOE0xTVZ1TW1lMzBYOVRZUEowYVQyX0N6VzU1eV9DMUdnOVg1TmJWQW9LOWZ3cy1jbXh3N1RVSnN2RHVXcEJzdmJCUklOTU9NckdNM0NDTDJaTFpsT2kxS3B6RQ?oc=5"
       },
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96YXhLOTN1MmVSQ1FsWUMwU0pHVDNjM2J6SmFST0RhVkFiM3BQZ3dPYThkS2pCQ1Q5NDBOMEFvcVlRZVNORElROWxmM2w4eDdmQUR4N2xrWGxxZHB6QTZBZ1BHcUxFXzRiZFRnaExsZWgteFJLdzFULTBEWk90Q28?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnBQREFfeDViTS1RWU5tN3ZpbURiaTBtYkRpWmRkMjc2bExYQlRWNnhKbVYtaVpFQUZkR0VfVGJVNHpjVUJBM3QzU1hKV3BvQlFSdUxESUJ0dGt5cHd3c0JJdWJ1bU1McmF6RENibFdIWEhqQXluNVk0aElCU0I0eVJaSDFjcjBYTVRudQ?oc=5"
-      },
-      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaS1lTm5sM0d1R2czeFFmVkpLcGZoNFRjZkNTQmJSNUNUR2R2bUt2Vml1TGl6NHhEN3JuNUNLbkhtYzl2RU1pMWdSLXhnOTRERlFYdEhMdVJkM2JDdFZkTmdBME8wQ2diVFgtS1NGUzFLWWdPVm9vbmpsUGt5LURHLWhOdTQ1M3pnUVhCWFBwQ1FiT1h5eVE?oc=5"
       },
@@ -1778,40 +1774,12 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWpRbENET01jNHdkWDBYSVBVVTFWdmtVYWhmRFR5MWJscjZGc3VIbFlkWld6aC03OU9lU0wzSmN6TWVwcVc5Mm16YUJCOUNaTjRpdk1fb1NSclItSVBkbDQzNzlPV0g2RjNJeGNhalBKb3VBbGllYktiTUwzSjBxbC12N1BOM3BwMTNUdGQtd0drTVBRWmRGcw?oc=5"
       },
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODRhYmg4SEF2d3JPaldyRFpURDZZZVBUamxFZ0N0VjhlY0ZtcEVOUVdsSW1FaVhEYVE3bHdhM3ZreG45ZXllbmxJOXBMelhmWVJWMUcxS2VQTGpMX1VuN1U4bUhlLVF1eEd6clM0QmVHV29RZjlyUDNweXFiUmVtSlRwUUsyRGRxRWx3RmRn?oc=5"
-      },
-      {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeXhwZE1LSmNMWHhKY3pUd3Q5SW9FdU1OODJvQU14aFh0SzFiZXN5QzZBcnEyYWN2eDdkN1lqZnpWUTA5SUU5anl4TFhjUnhtUFFUYXB1RUtGOGs2SWphOGpncGpUT1JjUVF2ZUx5UG54ZWNDODBFR2gtN0VRSjVhc0dUSQ?oc=5"
       },
       {
-       "source": "GIGAZINE",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRWxDV1dxNmdub0p2aG9qOXptUXMxX3FDWUJaWFJCNk1YVm9uMHl6OVlQWUx1YXVzdjJrN2RDSnUwLUJRQXVodGRydjlCeVk5NW5WdE51MjdqOXNBaDVPOWszZDJoOFF4NjlUSVdkYTVEcGl1Z0JiT21qOEdpQThiSEVqbw?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdFE5UFdVdGNjUFlPUU9QZExwbnRqdU9vdzBoMkJWMWpDdkhLUklCRTZFSVlGSHQ4aFRyazhURDVZb2NwUHRVU3E2eWpWcktFLWlvM2p6aF9YY2t1aXNNbk1LUjNjdmJ1T1dQVnA3cndDSzlSUFFtZk9lVmtWSHhxLUpGMTNkN3F0TjFkN3pTc3o?oc=5"
-      },
-      {
-       "source": "GIGAZINE",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6aFF4UlBoN2pXdnF2N2pUUlBrZUJ0RjdHdV9jbzNweDUzV0JEN1RranU4RUpGLUZqeW95Zms5MG90UGRFMzlUYmhnUGFFOFJEWXhxQUlWTjBqN3JwdDcyUA?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnA3ZVJkWUNLTTN6a3BPVjNaTHRqZ3Q1X0ZYcno0aldXVUhERzJ5LUdtLUdwY0xXR3puaVY5a0Q3NTNjVHRtT1YyN3JCN05fT3BsR29VcWdiRjdUTFhOSkFqRkdMYVUwMGc0MHc3TTlnWFVyMmV3V3AzaWFTX0hZWDFSUDhKVXZ2M0QxamdzNlZlZVVKeWpiTThDdlcwbUlpcDlNVER5a2pfRDRfOVpOZC1IYTg4bGlJNTFVS093?oc=5"
-      },
-      {
-       "source": "GoodTechInfo",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OZ0Q0dnd4VHVSYS1rUXZmN2wyTzJ0YVJYNTBJdmFvbEw2cnp5QnFyWmRwQ1pWenJmR21LdDVzV1J5WjIzU0lZUDFXUldWcU56emllX2dRZndmeGpmcUhLME1IRE9HSTRnbnBEeTBXcXhiVnpxNldBSFlB?oc=5"
-      },
-      {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90YkZtMkJ6VE95Q2dDamw0RGgxZ3YxWXJYWXAtWVpDNTZvdWUtMUFvSGRUVEV1b3M1R3pYbWRaQ2hzVU9nLUxBMEVnZEFtUWtacVNOVmFHSW9lS2lMcWdxRDNmR01POFMweEZnRVNPNkZzTExHTGtlQUFaSQ?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaE5rQUowalBJeG5fU3d2TlpyRFRvUFNZbzFudW9ubkJpYTg1aFpydVctSVhUSnB1U1NDVXZYNjUyY2k2em1FOTA5cGhwOThrbHgwbEZjWEVvdHQ1azVvbzlWc1NyMGo0UlJHeFBXZWV6UXJZeHpHUGZ5ckFobGZUUHVNTks4RUZPMTVVdTV5XzI4ZUMyWGJWOWdGTXE0djEzSGZsLUlZOThmazVOU2N2YVNB?oc=5"
       }
      ],
      "new": true
@@ -1883,10 +1851,6 @@
       {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHUxU0pvYUhzYW1tOEhiUW01SkxGS3lPLVh3T1dEcXUxTTFsdElfUk5zbUdzNW5pWTU2TFR1dXFMQkY1eHJMOWhMektmQnVGX3dfU1VlcVljR2tvYWVLQllyZlVDNG1zanAzNktQZXRVLWVMTzZybDhaUGExY2phX3hxcUp4ZGF3S3ptWUp6QWtHaXhsSHpXSFBTMjhRWDg2ejJCMUpn?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1NjMmJ2SU51cEVrbWtIS0J2U2ZtV21CZ0FYX1BBQi1DUTQ0UUo0UWIyTk1sWDNoU3QyMlNURXNSb0pKWExwdThHQmNfSnVjRDNUSGJlemF1VjA5ZUFVcHNyYkgtc2tibXVQLVQzODF2WUJ5Wkt1aENqbjJINi0zakpzRS1OOVBZN1NrV2pMaDI?oc=5"
       }
      ],
      "new": false
@@ -1971,7 +1935,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -2214,7 +2178,7 @@
      "new": false
     }
    ],
-   "news_count": 19,
+   "news_count": 18,
    "links": [
     {
      "label": "Site officiel",
@@ -2301,6 +2265,10 @@
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGlNZGJsZzA1eEtINHdxdHBPWmlzSnNhcHRYN1hnOXIyRC1ZRGZHQUJlSzNzb1llcXhyRXh5dmNfa2Rka242R2tzUDdfVVpwT1RFNjZxVlRqNWxpRDR4ckVSTUgzZlhILVpNN1RTYlFtVGpGOUlFQzNvRGNwWUhXZ21PSEw4T2gySC10cURxeVl3STFUX1VN?oc=5"
       },
       {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUZtRE9vWnRBNE5qN2tFQTNkNWtpSmZWZHpuenp0MHNSSldDWTN3emY1Qkw4XzRVa1FjdE1iN3FWaEFDMVJrcW9TM3hEdjNaclNuNWZ4RDRSVzdmTXBfTjBkalJXb1ZwQWRGaEsxRzBvaHVYOVpkaWtzajdxMk9SRTU5MXBfWU9BQjdkNg?oc=5"
+      },
+      {
        "source": "www.embedded.com",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZE9DbTNpMk80dDh3QnZ0ekxXLUROTGxNMmFqNUFNYkg2MkhuWlFaSVd1YXdxY2NZQk1TMnJUb1dxa0IzRlhvVGpFZWpQQzZwSTZURm5GWDRXZjlaaWNVbngySkRodmtOOGVSVFJIOXZRZkZBTGdMWlR4eUl1aFBpeDZVbw?oc=5"
       }
@@ -2334,12 +2302,12 @@
      "official": true,
      "also": [
       {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5"
-      },
-      {
        "source": "Next.ink",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5"
       },
       {
        "source": "ubuntu.com",
@@ -2366,12 +2334,12 @@
        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkdYV3NIWWtsbW04QnNKOWNXaEJxT0NRZ2MxZXFPc2xkelJvN0JqRDRReHdNa1hGTExxU3ExdlB0UG5qMk5UMjF3TUFBMjZpQVhnVjhNY3o5OU9aY0hKSTVKaHVhaGNpSzRDZDZxNUlCMXNTTDcwTV9kOFAtODdfd1VOMkVueGdfU2c?oc=5"
       },
       {
-       "source": "LinkedIn",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
-      },
-      {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkl4SzBDczVtRjgyZG9qSEZmeGZwVVhTU2tkdExNcVQxaHlScmdSX01RVlVOYmMyWFVyLTl4X2stYmFLYnhDX2hIMTNWZEcwT0xTdTFPQU5xejNtLWd2aFZaZll5X1hqcG5SSmR6X1N0b01sTkZHOUhTR0lQd1dCallqMDFDcWY5STZtSw?oc=5"
+      },
+      {
+       "source": "LinkedIn",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
       },
       {
        "source": "9to5Linux",
@@ -2440,7 +2408,7 @@
      "new": false
     }
    ],
-   "news_count": 29,
+   "news_count": 30,
    "links": [
     {
      "label": "Site officiel",
@@ -2651,12 +2619,12 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcU1wTVJQdVg5X0xLMmRWY0psNnNyaThZUTQ5dGh6Vm1iT1dFLVczQXFWaWtrWXRaM1pkQXo2a1pWckxBeDdIUVBtS2pwb2NOTW1QeERyTklWbC1RdVF1eDBWWG1TV0Y4SEhF?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
      "lang": "en",
-     "new": false
+     "new": true
     }
    ],
    "news_count": 2,
@@ -2666,7 +2634,7 @@
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2810,19 +2778,19 @@
      "new": false
     },
     {
+     "title": "Proxmox VE 9.3 : base Debian 13.8 avec vue SAN centralisée, identités uniques des invités, haute disponibilité via le Web, Linux 7.3 et plus encore.",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLU85Q21PVTVLYXFaN3NzMmZuTFVQVVBoZFVvZ0cybzdabGdGd1RvajFHSEtVMmVtZkNxcDBnVVgyZjA3ZjNaT1k4Y1VOT1RTLVVzdlNlOEdOMVhuTml0c1QyOTdGc0k5emJKQ25oR3AwVm5TR0QweGNyVFJiVUxPaU8xUi0tNWRWdGNNRnJqeFJNRjFWelJfSXJkeDRfUUszQVA0eGx3?oc=5",
+     "date": "2026-12-09T15:34:00Z",
+     "source": "Desde Linux",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
      "date": "2026-12-07T09:55:00Z",
      "source": "SecurityBrief UK",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Leaving VMware: Backups as the Bridge to Proxmox VE",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb254NElqNVlkQzYxYTRUNjVld19oTWo4YjB6cTdIUVUzN3lBUzFyUm5ubVlQcVdVWEdhX0hZcTlGdEYyWWRSLTNudl9IaFJqR2h0SEt1RUpsZTY5SnZxM1B0MWotZ3dLTm5BelpPVXVDYUZPWE53d0xJMlFkUFZiejJqZGQwVWRwZy1VM05BOWhaMFZRd1ZLWmln?oc=5",
-     "date": "2026-12-02T09:23:40Z",
-     "source": "Cloudmagazin",
      "summary": "",
      "lang": "en",
      "new": false
@@ -2870,7 +2838,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -3081,13 +3049,17 @@
      "new": false
     },
     {
-     "title": "Le créateur de WireGuard explore un protocole VPN résistant aux ordinateurs quantiques",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5",
-     "date": "2026-12-04T08:00:00Z",
-     "source": "Notebookcheck.fr",
+     "title": "WireGuard v2 : VPN et cryptographie post-quantique",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
+     "date": "2026-12-05T08:00:00Z",
+     "source": "KarloBag.eu",
      "summary": "",
      "lang": "fr",
      "also": [
+      {
+       "source": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
+      },
       {
        "source": "GIGAZINE",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aSk1DYmJvOXZoTDJlUkxQNUEwY3JoQUIxX1ljQ2JLTzhPdW5ib0VocWN3OVJSVXVqaXlmNjF0T2dBbnY2ckxxY2VMbmg5eUhtYXhvcHJrN0o4eHZGQnlnR1NkMng4Yk83eTJYUjZtVmxxMVZUMk5B?oc=5"
@@ -3095,10 +3067,6 @@
       {
        "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
-      },
-      {
-       "source": "VPNCompare",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQNmtRUlo4bjlQb2pCVEZnX29DRWFTUWE3RXJrbVVScXdQTDRHQ1hibDcwblNLZHFPVnQ4WElBbmRQTTNGdXM5UDhLUkd5cjRIQXZ2c2doSnBLTkVWaGN3dVptRkUxUTViTEw1NHp4VFAtelpRZDQ3WVB3?oc=5"
       },
       {
        "source": "news.lavx.hu",
@@ -3129,7 +3097,7 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmVFU0ZESndJQTFTYU43N3o5LUtybjJKSE8zdFQyQ0pleHd1RkVpRGR0YTZ3S0lYLXFaSVBwc00wRDNvOXZySDMzN0ZmcWdiNjZucDRIeTBWdGRWbG1Oa29tRGFzNHdnWVhUVncwN2w0bFVZbUlVMl9ycnBPeXpHOHZ6cVFRVU5KVE1oX0tZeEE5SmZqQ0RVZ1JIRzVMWUMzcVFrTUpZQ01DYU1ad3lHdXhB?oc=5"
       }
      ],
-     "new": false
+     "new": true
     }
    ],
    "news_count": 3,
@@ -3139,7 +3107,7 @@
      "url": "https://www.wireguard.com"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3186,7 +3154,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27789,
+    "stars": 27790,
     "pushed": "2026-12-18T14:59:03Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3323,7 +3291,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47041,
+    "stars": 47042,
     "pushed": "2026-12-19T09:44:51Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3377,7 +3345,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41148,
+    "stars": 41149,
     "pushed": "2026-12-19T01:25:33Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3458,10 +3426,16 @@
      "source": "tailscale.com",
      "summary": "Public Wi-Fi, private data: an outdoor nonprofit’s case for Tailscale.",
      "official": true,
+     "also": [
+      {
+       "source": "Thurrott.com",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcElRU1hsV1dFWWY4MDl6U2Vka0dNd2k0SFpENU1qYzdUYmhnQlpiempLRjdnRVVldW8xUXNWQ1ZNR2lTSjZJZ0lVYjB3a3FXWnBoWThGM1o2RjRZZkhMUDlwTXE0NlJfS1V6ZXlaRjNRVTRMcHlXS2JvMGhuUUFrZm1FMlZMb2R0SmR6bzBVMDR6bnlfRFNXMWNBZ1FmbnY4cGJv?oc=5"
+      }
+     ],
      "new": false
     }
    ],
-   "news_count": 11,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -3787,7 +3761,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5045,
+    "stars": 5046,
     "pushed": "2026-12-19T10:11:10Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3818,9 +3792,9 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNQ1hWVF9rT3BYMXdReW9YbThGR0p2RHVSaWo1cHV5c2owanBRZGkwWVFkeXVNX2hxTlk1d2FPLUs0Q0p6cElsQXVsU1VmRHA4OE55X01ka2xtUFV0Qkc3VGY5YVNnMjdRSWV4QkNqbkUxT1JXcXVwZ3FKbHVQWHZFUnJDcExIRnBTTFZILWw3YUo0bkowUVZBVFJsTDZjM1pkZnRMQ1B2bzlYUVVjalpPRkMzUEtxVzlzLWU1b2dva0ZLMWVaSnJZQl9NaFdGMjFhRHlLYTk3WFNmWUpiNHlXTGxqQzc3MUhHQ1NJVWlQc1NIc1J5M3ByR0ZXUUd5MzlaNHNTaW9RcEJWYTdVc1VFNFIwTEJVWTVzT1NlX29Rd1lQSnpmN3hOTTVR?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZmhUR3R2ZEgyeEEyb0NqYy1nUlJQa3pYcC0yaF9NNGRSbUZULVBZNXktR2ZNSFpyZGdScnI4dE1qWkt0UWM5QUVtMkdHT3dteXBSWWRINzVqMm1NeGhyenNlZk0weHJHTnFvdWxLN21RVHB1R2tvM29jWVdsMHJ3Z0RFTW9pT3EwcHpNWkdLLVBmaGlCSHNEOFFnTTRscTN4NFpfR21YNGZ6bENvV1RudDRHTXUxaVhoTHNzSlFUcFhxZ3VINkJkcjdqMG5XTmNYZkFWREhwQ29lbUZMV2ZpVzR0QldRdENvYUNTMUhQYV9iNWFtSkFEQ3pCYzNQd3E2aEh4dnFRZy1sVThXdER6bEtvaG5uU2dnSkNDZVJtVVVna0ZGX1N5MW9Reko?oc=5",
      "date": "2026-12-19T03:10:03Z",
-     "source": "KTVO",
+     "source": "apg-wi.com",
      "summary": "",
      "lang": "en",
      "new": true
@@ -3985,7 +3959,7 @@
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 12,
    "links": [
     {
      "label": "Site officiel",
@@ -4025,7 +3999,7 @@
    "category": "Réseau & sécurité",
    "repo": "apache/guacamole-server",
    "repo_meta": {
-    "stars": 4081,
+    "stars": 4082,
     "pushed": "2026-12-15T17:31:54Z",
     "url": "https://github.com/apache/guacamole-server",
     "description": "The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support."
@@ -4083,7 +4057,7 @@
   "exploited": 2,
   "cves_critical": 23,
   "news": 83,
-  "new": 2,
+  "new": 4,
   "releases_week": 8
  },
  "history": {
@@ -5111,6 +5085,7 @@
   "https://news.google.com/rss/articles/CBMisgJBVV95cUxOdWlWYlo0SDFVNG5xdHlMUG5lblgxcXBMdGZGNlhwX2FjY0E2RU5LZ0kxYWZ6ZDluNGx3cVNWNksxd3BNTTV6RjNoTkNxeXhjcGxnc3lXZHNSUWdITkR2SVNCdml3MG1oMGp4N2RwTm9lT1lFM09QUEtZSXk4MFoycE5PbnRqQ1pzeThWSVdwQWUwM3VwNnVsOWhJQ0pEM2pwUkJJNExVTWV5cF9YdHRWODhsMUNfbVJadDZ6M3NKY1lxaFNqSDZIdno2TWhyTlZCWFdKOFFDMW5NZDhpc3liRm5sRk1SNzI0eExRYnlmek1MQ00xS1BsdXNnSTlrb056OHFhck5tWlFaRlBzblpnYU1xVWxyb2xXT0J5emMyVFcxOVBjRnJlS3NqbHBGdGVJRXc?oc=5": "2026-12-19",
   "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPLVA0MEdjb0JHb1R4aWNINkVWT3hJSnZlWUVxeEI5XzV0SzNWT3RZaVFPQmtGVGxBS2RYM05BUEh6NTJYb3gzWDM5eU1CR3R6a0FhSXVxbE9aQVdmQ1hEenR5cVhOb0g3YUNxU1ZVd01Pa0lpZjdVUzNVNG51dEpPa3cyRGdtY1lRNUFlRDlTcW0xZlJheFQtMWNxeUVQWHhPWHVoYVp4SGFXN3Q1VDhQbUlUUFI1bzd1YmZFVzFQdWVLNjNQX3BKQ0pEaXhYQ2FweTh0QTBzMVpDYl8xYmFsU3pFZjBGMkZHLUJLamFzUDRHbWN1M1Y2aWxiWTItS2FJeGhlOVl4MHN2cUJIWGJlajg0YlFhVTlJWWU0OTBJZ0Yzai11bkVHUjFR?oc=5": "2026-12-19",
   "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNQ1hWVF9rT3BYMXdReW9YbThGR0p2RHVSaWo1cHV5c2owanBRZGkwWVFkeXVNX2hxTlk1d2FPLUs0Q0p6cElsQXVsU1VmRHA4OE55X01ka2xtUFV0Qkc3VGY5YVNnMjdRSWV4QkNqbkUxT1JXcXVwZ3FKbHVQWHZFUnJDcExIRnBTTFZILWw3YUo0bkowUVZBVFJsTDZjM1pkZnRMQ1B2bzlYUVVjalpPRkMzUEtxVzlzLWU1b2dva0ZLMWVaSnJZQl9NaFdGMjFhRHlLYTk3WFNmWUpiNHlXTGxqQzc3MUhHQ1NJVWlQc1NIc1J5M3ByR0ZXUUd5MzlaNHNTaW9RcEJWYTdVc1VFNFIwTEJVWTVzT1NlX29Rd1lQSnpmN3hOTTVR?oc=5": "2026-12-19",
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbVNfYm1CTzhOYTEzVWlMVllhemNXTjVCWlRHVWR4UVZEZUs4bmZmYUZTVnNDUGFFZV95aTRBYWtKODRkbkZ3aUVhem1WMXo0ZzdMUEI5Vk1IVHlVd1d5UHZGOEwyeDhtLTNNTzFDX1VuNWVFV3lzZjJabmxKLU5FNXlhdzJhTlFjMnZKTFhhQmVqdUk1ZllpUEd3Y0tSNEszRkhWMWl6Y2FfajlJdmdMdTE3VXNNVU1ZRmc?oc=5": "2026-12-19"
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbVNfYm1CTzhOYTEzVWlMVllhemNXTjVCWlRHVWR4UVZEZUs4bmZmYUZTVnNDUGFFZV95aTRBYWtKODRkbkZ3aUVhem1WMXo0ZzdMUEI5Vk1IVHlVd1d5UHZGOEwyeDhtLTNNTzFDX1VuNWVFV3lzZjJabmxKLU5FNXlhdzJhTlFjMnZKTFhhQmVqdUk1ZllpUEd3Y0tSNEszRkhWMWl6Y2FfajlJdmdMdTE3VXNNVU1ZRmc?oc=5": "2026-12-19",
+  "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZmhUR3R2ZEgyeEEyb0NqYy1nUlJQa3pYcC0yaF9NNGRSbUZULVBZNXktR2ZNSFpyZGdScnI4dE1qWkt0UWM5QUVtMkdHT3dteXBSWWRINzVqMm1NeGhyenNlZk0weHJHTnFvdWxLN21RVHB1R2tvM29jWVdsMHJ3Z0RFTW9pT3EwcHpNWkdLLVBmaGlCSHNEOFFnTTRscTN4NFpfR21YNGZ6bENvV1RudDRHTXUxaVhoTHNzSlFUcFhxZ3VINkJkcjdqMG5XTmNYZkFWREhwQ29lbUZMV2ZpVzR0QldRdENvYUNTMUhQYV9iNWFtSkFEQ3pCYzNQd3E2aEh4dnFRZy1sVThXdER6bEtvaG5uU2dnSkNDZVJtVVVna0ZGX1N5MW9Reko?oc=5": "2026-12-19"
  }
 }
