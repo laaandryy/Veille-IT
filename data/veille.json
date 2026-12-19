@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T16:07:28Z",
+ "generated_at": "2026-12-19T16:37:34Z",
  "threats": {
   "posts": [
    {
@@ -65,32 +65,35 @@
    {
     "title": "Savills PLC",
     "group": "metaencryptor",
-    "date": "2026-12-19T13:19:08Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/Savills%20PLC",
+    "date": "2026-12-19T12:10:56Z",
+    "country": "GB",
+    "sector": "Professional Services",
+    "domain": "savills.com",
+    "url": "https://www.ransomware.live/id/U2F2aWxscyBQTENAbWV0YWVuY3J5cHRvcg==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "MSU Billings Foundation",
     "group": "metaencryptor",
-    "date": "2026-12-19T13:19:07Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/MSU%20Billings%20Foundation",
+    "date": "2026-12-19T12:10:25Z",
+    "country": "US",
+    "sector": "Education",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/TVNVIEJpbGxpbmdzIEZvdW5kYXRpb25AbWV0YWVuY3J5cHRvcg==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Beetmann",
     "group": "metaencryptor",
-    "date": "2026-12-19T13:19:06Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/Beetmann",
+    "date": "2026-12-19T12:09:53Z",
+    "country": "MX",
+    "sector": "Not Found",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/QmVldG1hbm5AbWV0YWVuY3J5cHRvcg==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Revenue",
@@ -303,9 +306,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 194,
+  "week_total": 191,
   "week_capped": true,
-  "sample": 194,
+  "sample": 191,
   "groups": [
    {
     "name": "bavacai",
@@ -340,25 +343,8 @@
     "count": 4
    }
   ],
-  "france": [
-   {
-    "title": "Quadient Neopost",
-    "group": "thegentlemen",
-    "date": "2026-12-17T00:40:11Z",
-    "country": "FR",
-    "sector": "Professional Services",
-    "domain": "quadient.com",
-    "url": "https://www.ransomware.live/id/UXVhZGllbnQgTmVvcG9zdEB0aGVnZW50bGVtZW4=",
-    "france": true,
-    "source": "ransomware.live"
-   }
-  ],
-  "france_sectors": [
-   [
-    "Professional Services",
-    1
-   ]
-  ],
+  "france": [],
+  "france_sectors": [],
   "sources": [
    "RansomLook",
    "ransomware.live"
@@ -841,7 +827,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24307,
-    "pushed": "2026-12-19T15:20:29Z",
+    "pushed": "2026-12-19T16:20:55Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1152,7 +1138,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190724,
+    "stars": 190730,
     "pushed": "2026-12-19T08:04:34Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1505,7 +1491,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -3114,13 +3100,17 @@
      "new": false
     },
     {
-     "title": "Le créateur de WireGuard explore un protocole VPN résistant aux ordinateurs quantiques",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5",
-     "date": "2026-12-04T08:00:00Z",
-     "source": "Notebookcheck.fr",
+     "title": "WireGuard v2 : VPN et cryptographie post-quantique",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
+     "date": "2026-12-05T08:00:00Z",
+     "source": "KarloBag.eu",
      "summary": "",
      "lang": "fr",
      "also": [
+      {
+       "source": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
+      },
       {
        "source": "GIGAZINE",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aSk1DYmJvOXZoTDJlUkxQNUEwY3JoQUIxX1ljQ2JLTzhPdW5ib0VocWN3OVJSVXVqaXlmNjF0T2dBbnY2ckxxY2VMbmg5eUhtYXhvcHJrN0o4eHZGQnlnR1NkMng4Yk83eTJYUjZtVmxxMVZUMk5B?oc=5"
@@ -3158,7 +3148,7 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmVFU0ZESndJQTFTYU43N3o5LUtybjJKSE8zdFQyQ0pleHd1RkVpRGR0YTZ3S0lYLXFaSVBwc00wRDNvOXZySDMzN0ZmcWdiNjZucDRIeTBWdGRWbG1Oa29tRGFzNHdnWVhUVncwN2w0bFVZbUlVMl9ycnBPeXpHOHZ6cVFRVU5KVE1oX0tZeEE5SmZqQ0RVZ1JIRzVMWUMzcVFrTUpZQ01DYU1ad3lHdXhB?oc=5"
       }
      ],
-     "new": false
+     "new": true
     }
    ],
    "news_count": 3,
@@ -3168,7 +3158,7 @@
      "url": "https://www.wireguard.com"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3352,7 +3342,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47049,
+    "stars": 47050,
     "pushed": "2026-12-19T09:44:51Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3406,7 +3396,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41161,
+    "stars": 41162,
     "pushed": "2026-12-19T01:25:33Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3725,7 +3715,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7890,
+    "stars": 7891,
     "pushed": "2026-12-19T15:58:34Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3853,9 +3843,9 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPWl9GM1IzTWwtSWZOSzNYN1FZb3JVU3BVR3NjSGxFeUd4bENKOWFiSGFKbEZRQmh1Ykc5RTdoNHdRVWNJOGlzdXlZekpDMTN1dWczMmJfbzYzRWtDNUwxWDdka0pfYVAxc1hfeDVtX0ljVUVscko5bDdQMzdDNV9fTGVDU2N5Xy05Q2sxNDFHN1hmMVdDYjBGOS1MbkM4akVMdHNmUER1bHFXeVRkanZJQWhpR1RzbHZCZ2MyOXV5Mm1JYk93M2xUZkZUcUlseFllUDRITjZmSkFXeDczbFh2QVgzeE1RSjNRbmJMUzZ0X2lzSVZXUkQ0Q2JWajNZeU1nbUszVmk5UWVfRDJFOXBmb0VydkZxSmgwMzc0dmZpNEgwUUFoTFljaEhNRmVGcjNBdldhWE93?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNanNfU1dHRlYxUEVUNDA2czJKVktHY0ROT0ZJLW9BX3pHR3B3czY2Z2xDeXdsbENUVWlDM0h0NVVEeGdodHg4N0lDXzNkMEN4eC1VVUVGdVZsaHhzSjh1ZFEzdWJVN3lOZDRBZFlTRm43d3RZZUstcWdZaXBkc3BjbGpscUo4RnZ5YzdCM19LSktJdTItbTVJb1dGMHV4dXJxY2R0LThqcDJtTnpTZXlGclFEdzhtT3J2N1ZGd0lRanY3RHVsNlhyT3owNHNBamdKdFd2dFJwSG1GZlJDbFZIUlcyVEwzb2x1UEI4UWlUbGtzSFBJTjFHWU1BU2tNb3RXZUsybVFLalhNWnlZbzgwLUo1by1ObmYzRzFkbXg5NXdPU19rMWNKZ19wY3V2cEdmRWc?oc=5",
      "date": "2026-12-19T03:10:03Z",
-     "source": "Banning Record Gazette",
+     "source": "mtairynews.com",
      "summary": "",
      "lang": "en",
      "new": true
@@ -4126,7 +4116,7 @@
   "exploited": 2,
   "cves_critical": 24,
   "news": 84,
-  "new": 5,
+  "new": 6,
   "releases_week": 8
  },
  "history": {
@@ -5163,6 +5153,7 @@
   "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.10": "2026-12-19",
   "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOZ2o1Wm5KMUVkbTl3SENQUl9wUFBpSXhIRkV2ZVNXQ1UtNEprTW1mVjVxd2xCQUNGcXFiU09xUVJ5MzdmOC1TNk5hOFZHMXdRWWNUTjVQc0hoNkZYX0YtMGdWdjRvcVJtVVJxOXFkaGFNZ2hVZy1fSTdna1llZEFpQ0pWdjg0TDc3QUZ4RXhYamF2NGFzQzNNTmJ2NlZaVlVjSVk3MFhnQVdHaTNfNDhwUldoNUJZNnV0U3hTZlNNUnRRUGdWXy0ycE9mNWZyREFoUFRoTXZrTUdyb0FsZ0ZWakJRTVd4OEJ6dTlCXy1fYUZJRFg5ZWI3WXF5OF9EcUt4OFZmSmhyY291NEJYNkxGSUFjeTJhVV9YTjE2OTBOSE93N0E0cVRHQWd4X1pFWXZTSS03RzR2RHDSAbgCQVVfeXFMTmdqNVpuSjFFZG05d0hDUFJfcFBQaUl4SEZFdmVTV0NVLTRKa01tZlY1cXdsQkFDRnFxYlNPcVFSeTM3ZjgtUzZOYThWRzF3UVljVE41UHNIaDZGWF9GLTBnVnY0b3FSbVVScTlxZGhhTWdoVWctX0k3Z2tZZWRBaUNKVnY4NEw3N0FGeEV4WGphdjRhc0MzTU5idjZWWlZVY0lZNzBYZ0FXR2kzXzQ4cFJXaDVCWTZ1dFN4U2ZTTVJ0UVBnVl8tMnBPZjVmckRBaFBUaE12a01Hcm9BbGdGVmpCUU1XeDhCenU5Ql8tX2FGSURYOWViN1lxeThfRHFLeDhWZkpocmNvdTRCWDZMRklBY3kyYVVfWE4xNjkwTkhPdzdBNHFUR0FneF9aRVl2U0ktN0c0dkRw?oc=5": "2026-12-19",
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xU3RXdnRtRGtoaWxDV0lES2JvOUZCQ0tFM3FlUXJadVpBd3g2b2Z4TEFWeF96aU5Mb2ZkcFZ2QXN6eGxvWFNTR1JPd3Y5bVNFRjBlN191N1RrV1FpVmZfUWgwSE1CRlRtWkFTdEt3ZGVKUG8?oc=5": "2026-12-19",
-  "https://news.google.com/rss/articles/CBMitgJBVV95cUxPWl9GM1IzTWwtSWZOSzNYN1FZb3JVU3BVR3NjSGxFeUd4bENKOWFiSGFKbEZRQmh1Ykc5RTdoNHdRVWNJOGlzdXlZekpDMTN1dWczMmJfbzYzRWtDNUwxWDdka0pfYVAxc1hfeDVtX0ljVUVscko5bDdQMzdDNV9fTGVDU2N5Xy05Q2sxNDFHN1hmMVdDYjBGOS1MbkM4akVMdHNmUER1bHFXeVRkanZJQWhpR1RzbHZCZ2MyOXV5Mm1JYk93M2xUZkZUcUlseFllUDRITjZmSkFXeDczbFh2QVgzeE1RSjNRbmJMUzZ0X2lzSVZXUkQ0Q2JWajNZeU1nbUszVmk5UWVfRDJFOXBmb0VydkZxSmgwMzc0dmZpNEgwUUFoTFljaEhNRmVGcjNBdldhWE93?oc=5": "2026-12-19"
+  "https://news.google.com/rss/articles/CBMitgJBVV95cUxPWl9GM1IzTWwtSWZOSzNYN1FZb3JVU3BVR3NjSGxFeUd4bENKOWFiSGFKbEZRQmh1Ykc5RTdoNHdRVWNJOGlzdXlZekpDMTN1dWczMmJfbzYzRWtDNUwxWDdka0pfYVAxc1hfeDVtX0ljVUVscko5bDdQMzdDNV9fTGVDU2N5Xy05Q2sxNDFHN1hmMVdDYjBGOS1MbkM4akVMdHNmUER1bHFXeVRkanZJQWhpR1RzbHZCZ2MyOXV5Mm1JYk93M2xUZkZUcUlseFllUDRITjZmSkFXeDczbFh2QVgzeE1RSjNRbmJMUzZ0X2lzSVZXUkQ0Q2JWajNZeU1nbUszVmk5UWVfRDJFOXBmb0VydkZxSmgwMzc0dmZpNEgwUUFoTFljaEhNRmVGcjNBdldhWE93?oc=5": "2026-12-19",
+  "https://news.google.com/rss/articles/CBMisgJBVV95cUxNanNfU1dHRlYxUEVUNDA2czJKVktHY0ROT0ZJLW9BX3pHR3B3czY2Z2xDeXdsbENUVWlDM0h0NVVEeGdodHg4N0lDXzNkMEN4eC1VVUVGdVZsaHhzSjh1ZFEzdWJVN3lOZDRBZFlTRm43d3RZZUstcWdZaXBkc3BjbGpscUo4RnZ5YzdCM19LSktJdTItbTVJb1dGMHV4dXJxY2R0LThqcDJtTnpTZXlGclFEdzhtT3J2N1ZGd0lRanY3RHVsNlhyT3owNHNBamdKdFd2dFJwSG1GZlJDbFZIUlcyVEwzb2x1UEI4UWlUbGtzSFBJTjFHWU1BU2tNb3RXZUsybVFLalhNWnlZbzgwLUo1by1ObmYzRzFkbXg5NXdPU19rMWNKZ19wY3V2cEdmRWc?oc=5": "2026-12-19"
  }
 }
