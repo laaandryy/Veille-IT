@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T16:37:34Z",
+ "generated_at": "2026-12-19T17:07:15Z",
  "threats": {
   "posts": [
    {
@@ -306,9 +306,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 191,
-  "week_capped": true,
-  "sample": 191,
+  "week_total": 190,
+  "week_capped": false,
+  "sample": 190,
   "groups": [
    {
     "name": "bavacai",
@@ -350,6 +350,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations",
+    "url": "https://hackers-arise.com/open-source-intelligence-osint-choosing-the-right-browser-for-your-investigations/",
+    "date": "2026-12-19T16:58:17Z",
+    "source": "Hackers-Arise",
+    "summary": "In this article, I want to talk about browsers that might help you gather information from open sources The post Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations first appeared on…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Challenge Diffusion : plus de 78 000 adresses email en fuite après une cyberattaque",
     "url": "https://www.cyberattaque.org/challenge-diffusion-plus-de-78-000-adresses-email-en-fuite-apres-une-cyberattaque/",
@@ -473,15 +482,6 @@
     "date": "2026-12-18T17:59:23Z",
     "source": "Cyberattaque.org",
     "summary": "Les utilisateurs de Bitstack, l’application française spécialisée dans l’épargne et l’investissement en bitcoin, sont concernés par un incident... L’article Bitstack : les IBAN et soldes de comptes de ses clients…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Booking.com : alerte sur les données d’identité",
-    "url": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
-    "date": "2026-12-18T15:25:28Z",
-    "source": "Zataz",
-    "summary": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1138,7 +1138,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190730,
+    "stars": 190736,
     "pushed": "2026-12-19T08:04:34Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -3342,7 +3342,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47050,
+    "stars": 47051,
     "pushed": "2026-12-19T09:44:51Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3396,7 +3396,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41162,
+    "stars": 41165,
     "pushed": "2026-12-19T01:25:33Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
