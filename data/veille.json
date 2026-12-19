@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:07:15Z",
+ "generated_at": "2026-12-19T17:37:14Z",
  "threats": {
   "posts": [
    {
@@ -23,24 +23,15 @@
     "source": "RansomLook"
    },
    {
-    "title": "ExteNet Systems",
-    "group": "qilin",
-    "date": "2026-12-19T16:20:28Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=4d0ddb9c-9e60-402f-8015-385946134c5d",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "Industrial Louvers, Inc.",
-    "group": "barracuda",
-    "date": "2026-12-19T14:18:52Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/barracuda",
+    "group": "Barracuda",
+    "date": "2026-12-19T13:20:46Z",
+    "country": "US",
+    "sector": "Manufacturing",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/SW5kdXN0cmlhbCBMb3V2ZXJzLCBJbmMuQEJhcnJhY3VkYQ==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Welgen One of Kentucky, LLC",
@@ -61,6 +52,17 @@
     "url": "https://www.ransomlook.io/company/SolidCAM",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "ExteNet Systems",
+    "group": "qilin",
+    "date": "2026-12-19T13:14:48Z",
+    "country": "US",
+    "sector": "Technology",
+    "domain": "extenet.com",
+    "url": "https://www.ransomware.live/id/RXh0ZU5ldCBTeXN0ZW1zQHFpbGlu",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Savills PLC",
@@ -306,9 +308,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 190,
+  "week_total": 188,
   "week_capped": false,
-  "sample": 190,
+  "sample": 188,
   "groups": [
    {
     "name": "bavacai",
@@ -327,19 +329,19 @@
     "count": 6
    },
    {
-    "name": "qilin",
-    "count": 5
-   },
-   {
     "name": "metaencryptor",
     "count": 5
    },
    {
-    "name": "play",
+    "name": "qilin",
     "count": 5
    },
    {
     "name": "endzone",
+    "count": 4
+   },
+   {
+    "name": "vortex",
     "count": 4
    }
   ],
@@ -827,7 +829,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24307,
-    "pushed": "2026-12-19T16:20:55Z",
+    "pushed": "2026-12-19T17:20:11Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1027,18 +1029,8 @@
     "description": "LM Studio CLI"
    },
    "releases": [],
-   "news": [
-    {
-     "title": "Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWgzMTBuR2FtTGdnYXdQWEF0cHVibDZwMm85ZFBMamoyckRERUFrUTZKWjgyMU1nZVRpMHpwSFJBYUJVQ1VaWTN5aFRJdFpVLUZ5NEc3dEtld3VaSW5MUUx0V09ZdEpFWGRYSXU5MlJEMEVXN214MW43SExHRVF5c0x6eXlac1RjVUZfbmpkWDBTNmJ2Ny1ieTdYNzlsclFsa2VLeUpIMGhVell0c3otNA?oc=5",
-     "date": "2026-11-22T08:00:00Z",
-     "source": "SitePoint",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    }
-   ],
-   "news_count": 1,
+   "news": [],
+   "news_count": 0,
    "links": [
     {
      "label": "Site officiel",
@@ -1138,7 +1130,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190736,
+    "stars": 190737,
     "pushed": "2026-12-19T08:04:34Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1210,6 +1202,15 @@
      "new": false
     },
     {
+     "title": "Ollama : cinq scripts Python pour automatiser les tâches locales",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWlzc0IyenY4OV9IdWRaLWxGaTRFd0FUNFhDYVFKQzNsTjF6a3BrRlVxeWxGTVFIVmFEckNuUl9jakwxazBTUkl4eE9fQTlMX0ktVXJmVDF4RVEyRWVraldIVGtxM1BxNTdSZkcySlJJbXBHbXFrNU5xdGtBTndYTUlpU2xTcUtKTTNJOVJPQ3BOZVBHYjIzMA?oc=5",
+     "date": "2026-12-05T10:07:09Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Coder avec une IA locale gratuite : Qwen, Ollama et OpenCode peuvent-ils remplacer Claude Code",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUNQTi1yQmFnX083b3lNTHZzTUhoeE9jSWFHY25WVzBpYXkxS2prSGd4ckxrTUNHR1ljVjBaYVk5aWdVY05GX3VVNWlTX1RmTmIxN3ZLU2w4dUtjOXhIMGRTNThPUWdXckdRbllqamVhOXVoeTZyLU9teWJ3NXh0T19VTUxnN3FPQmVaNlp0Y055NE5rd0JmOTc0ZTZLd2VNa3gwNGZlSkVBc3Z4RndSa3VYVGxtc1YxME9SSnFoOWxIWng0UlVQdU5ja2c?oc=5",
      "date": "2026-11-24T08:00:00Z",
@@ -1217,24 +1218,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Hostinger",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Hostinger",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YQTNvMksza0pMaEJJN1kxRFRicGtNMjhEYXlpZU1ZNzZLVlF5ZVUwdUoxbkJrNFpRSjFJbDFtOUhvT3NReHJIRlBSTEVOT2RTbFJEUGtmcUpieXJBWE5ZWFk1RDJlbk9OSjdz?oc=5"
-      }
-     ],
-     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -1491,7 +1477,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -1902,15 +1888,6 @@
      "new": false
     },
     {
-     "title": "Ubuntu fixes POSIX locks flaws in the Linux kernel",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNak83YVdHSTZTeEpDWTgxQktwX0h5NHV4bHVCbl9sNGVCaXJnck1JYmFfNG1iQ29aNk02dUIyWGI1Y2NadEt3YVZRcnZpRXFaRXcxS3MyeDIyMlFRSmhrYzhJTEo4VVRTNjRfM2F6andKb2lpUE03TXlaSUlocW9IYUt6NDFwQnk2UzFSRlFYZjlrRFo4NDVF?oc=5",
-     "date": "2026-12-17T09:00:00Z",
-     "source": "Observatorio Blockchain",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "SteamOS 3.10.2 Preview fixes Steam Deck gaming issues, improves Wi-Fi, and updates Linux kernel",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajlQR1VqMWRkRHpMcTVvaUdkRUFXLVJsY1IydGkyMnp5czZlUWEyNTZBamtGNlNQMVQ4ZUZyN21Vd0FkekE1TkhhTVlyTUF0Tm90UUZrN200RUI0MlhFUl9tLUxRbHh1c3lWWnpjQTU2ZVJhaUpsbU1za2FkcDNTTEJsakpLWkJuZUhYYXN1Z0Q2OWZZbThGN2U2cXUyRjFJSC12TTNNMy1nMnlSSlA1Nm8yZUlxUy1nUkN1MA?oc=5",
      "date": "2026-12-16T14:05:36Z",
@@ -1923,6 +1900,15 @@
        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMURnbXBYVTQ3SUl3aHF4bThKZUZQV1FVc1RSbGphdjJJaEFvRGNKZ3BEc0tmLWRlY3FhN1YzRExrekttX0VGZ3JDNUFrb25zUWFsRlVaQ1o2QThkMWhwV0FPMWxJYmZoNnF5aEF3dlNVcG1HLWJnTTM2WVJ6bmlfb0ZPeWZ1VkpnMmdYaUhLV3VHSmhzeThPU3lGd1RwTG1FUEIxQXF1cEFIa081ckpoZg?oc=5"
       }
      ],
+     "new": false
+    },
+    {
+     "title": "Linux 7.4 remplace le pilote Android Binder par une version en Rust pour des milliards d’appareils",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWEw2T21WbVlxSHhxdHlGd2Zid3FydDFHcW16VTVHT0ZuOWNQMlNHbnpTcGY1LU5QVklxMTNEWDdIeEJGR2pWZ2VzVlA5WjJCVnFQM2NPVW94UE5lN0xSRi01emdIZWhMNHF4dnVmZnIwc0dXS0xWaDZPUy1mR1hST0FVZ0YzRUhzTGhlXzhCcHg3bldOUnVGSmtidWNuNElWNEhTTWRSZFNVZEhDQ2xWRU1RLXlycUZYbThxbHJwaEh2QWw4dWF5OGNn?oc=5",
+     "date": "2026-12-12T09:08:08Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "fr",
      "new": false
     },
     {
@@ -1981,7 +1967,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2224,7 +2210,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -2372,10 +2358,6 @@
        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkxxeE5VVl9ucFdjX3o0MnRGXzgybE80ZER0UGd4Ylp1WHR4VW9pT1J5ZGdyNkJTNk56RUJrdENSa28tdVA4dXh5Q0paeDdPQVNMUjI3OVkwcmpMSFJKaG5QbmhVYkJvOGh3cjhFZTA3ekVYdDcwRU9PSDVrNnNTUjd1VHZPQXdhcjlaalk4ZXVXb2o3NU9uSWp6YnVnaGszVmc?oc=5"
       },
       {
-       "source": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkdYV3NIWWtsbW04QnNKOWNXaEJxT0NRZ2MxZXFPc2xkelJvN0JqRDRReHdNa1hGTExxU3ExdlB0UG5qMk5UMjF3TUFBMjZpQVhnVjhNY3o5OU9aY0hKSTVKaHVhaGNpSzRDZDZxNUlCMXNTTDcwTV9kOFAtODdfd1VOMkVueGdfU2c?oc=5"
-      },
-      {
        "source": "LinkedIn",
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
       },
@@ -2394,6 +2376,10 @@
       {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
+      },
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkdYV3NIWWtsbW04QnNKOWNXaEJxT0NRZ2MxZXFPc2xkelJvN0JqRDRReHdNa1hGTExxU3ExdlB0UG5qMk5UMjF3TUFBMjZpQVhnVjhNY3o5OU9aY0hKSTVKaHVhaGNpSzRDZDZxNUlCMXNTTDcwTV9kOFAtODdfd1VOMkVueGdfU2c?oc=5"
       },
       {
        "source": "Observatorio Blockchain",
@@ -2829,19 +2815,19 @@
      "new": false
     },
     {
+     "title": "Proxmox VE 9.3 : base Debian 13.8 avec vue SAN centralisée, identités uniques des invités, haute disponibilité via le Web, Linux 7.3 et plus encore.",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLU85Q21PVTVLYXFaN3NzMmZuTFVQVVBoZFVvZ0cybzdabGdGd1RvajFHSEtVMmVtZkNxcDBnVVgyZjA3ZjNaT1k4Y1VOT1RTLVVzdlNlOEdOMVhuTml0c1QyOTdGc0k5emJKQ25oR3AwVm5TR0QweGNyVFJiVUxPaU8xUi0tNWRWdGNNRnJqeFJNRjFWelJfSXJkeDRfUUszQVA0eGx3?oc=5",
+     "date": "2026-12-09T15:34:00Z",
+     "source": "Desde Linux",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
      "date": "2026-12-07T09:55:00Z",
      "source": "SecurityBrief UK",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Leaving VMware: Backups as the Bridge to Proxmox VE",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb254NElqNVlkQzYxYTRUNjVld19oTWo4YjB6cTdIUVUzN3lBUzFyUm5ubVlQcVdVWEdhX0hZcTlGdEYyWWRSLTNudl9IaFJqR2h0SEt1RUpsZTY5SnZxM1B0MWotZ3dLTm5BelpPVXVDYUZPWE53d0xJMlFkUFZiejJqZGQwVWRwZy1VM05BOWhaMFZRd1ZLWmln?oc=5",
-     "date": "2026-12-02T09:23:40Z",
-     "source": "Cloudmagazin",
      "summary": "",
      "lang": "en",
      "new": false
@@ -2889,7 +2875,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -3342,7 +3328,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47051,
+    "stars": 47052,
     "pushed": "2026-12-19T09:44:51Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3396,7 +3382,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41165,
+    "stars": 41167,
     "pushed": "2026-12-19T01:25:33Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3630,7 +3616,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24529,
+    "stars": 24530,
     "pushed": "2026-12-19T00:58:24Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3979,10 +3965,6 @@
        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
       },
       {
-       "source": "Always For Keyboard",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEE4ZXhvcmpCZFVHeF9XcUl5R0hLSHhOd3lCaFdkRmk2VW1vZFNkSmJLeERlbkhaaHpKczN6QVBuWEFTT0FRbmpUeE85TXd5dndOcjE5Q0lYVEVsX2d3RHEwM3FBa0cxRU1YUjVtM19KSjhxTkJLUWRPMFRaNU84R0dhMUhMRkk?oc=5"
-      },
-      {
        "source": "big-n.fr",
        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTVydml0UUFfVkYyVnk1Sk9raFZmZVZ1MkdXNlFXOFl2UFB2aHVvaVJXWFFPVi1YMml6UnZIdmZpbHFDVWVqZUlUY2hEc0p2YUVRaHhEWDRzT3dwblVaLWZFSU5UbF93X0V4NGxvUVlpUFFGWGIxbWRyNGVGUmpNWWRR?oc=5"
       },
@@ -4018,7 +4000,7 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -4115,7 +4097,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 84,
+  "news": 83,
   "new": 6,
   "releases_week": 8
  },
