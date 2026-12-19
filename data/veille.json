@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T22:37:37Z",
+ "generated_at": "2026-12-19T23:07:17Z",
  "threats": {
   "posts": [
    {
@@ -381,6 +381,15 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations",
+    "url": "https://hackers-arise.com/open-source-intelligence-osint-choosing-the-right-browser-for-your-investigations/",
+    "date": "2026-12-19T16:58:17Z",
+    "source": "Hackers-Arise",
+    "summary": "In this article, I want to talk about browsers that might help you gather information from open sources The post Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations first appeared on…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Challenge Diffusion : plus de 78 000 adresses email en fuite après une cyberattaque",
     "url": "https://www.cyberattaque.org/challenge-diffusion-plus-de-78-000-adresses-email-en-fuite-apres-une-cyberattaque/",
     "date": "2026-12-19T14:43:51Z",
@@ -476,15 +485,6 @@
     "date": "2026-12-19T06:29:11Z",
     "source": "Cyberattaque.org",
     "summary": "Les clients de la célèbre marque allemande de chaussures Birkenstock sont à leur tour concernés par un vol... L’article Birkenstock : les données personnelles et les commandes de ses clients dérobées lors d’une…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Patagonia : les achats de ses clients entre les mains de hackers",
-    "url": "https://www.cyberattaque.org/patagonia-les-achats-de-ses-clients-entre-les-mains-de-hackers/",
-    "date": "2026-12-19T06:09:56Z",
-    "source": "Cyberattaque.org",
-    "summary": "La marque américaine de vêtements et d’équipements outdoor Patagonia rejoint à son tour la liste des entreprises touchées... L’article Patagonia : les achats de ses clients entre les mains de hackers est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -829,7 +829,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24317,
+    "stars": 24318,
     "pushed": "2026-12-19T22:20:48Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1141,7 +1141,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190765,
+    "stars": 190767,
     "pushed": "2026-12-19T20:14:55Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1260,7 +1260,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157387,
+    "stars": 157389,
     "pushed": "2026-12-19T00:21:08Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1488,7 +1488,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -1669,10 +1669,6 @@
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYeEdZUTlQN3Z1bXVmdy10YXdTN0FLcnFHQVd4c1Mwamw3UHlENnFqa084bVlkSXR3YUpuVE9kM3pwOWRyeVU2VDQ1T0VuT3RrWWFfYVNWX25RTlltVXhBYU1kcnlkWUhCMy1Db3MzbW5iSTRlVXdr?oc=5"
       },
       {
-       "source": "BigGo Finance",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUHI3cmRqN1VkNHpBTm1FWURYTE9Lc2RfaFowOXcxcTlUaXZybFByZUItR2NnNVVlaGVCXzZIRmlRYXFpSmFjSl9ibFNZSnFTVmpMLWViMEc2NEMtRGhkM2VoZmNCaEpjSDRDUXFScy12S2ZBVUE?oc=5"
-      },
-      {
        "source": "SOC Prime",
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0s4QXdpRWZQZXozbjdHSVJVUFVnR2JPdm56S0pvN055aFpkVjc5T3ZpQV9mQjBld29CM0pmZ01HRTl0UVRvTzJzOEZDMmNXQUJQcFo3ZXlTVUlLbzEtRi0wcnVncjVmUU9nSmJvbWkwMUZPSUtGY2kwazZwOUtCdno4NkltaUk?oc=5"
       },
@@ -1683,6 +1679,14 @@
       {
        "source": "CCB Belgium",
        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUNCUUZPRXpPYWVmbHJERjVkaTdwRVpCQVo2cTNEUG9fbU5ZRFNEVkxSVmp4MFF5RGg4MGRNWDlxV2Rra0JyVUJEbGUyVF9jV0xDMEQ1dkZZa1RjdXVlWm9sUVpVZTF5cDhUWnQxTmtURXN2T0sxaE5zN1Z6REprTFRmeEVTZmRlTUpIZkdUcnVGTnZjZzlJLUNDUDZwSWJLQ01oVFRuZmJMaWlzWDBWc0JZbDhtdTk1?oc=5"
+      },
+      {
+       "source": "Foro3D",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2Qzd3Vsc0ZuOWJYQk1jUFREaTNFdVBvZmZJOUVLcUMzbnRCT3ZGdXNwM3U1WWlTbHdCb3FncGtTdTZ1ajE1WTdKUUpQU1hvdTJnWklYQW42NE4xNGNFelpGT3BoNkp2ZEM2SHBwVzV5c0hfWF9DUHB4bE5pd0V5M3ZNX1dPMDFLQUhLR2ltRnViUkR3WE9iaWwwTVVNUQ?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5"
       },
       {
        "source": "Rescana",
@@ -1721,6 +1725,10 @@
        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXE1cVdaN2twWTNpdnRaa1BtbzhNMzF6VU4wV0pJQWRsWWswZXJ0dFF5NnFpUWpaNURvNDVJVGJRS3dON0NnV2ViNEtiM3R2dTkyZ3FOclZvSXY2UUJ5MWVjM1RKbXluNkFhejVnMnVnVU5ONmQ1Tk9jbWhMZzFseThYZGhjOTRFb21ObVhFUVA1SUE5N2ttOElrQW16SFViTVREQXFGdG1mU2ZBcXdz?oc=5"
       },
       {
+       "source": "igor´sLAB",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNENsYzNkUmdzc0syZWFpMEVQYTVIM2JuOGNmUGhzSXE0RllUdlNmM1c5bklDRHRaTUxxcktCd2JZQWhZaEU5cnhkYm5hTkpJdzBkV3FNY0tHalI3akkwQXdXU2prVnUzdkpCYjg1eHc2OE5udFZOaVR6Q3VGVGc0S01pcHkxNnB6TVg3WkNLT2ZRdHpoaGc?oc=5"
+      },
+      {
        "source": "MLQ.ai",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcjdMWmMyT3k5bldYX1d3UTNJekpXa2U1Ti1FSkdpTjcyS19xWEc5OVBvaXI5dTI3NzMxamUtVktYSHFkYVpRWnBzR1NZLUdOVnVhbXBTTzVyQnNCbi1PWlhhbnpjanlRRjFXbzRFNzgzVW5lbWkwVGpON193akJHR2hMTnBOeUR3Q3dvb0NxS212cUp4WEE?oc=5"
       },
@@ -1731,6 +1739,10 @@
       {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmZvWG0zbENscjZyeEFraXZHZEN0RTdRTDVoMUJ2cEQ5U3d4WlNlUF9tV3UxbU91aXJ5TnlHYWs5WWsxT0U1VGhKSHZCa2JnWDF6TTZHR0x4VTRkRWoxUHpFenN6WV80ZzBLLWpzS1BtVFMwamJKSGNxM0theVBtT0twQlRRN095S01oQThB?oc=5"
+      },
+      {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUHI3cmRqN1VkNHpBTm1FWURYTE9Lc2RfaFowOXcxcTlUaXZybFByZUItR2NnNVVlaGVCXzZIRmlRYXFpSmFjSl9ibFNZSnFTVmpMLWViMEc2NEMtRGhkM2VoZmNCaEpjSDRDUXFScy12S2ZBVUE?oc=5"
       },
       {
        "source": "news.lavx.hu",
@@ -1759,6 +1771,18 @@
       {
        "source": "Crypto Briefing",
        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aRTE0OXJMYkEtQkd3RHJXNk5abFJlcG5vcmF3b1NZQ0l4OWI5ZmtyejBuRkIzLUp1c1lPM285TDJULXBvclZaeUhNR3hSZ0UxMFIwSTRuOVVwZWY5bjV0N3hBbWp0Z2xETjhvQTlZeEE?oc=5"
+      },
+      {
+       "source": "Foro3D",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRC1yUGZ2SHAydXo1eGRCSGhPalFOZ2QxNzJ5cVl3NnJLUUhWdFNLR0FJdUhXaVhRZDVhTzU0d0l5UEU2M0YxSlB1VXRid2Mxa2NteTRLbkREZjJOWUpIZTJtOUJRSGZaMFBWbE9peFN3UE1KQUE5ZE9lT1Q3azNCa1B5bm1sTllYQ0RGdWJJQXFHWG0zQkREVXlXVkl1Zw?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tVnl4cjh3YnF5eXA0c2xBcHZzOC1Edmw2Y3d5dHZJZm1rLUhrY3Z5bGFxU1cxUURUUVluM2tJWDF0NHNHNFpHZUtqbkNiQXo5OGRmRG5rWjlPU3FYMi1rMzhUay00MHZNUHVRTTdMSTFZUE5iX0ZrOVBYSnJNbWM?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LUUR1ald1RTNwODktUFF2WFd4SDkxX3pobThJZ3d6WEhyOFZ6QmllaUUybEl0UGR4ZWQ4WDA3dFk5djZfeXdwZGhDWjc4cENQRGJqTGRQa1g1RFRUT1VQSjRsd0xjU0poUWVr?oc=5"
       },
       {
        "source": "SecurityWeek",
@@ -1819,6 +1843,30 @@
       {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90YkZtMkJ6VE95Q2dDamw0RGgxZ3YxWXJYWXAtWVpDNTZvdWUtMUFvSGRUVEV1b3M1R3pYbWRaQ2hzVU9nLUxBMEVnZEFtUWtacVNOVmFHSW9lS2lMcWdxRDNmR01POFMweEZnRVNPNkZzTExHTGtlQUFaSQ?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaFUtWVljcWpfeUxmWlB3SkV5TjlHRi1LY3FrYzUxbkRzSGFXbUdrdkh3a1VqWUNHQ2YtT0JyVzF6SW5UYUxtdlRONTVXY3RRUVJqR1gyS0FUTkFvRUE1eXI1VVBFcDJS?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHNReXRsLTcyR0RIOVJ2bW5OM0taX0ZmbTRkYkFkQlVLUERTSjZINXhvV2xJaU1xZmNGb082dzc1UnlTMjFuV182dDFuUXJTX1VDQ2lhZVhwdFVOdDNoNUg0VWhSYnNPLWtZbUFoSTk1M01KT25pNTROMjNadUhibkpB?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2NQSWZUUG9PaTRSZVpvN3pkOVVWVmxpb1RraGNzQjBneG1pQU9KQXpHZGQ3bjhMSXhNUmhYNmpMVk9VYW0zcm9oakVDMWwyd2N3ejg2cUdrNzhpczJMUUpLbXZGelhZZWl3UU56cHAzbGJ6TVZnVm5DeUtfVUZRdXpocnk0YWRGSHpnb2xqcVo5Tm1pUy1KdXZyX0lzLXRKREdiQQ?oc=5"
+      },
+      {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVk9OckRiSkVsVDNYUzNKbWdERkh5NFppY3MxMTNvUC0yVlU4ZnFWek1WekQxQlBfaFlXNS1zc1ViQzlUNnVwSFdTX2FKejU0T1V3WUZTRXd2UUFJRnNKdVhfTkt4NnY3bzZIOVc4SmJVVFFHS09xbjBKN2RZMV80dFB5Q1NuZFU?oc=5"
+      },
+      {
+       "source": "GoodTechInfo",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mSmItU3BkVnFTU3VVaGNrWXZ5VUdvR1N4QTNLZVRSZ3ZsbERMYXFkV2dCb1JFbjgwUUpqTkVUMkYtb2NwX1hTQTV3SHVMcFlkdThyQkdaS0E0NWtBamEteDNfWWtVUGstOTFxb094Qmo1dk40?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZjV2cjVZdGF2VFJod1hlNVpNUFREUFNTWjJEckFnYXRSSkpMdFNWdVhZX2dmYWhlY09MaFB4ZFdjWEFIV0VHLXNpRldZMzJfUjhRVjN0YlU3bmJHUmN4YWRFZ09yZ3pH?oc=5"
       },
       {
        "source": "news.lavx.hu",
@@ -1936,7 +1984,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2364,6 +2412,10 @@
       {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDNFVDBnNXRiUV9oNXhwSWs2RkFDLWNVWGpDQkd5T1R1dWxnaGppbHFlR2IybUFfTG5YaVdkcGgxcVNzeGZvYWN6SDRoQ2hMMWlXeW9PbFB5OWRrcG1lT1VTYUlMSjY0bFdKTUJIb3RqX0kxeVd1QzRBcFJQY0NsSg?oc=5"
       },
       {
        "source": "OMG! Ubuntu",
@@ -3284,7 +3336,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47054,
+    "stars": 47055,
     "pushed": "2026-12-19T09:44:51Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3338,7 +3390,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41174,
+    "stars": 41175,
     "pushed": "2026-12-19T01:25:33Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3572,7 +3624,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24532,
+    "stars": 24533,
     "pushed": "2026-12-19T20:36:38Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3921,6 +3973,14 @@
        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tYzlhZ0ZWSUxtVHNTSlBDNEd6UXloQ24wbURobXBzVTFGZDN3Rk9oRGhEd1FlWnBFbGkzSjFMSjFvbWwwa25Rd1FxbWNBM0hxcGJXQjlndmRjM1pZUm10UjhOMHNNUXktQ1UxWFB5R1pJTHU2NHFFb0FsSlM?oc=5"
       },
       {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNVJ0ZGtqSHB2Z3J5dWljMFAya2JPSGlINkZIRGFMZXR1NWNoT1o1bEhza3hOajRCNUdZbzVzeUNvVGdPakg3ME9NTlQzTXZSaE5HVG9vSTd4QWlJTDhyM3hySmZEVjlLYTYyLWtYNUlISlB0cWhVaG5jcVBmaUNTLUx5SThBYUtFT3FUcGxXV0dTTl9MQTRaSGdaSVAtOUhCcFd3R0VNam03ZnA1S2ozOFpFTEVjajZSZUpZbzRDQ1NnelFqUGp0U2o5Qkk4WVMtblF1OFlBWEpMX2NHWngxSU84ZUZzUE1O?oc=5"
+      },
+      {
+       "source": "games.gg",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMDJwc0pVa04zYU93MXlUZ2FqenNkdUw2RlE5N3VJY0JkYUktd3RNMlRGQi12UnptTWdhN2tfZk1CbnJFQkhKTW1zR19tVGVENWFMWmZ1S2ZQUXFyWGtudnVucVRCc08zczZRRHB6Q1ZZRF9pTEM5Z2NsWWJ6SEVtSVN6Y2dCSkhBLUpGVjI5MHJDallVbmZ0eVZSbm1yQkdwOWtuXw?oc=5"
+      },
+      {
        "source": "mobidevices.com",
        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
       },
@@ -3964,7 +4024,7 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
