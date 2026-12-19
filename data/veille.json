@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T04:37:29Z",
+ "generated_at": "2026-12-19T05:07:17Z",
  "threats": {
   "posts": [
    {
@@ -411,6 +411,15 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Digital Forensics: Analyzing Chrome Artifacts with ForensiX",
+    "url": "https://hackers-arise.com/digital-forensics-analyzing-chrome-artifacts-with-forensix/",
+    "date": "2026-12-18T14:40:40Z",
+    "source": "Hackers-Arise",
+    "summary": "ForensiX can help you investigate Google Chrome artifacts faster and easier The post Digital Forensics: Analyzing Chrome Artifacts with ForensiX first appeared on Hackers Arise .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Paiement en ligne : cloisonner pour mieux se protéger",
     "url": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
     "date": "2026-12-18T13:31:00Z",
@@ -488,15 +497,6 @@
     "date": "2026-12-18T05:01:38Z",
     "source": "Cyberattaque.org",
     "summary": "Le hacker Chimera a diffusé ce vendredi 18 décembre 2026 une importante base de données attribuée aux laboratoires... L’article Laboratoires Texinfine : près de 28 000 comptes clients en fuite après une cyberattaque…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
-    "date": "2026-12-18T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -825,7 +825,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24298,
+    "stars": 24300,
     "pushed": "2026-12-19T03:21:39Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1028,15 +1028,6 @@
    "releases": [],
    "news": [
     {
-     "title": "LM Studio Beginner Guide: How to Chat With Local AI Models on Your PC",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkhIYTVRcmFfRTBjcWh4dzhMbHdOaE0zTktib2pnLTd3Z1Z1WHB3N2xaWWVpT0NyWHVnNVpINjJLQ2FLOUJNbEhyRnJZa2NXREVRSkloZkE1LUIwcFZ6NXZRdU5jOU43LXNFQUR3Q3hITzdkZWwxYXd4aHFtdThmWFRwYVpiQQ?oc=5",
-     "date": "2026-12-01T08:00:00Z",
-     "source": "Online Tech Tips",
-     "summary": "",
-     "lang": "en",
-     "new": true
-    },
-    {
      "title": "Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWgzMTBuR2FtTGdnYXdQWEF0cHVibDZwMm85ZFBMamoyckRERUFrUTZKWjgyMU1nZVRpMHpwSFJBYUJVQ1VaWTN5aFRJdFpVLUZ5NEc3dEtld3VaSW5MUUx0V09ZdEpFWGRYSXU5MlJEMEVXN214MW43SExHRVF5c0x6eXlac1RjVUZfbmpkWDBTNmJ2Ny1ieTdYNzlsclFsa2VLeUpIMGhVell0c3otNA?oc=5",
      "date": "2026-11-22T08:00:00Z",
@@ -1046,7 +1037,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -1057,7 +1048,7 @@
      "url": "https://github.com/lmstudio-ai/lms"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1146,7 +1137,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190663,
+    "stars": 190664,
     "pushed": "2026-12-19T03:41:49Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1218,6 +1209,15 @@
      "new": false
     },
     {
+     "title": "Ollama : cinq scripts Python pour automatiser les tâches locales",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWlzc0IyenY4OV9IdWRaLWxGaTRFd0FUNFhDYVFKQzNsTjF6a3BrRlVxeWxGTVFIVmFEckNuUl9jakwxazBTUkl4eE9fQTlMX0ktVXJmVDF4RVEyRWVraldIVGtxM1BxNTdSZkcySlJJbXBHbXFrNU5xdGtBTndYTUlpU2xTcUtKTTNJOVJPQ3BOZVBHYjIzMA?oc=5",
+     "date": "2026-12-05T10:07:09Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Coder avec une IA locale gratuite : Qwen, Ollama et OpenCode peuvent-ils remplacer Claude Code",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUNQTi1yQmFnX083b3lNTHZzTUhoeE9jSWFHY25WVzBpYXkxS2prSGd4ckxrTUNHR1ljVjBaYVk5aWdVY05GX3VVNWlTX1RmTmIxN3ZLU2w4dUtjOXhIMGRTNThPUWdXckdRbllqamVhOXVoeTZyLU9teWJ3NXh0T19VTUxnN3FPQmVaNlp0Y055NE5rd0JmOTc0ZTZLd2VNa3gwNGZlSkVBc3Z4RndSa3VYVGxtc1YxME9SSnFoOWxIWng0UlVQdU5ja2c?oc=5",
      "date": "2026-11-24T08:00:00Z",
@@ -1225,24 +1225,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Hostinger",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Hostinger",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YQTNvMksza0pMaEJJN1kxRFRicGtNMjhEYXlpZU1ZNzZLVlF5ZVUwdUoxbkJrNFpRSjFJbDFtOUhvT3NReHJIRlBSTEVOT2RTbFJEUGtmcUpieXJBWE5ZWFk1RDJlbk9OSjdz?oc=5"
-      }
-     ],
-     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -1271,7 +1256,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157378,
+    "stars": 157379,
     "pushed": "2026-12-19T00:21:08Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1708,6 +1693,10 @@
        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aRTE0OXJMYkEtQkd3RHJXNk5abFJlcG5vcmF3b1NZQ0l4OWI5ZmtyejBuRkIzLUp1c1lPM285TDJULXBvclZaeUhNR3hSZ0UxMFIwSTRuOVVwZWY5bjV0N3hBbWp0Z2xETjhvQTlZeEE?oc=5"
       },
       {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iV0xhQTNyR1FXSzRpTjZ0aDhwRFlMaDNBcG9xOTF4WDQyaS1pV08za3FyOHRNNVFoX1NVUHFZcjFadjFqcXdvZUI4djJPTWJ6WmEzRFM3TWhTbUs5TnNqazFxLW1mZw?oc=5"
+      },
+      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmZvWG0zbENscjZyeEFraXZHZEN0RTdRTDVoMUJ2cEQ5U3d4WlNlUF9tV3UxbU91aXJ5TnlHYWs5WWsxT0U1VGhKSHZCa2JnWDF6TTZHR0x4VTRkRWoxUHpFenN6WV80ZzBLLWpzS1BtVFMwamJKSGNxM0theVBtT0twQlRRN095S01oQThB?oc=5"
       },
@@ -1732,8 +1721,20 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSy1nVVFoY0NzcUYxNzZPVlF4LWoxQW92YUVPNzdCMGpQdHZiYlNRVnkwdEtXYnRIcnhESEw0bnFTdU1EcjcxR0k5TkdMS2dLa242dl9OT1JGTTRNUVVocG5HbDdPR0RCdHI4eVd5bEhKM2hVRzRWU1FVV09ZVDJzaUl1c1NmTm9IcERWeWRDRkxVeUpvVDhEUWV4ZU1DOFZSYjN0SUVOMldUSWhvRHotWVRR?oc=5"
       },
       {
+       "source": "Security Affairs",
+       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSW5ZeTBBWWd6a01CNWxtWW1oY1VhbFA5Rkw4dEQtRGg5Q3lROWMxZnVaVDh5cm01UE5iU1RyNFRJM1Atc1lRMzBzT3lTeWt6VVJpdzZxVVZXaVlSM2JJcGJGLWRoeTZfelM5dE9tX2I3T0lNcnc4Z3c5Mm9DdklWaHRCZktjVlhrNzRaT3M1VFVoaS1mbmNCLV9iZVFFcnRZWXR2LVVpTDRHVi1DbFQtdmQ2SkRpOVBGZXdBSHFFOGtBVFBQX08wWUFJT2FBMzV5SzZleFQ1azBza1VhT2t3RjUtY21FVTNFdkt0UnZScWRYQkl2bl9ONVUtUXJQZ0pibVRZWmJRUDFOQnVVQTh5QzJqc1VOSFB5alZjR1U5Ni3SAaYCQVVfeXFMTXFUV2FKWmo0RjNwYkdFOENuVkJTelR1bUxsOE5NMDlhbUhMSFJ6NWN3ODdSQXlsS0xLUXBDcnJQWlZiMkJmTm9wdk5yNTVDdVZMQjdRTVlJTTlBdDV2ekRmWk5UbHB1R1pBLWZ0R1lteDhhSTg2U0JMXzFvc1ZIOTRieG9mU3liVjlqMUlqM3UyaXVtMVFVYjR4TWtFM2hlcjMxLUZGZ0llSThJTllvNE1oekdXZGtFdTVLRUJhMndTbHROZnRmWmczQ25CQXNUMDNSVXQ1amNJRU9JaVNhUWh3TXhaTV9NOXdrMzZJaUlVaGFzWmRLWWxtWEdJS0ZsUE5ZNmFYcDJqb1QzZlZ6SzJnYi1laFNTdTJRX25BdGx6dEJNUWln?oc=5"
+      },
+      {
+       "source": "SecurityWeek",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPenFyTXotbWdKTzQtbDZEMEJmVldnZjZVUlVCeHQ2ZkJUVXFVdGZUeXpsZ0RTWU9TWlNsWTg1eURXUk9TbXJXWGZYbFhiMTZxcFRvTHNaaVd6cWZ3RzV3d1pISzRJX3luQXJDa3RwU1B3djR5UDZGNHRLcmxnaEtCbjBicDJkQlZtcDJua2pIY3I1X1V5eDFkdnlrMVI0TTTSAaQBQVVfeXFMTzE3ZHM1bE5FVGJVTk9qMDJlUWlzNWg0cGpZd0NTemIzUGFsSUVYc2swRlk5WVU0ZUJ6RDZqdzM1SzFRa0piSkxLVkg5ZldHMWhQY2xHVm43ekVJVUNLUjBsR2RlU1VFWWtLMF9TOHc0Rk84SFNvQjlnUkZoRGpjbEo3RHVqaTVOM1hmdjE5ZXVPaTc2Z1Zadi1pR29DUmphMnQ3Z18?oc=5"
+      },
+      {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmR2UFkzVXpsOTNzVHZWTnlsa0E4a2RNd3VERnlPUFlNQkZJemJGTFNnc05vQWRNcXd2TEFYRGFBQ3V6NEdtbVliX1MtclVLanpfSE1wM1Jfelg3VXpEMmJqVkowZTFRVlVJQ2xtUlY2RXVRNDNNR0d2SmlHZGkwcjVzOXBYUlRTeUlpMGlsWDRTZw?oc=5"
+      },
+      {
+       "source": "The Register",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZmtBNkNZdG9obFh2NDRhdW53d0JnQnJZMUhLODhwQU5NeTFkY2tiVXZ1UldGQmtIRFlaZmMybFV6ZHcteWRRUUJWOVFfZDlCRktRUVhUMnhRbzl3cmNvbFhVLWZfNXJmNWdIeVNSMFBYbmFJVTZZbklJcVctNVh2VHh1RFVhSzhhWC1MVEdabjEzbkRZSzQyRnhNbzE1SjRNN3NaU1dOX3JpZEYtRXBIZS1vTGtvdnVDQlZqZzd4cjg0enhobDF0Q2M2bjVJNkZl?oc=5"
       },
       {
        "source": "Technology Org",
@@ -1849,6 +1850,10 @@
       {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHUxU0pvYUhzYW1tOEhiUW01SkxGS3lPLVh3T1dEcXUxTTFsdElfUk5zbUdzNW5pWTU2TFR1dXFMQkY1eHJMOWhMektmQnVGX3dfU1VlcVljR2tvYWVLQllyZlVDNG1zanAzNktQZXRVLWVMTzZybDhaUGExY2phX3hxcUp4ZGF3S3ptWUp6QWtHaXhsSHpXSFBTMjhRWDg2ejJCMUpn?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1NjMmJ2SU51cEVrbWtIS0J2U2ZtV21CZ0FYX1BBQi1DUTQ0UUo0UWIyTk1sWDNoU3QyMlNURXNSb0pKWExwdThHQmNfSnVjRDNUSGJlemF1VjA5ZUFVcHNyYkgtc2tibXVQLVQzODF2WUJ5Wkt1aENqbjJINi0zakpzRS1OOVBZN1NrV2pMaDI?oc=5"
       }
      ],
      "new": false
@@ -1933,7 +1938,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2411,7 +2416,7 @@
      "new": false
     }
    ],
-   "news_count": 31,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
@@ -2631,7 +2636,7 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTndHVml6eUFwcGp0ZE5ySDRFZUNQX1ZYX3JxOW1XcGdVMmt0SFBzWTMxMGZ1V2ZhXzlEcDVCVC1odm1Jd2t1N0oxRkpvRFA3blRZYUVVeFFlNVVPSE4zaTMwWTNBdXRJSGg4?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -3361,7 +3366,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41123,
+    "stars": 41125,
     "pushed": "2026-12-19T01:25:33Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3451,7 +3456,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -3595,7 +3600,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24527,
+    "stars": 24528,
     "pushed": "2026-12-19T00:58:24Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3620,7 +3625,7 @@
     {
      "title": "Retrait de médias de l’index Brave Search : quatre journaux américains introuvables",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlFYTzNTMVY4UXA0cVB0REhiMEpydTVjSjJKYXktcmhDeHFxZVdCUmFHUm4xN3VXbXdIa0FTb0FxOUppVi1JSUFCZVpSTVhNOHBVbUR6RFh1ODN5ZExWekZjVm5lbi1EdWRuOGtJVk13YWM0VnJCMHB0ZHFmU2RHMFREUXJsOFhZZjJrVWlKT1NqUGpmWlZ2NVFRS2VSMU1yYXkyd0ZjdmoxNXc?oc=5",
-     "date": "2026-12-08T08:00:00Z",
+     "date": "2026-12-08T20:35:44Z",
      "source": "EmarketerZ",
      "summary": "",
      "lang": "fr",
@@ -4081,9 +4086,9 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 86,
-  "new": 2,
-  "releases_week": 9
+  "news": 85,
+  "new": 1,
+  "releases_week": 8
  },
  "history": {
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tOFNBWFhYQXZqOXgybnhfa2FTU1h2aU5XdEVjX25wTkdEVTA1R3ZOWk1UNmFVSkNETlEtWkhzNUVtTFRaQnBLLUc1TzY2N2JvSENXVzhHMkVldw?oc=5": "2026-11-04",
