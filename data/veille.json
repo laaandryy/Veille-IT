@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T20:37:13Z",
+ "generated_at": "2026-12-19T21:07:21Z",
  "threats": {
   "posts": [
    {
@@ -829,7 +829,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24310,
+    "stars": 24312,
     "pushed": "2026-12-19T20:21:50Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1141,12 +1141,19 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190758,
+    "stars": 190759,
     "pushed": "2026-12-19T20:14:55Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
    "releases": [
+    {
+     "version": "v0.40.25",
+     "tag": "v0.40.25",
+     "date": "2026-12-19T09:09:59Z",
+     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+     "new": true
+    },
     {
      "version": "v0.40.24",
      "tag": "v0.40.24",
@@ -1159,13 +1166,6 @@
      "tag": "v0.40.23",
      "date": "2026-12-14T20:48:44Z",
      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
-     "new": false
-    },
-    {
-     "version": "v0.40.22",
-     "tag": "v0.40.22",
-     "date": "2026-12-05T16:41:42Z",
-     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
      "new": false
     }
    ],
@@ -1242,7 +1242,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1488,7 +1488,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -1733,6 +1733,10 @@
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmZvWG0zbENscjZyeEFraXZHZEN0RTdRTDVoMUJ2cEQ5U3d4WlNlUF9tV3UxbU91aXJ5TnlHYWs5WWsxT0U1VGhKSHZCa2JnWDF6TTZHR0x4VTRkRWoxUHpFenN6WV80ZzBLLWpzS1BtVFMwamJKSGNxM0theVBtT0twQlRRN095S01oQThB?oc=5"
       },
       {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDVXcmszbHptT1dZRHgxTktMZi1PR2ltMnlrclNEMDZkUTBvUndMdk5abjFYSGdVR2JMSG10NWxZOFIwUXEyWV9WUEJDWFNOQVpIZzhnQ3hFTnVvQi05Uy04QTlkYlpCai1TVENCV1RVUlBTWWtOYnc2Q3h4RjNpYTE1dVdFMjU4T1FHUWZZYWt5em0xSkM4MlQwWEVjaDdOV0lEYlhPV1NNZXJPNm0ybkhQUTc?oc=5"
+      },
+      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEJSYWxiODVsVDdPejE1akVmdWt1TkVXVTNTa3pjQ1c1eF9jTWRQWlJEVkg3NmhwSXJrMHVYNm0zOE0xTVZ1TW1lMzBYOVRZUEowYVQyX0N6VzU1eV9DMUdnOVg1TmJWQW9LOWZ3cy1jbXh3N1RVSnN2RHVXcEJzdmJCUklOTU9NckdNM0NDTDJaTFpsT2kxS3B6RQ?oc=5"
       },
@@ -1821,6 +1825,15 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaE5rQUowalBJeG5fU3d2TlpyRFRvUFNZbzFudW9ubkJpYTg1aFpydVctSVhUSnB1U1NDVXZYNjUyY2k2em1FOTA5cGhwOThrbHgwbEZjWEVvdHQ1azVvbzlWc1NyMGo0UlJHeFBXZWV6UXJZeHpHUGZ5ckFobGZUUHVNTks4RUZPMTVVdTV5XzI4ZUMyWGJWOWdGTXE0djEzSGZsLUlZOThmazVOU2N2YVNB?oc=5"
       }
      ],
+     "new": true
+    },
+    {
+     "title": "Linux Kernel Security Fixes Up 500% as LLMs Find Bugs",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQllfTkcyT01WWGpuUTJDNHhrbDdvYTc0azZtSUE5YkdNdUFKaERWQXloM3VFZnJBYTBfbDllakdiTEc3Tzg2aDdmczZmLXlGS25TUWtvbE5IWlhKRXlWVy1MSzNwcHd6UHlMTTIyQklUaDMxVXhSWFhFUEUzb3lIX1FzV1pyOGZENDNZb2ZoLUhCRlBSZElnZHJFcFZ2RExtcEJDVTNGSkkyaDJtQVpuVHQ0a2RpdjU4RHRSMEZqWVJ6azRoMmV6eDExMVhNZWs?oc=5",
+     "date": "2026-12-19T00:00:00Z",
+     "source": "explainx.ai",
+     "summary": "",
+     "lang": "en",
      "new": true
     },
     {
@@ -1921,71 +1934,16 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Wildcat Lake-R emerges in Linux kernel patches",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2Qzd3Vsc0ZuOWJYQk1jUFREaTNFdVBvZmZJOUVLcUMzbnRCT3ZGdXNwM3U1WWlTbHdCb3FncGtTdTZ1ajE1WTdKUUpQU1hvdTJnWklYQW42NE4xNGNFelpGT3BoNkp2ZEM2SHBwVzV5c0hfWF9DUHB4bE5pd0V5M3ZNX1dPMDFLQUhLR2ltRnViUkR3WE9iaWwwTVVNUQ?oc=5",
-     "date": "2026-12-11T08:00:00Z",
-     "source": "Foro3D",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5"
-      },
-      {
-       "source": "igor´sLAB",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNENsYzNkUmdzc0syZWFpMEVQYTVIM2JuOGNmUGhzSXE0RllUdlNmM1c5bklDRHRaTUxxcktCd2JZQWhZaEU5cnhkYm5hTkpJdzBkV3FNY0tHalI3akkwQXdXU2prVnUzdkpCYjg1eHc2OE5udFZOaVR6Q3VGVGc0S01pcHkxNnB6TVg3WkNLT2ZRdHpoaGc?oc=5"
-      },
-      {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRC1yUGZ2SHAydXo1eGRCSGhPalFOZ2QxNzJ5cVl3NnJLUUhWdFNLR0FJdUhXaVhRZDVhTzU0d0l5UEU2M0YxSlB1VXRid2Mxa2NteTRLbkREZjJOWUpIZTJtOUJRSGZaMFBWbE9peFN3UE1KQUE5ZE9lT1Q3azNCa1B5bm1sTllYQ0RGdWJJQXFHWG0zQkREVXlXVkl1Zw?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tVnl4cjh3YnF5eXA0c2xBcHZzOC1Edmw2Y3d5dHZJZm1rLUhrY3Z5bGFxU1cxUURUUVluM2tJWDF0NHNHNFpHZUtqbkNiQXo5OGRmRG5rWjlPU3FYMi1rMzhUay00MHZNUHVRTTdMSTFZUE5iX0ZrOVBYSnJNbWM?oc=5"
-      },
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LUUR1ald1RTNwODktUFF2WFd4SDkxX3pobThJZ3d6WEhyOFZ6QmllaUUybEl0UGR4ZWQ4WDA3dFk5djZfeXdwZGhDWjc4cENQRGJqTGRQa1g1RFRUT1VQSjRsd0xjU0poUWVr?oc=5"
-      },
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaFUtWVljcWpfeUxmWlB3SkV5TjlHRi1LY3FrYzUxbkRzSGFXbUdrdkh3a1VqWUNHQ2YtT0JyVzF6SW5UYUxtdlRONTVXY3RRUVJqR1gyS0FUTkFvRUE1eXI1VVBFcDJS?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHNReXRsLTcyR0RIOVJ2bW5OM0taX0ZmbTRkYkFkQlVLUERTSjZINXhvV2xJaU1xZmNGb082dzc1UnlTMjFuV182dDFuUXJTX1VDQ2lhZVhwdFVOdDNoNUg0VWhSYnNPLWtZbUFoSTk1M01KT25pNTROMjNadUhibkpB?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2NQSWZUUG9PaTRSZVpvN3pkOVVWVmxpb1RraGNzQjBneG1pQU9KQXpHZGQ3bjhMSXhNUmhYNmpMVk9VYW0zcm9oakVDMWwyd2N3ejg2cUdrNzhpczJMUUpLbXZGelhZZWl3UU56cHAzbGJ6TVZnVm5DeUtfVUZRdXpocnk0YWRGSHpnb2xqcVo5Tm1pUy1KdXZyX0lzLXRKREdiQQ?oc=5"
-      },
-      {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVk9OckRiSkVsVDNYUzNKbWdERkh5NFppY3MxMTNvUC0yVlU4ZnFWek1WekQxQlBfaFlXNS1zc1ViQzlUNnVwSFdTX2FKejU0T1V3WUZTRXd2UUFJRnNKdVhfTkt4NnY3bzZIOVc4SmJVVFFHS09xbjBKN2RZMV80dFB5Q1NuZFU?oc=5"
-      },
-      {
-       "source": "GoodTechInfo",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mSmItU3BkVnFTU3VVaGNrWXZ5VUdvR1N4QTNLZVRSZ3ZsbERMYXFkV2dCb1JFbjgwUUpqTkVUMkYtb2NwX1hTQTV3SHVMcFlkdThyQkdaS0E0NWtBamEteDNfWWtVUGstOTFxb094Qmo1dk40?oc=5"
-      },
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZjV2cjVZdGF2VFJod1hlNVpNUFREUFNTWjJEckFnYXRSSkpMdFNWdVhZX2dmYWhlY09MaFB4ZFdjWEFIV0VHLXNpRldZMzJfUjhRVjN0YlU3bmJHUmN4YWRFZ09yZ3pH?oc=5"
-      }
-     ],
-     "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 4,
+   "new_count": 5,
    "cves": [
     {
      "status": "cna",
@@ -2408,8 +2366,8 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
       },
       {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDNFVDBnNXRiUV9oNXhwSWs2RkFDLWNVWGpDQkd5T1R1dWxnaGppbHFlR2IybUFfTG5YaVdkcGgxcVNzeGZvYWN6SDRoQ2hMMWlXeW9PbFB5OWRrcG1lT1VTYUlMSjY0bFdKTUJIb3RqX0kxeVd1QzRBcFJQY0NsSg?oc=5"
+       "source": "OMG! Ubuntu",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LekkzRWp0MXN3NmNDMWFsb0RDUEpvSzVXcm85cDlQNklod3BSQmRFdXpJS0REcGd4Si1ONEhpbWdVQXM5TnpnX3Z5UnRyNkxHbVFFQVVuQ2F3RXNRUmc2SldwY3duVUwtTl9laDdiZ09BSGtVOUHSAXtBVV95cUxQZXFMVDE5cGRHWkVxWTNYNkotdHNqV1dIR0dLY0F3QmZzYzkxWWFPeHdqU0lyMFVzSlVyU25IdlpxeVNVTW5sTEh1ZjVFdUE4NUFyZVpXV1FTLXRsVUMxTDNsTzl3QUFpRWNSRnlDYzVxb0oyaG9XRFh5ejg?oc=5"
       },
       {
        "source": "NeoTeo",
@@ -2668,12 +2626,12 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcU1wTVJQdVg5X0xLMmRWY0psNnNyaThZUTQ5dGh6Vm1iT1dFLVczQXFWaWtrWXRaM1pkQXo2a1pWckxBeDdIUVBtS2pwb2NOTW1QeERyTklWbC1RdVF1eDBWWG1TV0Y4SEhF?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTndHVml6eUFwcGp0ZE5ySDRFZUNQX1ZYX3JxOW1XcGdVMmt0SFBzWTMxMGZ1V2ZhXzlEcDVCVC1odm1Jd2t1N0oxRkpvRFA3blRZYUVVeFFlNVVPSE4zaTMwWTNBdXRJSGg4?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     }
    ],
    "news_count": 3,
@@ -2683,7 +2641,7 @@
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3340,7 +3298,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47053,
+    "stars": 47054,
     "pushed": "2026-12-19T09:44:51Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3394,7 +3352,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41171,
+    "stars": 41172,
     "pushed": "2026-12-19T01:25:33Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3977,6 +3935,10 @@
        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
       },
       {
+       "source": "Always For Keyboard",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEE4ZXhvcmpCZFVHeF9XcUl5R0hLSHhOd3lCaFdkRmk2VW1vZFNkSmJLeERlbkhaaHpKczN6QVBuWEFTT0FRbmpUeE85TXd5dndOcjE5Q0lYVEVsX2d3RHEwM3FBa0cxRU1YUjVtM19KSjhxTkJLUWRPMFRaNU84R0dhMUhMRkk?oc=5"
+      },
+      {
        "source": "big-n.fr",
        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTVydml0UUFfVkYyVnk1Sk9raFZmZVZ1MkdXNlFXOFl2UFB2aHVvaVJXWFFPVi1YMml6UnZIdmZpbHFDVWVqZUlUY2hEc0p2YUVRaHhEWDRzT3dwblVaLWZFSU5UbF93X0V4NGxvUVlpUFFGWGIxbWRyNGVGUmpNWWRR?oc=5"
       },
@@ -4110,7 +4072,7 @@
   "exploited": 2,
   "cves_critical": 24,
   "news": 84,
-  "new": 7,
+  "new": 8,
   "releases_week": 8
  },
  "history": {
@@ -5148,6 +5110,8 @@
   "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOZ2o1Wm5KMUVkbTl3SENQUl9wUFBpSXhIRkV2ZVNXQ1UtNEprTW1mVjVxd2xCQUNGcXFiU09xUVJ5MzdmOC1TNk5hOFZHMXdRWWNUTjVQc0hoNkZYX0YtMGdWdjRvcVJtVVJxOXFkaGFNZ2hVZy1fSTdna1llZEFpQ0pWdjg0TDc3QUZ4RXhYamF2NGFzQzNNTmJ2NlZaVlVjSVk3MFhnQVdHaTNfNDhwUldoNUJZNnV0U3hTZlNNUnRRUGdWXy0ycE9mNWZyREFoUFRoTXZrTUdyb0FsZ0ZWakJRTVd4OEJ6dTlCXy1fYUZJRFg5ZWI3WXF5OF9EcUt4OFZmSmhyY291NEJYNkxGSUFjeTJhVV9YTjE2OTBOSE93N0E0cVRHQWd4X1pFWXZTSS03RzR2RHDSAbgCQVVfeXFMTmdqNVpuSjFFZG05d0hDUFJfcFBQaUl4SEZFdmVTV0NVLTRKa01tZlY1cXdsQkFDRnFxYlNPcVFSeTM3ZjgtUzZOYThWRzF3UVljVE41UHNIaDZGWF9GLTBnVnY0b3FSbVVScTlxZGhhTWdoVWctX0k3Z2tZZWRBaUNKVnY4NEw3N0FGeEV4WGphdjRhc0MzTU5idjZWWlZVY0lZNzBYZ0FXR2kzXzQ4cFJXaDVCWTZ1dFN4U2ZTTVJ0UVBnVl8tMnBPZjVmckRBaFBUaE12a01Hcm9BbGdGVmpCUU1XeDhCenU5Ql8tX2FGSURYOWViN1lxeThfRHFLeDhWZkpocmNvdTRCWDZMRklBY3kyYVVfWE4xNjkwTkhPdzdBNHFUR0FneF9aRVl2U0ktN0c0dkRw?oc=5": "2026-12-19",
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xU3RXdnRtRGtoaWxDV0lES2JvOUZCQ0tFM3FlUXJadVpBd3g2b2Z4TEFWeF96aU5Mb2ZkcFZ2QXN6eGxvWFNTR1JPd3Y5bVNFRjBlN191N1RrV1FpVmZfUWgwSE1CRlRtWkFTdEt3ZGVKUG8?oc=5": "2026-12-19",
   "https://news.google.com/rss/articles/CBMitgJBVV95cUxPWl9GM1IzTWwtSWZOSzNYN1FZb3JVU3BVR3NjSGxFeUd4bENKOWFiSGFKbEZRQmh1Ykc5RTdoNHdRVWNJOGlzdXlZekpDMTN1dWczMmJfbzYzRWtDNUwxWDdka0pfYVAxc1hfeDVtX0ljVUVscko5bDdQMzdDNV9fTGVDU2N5Xy05Q2sxNDFHN1hmMVdDYjBGOS1MbkM4akVMdHNmUER1bHFXeVRkanZJQWhpR1RzbHZCZ2MyOXV5Mm1JYk93M2xUZkZUcUlseFllUDRITjZmSkFXeDczbFh2QVgzeE1RSjNRbmJMUzZ0X2lzSVZXUkQ0Q2JWajNZeU1nbUszVmk5UWVfRDJFOXBmb0VydkZxSmgwMzc0dmZpNEgwUUFoTFljaEhNRmVGcjNBdldhWE93?oc=5": "2026-12-19",
-  "https://news.google.com/rss/articles/CBMisgJBVV95cUxNanNfU1dHRlYxUEVUNDA2czJKVktHY0ROT0ZJLW9BX3pHR3B3czY2Z2xDeXdsbENUVWlDM0h0NVVEeGdodHg4N0lDXzNkMEN4eC1VVUVGdVZsaHhzSjh1ZFEzdWJVN3lOZDRBZFlTRm43d3RZZUstcWdZaXBkc3BjbGpscUo4RnZ5YzdCM19LSktJdTItbTVJb1dGMHV4dXJxY2R0LThqcDJtTnpTZXlGclFEdzhtT3J2N1ZGd0lRanY3RHVsNlhyT3owNHNBamdKdFd2dFJwSG1GZlJDbFZIUlcyVEwzb2x1UEI4UWlUbGtzSFBJTjFHWU1BU2tNb3RXZUsybVFLalhNWnlZbzgwLUo1by1ObmYzRzFkbXg5NXdPU19rMWNKZ19wY3V2cEdmRWc?oc=5": "2026-12-19"
+  "https://news.google.com/rss/articles/CBMisgJBVV95cUxNanNfU1dHRlYxUEVUNDA2czJKVktHY0ROT0ZJLW9BX3pHR3B3czY2Z2xDeXdsbENUVWlDM0h0NVVEeGdodHg4N0lDXzNkMEN4eC1VVUVGdVZsaHhzSjh1ZFEzdWJVN3lOZDRBZFlTRm43d3RZZUstcWdZaXBkc3BjbGpscUo4RnZ5YzdCM19LSktJdTItbTVJb1dGMHV4dXJxY2R0LThqcDJtTnpTZXlGclFEdzhtT3J2N1ZGd0lRanY3RHVsNlhyT3owNHNBamdKdFd2dFJwSG1GZlJDbFZIUlcyVEwzb2x1UEI4UWlUbGtzSFBJTjFHWU1BU2tNb3RXZUsybVFLalhNWnlZbzgwLUo1by1ObmYzRzFkbXg5NXdPU19rMWNKZ19wY3V2cEdmRWc?oc=5": "2026-12-19",
+  "https://github.com/ollama/ollama/releases/tag/v0.40.25": "2026-12-19",
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQllfTkcyT01WWGpuUTJDNHhrbDdvYTc0azZtSUE5YkdNdUFKaERWQXloM3VFZnJBYTBfbDllakdiTEc3Tzg2aDdmczZmLXlGS25TUWtvbE5IWlhKRXlWVy1MSzNwcHd6UHlMTTIyQklUaDMxVXhSWFhFUEUzb3lIX1FzV1pyOGZENDNZb2ZoLUhCRlBSZElnZHJFcFZ2RExtcEJDVTNGSkkyaDJtQVpuVHQ0a2RpdjU4RHRSMEZqWVJ6azRoMmV6eDExMVhNZWs?oc=5": "2026-12-19"
  }
 }
