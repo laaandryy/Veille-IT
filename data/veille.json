@@ -1,7 +1,57 @@
 {
- "generated_at": "2026-12-19T12:07:16Z",
+ "generated_at": "2026-12-19T12:37:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "Welgen One of Kentucky, LLC",
+    "group": "metaencryptor",
+    "date": "2026-12-19T13:19:10Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/company/Welgen%20One%20of%20Kentucky%2C%20%20LLC",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "SolidCAM",
+    "group": "metaencryptor",
+    "date": "2026-12-19T13:19:09Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/company/SolidCAM",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Savills PLC",
+    "group": "metaencryptor",
+    "date": "2026-12-19T13:19:08Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/company/Savills%20PLC",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "MSU Billings Foundation",
+    "group": "metaencryptor",
+    "date": "2026-12-19T13:19:07Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/company/MSU%20Billings%20Foundation",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Beetmann",
+    "group": "metaencryptor",
+    "date": "2026-12-19T13:19:06Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/company/Beetmann",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Transocean Ltd",
     "group": "falcon",
@@ -251,61 +301,11 @@
     "url": "https://www.ransomlook.io/company/bacavab/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Rosado 13 - Comercial De Combustiveis Ltda",
-    "group": "bavacai",
-    "date": "2026-12-19T10:19:16Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bamalad/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Azienda Ospedaliero-Universitaria Pisana",
-    "group": "bavacai",
-    "date": "2026-12-19T10:19:15Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bataoai/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "One Budget Hotel",
-    "group": "bavacai",
-    "date": "2026-12-19T10:19:14Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bahaoab/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Medva GIS Ltd",
-    "group": "bavacai",
-    "date": "2026-12-19T10:19:12Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bahaaag/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Casa de David Tabernáculo Espírita para Excepcionais",
-    "group": "bavacai",
-    "date": "2026-12-19T10:19:11Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bawaxaf/",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 192,
+  "week_total": 194,
   "week_capped": true,
-  "sample": 192,
+  "sample": 194,
   "groups": [
    {
     "name": "bavacai",
@@ -324,6 +324,10 @@
     "count": 6
    },
    {
+    "name": "metaencryptor",
+    "count": 5
+   },
+   {
     "name": "play",
     "count": 5
    },
@@ -333,10 +337,6 @@
    },
    {
     "name": "vortex",
-    "count": 4
-   },
-   {
-    "name": "emperador",
     "count": 4
    }
   ],
@@ -364,6 +364,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Magic Box : quand les pirates jouent à la boîte mystère",
+    "url": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
+    "date": "2026-12-19T12:29:11Z",
+    "source": "Zataz",
+    "summary": "Magic box : une boîte mystère cybercriminelle expose des données personnelles. Cet article Magic Box : quand les pirates jouent à la boîte mystère est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Banque alimentaire : une fuite de données revendiquée",
     "url": "https://www.zataz.com/banque-alimentaire-pirate/",
@@ -487,15 +496,6 @@
     "date": "2026-12-18T11:40:00Z",
     "source": "Cyberattaque.org",
     "summary": "Ce sont désormais les informations confiées par les citoyens aux services publics dans le cadre de réclamations et... L’article Cyberattaque au ministère de la Santé : des signalements sensibles exposés est apparu en…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "alwaysdata : l’intégralité des données hébergées exposée après une cyberattaque",
-    "url": "https://www.cyberattaque.org/alwaysdata-lintegralite-des-donnees-hebergees-exposee-apres-une-cyberattaque/",
-    "date": "2026-12-18T11:24:18Z",
-    "source": "Cyberattaque.org",
-    "summary": "C’est un scénario particulièrement redouté dans le secteur de l’hébergement web. L’hébergeur français alwaysdata confirme ce vendredi 18... L’article alwaysdata : l’intégralité des données hébergées exposée après une…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -825,7 +825,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24304,
-    "pushed": "2026-12-19T11:20:47Z",
+    "pushed": "2026-12-19T12:22:28Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1136,7 +1136,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190696,
+    "stars": 190698,
     "pushed": "2026-12-19T08:04:34Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1217,8 +1217,8 @@
      "new": false
     },
     {
-     "title": "Ollama GUI tutorial: How to set up and use Ollama with Open WebUI",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YQTNvMksza0pMaEJJN1kxRFRicGtNMjhEYXlpZU1ZNzZLVlF5ZVUwdUoxbkJrNFpRSjFJbDFtOUhvT3NReHJIRlBSTEVOT2RTbFJEUGtmcUpieXJBWE5ZWFk1RDJlbk9OSjdz?oc=5",
+     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -1226,7 +1226,7 @@
      "also": [
       {
        "source": "Hostinger",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YQTNvMksza0pMaEJJN1kxRFRicGtNMjhEYXlpZU1ZNzZLVlF5ZVUwdUoxbkJrNFpRSjFJbDFtOUhvT3NReHJIRlBSTEVOT2RTbFJEUGtmcUpieXJBWE5ZWFk1RDJlbk9OSjdz?oc=5"
       }
      ],
      "new": false
@@ -1684,10 +1684,6 @@
       {
        "source": "Rescana",
        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU3B4QXdkd3lLWEJFRDA0MldUMDdoR0Z3QzB6R29lYW8teVJKZWJjV21JVGRFUVlUREFERi1RclFFX3NhM1dXVmU2VlluSHRZR2t0WTRMc1lmMlVudVJxelBpUkl2ejVzN25zc3NpTHY0bGtYM0U4NUpWRWVyZmc2clhxcmg4TnhNQ3Q2WG9DVHRmd202WVNFN1hjcGhBM0lmZVJ6c25zSHFPTWpHZF9HS1dQdmJFTHBMZWx3MFM0YmVjTHFDNnNRWFZn?oc=5"
-      },
-      {
-       "source": "SOC Prime",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFNqMGlJN0U2ZllLWl9wZmZ1S0E3QVltanUzMVR5NVZBUGp6YkJDbmJyWEs4blI0MXI0VHl0R2NfNEtTRXdPQ01oT3QxcFNDcjBJVmtlcUl1bHQtQUF0OEpsNlVWUUp0YmlvQldMZnVlekRZVURBcVZuVE45QnhvM2hOYU5TOGJwREZJc0hULURrR0pSTDJDR29uaGFIaUYwQWZwT0lxTjk1RXdSOXc?oc=5"
       },
       {
        "source": "Cryptonews.net",
@@ -2218,7 +2214,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 19,
    "links": [
     {
      "label": "Site officiel",
@@ -2444,7 +2440,7 @@
      "new": false
     }
    ],
-   "news_count": 29,
+   "news_count": 30,
    "links": [
     {
      "label": "Site officiel",
@@ -2664,7 +2660,7 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTndHVml6eUFwcGp0ZE5ySDRFZUNQX1ZYX3JxOW1XcGdVMmt0SFBzWTMxMGZ1V2ZhXzlEcDVCVC1odm1Jd2t1N0oxRkpvRFA3blRZYUVVeFFlNVVPSE4zaTMwWTNBdXRJSGg4?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -3386,7 +3382,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41150,
+    "stars": 41151,
     "pushed": "2026-12-19T01:25:33Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3706,7 +3702,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7887,
-    "pushed": "2026-12-19T10:34:48Z",
+    "pushed": "2026-12-19T12:36:09Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3802,7 +3798,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5046,
+    "stars": 5047,
     "pushed": "2026-12-19T10:11:10Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3833,9 +3829,9 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZmhUR3R2ZEgyeEEyb0NqYy1nUlJQa3pYcC0yaF9NNGRSbUZULVBZNXktR2ZNSFpyZGdScnI4dE1qWkt0UWM5QUVtMkdHT3dteXBSWWRINzVqMm1NeGhyenNlZk0weHJHTnFvdWxLN21RVHB1R2tvM29jWVdsMHJ3Z0RFTW9pT3EwcHpNWkdLLVBmaGlCSHNEOFFnTTRscTN4NFpfR21YNGZ6bENvV1RudDRHTXUxaVhoTHNzSlFUcFhxZ3VINkJkcjdqMG5XTmNYZkFWREhwQ29lbUZMV2ZpVzR0QldRdENvYUNTMUhQYV9iNWFtSkFEQ3pCYzNQd3E2aEh4dnFRZy1sVThXdER6bEtvaG5uU2dnSkNDZVJtVVVna0ZGX1N5MW9Reko?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQaWFfd0dpRk9QMEtHVS1HaEZYdDZwenJRZUZ5a3lFSU9vT3F3SlV0UGx1dmdMVk02VjczTGxlTE1DZ3AxaFJFc0pKMHc4SVBuajNNY1hiYWZTVXVuSVdxdXNfdXZIWEhwT3M3R1NWNm4xX0NJVkgzbmEydXNCbTBBOUF2dG1vM2VNdk1XYW9IZ2xCRzRlZFJ4LTRSNER3ZmR2dVNCeW9GSjhkYzFSTmdINzZHb1BSUjQ3SG1QUF91RmthWWdVemJqd1B1dE5sNXBrOFo2YnJJaHZxOExNQThsWFVQN0lyVG5xRFlnbFdWU1Q2QUlJb0dqS1h5WXJZUTg1blctOENDVURHUThUU1BjRUgxRGNzb2Q3UkhtT19USl9qRGlzcmp6VkwyU2dsMXVhbVAtZm42aUs?oc=5",
      "date": "2026-12-19T03:10:03Z",
-     "source": "apg-wi.com",
+     "source": "appeal-democrat.com",
      "summary": "",
      "lang": "en",
      "new": true
@@ -3965,10 +3961,6 @@
        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
       },
       {
-       "source": "Always For Keyboard",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEE4ZXhvcmpCZFVHeF9XcUl5R0hLSHhOd3lCaFdkRmk2VW1vZFNkSmJLeERlbkhaaHpKczN6QVBuWEFTT0FRbmpUeE85TXd5dndOcjE5Q0lYVEVsX2d3RHEwM3FBa0cxRU1YUjVtM19KSjhxTkJLUWRPMFRaNU84R0dhMUhMRkk?oc=5"
-      },
-      {
        "source": "big-n.fr",
        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTVydml0UUFfVkYyVnk1Sk9raFZmZVZ1MkdXNlFXOFl2UFB2aHVvaVJXWFFPVi1YMml6UnZIdmZpbHFDVWVqZUlUY2hEc0p2YUVRaHhEWDRzT3dwblVaLWZFSU5UbF93X0V4NGxvUVlpUFFGWGIxbWRyNGVGUmpNWWRR?oc=5"
       },
@@ -4004,7 +3996,7 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -5131,6 +5123,7 @@
   "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPLVA0MEdjb0JHb1R4aWNINkVWT3hJSnZlWUVxeEI5XzV0SzNWT3RZaVFPQmtGVGxBS2RYM05BUEh6NTJYb3gzWDM5eU1CR3R6a0FhSXVxbE9aQVdmQ1hEenR5cVhOb0g3YUNxU1ZVd01Pa0lpZjdVUzNVNG51dEpPa3cyRGdtY1lRNUFlRDlTcW0xZlJheFQtMWNxeUVQWHhPWHVoYVp4SGFXN3Q1VDhQbUlUUFI1bzd1YmZFVzFQdWVLNjNQX3BKQ0pEaXhYQ2FweTh0QTBzMVpDYl8xYmFsU3pFZjBGMkZHLUJLamFzUDRHbWN1M1Y2aWxiWTItS2FJeGhlOVl4MHN2cUJIWGJlajg0YlFhVTlJWWU0OTBJZ0Yzai11bkVHUjFR?oc=5": "2026-12-19",
   "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNQ1hWVF9rT3BYMXdReW9YbThGR0p2RHVSaWo1cHV5c2owanBRZGkwWVFkeXVNX2hxTlk1d2FPLUs0Q0p6cElsQXVsU1VmRHA4OE55X01ka2xtUFV0Qkc3VGY5YVNnMjdRSWV4QkNqbkUxT1JXcXVwZ3FKbHVQWHZFUnJDcExIRnBTTFZILWw3YUo0bkowUVZBVFJsTDZjM1pkZnRMQ1B2bzlYUVVjalpPRkMzUEtxVzlzLWU1b2dva0ZLMWVaSnJZQl9NaFdGMjFhRHlLYTk3WFNmWUpiNHlXTGxqQzc3MUhHQ1NJVWlQc1NIc1J5M3ByR0ZXUUd5MzlaNHNTaW9RcEJWYTdVc1VFNFIwTEJVWTVzT1NlX29Rd1lQSnpmN3hOTTVR?oc=5": "2026-12-19",
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbVNfYm1CTzhOYTEzVWlMVllhemNXTjVCWlRHVWR4UVZEZUs4bmZmYUZTVnNDUGFFZV95aTRBYWtKODRkbkZ3aUVhem1WMXo0ZzdMUEI5Vk1IVHlVd1d5UHZGOEwyeDhtLTNNTzFDX1VuNWVFV3lzZjJabmxKLU5FNXlhdzJhTlFjMnZKTFhhQmVqdUk1ZllpUEd3Y0tSNEszRkhWMWl6Y2FfajlJdmdMdTE3VXNNVU1ZRmc?oc=5": "2026-12-19",
-  "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZmhUR3R2ZEgyeEEyb0NqYy1nUlJQa3pYcC0yaF9NNGRSbUZULVBZNXktR2ZNSFpyZGdScnI4dE1qWkt0UWM5QUVtMkdHT3dteXBSWWRINzVqMm1NeGhyenNlZk0weHJHTnFvdWxLN21RVHB1R2tvM29jWVdsMHJ3Z0RFTW9pT3EwcHpNWkdLLVBmaGlCSHNEOFFnTTRscTN4NFpfR21YNGZ6bENvV1RudDRHTXUxaVhoTHNzSlFUcFhxZ3VINkJkcjdqMG5XTmNYZkFWREhwQ29lbUZMV2ZpVzR0QldRdENvYUNTMUhQYV9iNWFtSkFEQ3pCYzNQd3E2aEh4dnFRZy1sVThXdER6bEtvaG5uU2dnSkNDZVJtVVVna0ZGX1N5MW9Reko?oc=5": "2026-12-19"
+  "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZmhUR3R2ZEgyeEEyb0NqYy1nUlJQa3pYcC0yaF9NNGRSbUZULVBZNXktR2ZNSFpyZGdScnI4dE1qWkt0UWM5QUVtMkdHT3dteXBSWWRINzVqMm1NeGhyenNlZk0weHJHTnFvdWxLN21RVHB1R2tvM29jWVdsMHJ3Z0RFTW9pT3EwcHpNWkdLLVBmaGlCSHNEOFFnTTRscTN4NFpfR21YNGZ6bENvV1RudDRHTXUxaVhoTHNzSlFUcFhxZ3VINkJkcjdqMG5XTmNYZkFWREhwQ29lbUZMV2ZpVzR0QldRdENvYUNTMUhQYV9iNWFtSkFEQ3pCYzNQd3E2aEh4dnFRZy1sVThXdER6bEtvaG5uU2dnSkNDZVJtVVVna0ZGX1N5MW9Reko?oc=5": "2026-12-19",
+  "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQaWFfd0dpRk9QMEtHVS1HaEZYdDZwenJRZUZ5a3lFSU9vT3F3SlV0UGx1dmdMVk02VjczTGxlTE1DZ3AxaFJFc0pKMHc4SVBuajNNY1hiYWZTVXVuSVdxdXNfdXZIWEhwT3M3R1NWNm4xX0NJVkgzbmEydXNCbTBBOUF2dG1vM2VNdk1XYW9IZ2xCRzRlZFJ4LTRSNER3ZmR2dVNCeW9GSjhkYzFSTmdINzZHb1BSUjQ3SG1QUF91RmthWWdVemJqd1B1dE5sNXBrOFo2YnJJaHZxOExNQThsWFVQN0lyVG5xRFlnbFdWU1Q2QUlJb0dqS1h5WXJZUTg1blctOENDVURHUThUU1BjRUgxRGNzb2Q3UkhtT19USl9qRGlzcmp6VkwyU2dsMXVhbVAtZm42aUs?oc=5": "2026-12-19"
  }
 }
