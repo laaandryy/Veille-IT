@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:37:15Z",
+ "generated_at": "2026-12-19T00:07:12Z",
  "threats": {
   "posts": [
    {
@@ -824,7 +824,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24289,
+    "stars": 24290,
     "pushed": "2026-12-18T23:20:15Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1136,8 +1136,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190653,
-    "pushed": "2026-12-18T23:07:43Z",
+    "stars": 190655,
+    "pushed": "2026-12-19T00:04:07Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1147,7 +1147,7 @@
      "tag": "v0.40.24",
      "date": "2026-12-17T22:05:01Z",
      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
-     "new": true
+     "new": false
     },
     {
      "version": "v0.40.23",
@@ -1172,7 +1172,7 @@
      "source": "Pasquale Pillitteri",
      "summary": "",
      "lang": "fr",
-     "new": true
+     "new": false
     },
     {
      "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
@@ -1208,6 +1208,15 @@
      "new": false
     },
     {
+     "title": "Coder avec une IA locale gratuite : Qwen, Ollama et OpenCode peuvent-ils remplacer Claude Code",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUNQTi1yQmFnX083b3lNTHZzTUhoeE9jSWFHY25WVzBpYXkxS2prSGd4ckxrTUNHR1ljVjBaYVk5aWdVY05GX3VVNWlTX1RmTmIxN3ZLU2w4dUtjOXhIMGRTNThPUWdXckdRbllqamVhOXVoeTZyLU9teWJ3NXh0T19VTUxnN3FPQmVaNlp0Y055NE5rd0JmOTc0ZTZLd2VNa3gwNGZlSkVBc3Z4RndSa3VYVGxtc1YxME9SSnFoOWxIWng0UlVQdU5ja2c?oc=5",
+     "date": "2026-11-24T08:00:00Z",
+     "source": "ZDNET",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5",
      "date": "2026-11-23T08:00:00Z",
@@ -1223,7 +1232,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1234,7 +1243,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 2,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1280,8 +1289,18 @@
      "new": false
     }
    ],
-   "news": [],
-   "news_count": 0,
+   "news": [
+    {
+     "title": "Langflow OSS 1.13.1 Fixes 29 CVEs Including Unauthenticated RCE CVE-2026-120068: Update Now",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjVJOG1VYzZuNzJac2xvcUE0NVRhODlNRWlnQTVURU5vYlVkWFRycFBwZnBSYkdsMDRTdDdwQzhRcV9WSWF2eE9BbHh5WVgwbzB2WmdvZHhGQ05NQzZYMkZrbGxsTmFfczFQU3JleW9LZVdmU2lXanRTV1hnZUVNTVFWVmdUaFFtY2s4SGRkQl9fdVRiRVZPekM0aHhyeUs4bUhCb2NYYVF2azlXYWN2LU9oeUR1Qnp3WGo0?oc=5",
+     "date": "2026-12-03T07:04:14Z",
+     "source": "Rescana",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    }
+   ],
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -1385,7 +1404,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72404,
+    "stars": 72406,
     "pushed": "2026-12-18T21:05:18Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1421,7 +1440,7 @@
      "source": "docker.com",
      "summary": "Docker Hub is the world's largest container registry, serving more than 20 billion pulls a month. It is the default upstream source for teams building with containers, including those running production environments…",
      "official": true,
-     "new": true
+     "new": false
     },
     {
      "title": "Docker Sandboxes Now Come with Built-in Inference",
@@ -1481,7 +1500,7 @@
      "url": "https://github.com/moby/moby"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1687,14 +1706,6 @@
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEJSYWxiODVsVDdPejE1akVmdWt1TkVXVTNTa3pjQ1c1eF9jTWRQWlJEVkg3NmhwSXJrMHVYNm0zOE0xTVZ1TW1lMzBYOVRZUEowYVQyX0N6VzU1eV9DMUdnOVg1TmJWQW9LOWZ3cy1jbXh3N1RVSnN2RHVXcEJzdmJCUklOTU9NckdNM0NDTDJaTFpsT2kxS3B6RQ?oc=5"
       },
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96YXhLOTN1MmVSQ1FsWUMwU0pHVDNjM2J6SmFST0RhVkFiM3BQZ3dPYThkS2pCQ1Q5NDBOMEFvcVlRZVNORElROWxmM2w4eDdmQUR4N2xrWGxxZHB6QTZBZ1BHcUxFXzRiZFRnaExsZWgteFJLdzFULTBEWk90Q28?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnBQREFfeDViTS1RWU5tN3ZpbURiaTBtYkRpWmRkMjc2bExYQlRWNnhKbVYtaVpFQUZkR0VfVGJVNHpjVUJBM3QzU1hKV3BvQlFSdUxESUJ0dGt5cHd3c0JJdWJ1bU1McmF6RENibFdIWEhqQXluNVk0aElCU0I0eVJaSDFjcjBYTVRudQ?oc=5"
-      },
-      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaS1lTm5sM0d1R2czeFFmVkpLcGZoNFRjZkNTQmJSNUNUR2R2bUt2Vml1TGl6NHhEN3JuNUNLbkhtYzl2RU1pMWdSLXhnOTRERlFYdEhMdVJkM2JDdFZkTmdBME8wQ2diVFgtS1NGUzFLWWdPVm9vbmpsUGt5LURHLWhOdTQ1M3pnUVhCWFBwQ1FiT1h5eVE?oc=5"
       },
@@ -1719,43 +1730,15 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWpRbENET01jNHdkWDBYSVBVVTFWdmtVYWhmRFR5MWJscjZGc3VIbFlkWld6aC03OU9lU0wzSmN6TWVwcVc5Mm16YUJCOUNaTjRpdk1fb1NSclItSVBkbDQzNzlPV0g2RjNJeGNhalBKb3VBbGllYktiTUwzSjBxbC12N1BOM3BwMTNUdGQtd0drTVBRWmRGcw?oc=5"
       },
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODRhYmg4SEF2d3JPaldyRFpURDZZZVBUamxFZ0N0VjhlY0ZtcEVOUVdsSW1FaVhEYVE3bHdhM3ZreG45ZXllbmxJOXBMelhmWVJWMUcxS2VQTGpMX1VuN1U4bUhlLVF1eEd6clM0QmVHV29RZjlyUDNweXFiUmVtSlRwUUsyRGRxRWx3RmRn?oc=5"
-      },
-      {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeXhwZE1LSmNMWHhKY3pUd3Q5SW9FdU1OODJvQU14aFh0SzFiZXN5QzZBcnEyYWN2eDdkN1lqZnpWUTA5SUU5anl4TFhjUnhtUFFUYXB1RUtGOGs2SWphOGpncGpUT1JjUVF2ZUx5UG54ZWNDODBFR2gtN0VRSjVhc0dUSQ?oc=5"
       },
       {
-       "source": "GIGAZINE",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRWxDV1dxNmdub0p2aG9qOXptUXMxX3FDWUJaWFJCNk1YVm9uMHl6OVlQWUx1YXVzdjJrN2RDSnUwLUJRQXVodGRydjlCeVk5NW5WdE51MjdqOXNBaDVPOWszZDJoOFF4NjlUSVdkYTVEcGl1Z0JiT21qOEdpQThiSEVqbw?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdFE5UFdVdGNjUFlPUU9QZExwbnRqdU9vdzBoMkJWMWpDdkhLUklCRTZFSVlGSHQ4aFRyazhURDVZb2NwUHRVU3E2eWpWcktFLWlvM2p6aF9YY2t1aXNNbk1LUjNjdmJ1T1dQVnA3cndDSzlSUFFtZk9lVmtWSHhxLUpGMTNkN3F0TjFkN3pTc3o?oc=5"
-      },
-      {
-       "source": "GIGAZINE",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6aFF4UlBoN2pXdnF2N2pUUlBrZUJ0RjdHdV9jbzNweDUzV0JEN1RranU4RUpGLUZqeW95Zms5MG90UGRFMzlUYmhnUGFFOFJEWXhxQUlWTjBqN3JwdDcyUA?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnA3ZVJkWUNLTTN6a3BPVjNaTHRqZ3Q1X0ZYcno0aldXVUhERzJ5LUdtLUdwY0xXR3puaVY5a0Q3NTNjVHRtT1YyN3JCN05fT3BsR29VcWdiRjdUTFhOSkFqRkdMYVUwMGc0MHc3TTlnWFVyMmV3V3AzaWFTX0hZWDFSUDhKVXZ2M0QxamdzNlZlZVVKeWpiTThDdlcwbUlpcDlNVER5a2pfRDRfOVpOZC1IYTg4bGlJNTFVS093?oc=5"
-      },
-      {
-       "source": "GoodTechInfo",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OZ0Q0dnd4VHVSYS1rUXZmN2wyTzJ0YVJYNTBJdmFvbEw2cnp5QnFyWmRwQ1pWenJmR21LdDVzV1J5WjIzU0lZUDFXUldWcU56emllX2dRZndmeGpmcUhLME1IRE9HSTRnbnBEeTBXcXhiVnpxNldBSFlB?oc=5"
-      },
-      {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90YkZtMkJ6VE95Q2dDamw0RGgxZ3YxWXJYWXAtWVpDNTZvdWUtMUFvSGRUVEV1b3M1R3pYbWRaQ2hzVU9nLUxBMEVnZEFtUWtacVNOVmFHSW9lS2lMcWdxRDNmR01POFMweEZnRVNPNkZzTExHTGtlQUFaSQ?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaE5rQUowalBJeG5fU3d2TlpyRFRvUFNZbzFudW9ubkJpYTg1aFpydVctSVhUSnB1U1NDVXZYNjUyY2k2em1FOTA5cGhwOThrbHgwbEZjWEVvdHQ1azVvbzlWc1NyMGo0UlJHeFBXZWV6UXJZeHpHUGZ5ckFobGZUUHVNTks4RUZPMTVVdTV5XzI4ZUMyWGJWOWdGTXE0djEzSGZsLUlZOThmazVOU2N2YVNB?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "FritzOS 8.55 corrige une faille critique du noyau Linux",
@@ -1770,7 +1753,7 @@
        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
@@ -1826,7 +1809,7 @@
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1NjMmJ2SU51cEVrbWtIS0J2U2ZtV21CZ0FYX1BBQi1DUTQ0UUo0UWIyTk1sWDNoU3QyMlNURXNSb0pKWExwdThHQmNfSnVjRDNUSGJlemF1VjA5ZUFVcHNyYkgtc2tibXVQLVQzODF2WUJ5Wkt1aENqbjJINi0zakpzRS1OOVBZN1NrV2pMaDI?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "SteamOS 3.10.2 Preview fixes Steam Deck gaming issues, improves Wi-Fi, and updates Linux kernel",
@@ -1908,14 +1891,14 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 3,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -2268,7 +2251,7 @@
      "source": "ubuntu.com",
      "summary": "New optimized Ubuntu images for next-generation Google Cloud GPU infrastructure. The combination of Ubuntu Accelerator-optimized OS and Google Cloud Accelerator-optimized VMs delivers breakthrough computing power and…",
      "official": true,
-     "new": true
+     "new": false
     },
     {
      "title": "Ubuntu Summit 26.10 is a wrap. Here’s to 27.04!",
@@ -2283,7 +2266,7 @@
        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5"
       },
       {
-       "source": "Next.ink",
+       "source": "next.ink",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
       },
       {
@@ -2404,7 +2387,7 @@
      "url": "https://ubuntu.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3087,10 +3070,6 @@
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0VvWnVBRll6RTRZMXJndS0xbTJkeWhsZHQ0Mzh5OTdrMzFkd2NYSnJxdXJVYmM5LTJKZ3NoU01WTXVCQjdnUm9tYUhqQzl0S1VuTndWSXFmUzh6dURvMnY0eHNKLUFMRW16WG5OS1h4UkxmdDI0Q2ZSMmdPQ3pfWmlTd3R6N0pPOG55anBTOFJMNHdDX0NFNzFUd1lfRlNZS2pXWA?oc=5"
       },
       {
-       "source": "App Developer Magazine",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVBkb29uOE5aRnAzU2RfTEcxRk5PNF9DWmZnS1V4d0ZxXzcybnJzTVlPRWpMYlc0TDdrbmd3bWhKaGVlV2VLZ2U5RHpheGpFaWZ3U1lCRGlIa1hEU2JKbVZfTzgxTURna0pjME9feklMaUQzMjkyc0FseTdRcW53bHQzcWNzOXJvYWROdFJtUzRUemt4X3ZaWmpRWHk?oc=5"
-      },
-      {
        "source": "MLQ.ai",
        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVpDYm9wTUZMb3hJc3pCTnEtaEYtNFZOVkFGS2JQM0twYXo0aVJMRHpCWHNHRnJ6MW01NkhEbXV2SXpiOHRleVA5bEJ4VFd6RFhLamVDTjVnVHZKcUFYemlzeVlGdU9RVUxrTE9wMGNIemI3ZU1oN1lXVWxGSzlDdkh1aFZwODhoRmllNGJiRQ?oc=5"
       },
@@ -3347,7 +3326,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41106,
+    "stars": 41107,
     "pushed": "2026-12-18T23:15:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3437,7 +3416,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -3592,7 +3571,7 @@
      "tag": "v1.101.67",
      "date": "2026-12-18T07:25:15Z",
      "url": "https://github.com/brave/brave-browser/releases/tag/v1.101.67",
-     "new": true
+     "new": false
     },
     {
      "version": "Release v1.101.66 (Chromium 159.0.8154.107) ",
@@ -3606,7 +3585,7 @@
     {
      "title": "Retrait de médias de l’index Brave Search : quatre journaux américains introuvables",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlFYTzNTMVY4UXA0cVB0REhiMEpydTVjSjJKYXktcmhDeHFxZVdCUmFHUm4xN3VXbXdIa0FTb0FxOUppVi1JSUFCZVpSTVhNOHBVbUR6RFh1ODN5ZExWekZjVm5lbi1EdWRuOGtJVk13YWM0VnJCMHB0ZHFmU2RHMFREUXJsOFhZZjJrVWlKT1NqUGpmWlZ2NVFRS2VSMU1yYXkyd0ZjdmoxNXc?oc=5",
-     "date": "2026-12-08T08:00:00Z",
+     "date": "2026-12-08T20:35:44Z",
      "source": "EmarketerZ",
      "summary": "",
      "lang": "fr",
@@ -3634,7 +3613,7 @@
      "source": "Bitcoin.com",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "Building a Market Research Agent with Brave Search MCP and AWS Bedrock AgentCore",
@@ -3657,7 +3636,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 2,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3773,7 +3752,7 @@
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
     "stars": 5043,
-    "pushed": "2026-12-18T19:59:49Z",
+    "pushed": "2026-12-18T23:52:22Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
@@ -4000,7 +3979,7 @@
    "category": "Réseau & sécurité",
    "repo": "apache/guacamole-server",
    "repo_meta": {
-    "stars": 4080,
+    "stars": 4081,
     "pushed": "2026-12-15T17:31:54Z",
     "url": "https://github.com/apache/guacamole-server",
     "description": "The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support."
@@ -4057,8 +4036,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 82,
-  "new": 9,
+  "news": 84,
+  "new": 0,
   "releases_week": 9
  },
  "history": {
