@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:07:17Z",
+ "generated_at": "2026-12-19T08:37:12Z",
  "threats": {
   "posts": [
    {
@@ -21,6 +21,17 @@
     "url": "https://www.ransomlook.io/f/9577dde8a21a4addced0c2f5",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "USPS — Sample Pack (10 datasets)",
+    "group": "TheCabal",
+    "date": "2026-12-19T04:02:11Z",
+    "country": "US",
+    "sector": "Government & Defense",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/VVNQUyDigJQgU2FtcGxlIFBhY2sgKDEwIGRhdGFzZXRzKUBUaGVDYWJhbA==",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Banlaw.com",
@@ -292,16 +303,6 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/company/baraaai/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Dolphin Global Holdings",
-    "group": "bavacai",
-    "date": "2026-12-18T22:18:43Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/batazai/",
     "france": false,
     "source": "RansomLook"
    }
@@ -828,7 +829,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24302,
-    "pushed": "2026-12-19T07:21:06Z",
+    "pushed": "2026-12-19T08:20:56Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1022,13 +1023,22 @@
    "category": "IA locale",
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
-    "stars": 5503,
+    "stars": 5504,
     "pushed": "2026-12-18T22:03:10Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
    },
    "releases": [],
    "news": [
+    {
+     "title": "LM Studio Beginner Guide: How to Chat With Local AI Models on Your PC",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkhIYTVRcmFfRTBjcWh4dzhMbHdOaE0zTktib2pnLTd3Z1Z1WHB3N2xaWWVpT0NyWHVnNVpINjJLQ2FLOUJNbEhyRnJZa2NXREVRSkloZkE1LUIwcFZ6NXZRdU5jOU43LXNFQUR3Q3hITzdkZWwxYXd4aHFtdThmWFRwYVpiQQ?oc=5",
+     "date": "2026-12-01T08:00:00Z",
+     "source": "Online Tech Tips",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
     {
      "title": "Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWgzMTBuR2FtTGdnYXdQWEF0cHVibDZwMm85ZFBMamoyckRERUFrUTZKWjgyMU1nZVRpMHpwSFJBYUJVQ1VaWTN5aFRJdFpVLUZ5NEc3dEtld3VaSW5MUUx0V09ZdEpFWGRYSXU5MlJEMEVXN214MW43SExHRVF5c0x6eXlac1RjVUZfbmpkWDBTNmJ2Ny1ieTdYNzlsclFsa2VLeUpIMGhVell0c3otNA?oc=5",
@@ -1039,7 +1049,7 @@
      "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1050,7 +1060,7 @@
      "url": "https://github.com/lmstudio-ai/lms"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -1139,7 +1149,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190673,
+    "stars": 190677,
     "pushed": "2026-12-19T08:04:34Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1211,6 +1221,15 @@
      "new": false
     },
     {
+     "title": "Ollama : cinq scripts Python pour automatiser les tâches locales",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWlzc0IyenY4OV9IdWRaLWxGaTRFd0FUNFhDYVFKQzNsTjF6a3BrRlVxeWxGTVFIVmFEckNuUl9jakwxazBTUkl4eE9fQTlMX0ktVXJmVDF4RVEyRWVraldIVGtxM1BxNTdSZkcySlJJbXBHbXFrNU5xdGtBTndYTUlpU2xTcUtKTTNJOVJPQ3BOZVBHYjIzMA?oc=5",
+     "date": "2026-12-05T10:07:09Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Coder avec une IA locale gratuite : Qwen, Ollama et OpenCode peuvent-ils remplacer Claude Code",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUNQTi1yQmFnX083b3lNTHZzTUhoeE9jSWFHY25WVzBpYXkxS2prSGd4ckxrTUNHR1ljVjBaYVk5aWdVY05GX3VVNWlTX1RmTmIxN3ZLU2w4dUtjOXhIMGRTNThPUWdXckdRbllqamVhOXVoeTZyLU9teWJ3NXh0T19VTUxnN3FPQmVaNlp0Y055NE5rd0JmOTc0ZTZLd2VNa3gwNGZlSkVBc3Z4RndSa3VYVGxtc1YxME9SSnFoOWxIWng0UlVQdU5ja2c?oc=5",
      "date": "2026-11-24T08:00:00Z",
@@ -1218,24 +1237,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Hostinger",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Hostinger",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YQTNvMksza0pMaEJJN1kxRFRicGtNMjhEYXlpZU1ZNzZLVlF5ZVUwdUoxbkJrNFpRSjFJbDFtOUhvT3NReHJIRlBSTEVOT2RTbFJEUGtmcUpieXJBWE5ZWFk1RDJlbk9OSjdz?oc=5"
-      }
-     ],
-     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -1407,7 +1411,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72405,
+    "stars": 72404,
     "pushed": "2026-12-18T21:05:18Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1492,7 +1496,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 18,
    "links": [
     {
      "label": "Site officiel",
@@ -1621,13 +1625,21 @@
    ],
    "news": [
     {
-     "title": "Dirty Wrap Linux Kernel Flaw Gives Local Users Root, and the Exploit Is Public",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb2steTZFMVExVDRNNlB0SEZCTjhjVEFHT3ZFbkdZWENTN1dWNjdTNUNTYzhXMDJNUVl1UnAzRlhZYWVoX19GSGVDQVRxb2VreUxkeW5IUXQxeWp3d3RMWmxaNnZCTWs0SkxERU5NVUpjNDBOSi1MOHhnajZNdFZpUDJWT2dwaWdFOVNnaVBST2FFMHJIc3NZckJZSmI?oc=5",
-     "date": "2026-12-18T08:59:00Z",
-     "source": "Technology Org",
+     "title": "Faille du noyau Linux : risque sans Multipath TCP",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZjJJd3Y3dzhKYmRrTExjSll6YlVwMXNYdmZaM2ZPSUh0cEtxYnJwOW9leVVuVW5LbHd2cWw3LVdkVGZWSTJpVi01VGRSX3VHbWtUYU5wbWtLQWpnbzlyVTRwcUdlSERxS3BfaVRBUEhDcDZGYXk2U1U2MF9Ub0s3Ull6REJZU0JSTG9WQW8yMzZybG5HNmlmelVDTF9Va0VoN3pXRDFvc2diZGRkYUVLYWtpeTJ4cWVBZkszWXBTUQ?oc=5",
+     "date": "2026-12-19T08:14:43Z",
+     "source": "KarloBag.eu",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "also": [
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT0Q2VWIyUk9acUNtOHI3VXd3R1VZR0JQUEhDdFNSVE5nSzVKaUtHZ0FyZ1ItLTRzb0VNSGgzcHo4Y21sNm5EVWVKR1BZMHlkeXZFUk5rSkhIaHFpakN1eW1TSHNxSFNrRE5Icm5ycnFONHVGdk9Va3l5X1RnOEI1TFRSc2FlREUteFpzWUQwLTcwdTZGYzBWeXRqWkRlcVFKN0JGR1VxdE5jZjFLV3U5alFnZVZPRXBmMmptMzZ3?oc=5"
+      },
+      {
+       "source": "Technology Org",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb2steTZFMVExVDRNNlB0SEZCTjhjVEFHT3ZFbkdZWENTN1dWNjdTNUNTYzhXMDJNUVl1UnAzRlhZYWVoX19GSGVDQVRxb2VreUxkeW5IUXQxeWp3d3RMWmxaNnZCTWs0SkxERU5NVUpjNDBOSi1MOHhnajZNdFZpUDJWT2dwaWdFOVNnaVBST2FFMHJIc3NZckJZSmI?oc=5"
+      },
       {
        "source": "Observatorio Blockchain",
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnE4ZkFLd1I2RmxFR2x0a2FZUFBVbFB5bXZaa2VrMGQ4V3R3OTNSYzJPUFlxUWtIOEV4RnA0WHViREtwN1VvZHIzZEJIcEZwZXB4WFJZRmJzVTRsM1Eyb3FpTmcwWWtCV0hzMGJvNzJrTC1rdXpULTJaclBMemVNVlAyUUMyV2MxLUJ4WUpMZHlabnRNdXRfLQ?oc=5"
@@ -1675,6 +1687,18 @@
       {
        "source": "Rescana",
        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU3B4QXdkd3lLWEJFRDA0MldUMDdoR0Z3QzB6R29lYW8teVJKZWJjV21JVGRFUVlUREFERi1RclFFX3NhM1dXVmU2VlluSHRZR2t0WTRMc1lmMlVudVJxelBpUkl2ejVzN25zc3NpTHY0bGtYM0U4NUpWRWVyZmc2clhxcmg4TnhNQ3Q2WG9DVHRmd202WVNFN1hjcGhBM0lmZVJ6c25zSHFPTWpHZF9HS1dQdmJFTHBMZWx3MFM0YmVjTHFDNnNRWFZn?oc=5"
+      },
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYVlwUjFzWGZ6RWNFYlBtb3kzVHFFcU5oNUtvd1JLelRXOHRpY25ETGtMbnV5bEZNa0VrSmh6cExlcUhRZnZCVUM1X3RJR3pLVU5PUG42TUMxQ3VoRDFoby1iczNrdGxkRGVLcW42c0ZsZUJ6NWlxZVA4TFNiclRCaUFHR2ZXemNLTExmN3otTVZodmZEUGxNamZCdUduZnpZMnJHSGdrZw?oc=5"
+      },
+      {
+       "source": "Crypto Briefing",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCalFtT2dVWFVZTG9NM19hYzhRM1F3RDdkOXVzTXpCMjZVelV1VktmTDNtRy1zQjVVZzRZdXRIZS1aYlNQR2dEMjdxNy1ZemYzQmRubm4wS3RhbVlwZ3JGX2dFSTQxcnNNU1lNUWhIOUVlMVF3NHUtdA?oc=5"
+      },
+      {
+       "source": "The Hacker News",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TbTQ3NEpVVjMzQ19VTHBiYXp6U19kZ0pQNWdJRm5hMTdocmdoY0xvUHF1VF90SWptRS03N3c1SVdfenVEQkMydkRSRHZOaXJUN3BMUjctcS00ZUczSTZiQ0JZUVU2YlF5RXpsX29maWMtcW5tdk5jTTNR?oc=5"
       },
       {
        "source": "App Developer Magazine",
@@ -1793,7 +1817,7 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaE5rQUowalBJeG5fU3d2TlpyRFRvUFNZbzFudW9ubkJpYTg1aFpydVctSVhUSnB1U1NDVXZYNjUyY2k2em1FOTA5cGhwOThrbHgwbEZjWEVvdHQ1azVvbzlWc1NyMGo0UlJHeFBXZWV6UXJZeHpHUGZ5ckFobGZUUHVNTks4RUZPMTVVdTV5XzI4ZUMyWGJWOWdGTXE0djEzSGZsLUlZOThmazVOU2N2YVNB?oc=5"
       }
      ],
-     "new": false
+     "new": true
     },
     {
      "title": "FritzOS 8.55 corrige une faille critique du noyau Linux",
@@ -1946,14 +1970,14 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -2320,6 +2344,10 @@
        "url": "https://ubuntu.com//blog/ubuntu-on-nvidia-rtx-spark"
       },
       {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUzZibDNnME1XUGY2OXgwSmlHUDMtX1A5dEZRbkdNT3RRQzI2Rmp0VjdjQTM5QzlpZHFoQ1RfdUNmczNUZTRDQ2ZlbVM1QjUtYkpBTHhsRzQtS3l0OFdadms1eTQtNlNKU2pZNHJacW9uU0lKdXpSR2JSLWVFajItM2hkckJGQWlWNmxWVE1GNGtnYlZx?oc=5"
+      },
+      {
        "source": "Notebookcheck.fr",
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUURycFFnQlJoVlJzS0tpVVJTQUcycEpjZEpLb2FEclFWUHRHLU8yNDVLN2hYYmlFRzBIdHVkR09KVnpGYjNESmhqR3prcmxxOGV1QWdMc1FjU2pjNWZodVV2WEpTMkhQdDNOZ3FZYXhRMWIxblppb3lCY1ZJNWdGeHltd0hycUQ3XzlqZjNOVzhISHpWME5XTzdtQ0RkYmZxRWRta1JyOA?oc=5"
       },
@@ -2617,6 +2645,15 @@
    "releases": [],
    "news": [
     {
+     "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
+     "date": "2026-12-06T08:00:00Z",
+     "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Owl OS 1.0 : ce nouveau rival de Kali Linux embarque 275 outils maison sous licence propriétaire",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnVBOWMxUTNFaHRjNE04TVhna0Q4eVQzVC1PdEJuaUpPZG5sUjNmVGpKd0NsLVpIN0dsZk1CWlgtaWY1WFQyd3YtTktBcEw3WHdoMXNsaTVtN2FVanhUcVdrMzZFTFFLcHdZdmo4QkRCcTBhbG5Pc2FvQlV3b3J2bDNWaG5HcE5YNDB6WA?oc=5",
      "date": "2026-11-24T08:00:00Z",
@@ -2627,22 +2664,22 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QldDcW1ONkJURHAzUnFlTFlEYk1BWGVjTHdsWTdTTExEZ0p1YnM0ZmlxR0VLbDhwT0RrbWNFTm5ESEZqd2wzTEhQNDhhd1NyMzNBNU9sR3c3Qjd4ai1aYnZIWk1XaXdIVTNN?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcU1wTVJQdVg5X0xLMmRWY0psNnNyaThZUTQ5dGh6Vm1iT1dFLVczQXFWaWtrWXRaM1pkQXo2a1pWckxBeDdIUVBtS2pwb2NOTW1QeERyTklWbC1RdVF1eDBWWG1TV0Y4SEhF?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
      "lang": "en",
-     "new": false
+     "new": true
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3618,6 +3655,15 @@
    ],
    "news": [
     {
+     "title": "Retrait de médias de l’index Brave Search : quatre journaux américains introuvables",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlFYTzNTMVY4UXA0cVB0REhiMEpydTVjSjJKYXktcmhDeHFxZVdCUmFHUm4xN3VXbXdIa0FTb0FxOUppVi1JSUFCZVpSTVhNOHBVbUR6RFh1ODN5ZExWekZjVm5lbi1EdWRuOGtJVk13YWM0VnJCMHB0ZHFmU2RHMFREUXJsOFhZZjJrVWlKT1NqUGpmWlZ2NVFRS2VSMU1yYXkyd0ZjdmoxNXc?oc=5",
+     "date": "2026-12-08T08:00:00Z",
+     "source": "EmarketerZ",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Brave Now Gives You 20 Free Email Aliases to Stop Sites Linking Your Accounts Together",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01WWxBZG5nRGRqT3ZsV0RrVUVMR21JVXdIUm9YbFhUdkJPSlJ4X0lneUVKSXpseXZqUDI4T1BGSzNHbEFnN1ZYcTJpQUw3dEFuVVV5X3VGMkpFbnA0SjFpc2x6V0Fic01pcU5aQUkwZVp0bUdxM3Bvdzkwbw?oc=5",
      "date": "2026-12-07T18:17:14Z",
@@ -3642,7 +3688,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3799,9 +3845,9 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOUGVSZGFSZWJDZHFQeG1PeHEybnp5ODc1cUo0WFo5czlJaU54bFM2VnZ5NGtEcktCRERmYWtmUi1BdHlUaVdidFRUTVpJNnJBbERYWXJUNk9BNHlKUkp4Z2sxSUM0WDJmQ1l6Sy1pbENIcHAyejFQNWFMdG9OaW5RdXZVeTVZcDJjVEFJbGVUNjM2Q1FTQ2FmblU2am5pNGl6VHNzS0IzYTdhb3ZpS29STGE1TVdNdF9zQzZlNzBQRlY4aGFnSkRzWnJ2ZEptWlphLWwyZmhGYmIxWVBtajBkNW5sdkxoeEFDWkVFREdxVkxES2VQeVJrcTNPMWx3VHVEMG4xbjR3WUk0R0cxMHp0d0dtLXYybWZhRFB2ejdhanphMXdycEVuTUk5N2c4TzlWODVj0gG4AkFVX3lxTE1ZWTJpQVUyUlA2VHUwWGRlWmZHLXFwai13aEdpMHFFRlhXdkJmWmcydVVmSmVNVmZXY2o3Z2ZLSUtuR3hCLWdWeWRsNW1qYjQzb2JyRGxpbkNEaVlBN1FSQVNXeV9vbW5wM2V5clRmbTdrbTRwbzE2eVp1OWY0OTFaSXVhRnU5ZUNkRHRDTkltRnJsNUd2WHFVUTVRb0t6clBXUkNzdnJCRFhTSFlZT1R6X0M2anF1THgycmxzWVN4M3VwTEQtS0pEY1EwMWtqQUk5V0hYNkdhUlhfbEMwRHNmNHA4bldibk03SWVBS2FhcHJYS2FVd3JJZjhCaVViN1ZNRTg3N1ZyNGNFS2JGajNmOHNXMkZkaUEtVzRkeHA1NVUxVktlRG1DYXA1akZqSWxGNy1hYVhIUA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOdWlWYlo0SDFVNG5xdHlMUG5lblgxcXBMdGZGNlhwX2FjY0E2RU5LZ0kxYWZ6ZDluNGx3cVNWNksxd3BNTTV6RjNoTkNxeXhjcGxnc3lXZHNSUWdITkR2SVNCdml3MG1oMGp4N2RwTm9lT1lFM09QUEtZSXk4MFoycE5PbnRqQ1pzeThWSVdwQWUwM3VwNnVsOWhJQ0pEM2pwUkJJNExVTWV5cF9YdHRWODhsMUNfbVJadDZ6M3NKY1lxaFNqSDZIdno2TWhyTlZCWFdKOFFDMW5NZDhpc3liRm5sRk1SNzI0eExRYnlmek1MQ00xS1BsdXNnSTlrb056OHFhck5tWlFaRlBzblpnYU1xVWxyb2xXT0J5emMyVFcxOVBjRnJlS3NqbHBGdGVJRXc?oc=5",
      "date": "2026-12-19T03:10:03Z",
-     "source": "Trinidad Express Newspapers",
+     "source": "Times Argus",
      "summary": "",
      "lang": "en",
      "new": true
@@ -4063,8 +4109,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 82,
-  "new": 2,
+  "news": 85,
+  "new": 5,
   "releases_week": 8
  },
  "history": {
@@ -5086,6 +5132,9 @@
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT3BVNXppcU9hZWoyVGhaeHplcV9EcC1qOUhkdlNYLWxyVW9TS0JKMXRmcDRQSkcxVkx2M01lTXB6eU9JSWhxSWNrWE9USXBwc3AxZEU0eXV4eHVkQ0FBZmZEVktQUjkxeFVLWDZRNnIyck1yWERYeFFLR3NsVlJvZ2lKaTRCSkNacmpQMGRoaHYtQ2hvVk54dVJoM08?oc=5": "2026-12-19",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkhIYTVRcmFfRTBjcWh4dzhMbHdOaE0zTktib2pnLTd3Z1Z1WHB3N2xaWWVpT0NyWHVnNVpINjJLQ2FLOUJNbEhyRnJZa2NXREVRSkloZkE1LUIwcFZ6NXZRdU5jOU43LXNFQUR3Q3hITzdkZWwxYXd4aHFtdThmWFRwYVpiQQ?oc=5": "2026-12-19",
   "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTlVLR0J0eVpXbHpVT0NsZFJOLUdQQ19HdFA3NmVYZ2NBY210c2taZkNFYWlOX3hTMkNSTUE3LVNYdTJfQkNGZVpiTklOZmc2OGZac1J4VWtIMjQ3bHVLU09wVVFxSGpGc0NYS2lkZDgyQ1ZwVzZJWENwR19jWGhCRkRjdlJhZGQtREhYQTVzQVFObjBXSkY2b1JMc1Z4aXBvbGU3UmRNM05hWmJXTUhRcDRVcEFSVmUzeU1aS3NFaWJzZWN3dHBGRVNhaWFCUVB2QVljRThtQ2Vzai1rT3Vnek1IaTRIVGVrZmpRZk9MUnctaVJtajVPSUVuUDF2cU5LRWhJOFlR?oc=5": "2026-12-19",
-  "https://news.google.com/rss/articles/CBMiswJBVV95cUxOUGVSZGFSZWJDZHFQeG1PeHEybnp5ODc1cUo0WFo5czlJaU54bFM2VnZ5NGtEcktCRERmYWtmUi1BdHlUaVdidFRUTVpJNnJBbERYWXJUNk9BNHlKUkp4Z2sxSUM0WDJmQ1l6Sy1pbENIcHAyejFQNWFMdG9OaW5RdXZVeTVZcDJjVEFJbGVUNjM2Q1FTQ2FmblU2am5pNGl6VHNzS0IzYTdhb3ZpS29STGE1TVdNdF9zQzZlNzBQRlY4aGFnSkRzWnJ2ZEptWlphLWwyZmhGYmIxWVBtajBkNW5sdkxoeEFDWkVFREdxVkxES2VQeVJrcTNPMWx3VHVEMG4xbjR3WUk0R0cxMHp0d0dtLXYybWZhRFB2ejdhanphMXdycEVuTUk5N2c4TzlWODVj0gG4AkFVX3lxTE1ZWTJpQVUyUlA2VHUwWGRlWmZHLXFwai13aEdpMHFFRlhXdkJmWmcydVVmSmVNVmZXY2o3Z2ZLSUtuR3hCLWdWeWRsNW1qYjQzb2JyRGxpbkNEaVlBN1FSQVNXeV9vbW5wM2V5clRmbTdrbTRwbzE2eVp1OWY0OTFaSXVhRnU5ZUNkRHRDTkltRnJsNUd2WHFVUTVRb0t6clBXUkNzdnJCRFhTSFlZT1R6X0M2anF1THgycmxzWVN4M3VwTEQtS0pEY1EwMWtqQUk5V0hYNkdhUlhfbEMwRHNmNHA4bldibk03SWVBS2FhcHJYS2FVd3JJZjhCaVViN1ZNRTg3N1ZyNGNFS2JGajNmOHNXMkZkaUEtVzRkeHA1NVUxVktlRG1DYXA1akZqSWxGNy1hYVhIUA?oc=5": "2026-12-19"
+  "https://news.google.com/rss/articles/CBMiswJBVV95cUxOUGVSZGFSZWJDZHFQeG1PeHEybnp5ODc1cUo0WFo5czlJaU54bFM2VnZ5NGtEcktCRERmYWtmUi1BdHlUaVdidFRUTVpJNnJBbERYWXJUNk9BNHlKUkp4Z2sxSUM0WDJmQ1l6Sy1pbENIcHAyejFQNWFMdG9OaW5RdXZVeTVZcDJjVEFJbGVUNjM2Q1FTQ2FmblU2am5pNGl6VHNzS0IzYTdhb3ZpS29STGE1TVdNdF9zQzZlNzBQRlY4aGFnSkRzWnJ2ZEptWlphLWwyZmhGYmIxWVBtajBkNW5sdkxoeEFDWkVFREdxVkxES2VQeVJrcTNPMWx3VHVEMG4xbjR3WUk0R0cxMHp0d0dtLXYybWZhRFB2ejdhanphMXdycEVuTUk5N2c4TzlWODVj0gG4AkFVX3lxTE1ZWTJpQVUyUlA2VHUwWGRlWmZHLXFwai13aEdpMHFFRlhXdkJmWmcydVVmSmVNVmZXY2o3Z2ZLSUtuR3hCLWdWeWRsNW1qYjQzb2JyRGxpbkNEaVlBN1FSQVNXeV9vbW5wM2V5clRmbTdrbTRwbzE2eVp1OWY0OTFaSXVhRnU5ZUNkRHRDTkltRnJsNUd2WHFVUTVRb0t6clBXUkNzdnJCRFhTSFlZT1R6X0M2anF1THgycmxzWVN4M3VwTEQtS0pEY1EwMWtqQUk5V0hYNkdhUlhfbEMwRHNmNHA4bldibk03SWVBS2FhcHJYS2FVd3JJZjhCaVViN1ZNRTg3N1ZyNGNFS2JGajNmOHNXMkZkaUEtVzRkeHA1NVUxVktlRG1DYXA1akZqSWxGNy1hYVhIUA?oc=5": "2026-12-19",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZjJJd3Y3dzhKYmRrTExjSll6YlVwMXNYdmZaM2ZPSUh0cEtxYnJwOW9leVVuVW5LbHd2cWw3LVdkVGZWSTJpVi01VGRSX3VHbWtUYU5wbWtLQWpnbzlyVTRwcUdlSERxS3BfaVRBUEhDcDZGYXk2U1U2MF9Ub0s3Ull6REJZU0JSTG9WQW8yMzZybG5HNmlmelVDTF9Va0VoN3pXRDFvc2diZGRkYUVLYWtpeTJ4cWVBZkszWXBTUQ?oc=5": "2026-12-19",
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcU1wTVJQdVg5X0xLMmRWY0psNnNyaThZUTQ5dGh6Vm1iT1dFLVczQXFWaWtrWXRaM1pkQXo2a1pWckxBeDdIUVBtS2pwb2NOTW1QeERyTklWbC1RdVF1eDBWWG1TV0Y4SEhF?oc=5": "2026-12-19",
+  "https://news.google.com/rss/articles/CBMisgJBVV95cUxOdWlWYlo0SDFVNG5xdHlMUG5lblgxcXBMdGZGNlhwX2FjY0E2RU5LZ0kxYWZ6ZDluNGx3cVNWNksxd3BNTTV6RjNoTkNxeXhjcGxnc3lXZHNSUWdITkR2SVNCdml3MG1oMGp4N2RwTm9lT1lFM09QUEtZSXk4MFoycE5PbnRqQ1pzeThWSVdwQWUwM3VwNnVsOWhJQ0pEM2pwUkJJNExVTWV5cF9YdHRWODhsMUNfbVJadDZ6M3NKY1lxaFNqSDZIdno2TWhyTlZCWFdKOFFDMW5NZDhpc3liRm5sRk1SNzI0eExRYnlmek1MQ00xS1BsdXNnSTlrb056OHFhck5tWlFaRlBzblpnYU1xVWxyb2xXT0J5emMyVFcxOVBjRnJlS3NqbHBGdGVJRXc?oc=5": "2026-12-19"
  }
 }
