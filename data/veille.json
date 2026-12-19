@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-19T15:07:13Z",
+ "generated_at": "2026-12-19T15:37:13Z",
  "threats": {
   "posts": [
+   {
+    "title": "Cens",
+    "group": "ven0m",
+    "date": "2026-12-19T16:20:33Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/ven0m",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "[DISCLOSED]Southwest Recovery Services",
+    "group": "ransomhouse",
+    "date": "2026-12-19T16:20:29Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/r/5f3c87a264b70d97c81bd05a674ad724296067f9",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "ExteNet Systems",
+    "group": "qilin",
+    "date": "2026-12-19T16:20:28Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=4d0ddb9c-9e60-402f-8015-385946134c5d",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Industrial Louvers, Inc.",
     "group": "barracuda",
@@ -271,36 +301,6 @@
     "url": "https://www.ransomlook.io/company/baragat/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Jai Industries",
-    "group": "bavacai",
-    "date": "2026-12-19T10:19:18Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bawayah/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Hebei Zhongye Communication Technology Service Co., Ltd.",
-    "group": "bavacai",
-    "date": "2026-12-19T10:19:17Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bacavab/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Rosado 13 - Comercial De Combustiveis Ltda",
-    "group": "bavacai",
-    "date": "2026-12-19T10:19:16Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bamalad/",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 194,
@@ -309,7 +309,7 @@
   "groups": [
    {
     "name": "bavacai",
-    "count": 86
+    "count": 83
    },
    {
     "name": "2027 dataleaks",
@@ -324,6 +324,10 @@
     "count": 6
    },
    {
+    "name": "qilin",
+    "count": 5
+   },
+   {
     "name": "metaencryptor",
     "count": 5
    },
@@ -333,10 +337,6 @@
    },
    {
     "name": "endzone",
-    "count": 4
-   },
-   {
-    "name": "vortex",
     "count": 4
    }
   ],
@@ -739,7 +739,7 @@
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
      "date": "2026-12-14T11:08:06Z",
-     "source": "Next.ink",
+     "source": "next.ink",
      "summary": "",
      "lang": "fr",
      "also": [
@@ -841,7 +841,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24305,
-    "pushed": "2026-12-19T14:20:40Z",
+    "pushed": "2026-12-19T15:20:29Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1152,7 +1152,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190719,
+    "stars": 190722,
     "pushed": "2026-12-19T08:04:34Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1188,12 +1188,6 @@
      "source": "Pasquale Pillitteri",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDdwb3Z5bmJFX25RZjc1bEpiLWVfT250RGl3Y0x2Q1VJX2pzYUxIR0JjbDZfbzVORkVxQm1qODlfc0tpQmJtNGNONll6WWhIbndzVzlQdFZHSU9DTEpvWmxNQXFyT0RzeEtra3Q2SEx4bE90Q3BfRjNuYTNjeEdWNDBVUDNLY2c?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -1420,7 +1414,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72408,
+    "stars": 72407,
     "pushed": "2026-12-18T21:05:18Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1505,7 +1499,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -1662,7 +1656,7 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnE4ZkFLd1I2RmxFR2x0a2FZUFBVbFB5bXZaa2VrMGQ4V3R3OTNSYzJPUFlxUWtIOEV4RnA0WHViREtwN1VvZHIzZEJIcEZwZXB4WFJZRmJzVTRsM1Eyb3FpTmcwWWtCV0hzMGJvNzJrTC1rdXpULTJaclBMemVNVlAyUUMyV2MxLUJ4WUpMZHlabnRNdXRfLQ?oc=5"
       },
       {
-       "source": "next.ink",
+       "source": "Next.ink",
        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVVQTkRXM3ZVTTY3cExNZldoMEgxNGViaE1WSmFjSXUyUFRrWmJGSDE2TWlkMkZPMkd0eXY5RUVPOWlxTzBQdlF2TVhfRER3MGg1emlhcTl1SmF5YXJHcG5mclF5U3NvRkJFSWx0WVBnVkItMDZkeHMyUEExXzlnVWdwcElDYWgySDZlQ0pzYlpVeUg3Vy1lTGlVUjk?oc=5"
       },
       {
@@ -2003,72 +1997,72 @@
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-143025",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143025",
-     "date": "2026-12-03T10:17:30Z",
+     "id": "CVE-2026-143266",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143266",
+     "date": "2026-12-03T10:18:10Z",
      "severity": null,
      "score": null,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: dm-pcache: do not advance dirty_tail after backing flush failure After all writeback bios for a kset complete, writeback_ctx_end() flushes the backing device and then advances the persistent…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: netfilter: x_tables: check target name before accessing verdict Non-standard targets may contain only struct xt_entry_target. mark_source_chains() nevertheless reads the target as an…",
      "new": false,
-     "epss": 0.00349,
-     "percentile": 0.30201
+     "epss": 0.00183,
+     "percentile": 0.07896
     },
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-143026",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143026",
-     "date": "2026-12-03T10:17:30Z",
+     "id": "CVE-2026-143267",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143267",
+     "date": "2026-12-03T10:18:10Z",
      "severity": null,
      "score": null,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: dm mpath: fix buffer overflow in parse_hw_handler() parse_hw_handler() builds the hw_handler parameter string in a buffer sized with len = 4; plus one byte per argument. Those four bytes…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: netfilter: bridge: use DEBUG_NET_WARN_ON_ONCE in nf_ct_bridge_refrag() nf_ct_bridge_refrag() warns when skb->protocol is neither IPv4 nor IPv6. A vlan filtering bridge can get there with a…",
      "new": false,
-     "epss": 0.00442,
-     "percentile": 0.39999
+     "epss": 0.00223,
+     "percentile": 0.13339
     },
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-143019",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143019",
-     "date": "2026-12-03T10:17:29Z",
+     "id": "CVE-2026-143268",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143268",
+     "date": "2026-12-03T10:18:10Z",
      "severity": null,
      "score": null,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: dm snapshot: fix discard writing into the next COW chunk zero_exception() zeroes one chunk of the COW device and takes the start sector from bio->bi_iter.bi_sector. remap_exception() has…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nft_set_rbtree: check catchall_sync return before queue_done nft_rbtree_gc_queue() passes the result of nft_trans_gc_catchall_sync() straight to nft_trans_gc_queue_sync_done().…",
      "new": false,
-     "epss": 0.00398,
-     "percentile": 0.35865
+     "epss": 0.00176,
+     "percentile": 0.07063
     },
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-143020",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143020",
-     "date": "2026-12-03T10:17:29Z",
+     "id": "CVE-2026-143269",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143269",
+     "date": "2026-12-03T10:18:10Z",
      "severity": null,
      "score": null,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: dm snapshot: split discards on chunk boundaries dm-snapshot did not set ti->max_discard_granularity when it allows discards, so a discard could reach the target unaligned, or spanning…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: tcp: initialize send sequence numbers before deferring TFO TCP_FASTOPEN_CONNECT can return from connect() before tcp_connect_init() when a cached cookie or cookieless Fast Open allows…",
      "new": false,
-     "epss": 0.00389,
-     "percentile": 0.34838
+     "epss": 0.00223,
+     "percentile": 0.13339
     },
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-143021",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143021",
-     "date": "2026-12-03T10:17:29Z",
-     "severity": null,
-     "score": null,
+     "id": "CVE-2026-143270",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143270",
+     "date": "2026-12-03T10:18:10Z",
+     "severity": "HIGH",
+     "score": 7.8,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: dm snapshot: fix discard_granularity unit in snapshot_io_hints snapshot_io_hints() copies the snapshot store's chunk_size, which is in 512-byte sectors, into…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: net: bridge: disable MRP ports before the FDB flush in del_nbp() del_nbp() flushes the port's FDB entries before it unregisters the RX handler. For a normal port, br_stp_disable_port() moves…",
      "new": false,
-     "epss": 0.00389,
-     "percentile": 0.3487
+     "epss": 0.00165,
+     "percentile": 0.05663
     }
    ],
    "cve_total": 2000,
@@ -2430,8 +2424,8 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
       },
       {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDNFVDBnNXRiUV9oNXhwSWs2RkFDLWNVWGpDQkd5T1R1dWxnaGppbHFlR2IybUFfTG5YaVdkcGgxcVNzeGZvYWN6SDRoQ2hMMWlXeW9PbFB5OWRrcG1lT1VTYUlMSjY0bFdKTUJIb3RqX0kxeVd1QzRBcFJQY0NsSg?oc=5"
+       "source": "OMG! Ubuntu",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LekkzRWp0MXN3NmNDMWFsb0RDUEpvSzVXcm85cDlQNklod3BSQmRFdXpJS0REcGd4Si1ONEhpbWdVQXM5TnpnX3Z5UnRyNkxHbVFFQVVuQ2F3RXNRUmc2SldwY3duVUwtTl9laDdiZ09BSGtVOUHSAXtBVV95cUxQZXFMVDE5cGRHWkVxWTNYNkotdHNqV1dIR0dLY0F3QmZzYzkxWWFPeHdqU0lyMFVzSlVyU25IdlpxeVNVTW5sTEh1ZjVFdUE4NUFyZVpXV1FTLXRsVUMxTDNsTzl3QUFpRWNSRnlDYzVxb0oyaG9XRFh5ejg?oc=5"
       },
       {
        "source": "NeoTeo",
@@ -2661,6 +2655,15 @@
    "releases": [],
    "news": [
     {
+     "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
+     "date": "2026-12-06T08:00:00Z",
+     "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Owl OS 1.0 : ce nouveau rival de Kali Linux embarque 275 outils maison sous licence propriétaire",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnVBOWMxUTNFaHRjNE04TVhna0Q4eVQzVC1PdEJuaUpPZG5sUjNmVGpKd0NsLVpIN0dsZk1CWlgtaWY1WFQyd3YtTktBcEw3WHdoMXNsaTVtN2FVanhUcVdrMzZFTFFLcHdZdmo4QkRCcTBhbG5Pc2FvQlV3b3J2bDNWaG5HcE5YNDB6WA?oc=5",
      "date": "2026-11-24T08:00:00Z",
@@ -2671,22 +2674,22 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcU1wTVJQdVg5X0xLMmRWY0psNnNyaThZUTQ5dGh6Vm1iT1dFLVczQXFWaWtrWXRaM1pkQXo2a1pWckxBeDdIUVBtS2pwb2NOTW1QeERyTklWbC1RdVF1eDBWWG1TV0Y4SEhF?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTndHVml6eUFwcGp0ZE5ySDRFZUNQX1ZYX3JxOW1XcGdVMmt0SFBzWTMxMGZ1V2ZhXzlEcDVCVC1odm1Jd2t1N0oxRkpvRFA3blRZYUVVeFFlNVVPSE4zaTMwWTNBdXRJSGg4?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3206,7 +3209,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27793,
+    "stars": 27794,
     "pushed": "2026-12-18T14:59:03Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3343,7 +3346,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47046,
+    "stars": 47047,
     "pushed": "2026-12-19T09:44:51Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3397,7 +3400,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41159,
+    "stars": 41160,
     "pushed": "2026-12-19T01:25:33Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3844,9 +3847,9 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOZ2o1Wm5KMUVkbTl3SENQUl9wUFBpSXhIRkV2ZVNXQ1UtNEprTW1mVjVxd2xCQUNGcXFiU09xUVJ5MzdmOC1TNk5hOFZHMXdRWWNUTjVQc0hoNkZYX0YtMGdWdjRvcVJtVVJxOXFkaGFNZ2hVZy1fSTdna1llZEFpQ0pWdjg0TDc3QUZ4RXhYamF2NGFzQzNNTmJ2NlZaVlVjSVk3MFhnQVdHaTNfNDhwUldoNUJZNnV0U3hTZlNNUnRRUGdWXy0ycE9mNWZyREFoUFRoTXZrTUdyb0FsZ0ZWakJRTVd4OEJ6dTlCXy1fYUZJRFg5ZWI3WXF5OF9EcUt4OFZmSmhyY291NEJYNkxGSUFjeTJhVV9YTjE2OTBOSE93N0E0cVRHQWd4X1pFWXZTSS03RzR2RHDSAbgCQVVfeXFMTmdqNVpuSjFFZG05d0hDUFJfcFBQaUl4SEZFdmVTV0NVLTRKa01tZlY1cXdsQkFDRnFxYlNPcVFSeTM3ZjgtUzZOYThWRzF3UVljVE41UHNIaDZGWF9GLTBnVnY0b3FSbVVScTlxZGhhTWdoVWctX0k3Z2tZZWRBaUNKVnY4NEw3N0FGeEV4WGphdjRhc0MzTU5idjZWWlZVY0lZNzBYZ0FXR2kzXzQ4cFJXaDVCWTZ1dFN4U2ZTTVJ0UVBnVl8tMnBPZjVmckRBaFBUaE12a01Hcm9BbGdGVmpCUU1XeDhCenU5Ql8tX2FGSURYOWViN1lxeThfRHFLeDhWZkpocmNvdTRCWDZMRklBY3kyYVVfWE4xNjkwTkhPdzdBNHFUR0FneF9aRVl2U0ktN0c0dkRw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPWl9GM1IzTWwtSWZOSzNYN1FZb3JVU3BVR3NjSGxFeUd4bENKOWFiSGFKbEZRQmh1Ykc5RTdoNHdRVWNJOGlzdXlZekpDMTN1dWczMmJfbzYzRWtDNUwxWDdka0pfYVAxc1hfeDVtX0ljVUVscko5bDdQMzdDNV9fTGVDU2N5Xy05Q2sxNDFHN1hmMVdDYjBGOS1MbkM4akVMdHNmUER1bHFXeVRkanZJQWhpR1RzbHZCZ2MyOXV5Mm1JYk93M2xUZkZUcUlseFllUDRITjZmSkFXeDczbFh2QVgzeE1RSjNRbmJMUzZ0X2lzSVZXUkQ0Q2JWajNZeU1nbUszVmk5UWVfRDJFOXBmb0VydkZxSmgwMzc0dmZpNEgwUUFoTFljaEhNRmVGcjNBdldhWE93?oc=5",
      "date": "2026-12-19T03:10:03Z",
-     "source": "Santa Maria Times",
+     "source": "Banning Record Gazette",
      "summary": "",
      "lang": "en",
      "new": true
@@ -3980,10 +3983,6 @@
        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
       },
       {
-       "source": "Always For Keyboard",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEE4ZXhvcmpCZFVHeF9XcUl5R0hLSHhOd3lCaFdkRmk2VW1vZFNkSmJLeERlbkhaaHpKczN6QVBuWEFTT0FRbmpUeE85TXd5dndOcjE5Q0lYVEVsX2d3RHEwM3FBa0cxRU1YUjVtM19KSjhxTkJLUWRPMFRaNU84R0dhMUhMRkk?oc=5"
-      },
-      {
        "source": "big-n.fr",
        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTVydml0UUFfVkYyVnk1Sk9raFZmZVZ1MkdXNlFXOFl2UFB2aHVvaVJXWFFPVi1YMml6UnZIdmZpbHFDVWVqZUlUY2hEc0p2YUVRaHhEWDRzT3dwblVaLWZFSU5UbF93X0V4NGxvUVlpUFFGWGIxbWRyNGVGUmpNWWRR?oc=5"
       },
@@ -4115,9 +4114,9 @@
   "eol_ended": 0,
   "cves_affecting": 0,
   "exploited": 2,
-  "cves_critical": 23,
-  "news": 83,
-  "new": 7,
+  "cves_critical": 24,
+  "news": 84,
+  "new": 6,
   "releases_week": 8
  },
  "history": {
@@ -5153,6 +5152,7 @@
   "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.166": "2026-12-19",
   "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.10": "2026-12-19",
   "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOZ2o1Wm5KMUVkbTl3SENQUl9wUFBpSXhIRkV2ZVNXQ1UtNEprTW1mVjVxd2xCQUNGcXFiU09xUVJ5MzdmOC1TNk5hOFZHMXdRWWNUTjVQc0hoNkZYX0YtMGdWdjRvcVJtVVJxOXFkaGFNZ2hVZy1fSTdna1llZEFpQ0pWdjg0TDc3QUZ4RXhYamF2NGFzQzNNTmJ2NlZaVlVjSVk3MFhnQVdHaTNfNDhwUldoNUJZNnV0U3hTZlNNUnRRUGdWXy0ycE9mNWZyREFoUFRoTXZrTUdyb0FsZ0ZWakJRTVd4OEJ6dTlCXy1fYUZJRFg5ZWI3WXF5OF9EcUt4OFZmSmhyY291NEJYNkxGSUFjeTJhVV9YTjE2OTBOSE93N0E0cVRHQWd4X1pFWXZTSS03RzR2RHDSAbgCQVVfeXFMTmdqNVpuSjFFZG05d0hDUFJfcFBQaUl4SEZFdmVTV0NVLTRKa01tZlY1cXdsQkFDRnFxYlNPcVFSeTM3ZjgtUzZOYThWRzF3UVljVE41UHNIaDZGWF9GLTBnVnY0b3FSbVVScTlxZGhhTWdoVWctX0k3Z2tZZWRBaUNKVnY4NEw3N0FGeEV4WGphdjRhc0MzTU5idjZWWlZVY0lZNzBYZ0FXR2kzXzQ4cFJXaDVCWTZ1dFN4U2ZTTVJ0UVBnVl8tMnBPZjVmckRBaFBUaE12a01Hcm9BbGdGVmpCUU1XeDhCenU5Ql8tX2FGSURYOWViN1lxeThfRHFLeDhWZkpocmNvdTRCWDZMRklBY3kyYVVfWE4xNjkwTkhPdzdBNHFUR0FneF9aRVl2U0ktN0c0dkRw?oc=5": "2026-12-19",
-  "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xU3RXdnRtRGtoaWxDV0lES2JvOUZCQ0tFM3FlUXJadVpBd3g2b2Z4TEFWeF96aU5Mb2ZkcFZ2QXN6eGxvWFNTR1JPd3Y5bVNFRjBlN191N1RrV1FpVmZfUWgwSE1CRlRtWkFTdEt3ZGVKUG8?oc=5": "2026-12-19"
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xU3RXdnRtRGtoaWxDV0lES2JvOUZCQ0tFM3FlUXJadVpBd3g2b2Z4TEFWeF96aU5Mb2ZkcFZ2QXN6eGxvWFNTR1JPd3Y5bVNFRjBlN191N1RrV1FpVmZfUWgwSE1CRlRtWkFTdEt3ZGVKUG8?oc=5": "2026-12-19",
+  "https://news.google.com/rss/articles/CBMitgJBVV95cUxPWl9GM1IzTWwtSWZOSzNYN1FZb3JVU3BVR3NjSGxFeUd4bENKOWFiSGFKbEZRQmh1Ykc5RTdoNHdRVWNJOGlzdXlZekpDMTN1dWczMmJfbzYzRWtDNUwxWDdka0pfYVAxc1hfeDVtX0ljVUVscko5bDdQMzdDNV9fTGVDU2N5Xy05Q2sxNDFHN1hmMVdDYjBGOS1MbkM4akVMdHNmUER1bHFXeVRkanZJQWhpR1RzbHZCZ2MyOXV5Mm1JYk93M2xUZkZUcUlseFllUDRITjZmSkFXeDczbFh2QVgzeE1RSjNRbmJMUzZ0X2lzSVZXUkQ0Q2JWajNZeU1nbUszVmk5UWVfRDJFOXBmb0VydkZxSmgwMzc0dmZpNEgwUUFoTFljaEhNRmVGcjNBdldhWE93?oc=5": "2026-12-19"
  }
 }
