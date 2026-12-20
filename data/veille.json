@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:37:42Z",
+ "generated_at": "2026-12-20T21:07:16Z",
  "threats": {
   "posts": [
    {
@@ -1207,7 +1207,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190863,
+    "stars": 190862,
     "pushed": "2026-12-19T20:14:55Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1326,8 +1326,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157403,
-    "pushed": "2026-12-20T19:45:26Z",
+    "stars": 157402,
+    "pushed": "2026-12-20T20:38:50Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1545,7 +1545,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -2248,7 +2248,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -2613,6 +2613,15 @@
    "releases": [],
    "news": [
     {
+     "title": "Kali Linux 2021.1 released with initial support for ARM Macs, several new tools",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa285WGp2eGNZRzFQNk1SUnR1T1hRc3NqbTcxcHhkb0NuMEpNbktaUUkwbU5qekNsV3E0ZU1ndUdEMVdkb1YzYWNSMmJnR2tpMjh5anlBYjdDN1hRc19tYWVWTllhLXlkVjFfbFFhZ0xiUFF6SF91R0pWUzBReGVjWlN5SnJKVG1HaW1NR3hxUmNMNThZaEpCT0R3cnpnR0xkNjJBV0tCdmVNREtueFRBb3QxTzdQMG1iMFpwZXZBb2o3WF9TMHR4VDdyaDkyNk4y?oc=5",
+     "date": "2026-12-20T09:27:56Z",
+     "source": "HT Tech",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
      "date": "2026-12-06T08:00:00Z",
@@ -2640,14 +2649,14 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3280,7 +3289,7 @@
    "repo": "juanfont/headscale",
    "repo_meta": {
     "stars": 47094,
-    "pushed": "2026-12-20T20:33:30Z",
+    "pushed": "2026-12-20T20:50:23Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
    },
@@ -3349,7 +3358,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41238,
+    "stars": 41239,
     "pushed": "2026-12-20T16:52:10Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3689,8 +3698,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7902,
-    "pushed": "2026-12-20T20:01:08Z",
+    "stars": 7903,
+    "pushed": "2026-12-20T21:04:26Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3814,7 +3823,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5059,
+    "stars": 5060,
     "pushed": "2026-12-19T10:11:10Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -4085,8 +4094,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 25,
-  "news": 91,
-  "new": 9,
+  "news": 92,
+  "new": 10,
   "releases_week": 9
  },
  "history": {
