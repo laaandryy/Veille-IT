@@ -1,7 +1,18 @@
 {
- "generated_at": "2026-12-20T06:07:18Z",
+ "generated_at": "2026-12-20T06:37:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "GoJitsu",
+    "group": "emperador",
+    "date": "2026-12-20T02:22:51Z",
+    "country": null,
+    "sector": "Technology",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I=",
+    "france": false,
+    "source": "ransomware.live"
+   },
    {
     "title": "ISCKSA",
     "group": "Sanguis",
@@ -141,16 +152,6 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/r/5f3c87a264b70d97c81bd05a674ad724296067f9",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "GoJitsu",
-    "group": "emperador",
-    "date": "2026-12-19T16:10:00Z",
-    "country": null,
-    "sector": null,
-    "url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/gojitsu/",
     "france": false,
     "source": "RansomLook"
    },
@@ -321,9 +322,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 173,
+  "week_total": 172,
   "week_capped": false,
-  "sample": 173,
+  "sample": 172,
   "groups": [
    {
     "name": "bavacai",
@@ -331,7 +332,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 15
+    "count": 14
    },
    {
     "name": "medusalocker",
@@ -383,6 +384,51 @@
   ],
   "news": [
    {
+    "title": "Valais : les données des employés de l’État en fuite après une cyberattaque",
+    "url": "https://www.cyberattaque.org/valais-les-donnees-des-employes-de-letat-en-fuite-apres-une-cyberattaque/",
+    "date": "2026-12-19T21:55:27Z",
+    "source": "Cyberattaque.org",
+    "summary": "Cyberattaque.org révèle que les données personnelles de milliers d’employés de l’État du Valais auraient été dérobées dans le... L’article Valais : les données des employés de l’État en fuite après une cyberattaque est…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande exposées après une cyberattaque",
+    "url": "https://www.cyberattaque.org/tunnel-du-grand-saint-bernard-les-donnees-sensibles-de-la-salle-de-commande-exposees-apres-une-cyberattaque/",
+    "date": "2026-12-19T21:48:15Z",
+    "source": "Cyberattaque.org",
+    "summary": "Long de 5,8 kilomètres, le tunnel du Grand-Saint-Bernard constitue un axe routier stratégique entre la Suisse et l’Italie.... L’article Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Le Journal du Dimanche confirme avoir été victime d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/le-journal-du-dimanche-confirme-avoir-ete-victime-dune-cyberattaque/",
+    "date": "2026-12-19T21:26:55Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le Journal du Dimanche (JDD), hebdomadaire national français appartenant à Lagardère News, a confirmé ce samedi 19 décembre... L’article Le Journal du Dimanche confirme avoir été victime d’une cyberattaque est apparu…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations",
+    "url": "https://hackers-arise.com/open-source-intelligence-osint-choosing-the-right-browser-for-your-investigations/",
+    "date": "2026-12-19T16:58:17Z",
+    "source": "Hackers-Arise",
+    "summary": "In this article, I want to talk about browsers that might help you gather information from open sources The post Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations first appeared on…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Challenge Diffusion : plus de 78 000 adresses email en fuite après une cyberattaque",
+    "url": "https://www.cyberattaque.org/challenge-diffusion-plus-de-78-000-adresses-email-en-fuite-apres-une-cyberattaque/",
+    "date": "2026-12-19T14:43:51Z",
+    "source": "Cyberattaque.org",
+    "summary": "Plus de 60 000 comptes clients, 78 000 adresses email et près de deux décennies de données commerciales... L’article Challenge Diffusion : plus de 78 000 adresses email en fuite après une cyberattaque est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Leocare piraté : les données d’assurés dérobées",
     "url": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
     "date": "2026-12-19T13:38:13Z",
@@ -401,11 +447,29 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "NumeriPharm : les traitements et antécédents médicaux de ses clients en fuite",
+    "url": "https://www.cyberattaque.org/numeripharm-les-traitements-et-antecedents-medicaux-de-ses-clients-en-fuite/",
+    "date": "2026-12-19T13:01:08Z",
+    "source": "Cyberattaque.org",
+    "summary": "Traitements médicamenteux, antécédents médicaux, poids, grossesse et historiques d’achat : la pharmacie française en ligne NumeriPharm fait l’objet... L’article NumeriPharm : les traitements et antécédents médicaux de…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Auchan et Waltio : la vengeance d’un pirate informatique",
     "url": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
     "date": "2026-12-19T12:51:40Z",
     "source": "Zataz",
     "summary": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Rolex confirme une fuite de données de ses clients lors d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/rolex-une-fuite-de-donnees-de-ses-clients-lors-dune-cyberattaque/",
+    "date": "2026-12-19T12:30:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le géant suisse de l’horlogerie Rolex confirme avoir été victime d’une cyberattaque ayant entraîné le vol de données... L’article Rolex confirme une fuite de données de ses clients lors d’une cyberattaque est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -437,83 +501,20 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Booking.com : alerte sur les données d’identité",
-    "url": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
-    "date": "2026-12-18T15:25:28Z",
-    "source": "Zataz",
-    "summary": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM .",
+    "title": "E.Leclerc : les données des cartes de fidélité dérobées lors d’une nouvelle cyberattaque",
+    "url": "https://www.cyberattaque.org/e-leclerc-les-cartes-de-fidelite-au-coeur-dune-nouvelle-fuite-de-donnees/",
+    "date": "2026-12-19T10:46:31Z",
+    "source": "Cyberattaque.org",
+    "summary": "Cyberattaque.org vous révèle en exclusivité que le leader français de la grande distribution E.Leclerc confirme un nouvel incident... L’article E.Leclerc : les données des cartes de fidélité dérobées lors d’une…",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
-    "url": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
-    "date": "2026-12-18T15:10:38Z",
-    "source": "Zataz",
-    "summary": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies. Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Paiement en ligne : cloisonner pour mieux se protéger",
-    "url": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
-    "date": "2026-12-18T13:31:00Z",
-    "source": "Zataz",
-    "summary": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
-    "url": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
-    "date": "2026-12-18T10:06:09Z",
-    "source": "Zataz",
-    "summary": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
-    "date": "2026-12-18T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
-    "date": "2026-12-18T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
-    "date": "2026-12-18T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
-    "url": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
-    "date": "2026-12-17T17:08:28Z",
-    "source": "Zataz",
-    "summary": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises. Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
-    "url": "https://www.zataz.com/nis2-victimes-cyberattaques/",
-    "date": "2026-12-17T16:28:19Z",
-    "source": "Zataz",
-    "summary": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès…",
+    "title": "Birkenstock : les données personnelles et les commandes de ses clients dérobées lors d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/birkenstock-les-donnees-personnelles-et-les-commandes-de-ses-clients-derobees-lors-dune-cyberattaque/",
+    "date": "2026-12-19T06:29:11Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les clients de la célèbre marque allemande de chaussures Birkenstock sont à leur tour concernés par un vol... L’article Birkenstock : les données personnelles et les commandes de ses clients dérobées lors d’une…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -859,7 +860,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24325,
-    "pushed": "2026-12-20T05:20:57Z",
+    "pushed": "2026-12-20T06:27:04Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1170,7 +1171,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190794,
+    "stars": 190796,
     "pushed": "2026-12-19T20:14:55Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1432,7 +1433,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72415,
+    "stars": 72416,
     "pushed": "2026-12-18T21:05:18Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1710,10 +1711,6 @@
        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUNCUUZPRXpPYWVmbHJERjVkaTdwRVpCQVo2cTNEUG9fbU5ZRFNEVkxSVmp4MFF5RGg4MGRNWDlxV2Rra0JyVUJEbGUyVF9jV0xDMEQ1dkZZa1RjdXVlWm9sUVpVZTF5cDhUWnQxTmtURXN2T0sxaE5zN1Z6REprTFRmeEVTZmRlTUpIZkdUcnVGTnZjZzlJLUNDUDZwSWJLQ01oVFRuZmJMaWlzWDBWc0JZbDhtdTk1?oc=5"
       },
       {
-       "source": "Rescana",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU3B4QXdkd3lLWEJFRDA0MldUMDdoR0Z3QzB6R29lYW8teVJKZWJjV21JVGRFUVlUREFERi1RclFFX3NhM1dXVmU2VlluSHRZR2t0WTRMc1lmMlVudVJxelBpUkl2ejVzN25zc3NpTHY0bGtYM0U4NUpWRWVyZmc2clhxcmg4TnhNQ3Q2WG9DVHRmd202WVNFN1hjcGhBM0lmZVJ6c25zSHFPTWpHZF9HS1dQdmJFTHBMZWx3MFM0YmVjTHFDNnNRWFZn?oc=5"
-      },
-      {
        "source": "Cryptonews.net",
        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GSTM4WWNMYTRyQ2RnejROSlgzZFhTdVVhWlh2Nmo0U3owNjNoSWpvd2FmcDhpdUUzY1o5a1N2cFZUNzFLRDBxTzZPYlZ4YWs5bi1DY3EtQnVMdw?oc=5"
       },
@@ -1732,6 +1729,10 @@
       {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbTZ4ZXd3NTEzTENjZEZoSmdHcXZNZlV6Q3pJZHFUS3NXaXFYbjU1MmMwQ2ZfTjRnaTNfTUxKUzFNRmFRVVd2V1ZKZlNEY3p5WFg2Q2xMUFlSQlp4NlhJSC1nV3MyT1ZFQTU3S0NiWjZZQzJGLVlmMEF4WnlnT3ZkM3draDRRNllX?oc=5"
+      },
+      {
+       "source": "Rescana",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU3B4QXdkd3lLWEJFRDA0MldUMDdoR0Z3QzB6R29lYW8teVJKZWJjV21JVGRFUVlUREFERi1RclFFX3NhM1dXVmU2VlluSHRZR2t0WTRMc1lmMlVudVJxelBpUkl2ejVzN25zc3NpTHY0bGtYM0U4NUpWRWVyZmc2clhxcmg4TnhNQ3Q2WG9DVHRmd202WVNFN1hjcGhBM0lmZVJ6c25zSHFPTWpHZF9HS1dQdmJFTHBMZWx3MFM0YmVjTHFDNnNRWFZn?oc=5"
       },
       {
        "source": "SOC Prime",
@@ -1756,10 +1757,6 @@
       {
        "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUHI3cmRqN1VkNHpBTm1FWURYTE9Lc2RfaFowOXcxcTlUaXZybFByZUItR2NnNVVlaGVCXzZIRmlRYXFpSmFjSl9ibFNZSnFTVmpMLWViMEc2NEMtRGhkM2VoZmNCaEpjSDRDUXFScy12S2ZBVUE?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDVXcmszbHptT1dZRHgxTktMZi1PR2ltMnlrclNEMDZkUTBvUndMdk5abjFYSGdVR2JMSG10NWxZOFIwUXEyWV9WUEJDWFNOQVpIZzhnQ3hFTnVvQi05Uy04QTlkYlpCai1TVENCV1RVUlBTWWtOYnc2Q3h4RjNpYTE1dVdFMjU4T1FHUWZZYWt5em0xSkM4MlQwWEVjaDdOV0lEYlhPV1NNZXJPNm0ybkhQUTc?oc=5"
       },
       {
        "source": "SC Media",
@@ -1919,15 +1916,15 @@
       },
       {
        "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFJ2VDZ3MWhBemV6SndPMTZwTUFIZnRWN3R6a0g3Z0RJYXJsVnNaR2xURllSX2ExT2Fra1ItUWdjb1FqUmx6VHZLQVFIYVlxeHFHeEluMmczLUdNY2RYOHRWNEt2dG53Nkg0S2xLdGxkU2VJa2x2NXJkM1VKM0l4VVRzb2ZZMS16N3pkSXMyQU9IbS14TlQySE5R?oc=5"
-      },
-      {
-       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTljcGt2ZGdkN3NNeG81dWpZSmtQQWk1YVFGUmpXY2hqcmNUSlBENkxiNnYtMTlXYnY2TVBHSHhubVUzVG05anpYUVd1MU15Vzl5VlFWcVBXUk9DWnFramY3cEFZVmE1S1k0SDlkOTRENTE2MEpqXzhfc21xMEdDNm1TdmlXdDJFLVFaNmg5enFvNzBDM3dhZl9B?oc=5"
       },
       {
        "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmRZTU1fYTBIdXYxbE1XWnFYV24yYWtPeWt0clotd3FoYVEyVzlPYzlsLVVjYUl1Q0VObFk3UGt4ZmdIMTA4Rms0M1E3T1NOdDRyVVFyWC1JNkkzd19IOFVSeUxjc21ZLVJiN2tNenVYS01ROU9TVU04Q2xMQXJWTlM5OEZISGMxdXhjbmpla3dwQ185cXdj?oc=5"
+      },
+      {
+       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFJ2VDZ3MWhBemV6SndPMTZwTUFIZnRWN3R6a0g3Z0RJYXJsVnNaR2xURllSX2ExT2Fra1ItUWdjb1FqUmx6VHZLQVFIYVlxeHFHeEluMmczLUdNY2RYOHRWNEt2dG53Nkg0S2xLdGxkU2VJa2x2NXJkM1VKM0l4VVRzb2ZZMS16N3pkSXMyQU9IbS14TlQySE5R?oc=5"
       },
       {
        "source": "9to5Linux",
@@ -1965,7 +1962,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -1977,72 +1974,72 @@
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-143266",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143266",
-     "date": "2026-12-03T10:18:10Z",
-     "severity": null,
-     "score": null,
-     "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: netfilter: x_tables: check target name before accessing verdict Non-standard targets may contain only struct xt_entry_target. mark_source_chains() nevertheless reads the target as an…",
-     "new": false,
-     "epss": 0.00183,
-     "percentile": 0.07896
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-143267",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143267",
-     "date": "2026-12-03T10:18:10Z",
-     "severity": null,
-     "score": null,
-     "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: netfilter: bridge: use DEBUG_NET_WARN_ON_ONCE in nf_ct_bridge_refrag() nf_ct_bridge_refrag() warns when skb->protocol is neither IPv4 nor IPv6. A vlan filtering bridge can get there with a…",
-     "new": false,
-     "epss": 0.00223,
-     "percentile": 0.13339
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-143268",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143268",
-     "date": "2026-12-03T10:18:10Z",
-     "severity": null,
-     "score": null,
-     "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nft_set_rbtree: check catchall_sync return before queue_done nft_rbtree_gc_queue() passes the result of nft_trans_gc_catchall_sync() straight to nft_trans_gc_queue_sync_done().…",
-     "new": false,
-     "epss": 0.00176,
-     "percentile": 0.07063
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-143269",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143269",
-     "date": "2026-12-03T10:18:10Z",
-     "severity": null,
-     "score": null,
-     "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: tcp: initialize send sequence numbers before deferring TFO TCP_FASTOPEN_CONNECT can return from connect() before tcp_connect_init() when a cached cookie or cookieless Fast Open allows…",
-     "new": false,
-     "epss": 0.00223,
-     "percentile": 0.13339
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-143270",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143270",
-     "date": "2026-12-03T10:18:10Z",
+     "id": "CVE-2026-143499",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143499",
+     "date": "2026-12-07T02:18:18Z",
      "severity": "HIGH",
      "score": 7.8,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: net: bridge: disable MRP ports before the FDB flush in del_nbp() del_nbp() flushes the port's FDB entries before it unregisters the RX handler. For a normal port, br_stp_disable_port() moves…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: tracing/user_events: Don't free an event that a dynamic event still references An eprobe takes a reference on the call of the event it attaches to, and kprobe, uprobe, fprobe and synth…",
      "new": false,
-     "epss": 0.00165,
-     "percentile": 0.05663
+     "epss": 0.00187,
+     "percentile": 0.08353
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-143500",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143500",
+     "date": "2026-12-07T02:18:18Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: tracing/osnoise: Don't start a kthread in timerlat user-space mode In timerlat user-space mode (NO_OSNOISE_WORKLOAD) the workload is a user task reading timerlat_fd, so there is no per-CPU…",
+     "new": false,
+     "epss": 0.00215,
+     "percentile": 0.1224
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-143501",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143501",
+     "date": "2026-12-07T02:18:18Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: smb: client: fix times assignments in cifs_posix_to_fattr() Currently cifs_posix_to_fattr() wrongly sets SMB's CreationTime to fattr->cf_ctime. Fix this by setting fattr->cf_createtime to…",
+     "new": false,
+     "epss": 0.00232,
+     "percentile": 0.14601
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-143502",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143502",
+     "date": "2026-12-07T02:18:18Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: smb: client: fix busy dentry on unmount from persistent handle reopen During unmount, cifs_kill_sb() waits on cifs_sb->outstanding_rreq for in-flight netfs I/O requests and oplock breaks to…",
+     "new": false,
+     "epss": 0.00221,
+     "percentile": 0.13108
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-143490",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143490",
+     "date": "2026-12-07T02:18:17Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: vhost: reject used ring batches larger than the ring A compliant driver never has more than vq->num buffers in flight at once, so a batch accumulated before used->idx advances never exceeds…",
+     "new": false,
+     "epss": 0.00206,
+     "percentile": 0.10895
     }
    ],
    "cve_total": 2000,
@@ -2391,6 +2388,10 @@
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
       },
       {
+       "source": "Foro3D",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
+      },
+      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDNFVDBnNXRiUV9oNXhwSWs2RkFDLWNVWGpDQkd5T1R1dWxnaGppbHFlR2IybUFfTG5YaVdkcGgxcVNzeGZvYWN6SDRoQ2hMMWlXeW9PbFB5OWRrcG1lT1VTYUlMSjY0bFdKTUJIb3RqX0kxeVd1QzRBcFJQY0NsSg?oc=5"
       },
@@ -2431,7 +2432,7 @@
      "new": false
     }
    ],
-   "news_count": 30,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
@@ -2819,6 +2820,30 @@
      "new": false
     },
     {
+     "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
+     "date": "2026-12-07T09:55:00Z",
+     "source": "SecurityBrief UK",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Proxmox Datacenter Manager 1.2 Released with Integrated Guest Consoles",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNelEyc3phUm9ZM2g4MFMzb3BFMEpCT2M4Q1dibHVRdzFqVklKZG9YUEhYLUxuYjYtQWo4bF9sNzlxS0lpTzFBcC1oN1pwNVJ0a2pJNXNGV0NUdEtlRkU5VzlhUzVWY1VFRnJ6TlRFQS1reG9VVVdnVDFTanE0M2ZqT2JsblZIRlUtOWFzTV9pU01FZDVhbjJn?oc=5",
+     "date": "2026-12-02T08:00:00Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Sortie de Proxmox VE 9.3, vue SAN et snapshots LVM prêts pour la production",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQll3eFFmMF9IaWxMOU0tNVp5MGoxZG1teXBhRWkzNC1sVEk1dFFRX25VTW53anV5ZmYzeGVINmhUMWxnRW9zSEVmRndYa0F0b1JwLUFvTmhhejU5OVREMlZuZHdNcU5lWEFVSm1pY19jODdETFVSdExYcmxmQmRHMXc1ZVI0bzQ?oc=5",
      "date": "2026-11-25T08:00:00Z",
@@ -2827,14 +2852,26 @@
      "lang": "fr",
      "also": [
       {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFJkcV9wLXpUTnNqa1cxTS1lOXUyb2FiNFAzQ2RjODMtMlE3VlR4ZkhIQmlCM05kUzJlbzE1WmZUb1pfQWFEdl9vdk9SZ0dHTldWcUJoYnlibEUyVUxPNTZod09UWHhkM0hxQ0lpTFlJQXdNdng5c09Eb2NpdEVkVF9lTjJ6RTlMT2VPVzln?oc=5"
+      },
+      {
        "source": "StorageReview.com",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQTVWa2lMRkFJb0hfb3FCalJ5UnJQeG1SZkduUUJwT0RYZk93ckZzcm9jc1JoaEJoTlh1ZnFXbW12NUc2QnZOSVl3ZVF0aTdwRjB1WkFfYzFFOFE1SkdvNjZ2a1FlV3o5STIwRnVGSUMwVUxVeC04N0Y5QURORkpuYzd2Sm5SNENsb0tnd2lJSjJtTkZ6MGVIaEd30gGfAUFVX3lxTE84QTZFeThDQ1B1aHhWdm1PNVNhRE1qQzRRTF92SVgxaHhrYmt0OFl1a3NsNFhkR3ZEbDJYSjl1cXhQZGdDR2RPal9mSzRib2hXcVluVzdYc1Y4SXVuMVhyOFRLQ09GemhndThWWTlkRVVVMDU2RU1XcmVpd1Mzb0REQmViT1FvZkNKc2FDWGVZQy1IeG1wcHV1dFFoZjJuZw?oc=5"
+      },
+      {
+       "source": "StorageReview.com",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHhUYkVRZTNwVkVpS3hfX3lGMjQtd3RXd1llNW1VRTJyS0FfOEtNRnZTUjYwUld1clVTUEJJOUlDeVFXaEppc1haNkFuWEtaS3Z6SnU5eVU4UDNlLVhfV1U5OGJYb3dPNVoydVhDVnZSZ0xvZlJxX2RXOXRwd0tFeXlqTGFLMFZkblZYbHdmeUprUWg0M2fSAZsBQVVfeXFMUHVKTXlhanZLampzWTVzTkNOeFRnNVpEdHBkQXM2c3Z2WWh3Y1FWU2pCeWNWWExtcm9KNDdPcDJQSDExOE1mdHd5VF9fSllMNkR5Q1d5emhkUFNweGV6UDB6cGpwYTNzYWJRT3hmS1U4NWZhQ1hzQ3Byck1VUkpMZjRqbHJfQUdhMWxtejB0WVhQdGtUVzlQX3N0QjQ?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTW5qSmItMmQ4YXBGMjJOVTFnRmhVV2tzVS1kTTUybzRVQUZtM1BYNUwzbGtScUVuUVZlYnFZSkV2WjBpYllJSVkzWTd5bk5vV1YxLWVKa3pELS1hQ1VZaEpJSWFqcTF0cURDZXRGRDRmLXZGR2tNclAzdktQSTF4X2dYTmluVnhoVWc?oc=5"
       }
      ],
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -3316,7 +3353,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41191,
+    "stars": 41192,
     "pushed": "2026-12-19T01:25:33Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3582,10 +3619,25 @@
      "new": false
     },
     {
-     "title": "Brave now gives you 20 free email aliases",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "Brave",
+     "title": "Brave Now Gives You 20 Free Email Aliases to Stop Sites Linking Your Accounts Together",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01WWxBZG5nRGRqT3ZsV0RrVUVMR21JVXdIUm9YbFhUdkJPSlJ4X0lneUVKSXpseXZqUDI4T1BGSzNHbEFnN1ZYcTJpQUw3dEFuVVV5X3VGMkpFbnA0SjFpc2x6V0Fic01pcU5aQUkwZVp0bUdxM3Bvdzkwbw?oc=5",
+     "date": "2026-12-07T18:17:14Z",
+     "source": "Reclaim The Net",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Brave",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
+     "title": "Brave’s debit card waitlist tops 320,000 sign-ups",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMFJ1emRaeDVudXZHMzM4LWRIb0pTeDVCRGtXdVBrS0NJRE5pNllpRk1lZXVqWEpES1l1Z0dtc2k5S0JDODRmSk9jYUtvVmJSVzFjWkVVYWdhZw?oc=5",
+     "date": "2026-12-02T08:00:00Z",
+     "source": "Cryptonews.net",
      "summary": "",
      "lang": "en",
      "new": false
@@ -3600,7 +3652,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3666,6 +3718,10 @@
      "summary": "",
      "lang": "en",
      "also": [
+      {
+       "source": "TechRitual",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlU1eC1pcVFWYzhkNUhEdWZaWEpydXE5Z3ZMbTBVYVN0N2s5M1h2Z3JtOTlDenUteldpbnNCVkRENXRZaFlIaktRemJkVzlPT1dtY013YWtnVVduYXFmeWpERXI4c2gwUXNCNE0xN20xMzZXSzNEY2lZazd1c3hXMFgyOGJldw?oc=5"
+      },
       {
        "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
@@ -3750,7 +3806,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5051,
+    "stars": 5052,
     "pushed": "2026-12-19T10:11:10Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3917,14 +3973,6 @@
        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tYzlhZ0ZWSUxtVHNTSlBDNEd6UXloQ24wbURobXBzVTFGZDN3Rk9oRGhEd1FlWnBFbGkzSjFMSjFvbWwwa25Rd1FxbWNBM0hxcGJXQjlndmRjM1pZUm10UjhOMHNNUXktQ1UxWFB5R1pJTHU2NHFFb0FsSlM?oc=5"
       },
       {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNVJ0ZGtqSHB2Z3J5dWljMFAya2JPSGlINkZIRGFMZXR1NWNoT1o1bEhza3hOajRCNUdZbzVzeUNvVGdPakg3ME9NTlQzTXZSaE5HVG9vSTd4QWlJTDhyM3hySmZEVjlLYTYyLWtYNUlISlB0cWhVaG5jcVBmaUNTLUx5SThBYUtFT3FUcGxXV0dTTl9MQTRaSGdaSVAtOUhCcFd3R0VNam03ZnA1S2ozOFpFTEVjajZSZUpZbzRDQ1NnelFqUGp0U2o5Qkk4WVMtblF1OFlBWEpMX2NHWngxSU84ZUZzUE1O?oc=5"
-      },
-      {
-       "source": "games.gg",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMDJwc0pVa04zYU93MXlUZ2FqenNkdUw2RlE5N3VJY0JkYUktd3RNMlRGQi12UnptTWdhN2tfZk1CbnJFQkhKTW1zR19tVGVENWFMWmZ1S2ZQUXFyWGtudnVucVRCc08zczZRRHB6Q1ZZRF9pTEM5Z2NsWWJ6SEVtSVN6Y2dCSkhBLUpGVjI5MHJDallVbmZ0eVZSbm1yQkdwOWtuXw?oc=5"
-      },
-      {
        "source": "mobidevices.com",
        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
       },
@@ -3968,7 +4016,7 @@
      "new": false
     }
    ],
-   "news_count": 11,
+   "news_count": 12,
    "links": [
     {
      "label": "Site officiel",
@@ -4065,7 +4113,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 84,
+  "news": 87,
   "new": 2,
   "releases_week": 8
  },
