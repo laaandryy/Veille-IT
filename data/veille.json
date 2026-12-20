@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T08:37:12Z",
+ "generated_at": "2026-12-20T09:07:14Z",
  "threats": {
   "posts": [
    {
@@ -384,6 +384,24 @@
   ],
   "news": [
    {
+    "title": "Fuites de données : la NBA et la LNB dans le viseur",
+    "url": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
+    "date": "2026-12-20T08:54:02Z",
+    "source": "Zataz",
+    "summary": "NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel. Cet article Fuites de données : la NBA et la LNB dans le viseur est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "La Clusaz : les données des skieurs exposées après une cyberattaque",
+    "url": "https://www.cyberattaque.org/la-clusaz-les-donnees-des-skieurs-exposees-apres-une-cyberattaque/",
+    "date": "2026-12-20T08:49:06Z",
+    "source": "Cyberattaque.org",
+    "summary": "Alors que les vacances de Noël viennent de débuter, la station de ski de La Clusaz, en Haute-Savoie,... L’article La Clusaz : les données des skieurs exposées après une cyberattaque est apparu en premier sur…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "TDAH France : plus de 100 000 enregistrements et des milliers de reçus fiscaux en fuite",
     "url": "https://www.cyberattaque.org/tdah-france-plus-de-100-000-enregistrements-et-des-milliers-de-recus-fiscaux-en-fuite/",
     "date": "2026-12-20T07:09:07Z",
@@ -497,24 +515,6 @@
     "date": "2026-12-19T11:42:24Z",
     "source": "Zataz",
     "summary": "Une fuite présumée expose des données personnelles et sociales attribuées aux bénéficiaires de la Banque alimentaire. Cet article Banque alimentaire : une fuite de données revendiquée est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Manifestations : les réseaux sociaux sous surveillance",
-    "url": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
-    "date": "2026-12-19T11:19:45Z",
-    "source": "Zataz",
-    "summary": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux. Cet article Manifestations : les réseaux sociaux sous surveillance est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "E.Leclerc : les données des cartes de fidélité dérobées lors d’une nouvelle cyberattaque",
-    "url": "https://www.cyberattaque.org/e-leclerc-les-cartes-de-fidelite-au-coeur-dune-nouvelle-fuite-de-donnees/",
-    "date": "2026-12-19T10:46:31Z",
-    "source": "Cyberattaque.org",
-    "summary": "Cyberattaque.org vous révèle en exclusivité que le leader français de la grande distribution E.Leclerc confirme un nouvel incident... L’article E.Leclerc : les données des cartes de fidélité dérobées lors d’une…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1000,7 +1000,7 @@
    "category": "Outils",
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
-    "stars": 933,
+    "stars": 934,
     "pushed": "2026-12-17T18:42:37Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
@@ -1180,7 +1180,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190802,
+    "stars": 190805,
     "pushed": "2026-12-19T20:14:55Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1442,7 +1442,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72418,
+    "stars": 72419,
     "pushed": "2026-12-18T21:05:18Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1768,6 +1768,10 @@
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUHI3cmRqN1VkNHpBTm1FWURYTE9Lc2RfaFowOXcxcTlUaXZybFByZUItR2NnNVVlaGVCXzZIRmlRYXFpSmFjSl9ibFNZSnFTVmpMLWViMEc2NEMtRGhkM2VoZmNCaEpjSDRDUXFScy12S2ZBVUE?oc=5"
       },
       {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDVXcmszbHptT1dZRHgxTktMZi1PR2ltMnlrclNEMDZkUTBvUndMdk5abjFYSGdVR2JMSG10NWxZOFIwUXEyWV9WUEJDWFNOQVpIZzhnQ3hFTnVvQi05Uy04QTlkYlpCai1TVENCV1RVUlBTWWtOYnc2Q3h4RjNpYTE1dVdFMjU4T1FHUWZZYWt5em0xSkM4MlQwWEVjaDdOV0lEYlhPV1NNZXJPNm0ybkhQUTc?oc=5"
+      },
+      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEJSYWxiODVsVDdPejE1akVmdWt1TkVXVTNTa3pjQ1c1eF9jTWRQWlJEVkg3NmhwSXJrMHVYNm0zOE0xTVZ1TW1lMzBYOVRZUEowYVQyX0N6VzU1eV9DMUdnOVg1TmJWQW9LOWZ3cy1jbXh3N1RVSnN2RHVXcEJzdmJCUklOTU9NckdNM0NDTDJaTFpsT2kxS3B6RQ?oc=5"
       },
@@ -1940,10 +1944,6 @@
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHUxU0pvYUhzYW1tOEhiUW01SkxGS3lPLVh3T1dEcXUxTTFsdElfUk5zbUdzNW5pWTU2TFR1dXFMQkY1eHJMOWhMektmQnVGX3dfU1VlcVljR2tvYWVLQllyZlVDNG1zanAzNktQZXRVLWVMTzZybDhaUGExY2phX3hxcUp4ZGF3S3ptWUp6QWtHaXhsSHpXSFBTMjhRWDg2ejJCMUpn?oc=5"
       },
       {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjhiUlZxSTRZMHBjSXdKdHhXd19VQll6WXNlajVxQXNIWkhuci1qZ3VQcHk0MVd1TXVBaEk1VHltSTBNNE5IR1ZTYjNrRExCS1VuaGZMck1iQ0tXLUpoVUtOc3hWU0JPRUVfaDNRYmtUdVl6cV9qMmxZMmZvMnVBbWVzdEw2Y1RBMm1hOV90ZzZkZGpYYkNvRGxXQndVY3JxSV95TGVRb1o5azNFS2JV?oc=5"
-      },
-      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1NjMmJ2SU51cEVrbWtIS0J2U2ZtV21CZ0FYX1BBQi1DUTQ0UUo0UWIyTk1sWDNoU3QyMlNURXNSb0pKWExwdThHQmNfSnVjRDNUSGJlemF1VjA5ZUFVcHNyYkgtc2tibXVQLVQzODF2WUJ5Wkt1aENqbjJINi0zakpzRS1OOVBZN1NrV2pMaDI?oc=5"
       }
@@ -1975,7 +1975,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2218,7 +2218,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 18,
    "links": [
     {
      "label": "Site officiel",
@@ -2399,10 +2399,6 @@
       {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
-      },
-      {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
       },
       {
        "source": "NeoTeo",
@@ -3103,10 +3099,6 @@
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
       },
       {
-       "source": "GIGAZINE",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aSk1DYmJvOXZoTDJlUkxQNUEwY3JoQUIxX1ljQ2JLTzhPdW5ib0VocWN3OVJSVXVqaXlmNjF0T2dBbnY2ckxxY2VMbmg5eUhtYXhvcHJrN0o4eHZGQnlnR1NkMng4Yk83eTJYUjZtVmxxMVZUMk5B?oc=5"
-      },
-      {
        "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
       },
@@ -3171,7 +3163,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27795,
+    "stars": 27796,
     "pushed": "2026-12-18T14:59:03Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3362,7 +3354,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41201,
+    "stars": 41202,
     "pushed": "2026-12-19T01:25:33Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3596,7 +3588,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24540,
+    "stars": 24541,
     "pushed": "2026-12-19T20:36:38Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3824,7 +3816,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5052,
+    "stars": 5053,
     "pushed": "2026-12-19T10:11:10Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3991,8 +3983,52 @@
        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tYzlhZ0ZWSUxtVHNTSlBDNEd6UXloQ24wbURobXBzVTFGZDN3Rk9oRGhEd1FlWnBFbGkzSjFMSjFvbWwwa25Rd1FxbWNBM0hxcGJXQjlndmRjM1pZUm10UjhOMHNNUXktQ1UxWFB5R1pJTHU2NHFFb0FsSlM?oc=5"
       },
       {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNVJ0ZGtqSHB2Z3J5dWljMFAya2JPSGlINkZIRGFMZXR1NWNoT1o1bEhza3hOajRCNUdZbzVzeUNvVGdPakg3ME9NTlQzTXZSaE5HVG9vSTd4QWlJTDhyM3hySmZEVjlLYTYyLWtYNUlISlB0cWhVaG5jcVBmaUNTLUx5SThBYUtFT3FUcGxXV0dTTl9MQTRaSGdaSVAtOUhCcFd3R0VNam03ZnA1S2ozOFpFTEVjajZSZUpZbzRDQ1NnelFqUGp0U2o5Qkk4WVMtblF1OFlBWEpMX2NHWngxSU84ZUZzUE1O?oc=5"
+      },
+      {
+       "source": "games.gg",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMDJwc0pVa04zYU93MXlUZ2FqenNkdUw2RlE5N3VJY0JkYUktd3RNMlRGQi12UnptTWdhN2tfZk1CbnJFQkhKTW1zR19tVGVENWFMWmZ1S2ZQUXFyWGtudnVucVRCc08zczZRRHB6Q1ZZRF9pTEM5Z2NsWWJ6SEVtSVN6Y2dCSkhBLUpGVjI5MHJDallVbmZ0eVZSbm1yQkdwOWtuXw?oc=5"
+      },
+      {
+       "source": "mobidevices.com",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
+      },
+      {
+       "source": "Always For Keyboard",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEE4ZXhvcmpCZFVHeF9XcUl5R0hLSHhOd3lCaFdkRmk2VW1vZFNkSmJLeERlbkhaaHpKczN6QVBuWEFTT0FRbmpUeE85TXd5dndOcjE5Q0lYVEVsX2d3RHEwM3FBa0cxRU1YUjVtM19KSjhxTkJLUWRPMFRaNU84R0dhMUhMRkk?oc=5"
+      },
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb0g4QmhVeTdBQy0zUHNYNkhyTUpmNFJ4Q2pveWZORkFnbXRfQTlJUl9hS2JrM01HN0ZaU0lwSTdydGFtX0RoQ1BoVzV1UnZQcmtLNVNTT2VqaVcyNUgxekFQMWJXZ0ZKRHlxeXFiRXc1T2szZHNET0xOelp6Y2duYlcxUjN0ekJ3YU53aHhURW9VQ3NxY3pwcDl0c0FfdlI1NXFNbXI4ZkR3MTBXMGNjNXNrU0RKS0NpNVM5YQ?oc=5"
+      },
+      {
+       "source": "big-n.fr",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTVydml0UUFfVkYyVnk1Sk9raFZmZVZ1MkdXNlFXOFl2UFB2aHVvaVJXWFFPVi1YMml6UnZIdmZpbHFDVWVqZUlUY2hEc0p2YUVRaHhEWDRzT3dwblVaLWZFSU5UbF93X0V4NGxvUVlpUFFGWGIxbWRyNGVGUmpNWWRR?oc=5"
+      },
+      {
+       "source": "Gamewave",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNm1mS3F3NUo2NWpqNGJ4cktuMXFodTh4Wm1tak14R3dkb0NqU1E1aDJqT3FGLU4tWWQtZTAtcS1ra0hpbF9Od3hVblpkNkdaQTZTSjJ0REZYN281U29LcEFwRWcxTUFYOUpwM1hTbkZMX2R4a3hSWUt5TFZPNHN2YjQ5Z0FFWGY3SzBPd1RfME1aWXJmZzlWb3NtR3RZTXFQNnQ4RGh2NlNMdw?oc=5"
+      },
+      {
+       "source": "Gamereactor France",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQW10UEdOYTluY3lWLUpNeTB4cXFpSEFrR3pKVVMzXzhtdllqQ1BORmN6dXIwMEhIRjFMQktudzdMRGFfWHd3RXY5bnlTR1FEdGxPXzNZNHFJdXRuNDd1RDNtSWQ2UEdTNjNWYmx2LVJVY080XzhKWEVRSjhYQm5fcGxselVjWW1tSlhYWmtXbjRnVVV0ZmVPQkZ4MXRWN2hzbWVKdHl3?oc=5"
+      },
+      {
+       "source": "GameLuster",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CdVZDdEJoaWtBUDdsXzI0ZXRyTGJqNHF0eUdmb1kwNlZuYXJxRE1hX3ZkaUV0QnFveEwzNzhQanF6ZV92dHQ2SkJNWEIwWUpVdzdNYU9xU1FCQUdnYV9DWTVvZG9uQ1cyLWx2TDBtTUJZZEVhSjdTZFBB?oc=5"
+      },
+      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlLekNBb0ZGMmFwSlYyUy1yRElZM1NPQ2U0UFVmQ3FUaFR2b3hGMHZabHpQaXJ1cXIzYmRJZUJlRkh4RzFuTE5FQktEcjFvZjhKOExfbUQ3eHc2d1NLbENLZFgwa3o3TVhNQ05Fa01NTW9CUl9jV3FjMG1JZlhjQUYzcw?oc=5"
+      },
+      {
+       "source": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNUhOX0ZCNTdhSzF4clpxMFVkRWo5Ul9yenZpN1hCei1udk9LWlJfOG9OLXZyOFZmclE4TWJZQ0V5T3hoWVM3S3ZuaVJteEg5QVJqc0tpc0NodWFodnpMVm02MVRSbEJac1hOellvaGNkdG1aUlgzcWhfYXNPSWNzWDN2Nm9jTTJaZ3M3YTNScHRjVWd0YkRlLW9UT21fZTIzUkxrVzIwaU9sVVlEWld3VWpmc2NhelNtTXk1MVo1QUJFR19uYVVfUXFfN0V3ZE9rQVVEbGliNnp0YlZ0UnBnVWhEVFNIZ0tNSUZTenVwc1N5Rklndml4bjZKS09xOG8?oc=5"
+      },
+      {
+       "source": "jeu.video",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NeENXN3NCZ2lTcTVqUEVGRzFpMkl1MUV1S25LeGY0Wnc0T3pwN0pPRDljcDQ0UFZwNmR6OUxEYWJCdm9EMk1Rc0kzVVg0TE1OYTBxejBaMUZUSVpPbWtIRkdRSQ?oc=5"
       },
       {
        "source": "jeu.video",
@@ -4002,7 +4038,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
