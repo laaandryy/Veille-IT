@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:37:14Z",
+ "generated_at": "2026-12-20T11:07:28Z",
  "threats": {
   "posts": [
    {
@@ -467,15 +467,6 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations",
-    "url": "https://hackers-arise.com/open-source-intelligence-osint-choosing-the-right-browser-for-your-investigations/",
-    "date": "2026-12-19T16:58:17Z",
-    "source": "Hackers-Arise",
-    "summary": "In this article, I want to talk about browsers that might help you gather information from open sources The post Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations first appeared on…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Challenge Diffusion : plus de 78 000 adresses email en fuite après une cyberattaque",
     "url": "https://www.cyberattaque.org/challenge-diffusion-plus-de-78-000-adresses-email-en-fuite-apres-une-cyberattaque/",
     "date": "2026-12-19T14:43:51Z",
@@ -517,6 +508,15 @@
     "date": "2026-12-19T12:51:40Z",
     "source": "Zataz",
     "summary": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Rolex confirme une fuite de données de ses clients lors d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/rolex-une-fuite-de-donnees-de-ses-clients-lors-dune-cyberattaque/",
+    "date": "2026-12-19T12:30:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le géant suisse de l’horlogerie Rolex confirme avoir été victime d’une cyberattaque ayant entraîné le vol de données... L’article Rolex confirme une fuite de données de ses clients lors d’une cyberattaque est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -785,10 +785,6 @@
       {
        "source": "KarloBag.eu",
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVY1TFJ6Y0thYXR4eklySDFjQ253SklxNDBzZTdyZUJHQWQwZlVMdUdvbS1waWsyS1RidkFnWTRHWXhVVzZXWEdkWlFaRGNmQWdueW90bWhxZTllM0tYR2l5TTgyYjRoUG43bi1LRGhleXFhT0hlaURDdU4zUEpsWUt5ZF93aFc0ME9kVjdWOUdGSUhrSXFjYmdObjRpYXhmaTBXYTlMLWJQaWFocldFRzVDQlNKRmw2aEpyQXF1dw?oc=5"
-      },
-      {
-       "source": "MacGeneration",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3EyeHBlMnVsX1Z2U2NMb0hWZWdYcG43VHo5bDVlTFd4SXQtNmNSMGc2eVVMSmFpblBlT2FKM29JMDdLd1dDVlU0aUFFRDQ3QkhnS3ZRUV9kRDgwRXFKbWlqUko0S24ySk1YWWozRDh2Ty1kSEExdGVVdjFtOWVSNDNRQkxxcTlrVC1KM3NQT21xS3hRTFJla3M0UExWaVdTdWNtTDdndlpybjNDb1ZRLXMzZXZELXNx?oc=5"
       },
       {
        "source": "fr.qz.com",
@@ -1077,15 +1073,6 @@
    "releases": [],
    "news": [
     {
-     "title": "LM Studio relie Bionic 1.2.4 aux services Google",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHhyWXVsRzhLVXh2aFF4Q0ZLUE5uQnFOc3l4ajEyWVFlVUZHWDhlM3pJZVZJdE9yWFRMR3MwRHl5QUdnbXpkamdRVVdJS0ZrTVI5cUR1WGZxWUdoZEVtazNWck1UekZLdTFZNEttVlB4OVh4clN4Vm9ndEY5QlZIbTBJWU1XUQ?oc=5",
-     "date": "2026-12-03T23:04:54Z",
-     "source": "Brief IA",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWgzMTBuR2FtTGdnYXdQWEF0cHVibDZwMm85ZFBMamoyckRERUFrUTZKWjgyMU1nZVRpMHpwSFJBYUJVQ1VaWTN5aFRJdFpVLUZ5NEc3dEtld3VaSW5MUUx0V09ZdEpFWGRYSXU5MlJEMEVXN214MW43SExHRVF5c0x6eXlac1RjVUZfbmpkWDBTNmJ2Ny1ieTdYNzlsclFsa2VLeUpIMGhVell0c3otNA?oc=5",
      "date": "2026-11-22T08:00:00Z",
@@ -1095,7 +1082,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -1195,7 +1182,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190810,
+    "stars": 190811,
     "pushed": "2026-12-19T20:14:55Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1959,10 +1946,6 @@
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHUxU0pvYUhzYW1tOEhiUW01SkxGS3lPLVh3T1dEcXUxTTFsdElfUk5zbUdzNW5pWTU2TFR1dXFMQkY1eHJMOWhMektmQnVGX3dfU1VlcVljR2tvYWVLQllyZlVDNG1zanAzNktQZXRVLWVMTzZybDhaUGExY2phX3hxcUp4ZGF3S3ptWUp6QWtHaXhsSHpXSFBTMjhRWDg2ejJCMUpn?oc=5"
       },
       {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjhiUlZxSTRZMHBjSXdKdHhXd19VQll6WXNlajVxQXNIWkhuci1qZ3VQcHk0MVd1TXVBaEk1VHltSTBNNE5IR1ZTYjNrRExCS1VuaGZMck1iQ0tXLUpoVUtOc3hWU0JPRUVfaDNRYmtUdVl6cV9qMmxZMmZvMnVBbWVzdEw2Y1RBMm1hOV90ZzZkZGpYYkNvRGxXQndVY3JxSV95TGVRb1o5azNFS2JV?oc=5"
-      },
-      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1NjMmJ2SU51cEVrbWtIS0J2U2ZtV21CZ0FYX1BBQi1DUTQ0UUo0UWIyTk1sWDNoU3QyMlNURXNSb0pKWExwdThHQmNfSnVjRDNUSGJlemF1VjA5ZUFVcHNyYkgtc2tibXVQLVQzODF2WUJ5Wkt1aENqbjJINi0zakpzRS1OOVBZN1NrV2pMaDI?oc=5"
       }
@@ -1994,7 +1977,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2422,10 +2405,6 @@
       {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
-      },
-      {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
       },
       {
        "source": "NeoTeo",
@@ -3165,7 +3144,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3327,7 +3306,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47076,
+    "stars": 47077,
     "pushed": "2026-12-20T06:57:29Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3381,7 +3360,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41204,
+    "stars": 41206,
     "pushed": "2026-12-19T01:25:33Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3638,15 +3617,6 @@
    ],
    "news": [
     {
-     "title": "New York Times and others file lawsuit against Brave web browser over content scraping allegations",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90Vko5a3E0dklUY0cwUjlMSnRwTHRGN3BMd2pHX3ZrZ2xPZWp1a3F0dEZYZFZMeE05enhNalU5YjBJbERvdEdmOW5XekFPdkI4UnRPSlN5Z1lvMzlTZThLVndwVnl6S1U5RHpZNWxLenc0UmM?oc=5",
-     "date": "2026-12-18T16:18:50Z",
-     "source": "TechPana",
-     "summary": "",
-     "lang": "en",
-     "new": true
-    },
-    {
      "title": "From chat to plan: Introducing Boards in Ask Brave",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wc2MxSGd1MWVNV2xYbnBtTnR0ZllOeVRzNjVnNllFV25RX1ZTcVgwdnVhTndVTmdsaFIxU2hScG5OS3c4MXVEblJFRVk4ay1VLWc?oc=5",
      "date": "2026-12-17T17:33:09Z",
@@ -3665,18 +3635,12 @@
      "new": false
     },
     {
-     "title": "Brave Now Gives You 20 Free Email Aliases to Stop Sites Linking Your Accounts Together",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01WWxBZG5nRGRqT3ZsV0RrVUVMR21JVXdIUm9YbFhUdkJPSlJ4X0lneUVKSXpseXZqUDI4T1BGSzNHbEFnN1ZYcTJpQUw3dEFuVVV5X3VGMkpFbnA0SjFpc2x6V0Fic01pcU5aQUkwZVp0bUdxM3Bvdzkwbw?oc=5",
-     "date": "2026-12-07T18:17:14Z",
-     "source": "Reclaim The Net",
+     "title": "Brave now gives you 20 free email aliases",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "Brave",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "Brave",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -3698,7 +3662,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3709,7 +3673,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3764,6 +3728,10 @@
      "summary": "",
      "lang": "en",
      "also": [
+      {
+       "source": "TechRitual",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlU1eC1pcVFWYzhkNUhEdWZaWEpydXE5Z3ZMbTBVYVN0N2s5M1h2Z3JtOTlDenUteldpbnNCVkRENXRZaFlIaktRemJkVzlPT1dtY013YWtnVVduYXFmeWpERXI4c2gwUXNCNE0xN20xMzZXSzNEY2lZazd1c3hXMFgyOGJldw?oc=5"
+      },
       {
        "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
@@ -3953,10 +3921,6 @@
       {
        "source": "JeuxVideo.com",
        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQV2FGVXByQUsxaW9qZmxteldXU3FVdFBzYlZiclFweVRuRl9fTWdlSkRMNzViX3hwMGplSHlOMWQ3UXhfbkl2SVBRNVJwRXB4OEU0WGRxZ0RSakp3dGlNRHBPQTFsY0lTeHRVNE5PMm42cS14RGlmM2RrY25GMU1kTlFsNThhbU5DQVU2Xy04YkNGZ1Vmc19YbWdGeGQyU0dLU25KVHhKRlNyX2NuZ21fU1dDU1A5WXNmU1NhN0ExNjRsZUh0WjNqdUl6RUlyTVlNZVVMb0JOYTZqNU9tUXIxa0tCZm1rYTVLdzZrOHFsU252LU0?oc=5"
-      },
-      {
-       "source": "realite-virtuelle.com",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTUduTUpmT2F1Tkt1ZHl5Qy1la2pTZl9kVDVhNGRfTHd2Q2pBXzY4TlZPVTF1YS01YUdvSHBtZVBoZkN2NEg2MUZiNEdnYnZ2R0RjaGxCQTJld09TR2d2dXYyb2hmVTVMS0dGUkFGcHpyeWZPTnhZSVp2MnU5NEh6bnB5QzVkM2NkWHV1YVlzMDFsclpCbzRYTHV6MGRQZnEy?oc=5"
       }
      ],
      "new": false
@@ -4026,7 +3990,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -4123,8 +4087,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 25,
-  "news": 91,
-  "new": 5,
+  "news": 89,
+  "new": 4,
   "releases_week": 8
  },
  "history": {
