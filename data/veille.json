@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:37:15Z",
+ "generated_at": "2026-12-20T13:07:18Z",
  "threats": {
   "posts": [
    {
@@ -387,6 +387,15 @@
   ],
   "news": [
    {
+    "title": "Maison Thiriet : des données RH exposées après une cyberattaque",
+    "url": "https://www.cyberattaque.org/maison-thiriet-des-donnees-rh-exposees-apres-une-cyberattaque/",
+    "date": "2026-12-20T12:51:14Z",
+    "source": "Cyberattaque.org",
+    "summary": "Spécialisée dans la fabrication et la distribution de produits surgelés, la Maison Thiriet informe d’anciens candidats à ses... L’article Maison Thiriet : des données RH exposées après une cyberattaque est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Unis-Cité : un hacker diffuse plus de 21 000 documents confidentiels",
     "url": "https://www.cyberattaque.org/unis-cite-un-hacker-diffuse-plus-de-21-000-documents-confidentiels/",
     "date": "2026-12-20T11:45:22Z",
@@ -509,15 +518,6 @@
     "date": "2026-12-19T13:05:38Z",
     "source": "Zataz",
     "summary": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion. Cet article Jacquie et Michel : deux fuites affichées ! est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "NumeriPharm : les traitements et antécédents médicaux de ses clients en fuite",
-    "url": "https://www.cyberattaque.org/numeripharm-les-traitements-et-antecedents-medicaux-de-ses-clients-en-fuite/",
-    "date": "2026-12-19T13:01:08Z",
-    "source": "Cyberattaque.org",
-    "summary": "Traitements médicamenteux, antécédents médicaux, poids, grossesse et historiques d’achat : la pharmacie française en ligne NumeriPharm fait l’objet... L’article NumeriPharm : les traitements et antécédents médicaux de…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -875,7 +875,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24332,
+    "stars": 24333,
     "pushed": "2026-12-20T12:22:49Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1078,6 +1078,15 @@
    "releases": [],
    "news": [
     {
+     "title": "LM Studio relie Bionic 1.2.4 aux services Google",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHhyWXVsRzhLVXh2aFF4Q0ZLUE5uQnFOc3l4ajEyWVFlVUZHWDhlM3pJZVZJdE9yWFRMR3MwRHl5QUdnbXpkamdRVVdJS0ZrTVI5cUR1WGZxWUdoZEVtazNWck1UekZLdTFZNEttVlB4OVh4clN4Vm9ndEY5QlZIbTBJWU1XUQ?oc=5",
+     "date": "2026-12-03T23:04:54Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWgzMTBuR2FtTGdnYXdQWEF0cHVibDZwMm85ZFBMamoyckRERUFrUTZKWjgyMU1nZVRpMHpwSFJBYUJVQ1VaWTN5aFRJdFpVLUZ5NEc3dEtld3VaSW5MUUx0V09ZdEpFWGRYSXU5MlJEMEVXN214MW43SExHRVF5c0x6eXlac1RjVUZfbmpkWDBTNmJ2Ny1ieTdYNzlsclFsa2VLeUpIMGhVell0c3otNA?oc=5",
      "date": "2026-11-22T08:00:00Z",
@@ -1087,7 +1096,7 @@
      "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1187,7 +1196,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190819,
+    "stars": 190822,
     "pushed": "2026-12-19T20:14:55Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1994,7 +2003,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2237,7 +2246,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 18,
    "links": [
     {
      "label": "Site officiel",
@@ -2422,6 +2431,10 @@
       {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
+      },
+      {
+       "source": "Foro3D",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
       },
       {
        "source": "NeoTeo",
@@ -2661,15 +2674,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Kali Linux 2021.1 released with initial support for ARM Macs, several new tools",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa285WGp2eGNZRzFQNk1SUnR1T1hRc3NqbTcxcHhkb0NuMEpNbktaUUkwbU5qekNsV3E0ZU1ndUdEMVdkb1YzYWNSMmJnR2tpMjh5anlBYjdDN1hRc19tYWVWTllhLXlkVjFfbFFhZ0xiUFF6SF91R0pWUzBReGVjWlN5SnJKVG1HaW1NR3hxUmNMNThZaEpCT0R3cnpnR0xkNjJBV0tCdmVNREtueFRBb3QxTzdQMG1iMFpwZXZBb2o3WF9TMHR4VDdyaDkyNk4y?oc=5",
-     "date": "2026-12-20T09:27:56Z",
-     "source": "HT Tech",
-     "summary": "",
-     "lang": "en",
-     "new": true
-    },
-    {
      "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
      "date": "2026-12-06T08:00:00Z",
@@ -2697,14 +2701,14 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3386,7 +3390,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41209,
+    "stars": 41211,
     "pushed": "2026-12-19T01:25:33Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3756,10 +3760,6 @@
      "also": [
       {
        "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlU1eC1pcVFWYzhkNUhEdWZaWEpydXE5Z3ZMbTBVYVN0N2s5M1h2Z3JtOTlDenUteldpbnNCVkRENXRZaFlIaktRemJkVzlPT1dtY013YWtnVVduYXFmeWpERXI4c2gwUXNCNE0xN20xMzZXSzNEY2lZazd1c3hXMFgyOGJldw?oc=5"
-      },
-      {
-       "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
       }
      ],
@@ -4114,7 +4114,7 @@
   "exploited": 2,
   "cves_critical": 25,
   "news": 90,
-  "new": 6,
+  "new": 5,
   "releases_week": 8
  },
  "history": {
