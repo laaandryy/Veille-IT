@@ -1,47 +1,7 @@
 {
- "generated_at": "2026-12-20T01:07:28Z",
+ "generated_at": "2026-12-20T01:37:14Z",
  "threats": {
   "posts": [
-   {
-    "title": "BTEE Airport Leak",
-    "group": "ven0m",
-    "date": "2026-12-20T00:11:28Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/ven0m",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Letunnel.com",
-    "group": "ven0m",
-    "date": "2026-12-20T00:11:27Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/ven0m",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "City of Liddes",
-    "group": "ven0m",
-    "date": "2026-12-20T00:11:26Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/ven0m",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Valais State Employee Union",
-    "group": "ven0m",
-    "date": "2026-12-20T00:11:25Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/ven0m",
-    "france": false,
-    "source": "RansomLook"
-   },
    {
     "title": "Kimai Valais",
     "group": "ven0m",
@@ -91,6 +51,50 @@
     "url": "https://www.ransomlook.io/site/blog?uuid=165bf9cd-449e-4b34-9b81-6987ed41373d",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "BTEE Airport Leak",
+    "group": "ven0m",
+    "date": "2026-12-19T21:18:59Z",
+    "country": "CH",
+    "sector": "Transportation",
+    "domain": "app.bteesa.com",
+    "url": "https://www.ransomware.live/id/QlRFRSBBaXJwb3J0IExlYWtAdmVuMG0=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Letunnel.com",
+    "group": "ven0m",
+    "date": "2026-12-19T21:18:38Z",
+    "country": "CH",
+    "sector": "Technology",
+    "domain": "letunnel.com",
+    "url": "https://www.ransomware.live/id/TGV0dW5uZWwuY29tQHZlbjBt",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "City of Liddes",
+    "group": "ven0m",
+    "date": "2026-12-19T21:18:18Z",
+    "country": "CH",
+    "sector": "Government & Defense",
+    "domain": "liddes.ch",
+    "url": "https://www.ransomware.live/id/Q2l0eSBvZiBMaWRkZXNAdmVuMG0=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Valais State Employee Union",
+    "group": "ven0m",
+    "date": "2026-12-19T21:17:58Z",
+    "country": "CH",
+    "sector": "Government & Defense",
+    "domain": "fmep.ch",
+    "url": "https://www.ransomware.live/id/VmFsYWlzIFN0YXRlIEVtcGxveWVlIFVuaW9uQHZlbjBt",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "JMCO Full Festivals",
@@ -311,9 +315,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 183,
+  "week_total": 179,
   "week_capped": false,
-  "sample": 183,
+  "sample": 179,
   "groups": [
    {
     "name": "bavacai",
@@ -321,7 +325,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 25
+    "count": 21
    },
    {
     "name": "medusalocker",
@@ -356,6 +360,51 @@
   ],
   "news": [
    {
+    "title": "Valais : les données des employés de l’État en fuite après une cyberattaque",
+    "url": "https://www.cyberattaque.org/valais-les-donnees-des-employes-de-letat-en-fuite-apres-une-cyberattaque/",
+    "date": "2026-12-19T21:55:27Z",
+    "source": "Cyberattaque.org",
+    "summary": "Cyberattaque.org révèle que les données personnelles de milliers d’employés de l’État du Valais auraient été dérobées dans le... L’article Valais : les données des employés de l’État en fuite après une cyberattaque est…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande exposées après une cyberattaque",
+    "url": "https://www.cyberattaque.org/tunnel-du-grand-saint-bernard-les-donnees-sensibles-de-la-salle-de-commande-exposees-apres-une-cyberattaque/",
+    "date": "2026-12-19T21:48:15Z",
+    "source": "Cyberattaque.org",
+    "summary": "Long de 5,8 kilomètres, le tunnel du Grand-Saint-Bernard constitue un axe routier stratégique entre la Suisse et l’Italie.... L’article Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Le Journal du Dimanche confirme avoir été victime d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/le-journal-du-dimanche-confirme-avoir-ete-victime-dune-cyberattaque/",
+    "date": "2026-12-19T21:26:55Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le Journal du Dimanche (JDD), hebdomadaire national français appartenant à Lagardère News, a confirmé ce samedi 19 décembre... L’article Le Journal du Dimanche confirme avoir été victime d’une cyberattaque est apparu…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations",
+    "url": "https://hackers-arise.com/open-source-intelligence-osint-choosing-the-right-browser-for-your-investigations/",
+    "date": "2026-12-19T16:58:17Z",
+    "source": "Hackers-Arise",
+    "summary": "In this article, I want to talk about browsers that might help you gather information from open sources The post Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations first appeared on…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Challenge Diffusion : plus de 78 000 adresses email en fuite après une cyberattaque",
+    "url": "https://www.cyberattaque.org/challenge-diffusion-plus-de-78-000-adresses-email-en-fuite-apres-une-cyberattaque/",
+    "date": "2026-12-19T14:43:51Z",
+    "source": "Cyberattaque.org",
+    "summary": "Plus de 60 000 comptes clients, 78 000 adresses email et près de deux décennies de données commerciales... L’article Challenge Diffusion : plus de 78 000 adresses email en fuite après une cyberattaque est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Leocare piraté : les données d’assurés dérobées",
     "url": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
     "date": "2026-12-19T13:38:13Z",
@@ -374,11 +423,29 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "NumeriPharm : les traitements et antécédents médicaux de ses clients en fuite",
+    "url": "https://www.cyberattaque.org/numeripharm-les-traitements-et-antecedents-medicaux-de-ses-clients-en-fuite/",
+    "date": "2026-12-19T13:01:08Z",
+    "source": "Cyberattaque.org",
+    "summary": "Traitements médicamenteux, antécédents médicaux, poids, grossesse et historiques d’achat : la pharmacie française en ligne NumeriPharm fait l’objet... L’article NumeriPharm : les traitements et antécédents médicaux de…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Auchan et Waltio : la vengeance d’un pirate informatique",
     "url": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
     "date": "2026-12-19T12:51:40Z",
     "source": "Zataz",
     "summary": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Rolex confirme une fuite de données de ses clients lors d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/rolex-une-fuite-de-donnees-de-ses-clients-lors-dune-cyberattaque/",
+    "date": "2026-12-19T12:30:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le géant suisse de l’horlogerie Rolex confirme avoir été victime d’une cyberattaque ayant entraîné le vol de données... L’article Rolex confirme une fuite de données de ses clients lors d’une cyberattaque est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -410,83 +477,20 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Booking.com : alerte sur les données d’identité",
-    "url": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
-    "date": "2026-12-18T15:25:28Z",
-    "source": "Zataz",
-    "summary": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM .",
+    "title": "E.Leclerc : les données des cartes de fidélité dérobées lors d’une nouvelle cyberattaque",
+    "url": "https://www.cyberattaque.org/e-leclerc-les-cartes-de-fidelite-au-coeur-dune-nouvelle-fuite-de-donnees/",
+    "date": "2026-12-19T10:46:31Z",
+    "source": "Cyberattaque.org",
+    "summary": "Cyberattaque.org vous révèle en exclusivité que le leader français de la grande distribution E.Leclerc confirme un nouvel incident... L’article E.Leclerc : les données des cartes de fidélité dérobées lors d’une…",
     "reference": true,
     "ref_kind": "cyber"
    },
    {
-    "title": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
-    "url": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
-    "date": "2026-12-18T15:10:38Z",
-    "source": "Zataz",
-    "summary": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies. Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Paiement en ligne : cloisonner pour mieux se protéger",
-    "url": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
-    "date": "2026-12-18T13:31:00Z",
-    "source": "Zataz",
-    "summary": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
-    "url": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
-    "date": "2026-12-18T10:06:09Z",
-    "source": "Zataz",
-    "summary": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
-    "date": "2026-12-18T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
-    "date": "2026-12-18T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
-    "date": "2026-12-18T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
-    "url": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
-    "date": "2026-12-17T17:08:28Z",
-    "source": "Zataz",
-    "summary": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises. Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
-    "url": "https://www.zataz.com/nis2-victimes-cyberattaques/",
-    "date": "2026-12-17T16:28:19Z",
-    "source": "Zataz",
-    "summary": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès…",
+    "title": "Birkenstock : les données personnelles et les commandes de ses clients dérobées lors d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/birkenstock-les-donnees-personnelles-et-les-commandes-de-ses-clients-derobees-lors-dune-cyberattaque/",
+    "date": "2026-12-19T06:29:11Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les clients de la célèbre marque allemande de chaussures Birkenstock sont à leur tour concernés par un vol... L’article Birkenstock : les données personnelles et les commandes de ses clients dérobées lors d’une…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -832,7 +836,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24321,
-    "pushed": "2026-12-20T00:36:55Z",
+    "pushed": "2026-12-20T01:20:24Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1034,6 +1038,15 @@
    "releases": [],
    "news": [
     {
+     "title": "LM Studio relie Bionic 1.2.4 aux services Google",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHhyWXVsRzhLVXh2aFF4Q0ZLUE5uQnFOc3l4ajEyWVFlVUZHWDhlM3pJZVZJdE9yWFRMR3MwRHl5QUdnbXpkamdRVVdJS0ZrTVI5cUR1WGZxWUdoZEVtazNWck1UekZLdTFZNEttVlB4OVh4clN4Vm9ndEY5QlZIbTBJWU1XUQ?oc=5",
+     "date": "2026-12-03T23:04:54Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWgzMTBuR2FtTGdnYXdQWEF0cHVibDZwMm85ZFBMamoyckRERUFrUTZKWjgyMU1nZVRpMHpwSFJBYUJVQ1VaWTN5aFRJdFpVLUZ5NEc3dEtld3VaSW5MUUx0V09ZdEpFWGRYSXU5MlJEMEVXN214MW43SExHRVF5c0x6eXlac1RjVUZfbmpkWDBTNmJ2Ny1ieTdYNzlsclFsa2VLeUpIMGhVell0c3otNA?oc=5",
      "date": "2026-11-22T08:00:00Z",
@@ -1043,7 +1056,7 @@
      "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1143,7 +1156,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190773,
+    "stars": 190775,
     "pushed": "2026-12-19T20:14:55Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1405,7 +1418,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72411,
+    "stars": 72412,
     "pushed": "2026-12-18T21:05:18Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1683,14 +1696,6 @@
        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUNCUUZPRXpPYWVmbHJERjVkaTdwRVpCQVo2cTNEUG9fbU5ZRFNEVkxSVmp4MFF5RGg4MGRNWDlxV2Rra0JyVUJEbGUyVF9jV0xDMEQ1dkZZa1RjdXVlWm9sUVpVZTF5cDhUWnQxTmtURXN2T0sxaE5zN1Z6REprTFRmeEVTZmRlTUpIZkdUcnVGTnZjZzlJLUNDUDZwSWJLQ01oVFRuZmJMaWlzWDBWc0JZbDhtdTk1?oc=5"
       },
       {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2Qzd3Vsc0ZuOWJYQk1jUFREaTNFdVBvZmZJOUVLcUMzbnRCT3ZGdXNwM3U1WWlTbHdCb3FncGtTdTZ1ajE1WTdKUUpQU1hvdTJnWklYQW42NE4xNGNFelpGT3BoNkp2ZEM2SHBwVzV5c0hfWF9DUHB4bE5pd0V5M3ZNX1dPMDFLQUhLR2ltRnViUkR3WE9iaWwwTVVNUQ?oc=5"
-      },
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5"
-      },
-      {
        "source": "Rescana",
        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU3B4QXdkd3lLWEJFRDA0MldUMDdoR0Z3QzB6R29lYW8teVJKZWJjV21JVGRFUVlUREFERi1RclFFX3NhM1dXVmU2VlluSHRZR2t0WTRMc1lmMlVudVJxelBpUkl2ejVzN25zc3NpTHY0bGtYM0U4NUpWRWVyZmc2clhxcmg4TnhNQ3Q2WG9DVHRmd202WVNFN1hjcGhBM0lmZVJ6c25zSHFPTWpHZF9HS1dQdmJFTHBMZWx3MFM0YmVjTHFDNnNRWFZn?oc=5"
       },
@@ -1720,15 +1725,7 @@
       },
       {
        "source": "SOC Prime",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSFNqMGlJN0U2ZllLWl9wZmZ1S0E3QVltanUzMVR5NVZBUGp6YkJDbmJyWEs4blI0MXI0VHl0R2NfNEtTRXdPQ01oT3QxcFNDcjBJVmtlcUl1bHQtQUF0OEpsNlVWUUp0YmlvQldMZnVlekRZVURBcVZuVE45QnhvM2hOYU5TOGJwREZJc0hULURrR0pSTDJDR29uaGFIaUYwQWZwT0lxTjk1RXdSOXc?oc=5"
-      },
-      {
-       "source": "SOC Prime",
        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXE1cVdaN2twWTNpdnRaa1BtbzhNMzF6VU4wV0pJQWRsWWswZXJ0dFF5NnFpUWpaNURvNDVJVGJRS3dON0NnV2ViNEtiM3R2dTkyZ3FOclZvSXY2UUJ5MWVjM1RKbXluNkFhejVnMnVnVU5ONmQ1Tk9jbWhMZzFseThYZGhjOTRFb21ObVhFUVA1SUE5N2ttOElrQW16SFViTVREQXFGdG1mU2ZBcXdz?oc=5"
-      },
-      {
-       "source": "igor´sLAB",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNENsYzNkUmdzc0syZWFpMEVQYTVIM2JuOGNmUGhzSXE0RllUdlNmM1c5bklDRHRaTUxxcktCd2JZQWhZaEU5cnhkYm5hTkpJdzBkV3FNY0tHalI3akkwQXdXU2prVnUzdkpCYjg1eHc2OE5udFZOaVR6Q3VGVGc0S01pcHkxNnB6TVg3WkNLT2ZRdHpoaGc?oc=5"
       },
       {
        "source": "MLQ.ai",
@@ -1769,18 +1766,6 @@
       {
        "source": "Crypto Briefing",
        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aRTE0OXJMYkEtQkd3RHJXNk5abFJlcG5vcmF3b1NZQ0l4OWI5ZmtyejBuRkIzLUp1c1lPM285TDJULXBvclZaeUhNR3hSZ0UxMFIwSTRuOVVwZWY5bjV0N3hBbWp0Z2xETjhvQTlZeEE?oc=5"
-      },
-      {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRC1yUGZ2SHAydXo1eGRCSGhPalFOZ2QxNzJ5cVl3NnJLUUhWdFNLR0FJdUhXaVhRZDVhTzU0d0l5UEU2M0YxSlB1VXRid2Mxa2NteTRLbkREZjJOWUpIZTJtOUJRSGZaMFBWbE9peFN3UE1KQUE5ZE9lT1Q3azNCa1B5bm1sTllYQ0RGdWJJQXFHWG0zQkREVXlXVkl1Zw?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tVnl4cjh3YnF5eXA0c2xBcHZzOC1Edmw2Y3d5dHZJZm1rLUhrY3Z5bGFxU1cxUURUUVluM2tJWDF0NHNHNFpHZUtqbkNiQXo5OGRmRG5rWjlPU3FYMi1rMzhUay00MHZNUHVRTTdMSTFZUE5iX0ZrOVBYSnJNbWM?oc=5"
-      },
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LUUR1ald1RTNwODktUFF2WFd4SDkxX3pobThJZ3d6WEhyOFZ6QmllaUUybEl0UGR4ZWQ4WDA3dFk5djZfeXdwZGhDWjc4cENQRGJqTGRQa1g1RFRUT1VQSjRsd0xjU0poUWVr?oc=5"
       },
       {
        "source": "SecurityWeek",
@@ -1841,30 +1826,6 @@
       {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90YkZtMkJ6VE95Q2dDamw0RGgxZ3YxWXJYWXAtWVpDNTZvdWUtMUFvSGRUVEV1b3M1R3pYbWRaQ2hzVU9nLUxBMEVnZEFtUWtacVNOVmFHSW9lS2lMcWdxRDNmR01POFMweEZnRVNPNkZzTExHTGtlQUFaSQ?oc=5"
-      },
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NaFUtWVljcWpfeUxmWlB3SkV5TjlHRi1LY3FrYzUxbkRzSGFXbUdrdkh3a1VqWUNHQ2YtT0JyVzF6SW5UYUxtdlRONTVXY3RRUVJqR1gyS0FUTkFvRUE1eXI1VVBFcDJS?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHNReXRsLTcyR0RIOVJ2bW5OM0taX0ZmbTRkYkFkQlVLUERTSjZINXhvV2xJaU1xZmNGb082dzc1UnlTMjFuV182dDFuUXJTX1VDQ2lhZVhwdFVOdDNoNUg0VWhSYnNPLWtZbUFoSTk1M01KT25pNTROMjNadUhibkpB?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2NQSWZUUG9PaTRSZVpvN3pkOVVWVmxpb1RraGNzQjBneG1pQU9KQXpHZGQ3bjhMSXhNUmhYNmpMVk9VYW0zcm9oakVDMWwyd2N3ejg2cUdrNzhpczJMUUpLbXZGelhZZWl3UU56cHAzbGJ6TVZnVm5DeUtfVUZRdXpocnk0YWRGSHpnb2xqcVo5Tm1pUy1KdXZyX0lzLXRKREdiQQ?oc=5"
-      },
-      {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVk9OckRiSkVsVDNYUzNKbWdERkh5NFppY3MxMTNvUC0yVlU4ZnFWek1WekQxQlBfaFlXNS1zc1ViQzlUNnVwSFdTX2FKejU0T1V3WUZTRXd2UUFJRnNKdVhfTkt4NnY3bzZIOVc4SmJVVFFHS09xbjBKN2RZMV80dFB5Q1NuZFU?oc=5"
-      },
-      {
-       "source": "GoodTechInfo",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mSmItU3BkVnFTU3VVaGNrWXZ5VUdvR1N4QTNLZVRSZ3ZsbERMYXFkV2dCb1JFbjgwUUpqTkVUMkYtb2NwX1hTQTV3SHVMcFlkdThyQkdaS0E0NWtBamEteDNfWWtVUGstOTFxb094Qmo1dk40?oc=5"
-      },
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZjV2cjVZdGF2VFJod1hlNVpNUFREUFNTWjJEckFnYXRSSkpMdFNWdVhZX2dmYWhlY09MaFB4ZFdjWEFIV0VHLXNpRldZMzJfUjhRVjN0YlU3bmJHUmN4YWRFZ09yZ3pH?oc=5"
       },
       {
        "source": "news.lavx.hu",
@@ -1936,15 +1897,15 @@
       },
       {
        "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFJ2VDZ3MWhBemV6SndPMTZwTUFIZnRWN3R6a0g3Z0RJYXJsVnNaR2xURllSX2ExT2Fra1ItUWdjb1FqUmx6VHZLQVFIYVlxeHFHeEluMmczLUdNY2RYOHRWNEt2dG53Nkg0S2xLdGxkU2VJa2x2NXJkM1VKM0l4VVRzb2ZZMS16N3pkSXMyQU9IbS14TlQySE5R?oc=5"
-      },
-      {
-       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTljcGt2ZGdkN3NNeG81dWpZSmtQQWk1YVFGUmpXY2hqcmNUSlBENkxiNnYtMTlXYnY2TVBHSHhubVUzVG05anpYUVd1MU15Vzl5VlFWcVBXUk9DWnFramY3cEFZVmE1S1k0SDlkOTRENTE2MEpqXzhfc21xMEdDNm1TdmlXdDJFLVFaNmg5enFvNzBDM3dhZl9B?oc=5"
       },
       {
        "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmRZTU1fYTBIdXYxbE1XWnFYV24yYWtPeWt0clotd3FoYVEyVzlPYzlsLVVjYUl1Q0VObFk3UGt4ZmdIMTA4Rms0M1E3T1NOdDRyVVFyWC1JNkkzd19IOFVSeUxjc21ZLVJiN2tNenVYS01ROU9TVU04Q2xMQXJWTlM5OEZISGMxdXhjbmpla3dwQ185cXdj?oc=5"
+      },
+      {
+       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFJ2VDZ3MWhBemV6SndPMTZwTUFIZnRWN3R6a0g3Z0RJYXJsVnNaR2xURllSX2ExT2Fra1ItUWdjb1FqUmx6VHZLQVFIYVlxeHFHeEluMmczLUdNY2RYOHRWNEt2dG53Nkg0S2xLdGxkU2VJa2x2NXJkM1VKM0l4VVRzb2ZZMS16N3pkSXMyQU9IbS14TlQySE5R?oc=5"
       },
       {
        "source": "9to5Linux",
@@ -1982,7 +1943,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -2653,21 +2614,21 @@
    "releases": [],
    "news": [
     {
+     "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
+     "date": "2026-12-06T08:00:00Z",
+     "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Owl OS 1.0 : ce nouveau rival de Kali Linux embarque 275 outils maison sous licence propriétaire",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQnVBOWMxUTNFaHRjNE04TVhna0Q4eVQzVC1PdEJuaUpPZG5sUjNmVGpKd0NsLVpIN0dsZk1CWlgtaWY1WFQyd3YtTktBcEw3WHdoMXNsaTVtN2FVanhUcVdrMzZFTFFLcHdZdmo4QkRCcTBhbG5Pc2FvQlV3b3J2bDNWaG5HcE5YNDB6WA?oc=5",
      "date": "2026-11-24T08:00:00Z",
      "source": "GoodTechInfo",
      "summary": "",
      "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcU1wTVJQdVg5X0xLMmRWY0psNnNyaThZUTQ5dGh6Vm1iT1dFLVczQXFWaWtrWXRaM1pkQXo2a1pWckxBeDdIUVBtS2pwb2NOTW1QeERyTklWbC1RdVF1eDBWWG1TV0Y4SEhF?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Hostinger",
-     "summary": "",
-     "lang": "en",
      "new": false
     }
    ],
@@ -3105,12 +3066,12 @@
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
       },
       {
-       "source": "GIGAZINE",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aSk1DYmJvOXZoTDJlUkxQNUEwY3JoQUIxX1ljQ2JLTzhPdW5ib0VocWN3OVJSVXVqaXlmNjF0T2dBbnY2ckxxY2VMbmg5eUhtYXhvcHJrN0o4eHZGQnlnR1NkMng4Yk83eTJYUjZtVmxxMVZUMk5B?oc=5"
-      },
-      {
        "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
+      },
+      {
+       "source": "SC Media",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1JHQ1d3WlkwV205UmNtRVJfNXhCZktTVFdKQjU0MW9JZ0t4ZWZhZU1jWUVLbWpzWG5PMklYZ3Q5YmdSQXNmZFFmUjB6NTVfelBXak5lNlJMTGZXaVp4dVRVN3Q4bk9Ia203N0FmaXJ0U2ZqZkVVWVc5cTNBLXlYX1hFYXRDbFpWbDNSRUFuVVJEZTNhYi1Z?oc=5"
       },
       {
        "source": "news.lavx.hu",
@@ -3144,7 +3105,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3321,7 +3282,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47058,
+    "stars": 47059,
     "pushed": "2026-12-19T09:44:51Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3609,7 +3570,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24535,
+    "stars": 24534,
     "pushed": "2026-12-19T20:36:38Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3733,6 +3694,15 @@
    ],
    "news": [
     {
+     "title": "Mullvad VPN App Removes the OpenVPN Tunnel Protocol",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93NERnRV83ZGd1VklKd3d2bmRlUG9sNUpFV1JNSTN4OWdXLXhGc0ZzMXVOOUtXTjcyVTVzZFJWUzB6Z0ZncHZyZjBsSmVLeGFucFVTdE81UGFMZ21Qd0NJVkpsTXpZWkw1NjRXTWIzYmNpV2Np?oc=5",
+     "date": "2026-12-16T08:00:00Z",
+     "source": "TechRitual",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "The new post-quantum guidance",
      "url": "https://www.mullvad.net/en/blog/2026/12/7/the-new-post-quantum-guidance/",
      "date": "2026-12-07T15:32:50Z",
@@ -3742,7 +3712,7 @@
      "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3753,7 +3723,7 @@
      "url": "https://github.com/mullvad/mullvadvpn-app"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -4050,7 +4020,7 @@
    "category": "Réseau & sécurité",
    "repo": "apache/guacamole-server",
    "repo_meta": {
-    "stars": 4082,
+    "stars": 4083,
     "pushed": "2026-12-15T17:31:54Z",
     "url": "https://github.com/apache/guacamole-server",
     "description": "The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support."
@@ -4107,8 +4077,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 84,
-  "new": 0,
+  "news": 86,
+  "new": 1,
   "releases_week": 8
  },
  "history": {
@@ -5149,6 +5119,7 @@
   "https://news.google.com/rss/articles/CBMisgJBVV95cUxNanNfU1dHRlYxUEVUNDA2czJKVktHY0ROT0ZJLW9BX3pHR3B3czY2Z2xDeXdsbENUVWlDM0h0NVVEeGdodHg4N0lDXzNkMEN4eC1VVUVGdVZsaHhzSjh1ZFEzdWJVN3lOZDRBZFlTRm43d3RZZUstcWdZaXBkc3BjbGpscUo4RnZ5YzdCM19LSktJdTItbTVJb1dGMHV4dXJxY2R0LThqcDJtTnpTZXlGclFEdzhtT3J2N1ZGd0lRanY3RHVsNlhyT3owNHNBamdKdFd2dFJwSG1GZlJDbFZIUlcyVEwzb2x1UEI4UWlUbGtzSFBJTjFHWU1BU2tNb3RXZUsybVFLalhNWnlZbzgwLUo1by1ObmYzRzFkbXg5NXdPU19rMWNKZ19wY3V2cEdmRWc?oc=5": "2026-12-19",
   "https://github.com/ollama/ollama/releases/tag/v0.40.25": "2026-12-19",
   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQllfTkcyT01WWGpuUTJDNHhrbDdvYTc0azZtSUE5YkdNdUFKaERWQXloM3VFZnJBYTBfbDllakdiTEc3Tzg2aDdmczZmLXlGS25TUWtvbE5IWlhKRXlWVy1MSzNwcHd6UHlMTTIyQklUaDMxVXhSWFhFUEUzb3lIX1FzV1pyOGZENDNZb2ZoLUhCRlBSZElnZHJFcFZ2RExtcEJDVTNGSkkyaDJtQVpuVHQ0a2RpdjU4RHRSMEZqWVJ6azRoMmV6eDExMVhNZWs?oc=5": "2026-12-19",
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMFJ1emRaeDVudXZHMzM4LWRIb0pTeDVCRGtXdVBrS0NJRE5pNllpRk1lZXVqWEpES1l1Z0dtc2k5S0JDODRmSk9jYUtvVmJSVzFjWkVVYWdhZw?oc=5": "2026-12-19"
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMFJ1emRaeDVudXZHMzM4LWRIb0pTeDVCRGtXdVBrS0NJRE5pNllpRk1lZXVqWEpES1l1Z0dtc2k5S0JDODRmSk9jYUtvVmJSVzFjWkVVYWdhZw?oc=5": "2026-12-19",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE93NERnRV83ZGd1VklKd3d2bmRlUG9sNUpFV1JNSTN4OWdXLXhGc0ZzMXVOOUtXTjcyVTVzZFJWUzB6Z0ZncHZyZjBsSmVLeGFucFVTdE81UGFMZ21Qd0NJVkpsTXpZWkw1NjRXTWIzYmNpV2Np?oc=5": "2026-12-20"
  }
 }
