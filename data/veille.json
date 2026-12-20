@@ -1,7 +1,18 @@
 {
- "generated_at": "2026-12-20T15:37:32Z",
+ "generated_at": "2026-12-20T16:07:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "catalyst.com",
+    "group": "lockbit5",
+    "date": "2026-12-20T11:46:59Z",
+    "country": null,
+    "sector": "Technology",
+    "domain": "catalyst.com",
+    "url": "https://www.ransomware.live/id/Y2F0YWx5c3QuY29tQGxvY2tiaXQ1",
+    "france": false,
+    "source": "ransomware.live"
+   },
    {
     "title": "Zalutsky & Pinski, Ltd",
     "group": "pear",
@@ -315,16 +326,6 @@
     "url": "https://www.ransomlook.io/company/bavagac/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Kailash Trader and Broker",
-    "group": "bavacai",
-    "date": "2026-12-19T11:18:40Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bagagac/",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 171,
@@ -340,11 +341,11 @@
     "count": 14
    },
    {
-    "name": "2027 dataleaks",
-    "count": 8
+    "name": "ven0m",
+    "count": 7
    },
    {
-    "name": "ven0m",
+    "name": "2027 dataleaks",
     "count": 7
    },
    {
@@ -389,6 +390,24 @@
   ],
   "news": [
    {
+    "title": "Maison Thiriet : des données RH exposées après une cyberattaque",
+    "url": "https://www.cyberattaque.org/maison-thiriet-des-donnees-rh-exposees-apres-une-cyberattaque/",
+    "date": "2026-12-20T12:51:14Z",
+    "source": "Cyberattaque.org",
+    "summary": "Spécialisée dans la fabrication et la distribution de produits surgelés, la Maison Thiriet informe d’anciens candidats à ses... L’article Maison Thiriet : des données RH exposées après une cyberattaque est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Unis-Cité : un hacker diffuse plus de 21 000 documents confidentiels",
+    "url": "https://www.cyberattaque.org/unis-cite-un-hacker-diffuse-plus-de-21-000-documents-confidentiels/",
+    "date": "2026-12-20T11:45:22Z",
+    "source": "Cyberattaque.org",
+    "summary": "Cyberattaque.org révèle qu’un pirate a mis en ligne, dimanche 20 décembre 2026, une archive attribuée à Unis-Cité, l’association... L’article Unis-Cité : un hacker diffuse plus de 21 000 documents confidentiels est…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Faux iPhone 18 Pro Max : attention à l’arnaque",
     "url": "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/",
     "date": "2026-12-20T09:28:51Z",
@@ -425,6 +444,69 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "La Clusaz : les données des skieurs exposées après une cyberattaque",
+    "url": "https://www.cyberattaque.org/la-clusaz-les-donnees-des-skieurs-exposees-apres-une-cyberattaque/",
+    "date": "2026-12-20T08:49:06Z",
+    "source": "Cyberattaque.org",
+    "summary": "Alors que les vacances de Noël viennent de débuter, la station de ski de La Clusaz, en Haute-Savoie,... L’article La Clusaz : les données des skieurs exposées après une cyberattaque est apparu en premier sur…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "TDAH France : plus de 100 000 enregistrements et des milliers de reçus fiscaux en fuite",
+    "url": "https://www.cyberattaque.org/tdah-france-plus-de-100-000-enregistrements-et-des-milliers-de-recus-fiscaux-en-fuite/",
+    "date": "2026-12-20T07:09:07Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les données personnelles des adhérents et donateurs de l’association HyperSupers – TDAH France ont été diffusées sur un... L’article TDAH France : plus de 100 000 enregistrements et des milliers de reçus fiscaux en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Valais : les données des employés de l’État en fuite après une cyberattaque",
+    "url": "https://www.cyberattaque.org/valais-les-donnees-des-employes-de-letat-en-fuite-apres-une-cyberattaque/",
+    "date": "2026-12-19T21:55:27Z",
+    "source": "Cyberattaque.org",
+    "summary": "Cyberattaque.org révèle que les données personnelles de milliers d’employés de l’État du Valais auraient été dérobées dans le... L’article Valais : les données des employés de l’État en fuite après une cyberattaque est…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande exposées après une cyberattaque",
+    "url": "https://www.cyberattaque.org/tunnel-du-grand-saint-bernard-les-donnees-sensibles-de-la-salle-de-commande-exposees-apres-une-cyberattaque/",
+    "date": "2026-12-19T21:48:15Z",
+    "source": "Cyberattaque.org",
+    "summary": "Long de 5,8 kilomètres, le tunnel du Grand-Saint-Bernard constitue un axe routier stratégique entre la Suisse et l’Italie.... L’article Tunnel du Grand-Saint-Bernard : les données sensibles de la salle de commande…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Le Journal du Dimanche confirme avoir été victime d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/le-journal-du-dimanche-confirme-avoir-ete-victime-dune-cyberattaque/",
+    "date": "2026-12-19T21:26:55Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le Journal du Dimanche (JDD), hebdomadaire national français appartenant à Lagardère News, a confirmé ce samedi 19 décembre... L’article Le Journal du Dimanche confirme avoir été victime d’une cyberattaque est apparu…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations",
+    "url": "https://hackers-arise.com/open-source-intelligence-osint-choosing-the-right-browser-for-your-investigations/",
+    "date": "2026-12-19T16:58:17Z",
+    "source": "Hackers-Arise",
+    "summary": "In this article, I want to talk about browsers that might help you gather information from open sources The post Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations first appeared on…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Challenge Diffusion : plus de 78 000 adresses email en fuite après une cyberattaque",
+    "url": "https://www.cyberattaque.org/challenge-diffusion-plus-de-78-000-adresses-email-en-fuite-apres-une-cyberattaque/",
+    "date": "2026-12-19T14:43:51Z",
+    "source": "Cyberattaque.org",
+    "summary": "Plus de 60 000 comptes clients, 78 000 adresses email et près de deux décennies de données commerciales... L’article Challenge Diffusion : plus de 78 000 adresses email en fuite après une cyberattaque est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Leocare piraté : les données d’assurés dérobées",
     "url": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
     "date": "2026-12-19T13:38:13Z",
@@ -439,87 +521,6 @@
     "date": "2026-12-19T13:05:38Z",
     "source": "Zataz",
     "summary": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion. Cet article Jacquie et Michel : deux fuites affichées ! est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Auchan et Waltio : la vengeance d’un pirate informatique",
-    "url": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
-    "date": "2026-12-19T12:51:40Z",
-    "source": "Zataz",
-    "summary": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Magic Box : quand les pirates jouent à la boîte mystère",
-    "url": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
-    "date": "2026-12-19T12:29:11Z",
-    "source": "Zataz",
-    "summary": "Magic box : une boîte mystère cybercriminelle expose des données personnelles. Cet article Magic Box : quand les pirates jouent à la boîte mystère est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Banque alimentaire : une fuite de données revendiquée",
-    "url": "https://www.zataz.com/banque-alimentaire-pirate/",
-    "date": "2026-12-19T11:42:24Z",
-    "source": "Zataz",
-    "summary": "Une fuite présumée expose des données personnelles et sociales attribuées aux bénéficiaires de la Banque alimentaire. Cet article Banque alimentaire : une fuite de données revendiquée est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Manifestations : les réseaux sociaux sous surveillance",
-    "url": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
-    "date": "2026-12-19T11:19:45Z",
-    "source": "Zataz",
-    "summary": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux. Cet article Manifestations : les réseaux sociaux sous surveillance est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Booking.com : alerte sur les données d’identité",
-    "url": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
-    "date": "2026-12-18T15:25:28Z",
-    "source": "Zataz",
-    "summary": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
-    "url": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
-    "date": "2026-12-18T15:10:38Z",
-    "source": "Zataz",
-    "summary": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies. Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Paiement en ligne : cloisonner pour mieux se protéger",
-    "url": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
-    "date": "2026-12-18T13:31:00Z",
-    "source": "Zataz",
-    "summary": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
-    "url": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
-    "date": "2026-12-18T10:06:09Z",
-    "source": "Zataz",
-    "summary": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
-    "date": "2026-12-18T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -754,15 +755,6 @@
      "title": "Réparer Discord qui ne se lance pas ou ne détecte pas le micro",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CVllsLUNqOVhHYmZ5UWpoa0hFVmhjNzNZWlVEcmt0ZHVabUJiOTFfbnhNR212N3ItaEplLWdYckFCenlscXY4WnZLLVZPa1lFOWxVUnRxMnFSdVJZYzNfa0ZicUxtV2c1eWVWU0hxNnFtWjdxTUloYlpISQ?oc=5",
      "date": "2026-12-20T09:49:09Z",
-     "source": "www.linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": true
-    },
-    {
-     "title": "Connecter et utiliser le chat vocal Discord sur PS5 et Xbox",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGhtdW5LTk5vT216NzFvYmRWQ3FoZkp2WTdQdXc5NUtxN2t4bE9HNHlZRDExNUhmZ3phMTBORXJLaG1WTklVc2cxXzJ4WDhqWTVlMk5Cb25TeDUtQmpGVGVZOVRkV094QXdiWjF6QmpDdklQVm9YQWswNlI3LUh3RzdmRQ?oc=5",
-     "date": "2026-12-20T09:29:09Z",
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
@@ -821,6 +813,15 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Présentation des nouvelles fonctionnalités sociales et intégration de Discord sur MTG Arena",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFFxZXd3aUlJSEYyV1pyRWFaRUJfXzY1UGNVN0NzRkdBZ2p1WS1xUk1PNEE2V3JKZUZmcUV2ZGdhcWc3SnhPeGtCZ0pJOXZNdU9QRWUwak5FdkdzNUZ6NjNWZC1XTjZ3c3dZSHZYbDZRZUdpSDNIRkRycGFlT0NfMnJIdThlWVpXdkE?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "Magic: The Gathering",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
    "news_count": 8,
@@ -830,7 +831,7 @@
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 2,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -1198,7 +1199,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190841,
+    "stars": 190843,
     "pushed": "2026-12-19T20:14:55Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1746,10 +1747,6 @@
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Jb3dRVWpDN2FmSGZ3YnFPRS1wY0dmdnZkbG9wUHctMnpMX1VqNFpJaW1JeUJaNFFmVTlVdDRlSXBQSGxCUDdBN3NhaGo4ellZVHNjOFdHeXJWTVdrOGlOMzdYOVlJYkx5SW03SE01QTIxOXllUDQ0?oc=5"
       },
       {
-       "source": "CCB Belgium",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUNCUUZPRXpPYWVmbHJERjVkaTdwRVpCQVo2cTNEUG9fbU5ZRFNEVkxSVmp4MFF5RGg4MGRNWDlxV2Rra0JyVUJEbGUyVF9jV0xDMEQ1dkZZa1RjdXVlWm9sUVpVZTF5cDhUWnQxTmtURXN2T0sxaE5zN1Z6REprTFRmeEVTZmRlTUpIZkdUcnVGTnZjZzlJLUNDUDZwSWJLQ01oVFRuZmJMaWlzWDBWc0JZbDhtdTk1?oc=5"
-      },
-      {
        "source": "Cryptonews.net",
        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GSTM4WWNMYTRyQ2RnejROSlgzZFhTdVVhWlh2Nmo0U3owNjNoSWpvd2FmcDhpdUUzY1o5a1N2cFZUNzFLRDBxTzZPYlZ4YWs5bi1DY3EtQnVMdw?oc=5"
       },
@@ -2009,7 +2006,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2617,15 +2614,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Kali Linux 2021.1 released with initial support for ARM Macs, several new tools",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa285WGp2eGNZRzFQNk1SUnR1T1hRc3NqbTcxcHhkb0NuMEpNbktaUUkwbU5qekNsV3E0ZU1ndUdEMVdkb1YzYWNSMmJnR2tpMjh5anlBYjdDN1hRc19tYWVWTllhLXlkVjFfbFFhZ0xiUFF6SF91R0pWUzBReGVjWlN5SnJKVG1HaW1NR3hxUmNMNThZaEpCT0R3cnpnR0xkNjJBV0tCdmVNREtueFRBb3QxTzdQMG1iMFpwZXZBb2o3WF9TMHR4VDdyaDkyNk4y?oc=5",
-     "date": "2026-12-20T09:27:56Z",
-     "source": "HT Tech",
-     "summary": "",
-     "lang": "en",
-     "new": true
-    },
-    {
      "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
      "date": "2026-12-06T08:00:00Z",
@@ -2653,14 +2641,14 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2901,6 +2889,10 @@
      "ref_kind": "it",
      "also": [
       {
+       "source": "Le Monde Informatique",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5"
+      },
+      {
        "source": "ITdaily.",
        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rbkt5V05WcFBxaW1ILTF0U2pORVczNHNnRGROZ2dOMnBRdWFDREFxSVZBaDlVTEpNZjVqRk5FbEo1WkFucE93cG9pcGwwaVdWbjUzeENvVFFuTXJEcU1jTUdSbVBhdDVMS1pEWjZQT2MxYWo3?oc=5"
       },
@@ -3087,6 +3079,10 @@
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
       },
       {
+       "source": "GIGAZINE",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aSk1DYmJvOXZoTDJlUkxQNUEwY3JoQUIxX1ljQ2JLTzhPdW5ib0VocWN3OVJSVXVqaXlmNjF0T2dBbnY2ckxxY2VMbmg5eUhtYXhvcHJrN0o4eHZGQnlnR1NkMng4Yk83eTJYUjZtVmxxMVZUMk5B?oc=5"
+      },
+      {
        "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
       },
@@ -3206,11 +3202,18 @@
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
     "stars": 11868,
-    "pushed": "2026-12-20T15:28:55Z",
+    "pushed": "2026-12-20T15:51:39Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
    },
    "releases": [
+    {
+     "version": "2026.12.0",
+     "tag": "2026.12.0",
+     "date": "2026-12-20T15:51:40Z",
+     "url": "https://github.com/pi-hole/docker-pi-hole/releases/tag/2026.12.0",
+     "new": true
+    },
     {
      "version": "2026.11.0",
      "tag": "2026.11.0",
@@ -3223,13 +3226,6 @@
      "tag": "2026.10.1",
      "date": "2026-10-31T00:01:33Z",
      "url": "https://github.com/pi-hole/docker-pi-hole/releases/tag/2026.10.1",
-     "new": false
-    },
-    {
-     "version": "2026.10.0",
-     "tag": "2026.10.0",
-     "date": "2026-10-17T11:54:39Z",
-     "url": "https://github.com/pi-hole/docker-pi-hole/releases/tag/2026.10.0",
      "new": false
     }
    ],
@@ -3255,7 +3251,7 @@
      "url": "https://github.com/pi-hole/docker-pi-hole"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3288,7 +3284,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47085,
+    "stars": 47086,
     "pushed": "2026-12-20T15:28:54Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3599,6 +3595,15 @@
    ],
    "news": [
     {
+     "title": "New York Times and others file lawsuit against Brave web browser over content scraping allegations",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90Vko5a3E0dklUY0cwUjlMSnRwTHRGN3BMd2pHX3ZrZ2xPZWp1a3F0dEZYZFZMeE05enhNalU5YjBJbERvdEdmOW5XekFPdkI4UnRPSlN5Z1lvMzlTZThLVndwVnl6S1U5RHpZNWxLenc0UmM?oc=5",
+     "date": "2026-12-18T16:18:50Z",
+     "source": "TechPana",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "From chat to plan: Introducing Boards in Ask Brave",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wc2MxSGd1MWVNV2xYbnBtTnR0ZllOeVRzNjVnNllFV25RX1ZTcVgwdnVhTndVTmdsaFIxU2hScG5OS3c4MXVEblJFRVk4ay1VLWc?oc=5",
      "date": "2026-12-17T17:33:09Z",
@@ -3644,7 +3649,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3655,7 +3660,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3673,7 +3678,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7894,
+    "stars": 7895,
     "pushed": "2026-12-20T14:28:37Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3710,10 +3715,6 @@
      "summary": "",
      "lang": "en",
      "also": [
-      {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlU1eC1pcVFWYzhkNUhEdWZaWEpydXE5Z3ZMbTBVYVN0N2s5M1h2Z3JtOTlDenUteldpbnNCVkRENXRZaFlIaktRemJkVzlPT1dtY013YWtnVVduYXFmeWpERXI4c2gwUXNCNE0xN20xMzZXSzNEY2lZazd1c3hXMFgyOGJldw?oc=5"
-      },
       {
        "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
@@ -4071,7 +4072,7 @@
   "cves_critical": 25,
   "news": 91,
   "new": 7,
-  "releases_week": 8
+  "releases_week": 9
  },
  "history": {
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tOFNBWFhYQXZqOXgybnhfa2FTU1h2aU5XdEVjX25wTkdEVTA1R3ZOWk1UNmFVSkNETlEtWkhzNUVtTFRaQnBLLUc1TzY2N2JvSENXVzhHMkVldw?oc=5": "2026-11-04",
@@ -5121,6 +5122,7 @@
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CVllsLUNqOVhHYmZ5UWpoa0hFVmhjNzNZWlVEcmt0ZHVabUJiOTFfbnhNR212N3ItaEplLWdYckFCenlscXY4WnZLLVZPa1lFOWxVUnRxMnFSdVJZYzNfa0ZicUxtV2c1eWVWU0hxNnFtWjdxTUloYlpISQ?oc=5": "2026-12-20",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQkNHZTdmUTlRVC04aXdGMGMzZnRkdlNxa2UtZTFyS0dOc00wYTRXelNRZFhVYWI1M0FOd3c2RG1CRDlQLWtYWWZQTWRKb19veGFFRFMxNmw2aUhxY2ZHbnJRcUxiZ3p1Q1Rld0tFZDAwa3pUMXI1ZmwwZEg0YUFYbnR3?oc=5": "2026-12-20",
   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa285WGp2eGNZRzFQNk1SUnR1T1hRc3NqbTcxcHhkb0NuMEpNbktaUUkwbU5qekNsV3E0ZU1ndUdEMVdkb1YzYWNSMmJnR2tpMjh5anlBYjdDN1hRc19tYWVWTllhLXlkVjFfbFFhZ0xiUFF6SF91R0pWUzBReGVjWlN5SnJKVG1HaW1NR3hxUmNMNThZaEpCT0R3cnpnR0xkNjJBV0tCdmVNREtueFRBb3QxTzdQMG1iMFpwZXZBb2o3WF9TMHR4VDdyaDkyNk4y?oc=5": "2026-12-20",
-  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5": "2026-12-20"
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5": "2026-12-20",
+  "https://github.com/pi-hole/docker-pi-hole/releases/tag/2026.12.0": "2026-12-20"
  }
 }
