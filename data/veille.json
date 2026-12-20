@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T06:37:14Z",
+ "generated_at": "2026-12-20T07:07:13Z",
  "threats": {
   "posts": [
    {
@@ -411,15 +411,6 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations",
-    "url": "https://hackers-arise.com/open-source-intelligence-osint-choosing-the-right-browser-for-your-investigations/",
-    "date": "2026-12-19T16:58:17Z",
-    "source": "Hackers-Arise",
-    "summary": "In this article, I want to talk about browsers that might help you gather information from open sources The post Open-Source Intelligence (OSINT): Choosing the Right Browser for Your Investigations first appeared on…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Challenge Diffusion : plus de 78 000 adresses email en fuite après une cyberattaque",
     "url": "https://www.cyberattaque.org/challenge-diffusion-plus-de-78-000-adresses-email-en-fuite-apres-une-cyberattaque/",
     "date": "2026-12-19T14:43:51Z",
@@ -515,6 +506,15 @@
     "date": "2026-12-19T06:29:11Z",
     "source": "Cyberattaque.org",
     "summary": "Les clients de la célèbre marque allemande de chaussures Birkenstock sont à leur tour concernés par un vol... L’article Birkenstock : les données personnelles et les commandes de ses clients dérobées lors d’une…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Patagonia : les achats de ses clients entre les mains de hackers",
+    "url": "https://www.cyberattaque.org/patagonia-les-achats-de-ses-clients-entre-les-mains-de-hackers/",
+    "date": "2026-12-19T06:09:56Z",
+    "source": "Cyberattaque.org",
+    "summary": "La marque américaine de vêtements et d’équipements outdoor Patagonia rejoint à son tour la liste des entreprises touchées... L’article Patagonia : les achats de ses clients entre les mains de hackers est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -859,7 +859,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24325,
+    "stars": 24326,
     "pushed": "2026-12-20T06:27:04Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1171,7 +1171,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190796,
+    "stars": 190798,
     "pushed": "2026-12-19T20:14:55Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1518,7 +1518,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -1759,6 +1759,10 @@
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPUHI3cmRqN1VkNHpBTm1FWURYTE9Lc2RfaFowOXcxcTlUaXZybFByZUItR2NnNVVlaGVCXzZIRmlRYXFpSmFjSl9ibFNZSnFTVmpMLWViMEc2NEMtRGhkM2VoZmNCaEpjSDRDUXFScy12S2ZBVUE?oc=5"
       },
       {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeDVXcmszbHptT1dZRHgxTktMZi1PR2ltMnlrclNEMDZkUTBvUndMdk5abjFYSGdVR2JMSG10NWxZOFIwUXEyWV9WUEJDWFNOQVpIZzhnQ3hFTnVvQi05Uy04QTlkYlpCai1TVENCV1RVUlBTWWtOYnc2Q3h4RjNpYTE1dVdFMjU4T1FHUWZZYWt5em0xSkM4MlQwWEVjaDdOV0lEYlhPV1NNZXJPNm0ybkhQUTc?oc=5"
+      },
+      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEJSYWxiODVsVDdPejE1akVmdWt1TkVXVTNTa3pjQ1c1eF9jTWRQWlJEVkg3NmhwSXJrMHVYNm0zOE0xTVZ1TW1lMzBYOVRZUEowYVQyX0N6VzU1eV9DMUdnOVg1TmJWQW9LOWZ3cy1jbXh3N1RVSnN2RHVXcEJzdmJCUklOTU9NckdNM0NDTDJaTFpsT2kxS3B6RQ?oc=5"
       },
@@ -1962,7 +1966,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2388,10 +2392,6 @@
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
       },
       {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
-      },
-      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDNFVDBnNXRiUV9oNXhwSWs2RkFDLWNVWGpDQkd5T1R1dWxnaGppbHFlR2IybUFfTG5YaVdkcGgxcVNzeGZvYWN6SDRoQ2hMMWlXeW9PbFB5OWRrcG1lT1VTYUlMSjY0bFdKTUJIb3RqX0kxeVd1QzRBcFJQY0NsSg?oc=5"
       },
@@ -2432,7 +2432,7 @@
      "new": false
     }
    ],
-   "news_count": 29,
+   "news_count": 30,
    "links": [
     {
      "label": "Site officiel",
@@ -3094,10 +3094,6 @@
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
       },
       {
-       "source": "GIGAZINE",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aSk1DYmJvOXZoTDJlUkxQNUEwY3JoQUIxX1ljQ2JLTzhPdW5ib0VocWN3OVJSVXVqaXlmNjF0T2dBbnY2ckxxY2VMbmg5eUhtYXhvcHJrN0o4eHZGQnlnR1NkMng4Yk83eTJYUjZtVmxxMVZUMk5B?oc=5"
-      },
-      {
        "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
       },
@@ -3137,7 +3133,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3300,7 +3296,7 @@
    "repo": "juanfont/headscale",
    "repo_meta": {
     "stars": 47066,
-    "pushed": "2026-12-19T09:44:51Z",
+    "pushed": "2026-12-20T06:57:29Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
    },
@@ -3353,7 +3349,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41192,
+    "stars": 41193,
     "pushed": "2026-12-19T01:25:33Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3587,7 +3583,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24537,
+    "stars": 24538,
     "pushed": "2026-12-19T20:36:38Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3619,18 +3615,12 @@
      "new": false
     },
     {
-     "title": "Brave Now Gives You 20 Free Email Aliases to Stop Sites Linking Your Accounts Together",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01WWxBZG5nRGRqT3ZsV0RrVUVMR21JVXdIUm9YbFhUdkJPSlJ4X0lneUVKSXpseXZqUDI4T1BGSzNHbEFnN1ZYcTJpQUw3dEFuVVV5X3VGMkpFbnA0SjFpc2x6V0Fic01pcU5aQUkwZVp0bUdxM3Bvdzkwbw?oc=5",
-     "date": "2026-12-07T18:17:14Z",
-     "source": "Reclaim The Net",
+     "title": "Brave now gives you 20 free email aliases",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "Brave",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "Brave",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -3682,7 +3672,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7890,
-    "pushed": "2026-12-20T03:26:31Z",
+    "pushed": "2026-12-20T06:51:52Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3973,6 +3963,14 @@
        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tYzlhZ0ZWSUxtVHNTSlBDNEd6UXloQ24wbURobXBzVTFGZDN3Rk9oRGhEd1FlWnBFbGkzSjFMSjFvbWwwa25Rd1FxbWNBM0hxcGJXQjlndmRjM1pZUm10UjhOMHNNUXktQ1UxWFB5R1pJTHU2NHFFb0FsSlM?oc=5"
       },
       {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNVJ0ZGtqSHB2Z3J5dWljMFAya2JPSGlINkZIRGFMZXR1NWNoT1o1bEhza3hOajRCNUdZbzVzeUNvVGdPakg3ME9NTlQzTXZSaE5HVG9vSTd4QWlJTDhyM3hySmZEVjlLYTYyLWtYNUlISlB0cWhVaG5jcVBmaUNTLUx5SThBYUtFT3FUcGxXV0dTTl9MQTRaSGdaSVAtOUhCcFd3R0VNam03ZnA1S2ozOFpFTEVjajZSZUpZbzRDQ1NnelFqUGp0U2o5Qkk4WVMtblF1OFlBWEpMX2NHWngxSU84ZUZzUE1O?oc=5"
+      },
+      {
+       "source": "games.gg",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMDJwc0pVa04zYU93MXlUZ2FqenNkdUw2RlE5N3VJY0JkYUktd3RNMlRGQi12UnptTWdhN2tfZk1CbnJFQkhKTW1zR19tVGVENWFMWmZ1S2ZQUXFyWGtudnVucVRCc08zczZRRHB6Q1ZZRF9pTEM5Z2NsWWJ6SEVtSVN6Y2dCSkhBLUpGVjI5MHJDallVbmZ0eVZSbm1yQkdwOWtuXw?oc=5"
+      },
+      {
        "source": "mobidevices.com",
        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
       },
@@ -4016,7 +4014,7 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
