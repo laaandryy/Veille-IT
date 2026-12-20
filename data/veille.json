@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:37:12Z",
+ "generated_at": "2026-12-20T17:07:13Z",
  "threats": {
   "posts": [
    {
@@ -78,6 +78,16 @@
     "url": "https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I=",
     "france": false,
     "source": "ransomware.live"
+   },
+   {
+    "title": "JMCO Full Festivals",
+    "group": "ven0m",
+    "date": "2026-12-20T00:11:30Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/ven0m",
+    "france": false,
+    "source": "RansomLook"
    },
    {
     "title": "ISCKSA",
@@ -186,17 +196,6 @@
     "sector": "Government & Defense",
     "domain": "fmep.ch",
     "url": "https://www.ransomware.live/id/VmFsYWlzIFN0YXRlIEVtcGxveWVlIFVuaW9uQHZlbjBt",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "JMCO Full Festivals",
-    "group": "ven0m",
-    "date": "2026-12-19T20:36:27Z",
-    "country": "CH",
-    "sector": "Hospitality",
-    "domain": "jm-contactless.ch",
-    "url": "https://www.ransomware.live/id/Sk1DTyBGdWxsIEZlc3RpdmFsc0B2ZW4wbQ==",
     "france": false,
     "source": "ransomware.live"
    },
@@ -328,9 +327,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 171,
+  "week_total": 172,
   "week_capped": false,
-  "sample": 171,
+  "sample": 172,
   "groups": [
    {
     "name": "bavacai",
@@ -341,11 +340,11 @@
     "count": 14
    },
    {
-    "name": "ven0m",
-    "count": 7
+    "name": "2027 dataleaks",
+    "count": 8
    },
    {
-    "name": "2027 dataleaks",
+    "name": "ven0m",
     "count": 7
    },
    {
@@ -1079,7 +1078,7 @@
    "category": "IA locale",
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
-    "stars": 5511,
+    "stars": 5512,
     "pushed": "2026-12-18T22:03:10Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
@@ -1205,7 +1204,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190847,
+    "stars": 190849,
     "pushed": "2026-12-19T20:14:55Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1324,7 +1323,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157397,
+    "stars": 157399,
     "pushed": "2026-12-20T00:22:29Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1467,7 +1466,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72420,
+    "stars": 72421,
     "pushed": "2026-12-18T21:05:18Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1649,17 +1648,17 @@
    "repo_meta": null,
    "releases": [
     {
+     "version": "6.18.70 (longterm)",
+     "tag": "6.18.70",
+     "date": "2026-12-20T16:22:19Z",
+     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.70",
+     "new": true
+    },
+    {
      "version": "7.3.10 (stable)",
      "tag": "7.3.10",
      "date": "2026-12-19T12:52:04Z",
      "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.10",
-     "new": false
-    },
-    {
-     "version": "6.18.69 (longterm)",
-     "tag": "6.18.69",
-     "date": "2026-12-19T12:48:48Z",
-     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.69",
      "new": false
     },
     {
@@ -2003,14 +2002,14 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [
     {
      "status": "cna",
@@ -3115,7 +3114,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3194,7 +3193,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11868,
+    "stars": 11869,
     "pushed": "2026-12-20T15:51:39Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3277,7 +3276,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47085,
+    "stars": 47087,
     "pushed": "2026-12-20T15:28:54Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3308,12 +3307,11 @@
    "news": [
     {
      "title": "Bield - Pour gérer au même endroit vos machines Tailscale ou Headscale",
-     "url": "https://korben.info/bield-tableau-de-bord-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LalNZS2dqckNBdmd1V3BoMjlXaUVuZGZyb0xQb01EM3NvQWQ2VXA5Wk51VC16N0tyZ2hydmNEN3FCWldTOHR4SjM0eVJ5Wm9UMU8yc3BKa1VWaVRLdjRwbTZPMWJSSWs?oc=5",
      "date": "2026-12-20T15:43:49Z",
      "source": "Korben",
-     "summary": "Bield réunit l'état, la santé, le terminal et Docker de vos machines Tailscale ou Headscale. En échange, ses admins ont un shell sur chaque machine qu'il joint en SSH.",
-     "reference": true,
-     "ref_kind": "it",
+     "summary": "",
+     "lang": "fr",
      "new": true
     }
    ],
@@ -3342,8 +3340,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41229,
-    "pushed": "2026-12-20T16:35:01Z",
+    "stars": 41231,
+    "pushed": "2026-12-20T16:52:10Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3414,6 +3412,21 @@
      "source": "tailscale.com",
      "summary": "Plus: Apple TV shortcuts and setup, Linux efficiencies, and iPhone Duo support.",
      "official": true,
+     "new": false
+    },
+    {
+     "title": "Post-quantum key exchange in Tailscale v1.106",
+     "url": "https://tailscale.com/blog/pqc-key-exchange",
+     "date": "2026-12-03T18:00:07Z",
+     "source": "tailscale.com",
+     "summary": "New PQC protection against “harvest now, decrypt later” attacks",
+     "official": true,
+     "also": [
+      {
+       "source": "MLQ.ai",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYjBkLS1PdTFZUmtxWDIwWS1JRWYxbjgzWHZZN1BscWxkT3R0R0twTHZzbXozMUw4Y0MweU9BUGlLX0V2UW5lRm50SWRBQjZwNVI4WHYxVU0tV3RwSDFBMlR1anlOUzZoM0Nfa1BKYUpLRUlnaVUtZGkxRjE1R1lQNW5mc1ZlS3dhNkNIMFR3?oc=5"
+      }
+     ],
      "new": false
     }
    ],
@@ -3712,10 +3725,6 @@
      "also": [
       {
        "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlU1eC1pcVFWYzhkNUhEdWZaWEpydXE5Z3ZMbTBVYVN0N2s5M1h2Z3JtOTlDenUteldpbnNCVkRENXRZaFlIaktRemJkVzlPT1dtY013YWtnVVduYXFmeWpERXI4c2gwUXNCNE0xN20xMzZXSzNEY2lZazd1c3hXMFgyOGJldw?oc=5"
-      },
-      {
-       "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
       }
      ],
@@ -3798,7 +3807,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5056,
+    "stars": 5057,
     "pushed": "2026-12-19T10:11:10Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3953,26 +3962,18 @@
      "lang": "fr",
      "also": [
       {
-       "source": "big-n.fr",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTlhZSXVFM0pfSWNWbDlCZHlNNzVHSlJ5eDJ1YUEzQ3JGMTNEMDk5bDVUVUJrUmp5S0FjMmxrY1NrdEhkVHh1a0c5cnFIZ1BJOC01eEdVLVVjV2I1aTFWQUdrM3pPZ09pQ0NYVU0zWTlMUWczTmllbmVwTXlLZlRRdVZEVFJnTWlkSDkxU0ZHMng?oc=5"
-      },
-      {
        "source": "SpiritGamer",
        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tYzlhZ0ZWSUxtVHNTSlBDNEd6UXloQ24wbURobXBzVTFGZDN3Rk9oRGhEd1FlWnBFbGkzSjFMSjFvbWwwa25Rd1FxbWNBM0hxcGJXQjlndmRjM1pZUm10UjhOMHNNUXktQ1UxWFB5R1pJTHU2NHFFb0FsSlM?oc=5"
       },
       {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlLekNBb0ZGMmFwSlYyUy1yRElZM1NPQ2U0UFVmQ3FUaFR2b3hGMHZabHpQaXJ1cXIzYmRJZUJlRkh4RzFuTE5FQktEcjFvZjhKOExfbUQ3eHc2d1NLbENLZFgwa3o3TVhNQ05Fa01NTW9CUl9jV3FjMG1JZlhjQUYzcw?oc=5"
-      },
-      {
-       "source": "jeu.video",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51Z2hvQ3IyUkZRY1JGcHpPWGxrZkxZTmc5cWN5cTlxRGtTZDdPRVZjM3Q2VkR4SzUtTkxXb29BZXNEclZPMWxJal9UYi13ZFF0ZVFPUktGa1UtR1dsVExmdXV1UnB0UQ?oc=5"
       }
      ],
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -4069,8 +4070,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 25,
-  "news": 90,
-  "new": 8,
+  "news": 91,
+  "new": 9,
   "releases_week": 9
  },
  "history": {
@@ -5124,6 +5125,8 @@
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5": "2026-12-20",
   "https://github.com/pi-hole/docker-pi-hole/releases/tag/2026.12.0": "2026-12-20",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5": "2026-12-20",
-  "https://korben.info/bield-tableau-de-bord-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-20"
+  "https://korben.info/bield-tableau-de-bord-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-20",
+  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.70": "2026-12-20",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LalNZS2dqckNBdmd1V3BoMjlXaUVuZGZyb0xQb01EM3NvQWQ2VXA5Wk51VC16N0tyZ2hydmNEN3FCWldTOHR4SjM0eVJ5Wm9UMU8yc3BKa1VWaVRLdjRwbTZPMWJSSWs?oc=5": "2026-12-20"
  }
 }
