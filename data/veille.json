@@ -1,17 +1,7 @@
 {
- "generated_at": "2026-12-20T02:07:15Z",
+ "generated_at": "2026-12-20T02:37:24Z",
  "threats": {
   "posts": [
-   {
-    "title": "Kimai Valais",
-    "group": "ven0m",
-    "date": "2026-12-20T00:11:24Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/ven0m",
-    "france": false,
-    "source": "RansomLook"
-   },
    {
     "title": "ISCKSA",
     "group": "sanguis",
@@ -51,6 +41,28 @@
     "url": "https://www.ransomlook.io/site/blog?uuid=165bf9cd-449e-4b34-9b81-6987ed41373d",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Brady",
+    "group": "Shiba",
+    "date": "2026-12-19T22:27:06Z",
+    "country": "US",
+    "sector": "Manufacturing",
+    "domain": "bradyid.com",
+    "url": "https://www.ransomware.live/id/QnJhZHlAU2hpYmE=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Kimai Valais",
+    "group": "ven0m",
+    "date": "2026-12-19T22:15:26Z",
+    "country": "CH",
+    "sector": "Other",
+    "domain": "jmco.ch",
+    "url": "https://www.ransomware.live/id/S2ltYWkgVmFsYWlzQHZlbjBt",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "BTEE Airport Leak",
@@ -125,6 +137,16 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/r/5f3c87a264b70d97c81bd05a674ad724296067f9",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "GoJitsu",
+    "group": "emperador",
+    "date": "2026-12-19T16:10:00Z",
+    "country": null,
+    "sector": null,
+    "url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/gojitsu/",
     "france": false,
     "source": "RansomLook"
    },
@@ -293,39 +315,19 @@
     "url": "https://www.ransomlook.io/company/batanaj/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Domcor Health, Safety & Security Inc.",
-    "group": "bavacai",
-    "date": "2026-12-19T11:18:34Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/baravaj/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Dika Account EOOD",
-    "group": "bavacai",
-    "date": "2026-12-19T11:18:33Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/barayaj/",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 179,
+  "week_total": 177,
   "week_capped": false,
-  "sample": 179,
+  "sample": 177,
   "groups": [
    {
     "name": "bavacai",
-    "count": 70
+    "count": 68
    },
    {
     "name": "2027 dataleaks",
-    "count": 21
+    "count": 19
    },
    {
     "name": "medusalocker",
@@ -340,16 +342,16 @@
     "count": 6
    },
    {
+    "name": "emperador",
+    "count": 5
+   },
+   {
     "name": "metaencryptor",
     "count": 5
    },
    {
     "name": "rhysida",
     "count": 5
-   },
-   {
-    "name": "endzone",
-    "count": 4
    }
   ],
   "france": [],
@@ -835,8 +837,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24322,
-    "pushed": "2026-12-20T01:20:24Z",
+    "stars": 24324,
+    "pushed": "2026-12-20T02:22:41Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1030,7 +1032,7 @@
    "category": "IA locale",
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
-    "stars": 5507,
+    "stars": 5509,
     "pushed": "2026-12-18T22:03:10Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
@@ -1147,7 +1149,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190780,
+    "stars": 190781,
     "pushed": "2026-12-19T20:14:55Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1409,7 +1411,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72412,
+    "stars": 72413,
     "pushed": "2026-12-18T21:05:18Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -3125,26 +3127,11 @@
     }
    ],
    "new_count": 0,
-   "cves": [
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-133413",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133413",
-     "date": "2026-11-20T02:17:17Z",
-     "severity": "MEDIUM",
-     "score": 4.6,
-     "exploited": false,
-     "summary": "A vulnerability was detected in smartalock wireguard-lwip up to cfba91666590e86bd67842c71cedf9a423be823a. This affects the function wireguard_generate_unique_index of the file src/wireguard.c of the component Session Index Allocator. The manipulation of the…",
-     "new": false,
-     "epss": 0.00154,
-     "percentile": 0.04543
-    }
-   ],
-   "cve_total": 1,
+   "cves": [],
+   "cve_total": 0,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 1,
+   "cves_cna": 0,
    "kev": []
   },
   {
@@ -3294,7 +3281,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47060,
+    "stars": 47061,
     "pushed": "2026-12-19T09:44:51Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3697,6 +3684,15 @@
    ],
    "news": [
     {
+     "title": "Mullvad Announces End of Public Encrypted DNS Service, Will Support Quad9 Instead",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5",
+     "date": "2026-12-17T08:00:00Z",
+     "source": "TechRitual",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "Mullvad VPN App Removes the OpenVPN Tunnel Protocol",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93NERnRV83ZGd1VklKd3d2bmRlUG9sNUpFV1JNSTN4OWdXLXhGc0ZzMXVOOUtXTjcyVTVzZFJWUzB6Z0ZncHZyZjBsSmVLeGFucFVTdE81UGFMZ21Qd0NJVkpsTXpZWkw1NjRXTWIzYmNpV2Np?oc=5",
      "date": "2026-12-16T08:00:00Z",
@@ -3715,7 +3711,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3726,7 +3722,7 @@
      "url": "https://github.com/mullvad/mullvadvpn-app"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [
     {
      "status": "cna",
@@ -4082,14 +4078,14 @@
  ],
  "stats": {
   "technologies": 29,
-  "cves": 39,
+  "cves": 38,
   "to_update": 1,
   "eol_ended": 0,
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 85,
-  "new": 1,
+  "news": 86,
+  "new": 2,
   "releases_week": 8
  },
  "history": {
@@ -5131,6 +5127,7 @@
   "https://github.com/ollama/ollama/releases/tag/v0.40.25": "2026-12-19",
   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQllfTkcyT01WWGpuUTJDNHhrbDdvYTc0azZtSUE5YkdNdUFKaERWQXloM3VFZnJBYTBfbDllakdiTEc3Tzg2aDdmczZmLXlGS25TUWtvbE5IWlhKRXlWVy1MSzNwcHd6UHlMTTIyQklUaDMxVXhSWFhFUEUzb3lIX1FzV1pyOGZENDNZb2ZoLUhCRlBSZElnZHJFcFZ2RExtcEJDVTNGSkkyaDJtQVpuVHQ0a2RpdjU4RHRSMEZqWVJ6azRoMmV6eDExMVhNZWs?oc=5": "2026-12-19",
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMFJ1emRaeDVudXZHMzM4LWRIb0pTeDVCRGtXdVBrS0NJRE5pNllpRk1lZXVqWEpES1l1Z0dtc2k5S0JDODRmSk9jYUtvVmJSVzFjWkVVYWdhZw?oc=5": "2026-12-19",
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE93NERnRV83ZGd1VklKd3d2bmRlUG9sNUpFV1JNSTN4OWdXLXhGc0ZzMXVOOUtXTjcyVTVzZFJWUzB6Z0ZncHZyZjBsSmVLeGFucFVTdE81UGFMZ21Qd0NJVkpsTXpZWkw1NjRXTWIzYmNpV2Np?oc=5": "2026-12-20"
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE93NERnRV83ZGd1VklKd3d2bmRlUG9sNUpFV1JNSTN4OWdXLXhGc0ZzMXVOOUtXTjcyVTVzZFJWUzB6Z0ZncHZyZjBsSmVLeGFucFVTdE81UGFMZ21Qd0NJVkpsTXpZWkw1NjRXTWIzYmNpV2Np?oc=5": "2026-12-20",
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5": "2026-12-20"
  }
 }
