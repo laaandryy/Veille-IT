@@ -1,7 +1,18 @@
 {
- "generated_at": "2026-12-20T22:07:13Z",
+ "generated_at": "2026-12-20T22:37:12Z",
  "threats": {
   "posts": [
+   {
+    "title": "Nan Jen Natural Gas Co., Ltd",
+    "group": "Wallstreet",
+    "date": "2026-12-20T18:29:40Z",
+    "country": "TW",
+    "sector": "Energy & Utilities",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/TmFuIEplbiBOYXR1cmFsIEdhcyBDby4sIEx0ZEBXYWxsc3RyZWV0",
+    "france": false,
+    "source": "ransomware.live"
+   },
    {
     "title": "Auto Contrôle Savoyard",
     "group": "Alduin",
@@ -318,17 +329,6 @@
     "url": "https://www.ransomware.live/id/Q2Vuc0B2ZW4wbQ==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Industrial Louvers, Inc.",
-    "group": "Barracuda",
-    "date": "2026-12-19T13:20:46Z",
-    "country": "US",
-    "sector": "Manufacturing",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/SW5kdXN0cmlhbCBMb3V2ZXJzLCBJbmMuQEJhcnJhY3VkYQ==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 173,
@@ -352,16 +352,16 @@
     "count": 7
    },
    {
-    "name": "qilin",
-    "count": 5
-   },
-   {
     "name": "emperador",
     "count": 5
    },
    {
     "name": "metaencryptor",
     "count": 5
+   },
+   {
+    "name": "qilin",
+    "count": 4
    },
    {
     "name": "barracuda",
@@ -903,7 +903,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24344,
-    "pushed": "2026-12-20T21:22:39Z",
+    "pushed": "2026-12-20T22:21:35Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1223,7 +1223,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190866,
+    "stars": 190867,
     "pushed": "2026-12-20T21:35:01Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1343,7 +1343,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157401,
-    "pushed": "2026-12-20T21:16:47Z",
+    "pushed": "2026-12-20T22:12:47Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1485,7 +1485,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72423,
+    "stars": 72424,
     "pushed": "2026-12-18T21:05:18Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1561,7 +1561,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -1947,6 +1947,10 @@
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVk9OckRiSkVsVDNYUzNKbWdERkh5NFppY3MxMTNvUC0yVlU4ZnFWek1WekQxQlBfaFlXNS1zc1ViQzlUNnVwSFdTX2FKejU0T1V3WUZTRXd2UUFJRnNKdVhfTkt4NnY3bzZIOVc4SmJVVFFHS09xbjBKN2RZMV80dFB5Q1NuZFU?oc=5"
       },
       {
+       "source": "GoodTechInfo",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mSmItU3BkVnFTU3VVaGNrWXZ5VUdvR1N4QTNLZVRSZ3ZsbERMYXFkV2dCb1JFbjgwUUpqTkVUMkYtb2NwX1hTQTV3SHVMcFlkdThyQkdaS0E0NWtBamEteDNfWWtVUGstOTFxb094Qmo1dk40?oc=5"
+      },
+      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZjV2cjVZdGF2VFJod1hlNVpNUFREUFNTWjJEckFnYXRSSkpMdFNWdVhZX2dmYWhlY09MaFB4ZFdjWEFIV0VHLXNpRldZMzJfUjhRVjN0YlU3bmJHUmN4YWRFZ09yZ3pH?oc=5"
       },
@@ -2065,7 +2069,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -2308,7 +2312,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -3343,7 +3347,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47096,
+    "stars": 47098,
     "pushed": "2026-12-20T20:50:23Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3413,7 +3417,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41241,
+    "stars": 41244,
     "pushed": "2026-12-20T16:52:10Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3754,7 +3758,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7905,
-    "pushed": "2026-12-20T21:04:26Z",
+    "pushed": "2026-12-20T22:36:01Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3790,6 +3794,10 @@
      "summary": "",
      "lang": "en",
      "also": [
+      {
+       "source": "TechRitual",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlU1eC1pcVFWYzhkNUhEdWZaWEpydXE5Z3ZMbTBVYVN0N2s5M1h2Z3JtOTlDenUteldpbnNCVkRENXRZaFlIaktRemJkVzlPT1dtY013YWtnVVduYXFmeWpERXI4c2gwUXNCNE0xN20xMzZXSzNEY2lZazd1c3hXMFgyOGJldw?oc=5"
+      },
       {
        "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
@@ -3874,7 +3882,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5060,
+    "stars": 5061,
     "pushed": "2026-12-19T10:11:10Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3905,9 +3913,9 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOZ2o1Wm5KMUVkbTl3SENQUl9wUFBpSXhIRkV2ZVNXQ1UtNEprTW1mVjVxd2xCQUNGcXFiU09xUVJ5MzdmOC1TNk5hOFZHMXdRWWNUTjVQc0hoNkZYX0YtMGdWdjRvcVJtVVJxOXFkaGFNZ2hVZy1fSTdna1llZEFpQ0pWdjg0TDc3QUZ4RXhYamF2NGFzQzNNTmJ2NlZaVlVjSVk3MFhnQVdHaTNfNDhwUldoNUJZNnV0U3hTZlNNUnRRUGdWXy0ycE9mNWZyREFoUFRoTXZrTUdyb0FsZ0ZWakJRTVd4OEJ6dTlCXy1fYUZJRFg5ZWI3WXF5OF9EcUt4OFZmSmhyY291NEJYNkxGSUFjeTJhVV9YTjE2OTBOSE93N0E0cVRHQWd4X1pFWXZTSS03RzR2RHDSAbgCQVVfeXFMTmdqNVpuSjFFZG05d0hDUFJfcFBQaUl4SEZFdmVTV0NVLTRKa01tZlY1cXdsQkFDRnFxYlNPcVFSeTM3ZjgtUzZOYThWRzF3UVljVE41UHNIaDZGWF9GLTBnVnY0b3FSbVVScTlxZGhhTWdoVWctX0k3Z2tZZWRBaUNKVnY4NEw3N0FGeEV4WGphdjRhc0MzTU5idjZWWlZVY0lZNzBYZ0FXR2kzXzQ4cFJXaDVCWTZ1dFN4U2ZTTVJ0UVBnVl8tMnBPZjVmckRBaFBUaE12a01Hcm9BbGdGVmpCUU1XeDhCenU5Ql8tX2FGSURYOWViN1lxeThfRHFLeDhWZkpocmNvdTRCWDZMRklBY3kyYVVfWE4xNjkwTkhPdzdBNHFUR0FneF9aRVl2U0ktN0c0dkRw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPWl9GM1IzTWwtSWZOSzNYN1FZb3JVU3BVR3NjSGxFeUd4bENKOWFiSGFKbEZRQmh1Ykc5RTdoNHdRVWNJOGlzdXlZekpDMTN1dWczMmJfbzYzRWtDNUwxWDdka0pfYVAxc1hfeDVtX0ljVUVscko5bDdQMzdDNV9fTGVDU2N5Xy05Q2sxNDFHN1hmMVdDYjBGOS1MbkM4akVMdHNmUER1bHFXeVRkanZJQWhpR1RzbHZCZ2MyOXV5Mm1JYk93M2xUZkZUcUlseFllUDRITjZmSkFXeDczbFh2QVgzeE1RSjNRbmJMUzZ0X2lzSVZXUkQ0Q2JWajNZeU1nbUszVmk5UWVfRDJFOXBmb0VydkZxSmgwMzc0dmZpNEgwUUFoTFljaEhNRmVGcjNBdldhWE93?oc=5",
      "date": "2026-12-19T03:10:03Z",
-     "source": "Santa Maria Times",
+     "source": "Banning Record Gazette",
      "summary": "",
      "lang": "en",
      "new": false
