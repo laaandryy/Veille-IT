@@ -1,7 +1,18 @@
 {
- "generated_at": "2026-12-20T10:07:14Z",
+ "generated_at": "2026-12-20T10:37:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "Bolttech",
+    "group": "Syntax",
+    "date": "2026-12-20T06:30:15Z",
+    "country": "SG",
+    "sector": "Financial Services",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4",
+    "france": false,
+    "source": "ransomware.live"
+   },
    {
     "title": "MC Real Estate Investments",
     "group": "Panzer",
@@ -18,8 +29,8 @@
     "group": "emperador",
     "date": "2026-12-20T02:22:51Z",
     "country": null,
-    "sector": "Technology",
-    "domain": "",
+    "sector": "Transportation",
+    "domain": "gojitsu.com",
     "url": "https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I=",
     "france": false,
     "source": "ransomware.live"
@@ -311,16 +322,6 @@
     "url": "https://www.ransomlook.io/company/bamatah/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Thermo Group, C.A.",
-    "group": "bavacai",
-    "date": "2026-12-19T11:18:36Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/bataaab/",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 172,
@@ -337,7 +338,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 13
+    "count": 12
    },
    {
     "name": "ven0m",
@@ -786,6 +787,10 @@
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVY1TFJ6Y0thYXR4eklySDFjQ253SklxNDBzZTdyZUJHQWQwZlVMdUdvbS1waWsyS1RidkFnWTRHWXhVVzZXWEdkWlFaRGNmQWdueW90bWhxZTllM0tYR2l5TTgyYjRoUG43bi1LRGhleXFhT0hlaURDdU4zUEpsWUt5ZF93aFc0ME9kVjdWOUdGSUhrSXFjYmdObjRpYXhmaTBXYTlMLWJQaWFocldFRzVDQlNKRmw2aEpyQXF1dw?oc=5"
       },
       {
+       "source": "MacGeneration",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3EyeHBlMnVsX1Z2U2NMb0hWZWdYcG43VHo5bDVlTFd4SXQtNmNSMGc2eVVMSmFpblBlT2FKM29JMDdLd1dDVlU0aUFFRDQ3QkhnS3ZRUV9kRDgwRXFKbWlqUko0S24ySk1YWWozRDh2Ty1kSEExdGVVdjFtOWVSNDNRQkxxcTlrVC1KM3NQT21xS3hRTFJla3M0UExWaVdTdWNtTDdndlpybjNDb1ZRLXMzZXZELXNx?oc=5"
+      },
+      {
        "source": "fr.qz.com",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5"
       },
@@ -870,7 +875,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24327,
-    "pushed": "2026-12-20T09:20:56Z",
+    "pushed": "2026-12-20T10:20:47Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1072,6 +1077,15 @@
    "releases": [],
    "news": [
     {
+     "title": "LM Studio relie Bionic 1.2.4 aux services Google",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHhyWXVsRzhLVXh2aFF4Q0ZLUE5uQnFOc3l4ajEyWVFlVUZHWDhlM3pJZVZJdE9yWFRMR3MwRHl5QUdnbXpkamdRVVdJS0ZrTVI5cUR1WGZxWUdoZEVtazNWck1UekZLdTFZNEttVlB4OVh4clN4Vm9ndEY5QlZIbTBJWU1XUQ?oc=5",
+     "date": "2026-12-03T23:04:54Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWgzMTBuR2FtTGdnYXdQWEF0cHVibDZwMm85ZFBMamoyckRERUFrUTZKWjgyMU1nZVRpMHpwSFJBYUJVQ1VaWTN5aFRJdFpVLUZ5NEc3dEtld3VaSW5MUUx0V09ZdEpFWGRYSXU5MlJEMEVXN214MW43SExHRVF5c0x6eXlac1RjVUZfbmpkWDBTNmJ2Ny1ieTdYNzlsclFsa2VLeUpIMGhVell0c3otNA?oc=5",
      "date": "2026-11-22T08:00:00Z",
@@ -1081,7 +1095,7 @@
      "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1443,7 +1457,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72420,
+    "stars": 72419,
     "pushed": "2026-12-18T21:05:18Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1980,7 +1994,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2382,6 +2396,10 @@
        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
       },
       {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzJyVnpldFNzUmZVWWFXS0VUNWJpRnJDNDJQeV9JT0p2dkFjN29Xb28yS19PUHBTdmJweW01U05sWk1oTTdFNk9XWWgzcHNtTGdmOG9DaEZiTEljUmkxcXZEaDNQdkZyR21LY1BfX1R1TDJibm9UUmZkeEJuaEhRUWJHQWFzSkEwcURZc3FxVU4wWEloN3ZxUl9n?oc=5"
+      },
+      {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkdYV3NIWWtsbW04QnNKOWNXaEJxT0NRZ2MxZXFPc2xkelJvN0JqRDRReHdNa1hGTExxU3ExdlB0UG5qMk5UMjF3TUFBMjZpQVhnVjhNY3o5OU9aY0hKSTVKaHVhaGNpSzRDZDZxNUlCMXNTTDcwTV9kOFAtODdfd1VOMkVueGdfU2c?oc=5"
       },
@@ -2404,6 +2422,10 @@
       {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
+      },
+      {
+       "source": "Foro3D",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSXdiajgtWkFOTVJmdG52c1dGamY2MWFmSHpwWk16a3FCQ0JoZjJwaHNsek9qdll6dTNrWmFXX2tzS05FaWhUdWRQQWtvQy10V0RROGFKdHI4bjRNMno0RURlWkxxeXFJRkpkWUtWRnFhU3B2VjhGT18xOFdiaFpxRzhUMkZQQm0ya3JydENweGxVNk5OdnZsWEtHX29IOEZzcmFiVW5RVjhCek4tXzlpV3pn?oc=5"
       },
       {
        "source": "NeoTeo",
@@ -3143,7 +3165,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3593,7 +3615,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24542,
+    "stars": 24543,
     "pushed": "2026-12-19T20:36:38Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3616,6 +3638,24 @@
    ],
    "news": [
     {
+     "title": "New York Times and others file lawsuit against Brave web browser over content scraping allegations",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90Vko5a3E0dklUY0cwUjlMSnRwTHRGN3BMd2pHX3ZrZ2xPZWp1a3F0dEZYZFZMeE05enhNalU5YjBJbERvdEdmOW5XekFPdkI4UnRPSlN5Z1lvMzlTZThLVndwVnl6S1U5RHpZNWxLenc0UmM?oc=5",
+     "date": "2026-12-18T16:18:50Z",
+     "source": "TechPana",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
+     "title": "From chat to plan: Introducing Boards in Ask Brave",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wc2MxSGd1MWVNV2xYbnBtTnR0ZllOeVRzNjVnNllFV25RX1ZTcVgwdnVhTndVTmdsaFIxU2hScG5OS3c4MXVEblJFRVk4ay1VLWc?oc=5",
+     "date": "2026-12-17T17:33:09Z",
+     "source": "Brave",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Retrait de médias de l’index Brave Search : quatre journaux américains introuvables",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlFYTzNTMVY4UXA0cVB0REhiMEpydTVjSjJKYXktcmhDeHFxZVdCUmFHUm4xN3VXbXdIa0FTb0FxOUppVi1JSUFCZVpSTVhNOHBVbUR6RFh1ODN5ZExWekZjVm5lbi1EdWRuOGtJVk13YWM0VnJCMHB0ZHFmU2RHMFREUXJsOFhZZjJrVWlKT1NqUGpmWlZ2NVFRS2VSMU1yYXkyd0ZjdmoxNXc?oc=5",
      "date": "2026-12-08T08:00:00Z",
@@ -3625,12 +3665,18 @@
      "new": false
     },
     {
-     "title": "Brave now gives you 20 free email aliases",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "Brave",
+     "title": "Brave Now Gives You 20 Free Email Aliases to Stop Sites Linking Your Accounts Together",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01WWxBZG5nRGRqT3ZsV0RrVUVMR21JVXdIUm9YbFhUdkJPSlJ4X0lneUVKSXpseXZqUDI4T1BGSzNHbEFnN1ZYcTJpQUw3dEFuVVV5X3VGMkpFbnA0SjFpc2x6V0Fic01pcU5aQUkwZVp0bUdxM3Bvdzkwbw?oc=5",
+     "date": "2026-12-07T18:17:14Z",
+     "source": "Reclaim The Net",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "Brave",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -3652,7 +3698,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3663,7 +3709,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3718,10 +3764,6 @@
      "summary": "",
      "lang": "en",
      "also": [
-      {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlU1eC1pcVFWYzhkNUhEdWZaWEpydXE5Z3ZMbTBVYVN0N2s5M1h2Z3JtOTlDenUteldpbnNCVkRENXRZaFlIaktRemJkVzlPT1dtY013YWtnVVduYXFmeWpERXI4c2gwUXNCNE0xN20xMzZXSzNEY2lZazd1c3hXMFgyOGJldw?oc=5"
-      },
       {
        "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
@@ -3984,7 +4026,7 @@
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -4081,8 +4123,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 25,
-  "news": 88,
-  "new": 4,
+  "news": 91,
+  "new": 5,
   "releases_week": 8
  },
  "history": {
