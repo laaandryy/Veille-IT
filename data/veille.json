@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-21T23:07:13Z",
+ "generated_at": "2026-12-21T23:37:15Z",
  "threats": {
   "posts": [
+   {
+    "title": "ITS InfoCom",
+    "group": "qilin",
+    "date": "2026-12-22T00:20:35Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=2f850136-8c6d-49ba-b03e-1d70482e4c9d",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Ravi Autos Sundar (Pvt) Ltd",
     "group": "space bears",
@@ -123,14 +133,26 @@
     "source": "RansomLook"
    },
    {
-    "title": "ClaimLion Law",
-    "group": "rhysida",
-    "date": "2026-12-21T20:19:02Z",
-    "country": null,
-    "sector": null,
-    "url": "archive.php?company=352",
+    "title": "Spring Run Golf Club",
+    "group": "Aoqin",
+    "date": "2026-12-21T19:21:31Z",
+    "country": "US",
+    "sector": "Hospitality",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/U3ByaW5nIFJ1biBHb2xmIENsdWJAQW9xaW4=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
+   },
+   {
+    "title": "AHCC",
+    "group": "Aoqin",
+    "date": "2026-12-21T19:20:56Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/QUhDQ0BBb3Fpbg==",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Huber-Recht",
@@ -141,6 +163,17 @@
     "url": "http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/companies/98/huber-recht",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "ClaimLion Law",
+    "group": "rhysida",
+    "date": "2026-12-21T19:16:10Z",
+    "country": null,
+    "sector": "Professional Services",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Q2xhaW1MaW9uIExhd0ByaHlzaWRh",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "polo.works",
@@ -282,39 +315,6 @@
     "url": "https://www.ransomlook.io/group/payoutsking",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Huber-Recht",
-    "group": "spacebears",
-    "date": "2026-12-21T18:22:08Z",
-    "country": "DE",
-    "sector": "Professional Services",
-    "domain": "www.huber-recht.com",
-    "url": "https://www.ransomware.live/id/SHViZXItUmVjaHRAc3BhY2ViZWFycw==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "bureauplattner.com",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-21T17:57:07Z",
-    "country": "CH",
-    "sector": "Professional Services",
-    "domain": "bureauplattner.com",
-    "url": "https://www.ransomware.live/id/YnVyZWF1cGxhdHRuZXIuY29tQDIwMjcgRGF0YWxlYWtz",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "craigsip.com",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-21T17:56:34Z",
-    "country": "US",
-    "sector": "Not Found",
-    "domain": "craigsip.com",
-    "url": "https://www.ransomware.live/id/Y3JhaWdzaXAuY29tQDIwMjcgRGF0YWxlYWtz",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 127,
@@ -330,12 +330,16 @@
     "count": 20
    },
    {
-    "name": "rhysida",
+    "name": "ven0m",
     "count": 7
    },
    {
-    "name": "ven0m",
-    "count": 7
+    "name": "rhysida",
+    "count": 6
+   },
+   {
+    "name": "qilin",
+    "count": 5
    },
    {
     "name": "dark project",
@@ -343,10 +347,6 @@
    },
    {
     "name": "space bears",
-    "count": 4
-   },
-   {
-    "name": "qilin",
     "count": 4
    },
    {
@@ -884,8 +884,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24379,
-    "pushed": "2026-12-21T22:21:29Z",
+    "stars": 24380,
+    "pushed": "2026-12-21T23:21:04Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1217,8 +1217,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190967,
-    "pushed": "2026-12-21T23:03:55Z",
+    "stars": 190969,
+    "pushed": "2026-12-21T23:32:44Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1342,7 +1342,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157414,
+    "stars": 157415,
     "pushed": "2026-12-21T22:50:07Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1714,10 +1714,6 @@
       {
        "source": "Adafruit",
        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaVRmRUpUSlFkb3k2TXhTVDlIaWNOTFh5WjkzQ2JHRVNLaGc5dWJFSHBLZl9ZWFdpMk93WmM2OGFXSEFUWnNSNUJCYUhkSmU4MW1hbTFSczFMWXBIalE1Y2RERGtPa0tfaWFiaXB5MndONVpSN29hME5jN1VlWXN1c0lYVXpjS0gta3JJNUFCa1pxRnhjN1NDVVZ0Y05LWmVBc1BzdWRFV28xaU9WOEZ6Q3ZlcEhuN3VRS0pvQ2pjTnh3VzRFdDZMRQ?oc=5"
-      },
-      {
-       "source": "GamingOnLinux",
-       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRXdLbTdrMFUwdW9Sc3dEWlV4TWJhc3BjWFh0MlExQWV0amduZnRidXJlMV84QzFfWDFvUjA0eW8wTW5zM2h3cGkxelZkYmdlc0E3THpzS2F6MVppZVVkb1BrWlFIbEdVMWcxSEJJRlNnRml4WTJyOUtxVzAtNjhYdDdQMVVjLV80NFVkSTdiR1NiUF90RFczdmxTcllOMF9LQjFvalZnaDRHQkRqcWtTYnh0ME1MUDZVUjVnYS1sSHZ2ajdicTBFUllzRFhZMmxaeTF5LUNrSU8?oc=5"
       },
       {
        "source": "9to5Linux",
@@ -2434,7 +2430,7 @@
      "new": false
     }
    ],
-   "news_count": 32,
+   "news_count": 33,
    "links": [
     {
      "label": "Site officiel",
@@ -3341,7 +3337,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47157,
+    "stars": 47159,
     "pushed": "2026-12-21T15:12:11Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3411,7 +3407,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41351,
+    "stars": 41352,
     "pushed": "2026-12-21T23:05:16Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3760,7 +3756,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7927,
+    "stars": 7928,
     "pushed": "2026-12-21T21:44:56Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3790,17 +3786,13 @@
    ],
    "news": [
     {
-     "title": "Un rapport d'audit de sécurité des services de paiement et de compte de Mullvad révèle cinq problèmes liés à la sécurité",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PYjItM3p6OUlrTEZrWnJ0ODBQZUZLQXNIWHdiemNUb19OdGxLOVA1empQS1VYWWJKVW9GTmdlbGRZMWNYSldyQ05ISmdmOUEzcmFGYzVDWE1yXzQ0cGVLVm02YUJmMTBTM0E?oc=5",
-     "date": "2026-12-17T11:49:19Z",
+     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
+     "date": "2026-12-17T08:00:00Z",
      "source": "TechRitual",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "also": [
-      {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5"
-      },
       {
        "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlU1eC1pcVFWYzhkNUhEdWZaWEpydXE5Z3ZMbTBVYVN0N2s5M1h2Z3JtOTlDenUteldpbnNCVkRENXRZaFlIaktRemJkVzlPT1dtY013YWtnVVduYXFmeWpERXI4c2gwUXNCNE0xN20xMzZXSzNEY2lZazd1c3hXMFgyOGJldw?oc=5"
@@ -3810,7 +3802,7 @@
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Mullvad VPN App Removes the OpenVPN Tunnel Protocol",
@@ -3842,7 +3834,7 @@
      "url": "https://github.com/mullvad/mullvadvpn-app"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -4151,7 +4143,7 @@
   "exploited": 2,
   "cves_critical": 25,
   "news": 99,
-  "new": 13,
+  "new": 12,
   "releases_week": 10
  },
  "history": {
