@@ -1,7 +1,18 @@
 {
- "generated_at": "2026-12-21T06:07:14Z",
+ "generated_at": "2026-12-21T06:37:15Z",
  "threats": {
   "posts": [
+   {
+    "title": "Clickbus & Hospital Albert Einstein",
+    "group": "Whitearmor",
+    "date": "2026-12-21T02:31:23Z",
+    "country": "BR",
+    "sector": "Healthcare",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Q2xpY2tidXMgJiBIb3NwaXRhbCBBbGJlcnQgRWluc3RlaW5AV2hpdGVhcm1vcg==",
+    "france": false,
+    "source": "ransomware.live"
+   },
    {
     "title": "newbern",
     "group": "Black X",
@@ -318,17 +329,6 @@
     "sector": "Energy & Utilities",
     "domain": "www.greateraugustautilitydistrict.org",
     "url": "https://www.ransomware.live/id/R3JlYXRlciBBdWd1c3RhIFV0aWxpdHkgRGlzdHJpY3RAcWlsaW4=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "First Community Credit Union",
-    "group": "rhysida",
-    "date": "2026-12-20T14:19:16Z",
-    "country": "US",
-    "sector": "Financial Services",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/Rmlyc3QgQ29tbXVuaXR5IENyZWRpdCBVbmlvbkByaHlzaWRh",
     "france": false,
     "source": "ransomware.live"
    }
@@ -904,8 +904,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24356,
-    "pushed": "2026-12-21T05:23:15Z",
+    "stars": 24357,
+    "pushed": "2026-12-21T06:37:14Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1228,7 +1228,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190905,
+    "stars": 190907,
     "pushed": "2026-12-21T04:34:54Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1347,7 +1347,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157404,
+    "stars": 157405,
     "pushed": "2026-12-21T02:11:17Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1672,6 +1672,13 @@
    "repo_meta": null,
    "releases": [
     {
+     "version": "7.4 (mainline)",
+     "tag": "7.4",
+     "date": "2026-12-20T20:38:16Z",
+     "url": "https://www.kernel.org",
+     "new": false
+    },
+    {
      "version": "6.18.70 (longterm)",
      "tag": "6.18.70",
      "date": "2026-12-20T16:22:19Z",
@@ -1683,13 +1690,6 @@
      "tag": "7.3.10",
      "date": "2026-12-19T12:52:04Z",
      "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.10",
-     "new": false
-    },
-    {
-     "version": "6.12.123 (longterm)",
-     "tag": "6.12.123",
-     "date": "2026-12-19T12:46:16Z",
-     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.123",
      "new": false
     }
    ],
@@ -2026,7 +2026,7 @@
      "new": false
     }
    ],
-   "news_count": 30,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2474,18 +2474,12 @@
      "new": false
     },
     {
-     "title": "Alpine Linux autorise les contributions assistées par IA",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2JsZFpmYXUzMFBXM3VvN1RPYkd6dnd3QmxCaVhMMFV5Wng5SU5EM2VMREFIUVZyOGhfUUY4NG1TSTZVVF9DdTZnUTNLMDVlWlE2a3dCNUtIRzFvTmh4eU9QNGFtdGZ5aTdwcTJkdnJUZjA2RTVESUYta2M3T2xab0R3UkgyVjNSbmY0bUMyNFo?oc=5",
-     "date": "2026-12-08T13:21:08Z",
-     "source": "Brief IA",
+     "title": "Alpine Linux gives the all clear for AI-assisted code",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5",
+     "date": "2026-12-08T08:00:00Z",
+     "source": "The Register",
      "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5"
-      }
-     ],
+     "lang": "en",
      "new": false
     },
     {
@@ -2708,7 +2702,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9573,
+    "stars": 9574,
     "pushed": "2026-12-20T12:12:06Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -3295,7 +3289,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47110,
+    "stars": 47111,
     "pushed": "2026-12-21T04:29:33Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3365,7 +3359,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41275,
+    "stars": 41277,
     "pushed": "2026-12-21T05:25:31Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3640,15 +3634,6 @@
      "new": false
     },
     {
-     "title": "Brave, le Navigateur Web le Plus Rapide, Sécurisé et Anonyme au Monde ?",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUk4wM1pYRUwtUk1mazNNaTMxeVlpejdQMUJHNnRhcTljWWdsX2xOMnR1UzVqOVlvU3hFdllpYUVOS2Q3NHg4enhtY3ZiVDhBUWwyQVAzdm4zNUhUMzVOVTBvSzgzc3lsTUdTWEV0bGQ?oc=5",
-     "date": "2026-12-18T12:32:00Z",
-     "source": "LEPTIDIGITAL",
-     "summary": "",
-     "lang": "fr",
-     "new": true
-    },
-    {
      "title": "From chat to plan: Introducing Boards in Ask Brave",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wc2MxSGd1MWVNV2xYbnBtTnR0ZllOeVRzNjVnNllFV25RX1ZTcVgwdnVhTndVTmdsaFIxU2hScG5OS3c4MXVEblJFRVk4ay1VLWc?oc=5",
      "date": "2026-12-17T17:33:09Z",
@@ -3683,9 +3668,18 @@
      "summary": "",
      "lang": "en",
      "new": false
+    },
+    {
+     "title": "What is Basic Attention Token (BAT)? | Brave's BAT Guide",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdHhBb0ppX2I4cW1rWmRnMVZhejdGaC1UUXNHWUhGVmdHR1hSN01MWlQ5d2xLTW5rV3ZMQTRUQVpqSGR4X2hFYVFjUFlxcHBJcGt3SVZZdXhyYThDLVBQaTBTZW5sUGZjbWtaZG81RlhLMXZhVWtiRjlqdUExRlV4S2dBLW5YdldDTk1Yb1gtQkhXaWNONjlWZXpXUGJGZ0Nla25VRA?oc=5",
+     "date": "2026-11-22T08:00:00Z",
+     "source": "Bitcoin.com",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3696,7 +3690,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3715,7 +3709,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7909,
-    "pushed": "2026-12-21T05:40:21Z",
+    "pushed": "2026-12-21T06:33:03Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -4017,7 +4011,7 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -4115,7 +4109,7 @@
   "exploited": 2,
   "cves_critical": 25,
   "news": 94,
-  "new": 2,
+  "new": 1,
   "releases_week": 9
  },
  "history": {
