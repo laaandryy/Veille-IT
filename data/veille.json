@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:37:17Z",
+ "generated_at": "2026-12-21T20:07:15Z",
  "threats": {
   "posts": [
    {
@@ -233,46 +233,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "Palomar Technologies",
-    "group": "global secret group",
-    "date": "2026-12-21T17:18:25Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/project/vUJ2y2L46RNBfWFe/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "apdglobal.com",
-    "group": "2027 dataleaks",
-    "date": "2026-12-21T17:18:17Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/leak/apdglobalcom/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "aspect-studios.com",
-    "group": "2027 dataleaks",
-    "date": "2026-12-21T17:18:16Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/leak/aspect-studioscom/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "avancecro.com",
-    "group": "2027 dataleaks",
-    "date": "2026-12-21T17:18:15Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/leak/avancecrocom/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "bureauplattner.com",
     "group": "2027 dataleaks",
     "date": "2026-12-21T17:18:14Z",
@@ -301,11 +261,51 @@
     "url": "https://www.ransomlook.io/leak/eosinfo/",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "finconsgroup.com",
+    "group": "2027 dataleaks",
+    "date": "2026-12-21T17:18:11Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/leak/finconsgroupcom/",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "fmg.co.nz",
+    "group": "2027 dataleaks",
+    "date": "2026-12-21T17:18:10Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/leak/fmgconz/",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "ioncor-batteries.com",
+    "group": "2027 dataleaks",
+    "date": "2026-12-21T17:18:09Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/leak/ioncor-batteriescom/",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "julhiet-sterwen.com",
+    "group": "2027 dataleaks",
+    "date": "2026-12-21T17:18:08Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/leak/julhiet-sterwencom/",
+    "france": false,
+    "source": "RansomLook"
    }
   ],
-  "week_total": 146,
-  "week_capped": false,
-  "sample": 146,
+  "week_total": 141,
+  "week_capped": true,
+  "sample": 141,
   "groups": [
    {
     "name": "2027 dataleaks",
@@ -316,12 +316,12 @@
     "count": 20
    },
    {
-    "name": "medusalocker",
-    "count": 12
-   },
-   {
     "name": "rhysida",
     "count": 10
+   },
+   {
+    "name": "medusalocker",
+    "count": 9
    },
    {
     "name": "ven0m",
@@ -506,11 +506,11 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Le magazine Pour la Science contraint de réinitialiser tous les mots de passe après une cyberattaque",
-    "url": "https://www.cyberattaque.org/le-magazine-pour-la-science-contraint-de-reinitialiser-tous-les-mots-de-passe-apres-une-cyberattaque/",
-    "date": "2026-12-20T18:57:51Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le magazine français de vulgarisation scientifique Pour la Science est touché par les conséquences d’une cyberattaque survenue chez... L’article Le magazine Pour la Science contraint de réinitialiser tous les mots de…",
+    "title": "Faux iPhone 18 Pro Max : attention à l’arnaque",
+    "url": "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/",
+    "date": "2026-12-20T09:28:51Z",
+    "source": "Zataz",
+    "summary": "ZATAZ détecte des ventes de faux iPhone 18 Pro Max. Découvrez les dangers et les recours possibles. Cet article Faux iPhone 18 Pro Max : attention à l’arnaque est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -769,7 +769,7 @@
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
      "date": "2026-12-14T11:08:06Z",
-     "source": "next.ink",
+     "source": "Next.ink",
      "summary": "",
      "lang": "fr",
      "also": [
@@ -1194,8 +1194,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190960,
-    "pushed": "2026-12-21T19:35:23Z",
+    "stars": 190961,
+    "pushed": "2026-12-21T20:05:44Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1314,7 +1314,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157411,
-    "pushed": "2026-12-21T19:06:27Z",
+    "pushed": "2026-12-21T20:02:26Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1978,7 +1978,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -3271,7 +3271,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47151,
+    "stars": 47152,
     "pushed": "2026-12-21T15:12:11Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3341,8 +3341,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41338,
-    "pushed": "2026-12-21T19:17:59Z",
+    "stars": 41340,
+    "pushed": "2026-12-21T19:59:52Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3584,7 +3584,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24551,
+    "stars": 24552,
     "pushed": "2026-12-21T16:03:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3661,7 +3661,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
