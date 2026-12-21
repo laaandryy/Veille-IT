@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T12:37:12Z",
+ "generated_at": "2026-12-21T13:07:14Z",
  "threats": {
   "posts": [
    {
@@ -91,6 +91,17 @@
     "url": "https://www.ransomlook.io/group/alduin",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Royal Boskalis B.V. (Origin: SDJ Design Engineering Limited)",
+    "group": "spacebears",
+    "date": "2026-12-21T08:45:37Z",
+    "country": "NL",
+    "sector": "Transportation",
+    "domain": "boskalis.com",
+    "url": "https://www.ransomware.live/id/Um95YWwgQm9za2FsaXMgQi5WLiAoT3JpZ2luOiBTREogRGVzaWduIEVuZ2luZWVyaW5nIExpbWl0ZWQpQHNwYWNlYmVhcnM=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "newbern",
@@ -311,17 +322,6 @@
     "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDA3QE4wbg==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Company #406",
-    "group": "N0n",
-    "date": "2026-12-21T00:55:31Z",
-    "country": "US",
-    "sector": "Healthcare",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDA2QE4wbg==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 143,
@@ -400,6 +400,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Fnac Darty confirme une cyberattaque",
+    "url": "https://www.cyberattaque.org/fnac-darty-confirme-une-cyberattaque/",
+    "date": "2026-12-21T13:00:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le groupe Fnac Darty est confronté à une cyberattaque ayant entraîné l’extraction de données personnelles de clients. Dans... L’article Fnac Darty confirme une cyberattaque est apparu en premier sur Cyberattaque.org .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Carrefour confirme une cyberattaque en Belgique : les données des clients du programme de fidélité exposées",
     "url": "https://www.cyberattaque.org/apres-e-leclerc-les-cartes-de-fidelite-de-carrefour-belgique-visees-par-une-cyberattaque/",
@@ -523,15 +532,6 @@
     "date": "2026-12-20T07:09:07Z",
     "source": "Cyberattaque.org",
     "summary": "Les données personnelles des adhérents et donateurs de l’association HyperSupers – TDAH France ont été diffusées sur un... L’article TDAH France : plus de 100 000 enregistrements et des milliers de reçus fiscaux en…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Valais : les données des employés de l’État en fuite après une cyberattaque",
-    "url": "https://www.cyberattaque.org/valais-les-donnees-des-employes-de-letat-en-fuite-apres-une-cyberattaque/",
-    "date": "2026-12-19T21:55:27Z",
-    "source": "Cyberattaque.org",
-    "summary": "Cyberattaque.org révèle que les données personnelles de milliers d’employés de l’État du Valais auraient été dérobées dans le... L’article Valais : les données des employés de l’État en fuite après une cyberattaque est…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1219,7 +1219,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190929,
+    "stars": 190932,
     "pushed": "2026-12-21T08:58:51Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1338,8 +1338,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157405,
-    "pushed": "2026-12-21T12:20:56Z",
+    "stars": 157406,
+    "pushed": "2026-12-21T12:42:24Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1481,7 +1481,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72433,
+    "stars": 72432,
     "pushed": "2026-12-18T21:05:18Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1749,7 +1749,7 @@
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0s4QXdpRWZQZXozbjdHSVJVUFVnR2JPdm56S0pvN055aFpkVjc5T3ZpQV9mQjBld29CM0pmZ01HRTl0UVRvTzJzOEZDMmNXQUJQcFo3ZXlTVUlLbzEtRi0wcnVncjVmUU9nSmJvbWkwMUZPSUtGY2kwazZwOUtCdno4NkltaUk?oc=5"
       },
       {
-       "source": "Next.ink",
+       "source": "next.ink",
        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYVVQTkRXM3ZVTTY3cExNZldoMEgxNGViaE1WSmFjSXUyUFRrWmJGSDE2TWlkMkZPMkd0eXY5RUVPOWlxTzBQdlF2TVhfRER3MGg1emlhcTl1SmF5YXJHcG5mclF5U3NvRkJFSWx0WVBnVkItMDZkeHMyUEExXzlnVWdwcElDYWgySDZlQ0pzYlpVeUg3Vy1lTGlVUjk?oc=5"
       },
       {
@@ -2009,7 +2009,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -2506,6 +2506,15 @@
    "releases": [],
    "news": [
     {
+     "title": "Delays in onboarding",
+     "url": "https://archlinux.org/news/delays-in-onboarding/",
+     "date": "2026-12-08T15:42:33Z",
+     "source": "archlinux.org",
+     "summary": "Onboarding of new users to our GitLab has been slow over the past months, with many new accounts still stuck in the process. We are currently working on resolving this matter. The underlying problems are a tricky…",
+     "official": true,
+     "new": false
+    },
+    {
      "title": "Shelly 3.4.3 Arch Linux Package Manager Expands Terminal Interface",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTJkSDQ0VmNReUVEQUJVcFlyMEl0Y2V1X2IwcTZQV19rU1RVX0xYSkh4WU82UUF6N19sdnZlNldmRzIyVXgyMTk2YzlYd0JzcFROX1lqVkxLN05ITUtuNFNDQUJkdFl0SWVSa0VqMWVSb1lfTFFYaVpIaW0tekN4Qk1wd25YdERReGNsMzRCbWJPdw?oc=5",
      "date": "2026-12-07T08:00:00Z",
@@ -2548,7 +2557,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -2664,7 +2673,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9576,
+    "stars": 9577,
     "pushed": "2026-12-20T12:12:06Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -3124,7 +3133,7 @@
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
     "stars": 27802,
-    "pushed": "2026-12-21T12:15:34Z",
+    "pushed": "2026-12-21T13:02:33Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
    },
@@ -3260,7 +3269,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47133,
+    "stars": 47136,
     "pushed": "2026-12-21T10:40:15Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3330,7 +3339,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41311,
+    "stars": 41314,
     "pushed": "2026-12-21T05:25:31Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3573,7 +3582,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24544,
+    "stars": 24545,
     "pushed": "2026-12-21T12:33:53Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3679,8 +3688,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7918,
-    "pushed": "2026-12-21T12:15:06Z",
+    "stars": 7919,
+    "pushed": "2026-12-21T13:02:51Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -4069,7 +4078,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 25,
-  "news": 94,
+  "news": 95,
   "new": 8,
   "releases_week": 9
  },
