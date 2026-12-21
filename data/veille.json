@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:37:13Z",
+ "generated_at": "2026-12-21T17:07:14Z",
  "threats": {
   "posts": [
    {
@@ -195,12 +195,13 @@
    {
     "title": "Momentum Textiles & Wallcovering",
     "group": "ransomhouse",
-    "date": "2026-12-21T13:18:58Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/r/f881f24e9cdac281bfe99b4a21a1fee4280ea0de",
+    "date": "2026-12-21T12:44:35Z",
+    "country": "US",
+    "sector": "Manufacturing",
+    "domain": "momentumco.com",
+    "url": "https://www.ransomware.live/id/TW9tZW50dW0gVGV4dGlsZXMgJiBXYWxsY292ZXJpbmdAcmFuc29taG91c2U=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Happy_seed (Cayman) Limited",
@@ -308,9 +309,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 141,
+  "week_total": 140,
   "week_capped": false,
-  "sample": 141,
+  "sample": 140,
   "groups": [
    {
     "name": "n0n",
@@ -384,6 +385,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Helios, la filiale de Younited, coupe l’accès aux comptes après une cyberattaque",
+    "url": "https://www.cyberattaque.org/helios-la-filiale-de-younited-coupe-lacces-aux-comptes-apres-une-cyberattaque/",
+    "date": "2026-12-21T17:00:18Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les clients d’Helios ne peuvent actuellement plus consulter ni piloter leur compte de paiement. Dans un message obtenu... L’article Helios, la filiale de Younited, coupe l’accès aux comptes après une cyberattaque est…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
     "url": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
@@ -507,15 +517,6 @@
     "date": "2026-12-20T12:51:14Z",
     "source": "Cyberattaque.org",
     "summary": "Spécialisée dans la fabrication et la distribution de produits surgelés, la Maison Thiriet informe d’anciens candidats à ses... L’article Maison Thiriet : des données RH exposées après une cyberattaque est apparu en…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Unis-Cité : un hacker diffuse plus de 21 000 documents confidentiels",
-    "url": "https://www.cyberattaque.org/unis-cite-un-hacker-diffuse-plus-de-21-000-documents-confidentiels/",
-    "date": "2026-12-20T11:45:22Z",
-    "source": "Cyberattaque.org",
-    "summary": "Cyberattaque.org révèle qu’un pirate a mis en ligne, dimanche 20 décembre 2026, une archive attribuée à Unis-Cité, l’association... L’article Unis-Cité : un hacker diffuse plus de 21 000 documents confidentiels est…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1199,8 +1200,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190948,
-    "pushed": "2026-12-21T16:13:16Z",
+    "stars": 190949,
+    "pushed": "2026-12-21T16:45:02Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1253,12 +1254,6 @@
      "source": "KDnuggets",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlNIMG9RekZCUEhBdTRCWnd3c0RFVzRhWlMtbGl6ZTZIc0lUWVR2TUxndnRUOFA0UE85SGY1V0x4emVIQUphd2RZak1JRmYybC1xZkNiZy1HdzVNbndCdkU2Znk1RXVhOThrR3hSYzR4QWk5eTlnX0ZiV1Zya1hMVG9NbDcwelE2R1N4MTU2djMtZllyd3RSV0I5bjA1eFBJbDhKcnpxaDZkaDM5TVJ5RXJYblFWVDlBNUJSR1VfWQ?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -1295,7 +1290,7 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -1324,8 +1319,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157408,
-    "pushed": "2026-12-21T16:35:49Z",
+    "stars": 157411,
+    "pushed": "2026-12-21T16:48:39Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1497,6 +1492,16 @@
    ],
    "news": [
     {
+     "title": "NAS Synology : comment le connecter à un réseau NetBird avec Docker ?",
+     "url": "https://www.it-connect.fr/netbird-synology-client-docker/",
+     "date": "2026-12-21T17:01:35Z",
+     "source": "IT-Connect",
+     "summary": "Installez le client NetBird sur un NAS Synology avec Docker : module TUN, setup key, accès à DSM sans port ouvert et NAS en routing peer. Le post NAS Synology : comment le connecter à un réseau NetBird avec Docker ? a…",
+     "reference": true,
+     "ref_kind": "it",
+     "new": true
+    },
+    {
      "title": "What we shipped on Docker Hub in 2026",
      "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
      "date": "2026-12-18T17:00:00Z",
@@ -1532,15 +1537,6 @@
      "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams…",
      "official": true,
      "new": false
-    },
-    {
-     "title": "Docker and the move to post-quantum cryptography",
-     "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
-     "date": "2026-12-04T18:07:50Z",
-     "source": "docker.com",
-     "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
-     "official": true,
-     "new": false
     }
    ],
    "news_count": 16,
@@ -1554,7 +1550,7 @@
      "url": "https://github.com/moby/moby"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -2347,8 +2343,32 @@
      "official": true,
      "also": [
       {
+       "source": "next.ink",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5"
+      },
+      {
+       "source": "OMG! Ubuntu",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56NGs4cTlEWWlmWHJYMlM4c3R0aVlQc3gxZW9pa2pHMDZaZFJ4UGdFUlNVZ1hOV01QNGMtWEdrOGdCRVVnQXlMM0tmWFpjSmFlSzc5NWozSFdHUGxydDdNNHVic0ZfMTZiZFEteXE2TUlUSncyOTJfSDZ30gF_QVVfeXFMT202bFpHa1JFM1ZfSk11TlJXeG5jTTlqTDBsaFdUbzVxVkFGWHcyb09UdHlOQTlPMnV4M3JLdWR2TEFoczduU1NCeU1EMy1ETkl4VjRSeEc0TWM1QTVZb01LR05oTlVYNnk2YjROZ3htOWx1UXhkTU1oX0hDejhhTQ?oc=5"
+      },
+      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fcEhRZDhCdlVUeGZZUFBiRVBoR19hZXJ2VHdVY2JQVl9SOXlOSlVPdmlMTU0xQy1Md3BOQzV2QlRlUDNiWTJtTkJKNGJVN3JLa2F4ekEyZ2w5eGswTGxSbHZ5T3VpX28x?oc=5"
+      },
+      {
+       "source": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUURycFFnQlJoVlJzS0tpVVJTQUcycEpjZEpLb2FEclFWUHRHLU8yNDVLN2hYYmlFRzBIdHVkR09KVnpGYjNESmhqR3prcmxxOGV1QWdMc1FjU2pjNWZodVV2WEpTMkhQdDNOZ3FZYXhRMWIxblppb3lCY1ZJNWdGeHltd0hycUQ3XzlqZjNOVzhISHpWME5XTzdtQ0RkYmZxRWRta1JyOA?oc=5"
+      },
+      {
+       "source": "Notebookcheck",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkxxeE5VVl9ucFdjX3o0MnRGXzgybE80ZER0UGd4Ylp1WHR4VW9pT1J5ZGdyNkJTNk56RUJrdENSa28tdVA4dXh5Q0paeDdPQVNMUjI3OVkwcmpMSFJKaG5QbmhVYkJvOGh3cjhFZTA3ekVYdDcwRU9PSDVrNnNTUjd1VHZPQXdhcjlaalk4ZXVXb2o3NU9uSWp6YnVnaGszVmc?oc=5"
+      },
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkdYV3NIWWtsbW04QnNKOWNXaEJxT0NRZ2MxZXFPc2xkelJvN0JqRDRReHdNa1hGTExxU3ExdlB0UG5qMk5UMjF3TUFBMjZpQVhnVjhNY3o5OU9aY0hKSTVKaHVhaGNpSzRDZDZxNUlCMXNTTDcwTV9kOFAtODdfd1VOMkVueGdfU2c?oc=5"
       }
      ],
      "new": false
@@ -2373,7 +2393,7 @@
      "new": false
     }
    ],
-   "news_count": 32,
+   "news_count": 31,
    "links": [
     {
      "label": "Site officiel",
@@ -2428,18 +2448,12 @@
      "new": false
     },
     {
-     "title": "Alpine Linux autorise les contributions assistées par IA",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2JsZFpmYXUzMFBXM3VvN1RPYkd6dnd3QmxCaVhMMFV5Wng5SU5EM2VMREFIUVZyOGhfUUY4NG1TSTZVVF9DdTZnUTNLMDVlWlE2a3dCNUtIRzFvTmh4eU9QNGFtdGZ5aTdwcTJkdnJUZjA2RTVESUYta2M3T2xab0R3UkgyVjNSbmY0bUMyNFo?oc=5",
-     "date": "2026-12-08T13:21:08Z",
-     "source": "Brief IA",
+     "title": "Alpine Linux gives the all clear for AI-assisted code",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5",
+     "date": "2026-12-08T08:00:00Z",
+     "source": "The Register",
      "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5"
-      }
-     ],
+     "lang": "en",
      "new": false
     },
     {
@@ -3324,7 +3338,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41331,
+    "stars": 41332,
     "pushed": "2026-12-21T15:02:10Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3567,7 +3581,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24547,
+    "stars": 24549,
     "pushed": "2026-12-21T16:03:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3673,8 +3687,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7922,
-    "pushed": "2026-12-21T16:34:00Z",
+    "stars": 7923,
+    "pushed": "2026-12-21T17:00:39Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3703,13 +3717,17 @@
    ],
    "news": [
     {
-     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
-     "date": "2026-12-17T08:00:00Z",
+     "title": "Un rapport d'audit de sécurité des services de paiement et de compte de Mullvad révèle cinq problèmes liés à la sécurité",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PYjItM3p6OUlrTEZrWnJ0ODBQZUZLQXNIWHdiemNUb19OdGxLOVA1empQS1VYWWJKVW9GTmdlbGRZMWNYSldyQ05ISmdmOUEzcmFGYzVDWE1yXzQ0cGVLVm02YUJmMTBTM0E?oc=5",
+     "date": "2026-12-17T11:49:19Z",
      "source": "TechRitual",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "also": [
+      {
+       "source": "TechRitual",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5"
+      },
       {
        "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlU1eC1pcVFWYzhkNUhEdWZaWEpydXE5Z3ZMbTBVYVN0N2s5M1h2Z3JtOTlDenUteldpbnNCVkRENXRZaFlIaktRemJkVzlPT1dtY013YWtnVVduYXFmeWpERXI4c2gwUXNCNE0xN20xMzZXSzNEY2lZazd1c3hXMFgyOGJldw?oc=5"
@@ -3719,7 +3737,7 @@
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
       }
      ],
-     "new": false
+     "new": true
     },
     {
      "title": "Mullvad VPN App Removes the OpenVPN Tunnel Protocol",
@@ -3751,7 +3769,7 @@
      "url": "https://github.com/mullvad/mullvadvpn-app"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -4060,7 +4078,7 @@
   "exploited": 2,
   "cves_critical": 25,
   "news": 94,
-  "new": 6,
+  "new": 8,
   "releases_week": 9
  },
  "history": {
@@ -5129,6 +5147,7 @@
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2lTUEJ3eXl5cENjVDlXV0YtWlM2V2NnYlA3dUtpbl9GUWsyWm14dE1NQUVzOUxRQUh6bTFTNjFsNUhFUnFUcm5lQ0l0SElrTUlGamY4N2NjNDVGb0cybU5mdUVyZmc3THpEOXpldzV5R3BIZC1qeV9IWlBjWEx3cGNrQlJFX1I0UHFBaXRXSnFrY0ZUWC1VUzRsbGlUWjRjWVAyWU1KcjVVVUx2X3UtWmF3?oc=5": "2026-12-21",
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmVmVnZDWkJ0RGQyR3dKQV82dTB6V0Z2d2xyQVdnMnBVMkhvMHJIXzBlb1I2UUtjbUZSYlZHaFFFeHA2MnNydWtpVXB4NWJpMkQyLVdURG9JYlZHb3doeldMaC1lWHRCVlhScWFFYUtQeGFhZ3IzR1JyR1FkaFo3MDA3MmE2aXNFTnhLaVVZSjBadkIzQi1Xbl9uY2psTXB3MVlvbU5rekJxeV85YTBtVW9LaVU3cHYtcXZJYTZPTQ?oc=5": "2026-12-21",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUcxZXJuVkFreTZ4TzhOV0ZWTVI0VmVaSzlaUXNUeUVHY2dEaFc0Ny1pdGNueTU5bkNabFUyc210dXZqNTM1N3FRZ3J3ZUtuMkUyY1RjMlItQ2hSZ3ZZTkdxT0hKbFVnQXI1R0ZCVXVKNm1JTEc4bkJVTUc0Yl94R3V3TnhpWlV3bjRKVUxnbWV1aUJWNUwzVFQtbG53UQ?oc=5": "2026-12-21",
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTByNVhMSHR6cDdKWXhpV0RYTzc5RlhwVFJrRWR0RjFWQWFzWU9wX21TajJXNndUT0dMUGpXUHAwNEZ0aGFrUWNxekRIOHNEeFlISTNFS1dCb0VRRFVUWFdsamVBRW93M2w0VXFjUWtuMFlhbTNNYUxxSHIyUkhiNUdqZ1BHeFNzVFY2Z1hyM214SmFVakREQ1N3?oc=5": "2026-12-21"
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTByNVhMSHR6cDdKWXhpV0RYTzc5RlhwVFJrRWR0RjFWQWFzWU9wX21TajJXNndUT0dMUGpXUHAwNEZ0aGFrUWNxekRIOHNEeFlISTNFS1dCb0VRRFVUWFdsamVBRW93M2w0VXFjUWtuMFlhbTNNYUxxSHIyUkhiNUdqZ1BHeFNzVFY2Z1hyM214SmFVakREQ1N3?oc=5": "2026-12-21",
+  "https://www.it-connect.fr/netbird-synology-client-docker/": "2026-12-21"
  }
 }
