@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:37:17Z",
+ "generated_at": "2026-12-21T22:07:17Z",
  "threats": {
   "posts": [
    {
@@ -109,26 +109,6 @@
     "country": null,
     "sector": null,
     "url": "http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/companies/98/huber-recht",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "opisresearch.com",
-    "group": "2027 dataleaks",
-    "date": "2026-12-21T19:18:24Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/leak/opisresearchcom/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "pacificradiology.com",
-    "group": "2027 dataleaks",
-    "date": "2026-12-21T19:18:23Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/leak/pacificradiologycom/",
     "france": false,
     "source": "RansomLook"
    },
@@ -263,49 +243,75 @@
     "source": "RansomLook"
    },
    {
-    "title": "matchworks.com.au",
-    "group": "2027 dataleaks",
-    "date": "2026-12-21T18:21:50Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/leak/matchworkscomau/",
+    "title": "bureauplattner.com",
+    "group": "2027 Dataleaks",
+    "date": "2026-12-21T17:57:07Z",
+    "country": "CH",
+    "sector": "Professional Services",
+    "domain": "bureauplattner.com",
+    "url": "https://www.ransomware.live/id/YnVyZWF1cGxhdHRuZXIuY29tQDIwMjcgRGF0YWxlYWtz",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
-    "title": "metlifecare.co.nz",
-    "group": "2027 dataleaks",
-    "date": "2026-12-21T18:21:49Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/leak/metlifecareconz/",
+    "title": "craigsip.com",
+    "group": "2027 Dataleaks",
+    "date": "2026-12-21T17:56:34Z",
+    "country": "US",
+    "sector": "Not Found",
+    "domain": "craigsip.com",
+    "url": "https://www.ransomware.live/id/Y3JhaWdzaXAuY29tQDIwMjcgRGF0YWxlYWtz",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
-    "title": "niwa.co.nz",
-    "group": "2027 dataleaks",
-    "date": "2026-12-21T18:21:48Z",
+    "title": "eos.info",
+    "group": "2027 Dataleaks",
+    "date": "2026-12-21T17:55:59Z",
     "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/leak/niwaconz/",
+    "sector": "Not Found",
+    "domain": "eos.info",
+    "url": "https://www.ransomware.live/id/ZW9zLmluZm9AMjAyNyBEYXRhbGVha3M=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
-    "title": "oceaniahealthcare.co.nz",
-    "group": "2027 dataleaks",
-    "date": "2026-12-21T18:21:46Z",
+    "title": "finconsgroup.com",
+    "group": "2027 Dataleaks",
+    "date": "2026-12-21T17:55:25Z",
     "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/leak/oceaniahealthcareconz/",
+    "sector": "Financial Services",
+    "domain": "finconsgroup.com",
+    "url": "https://www.ransomware.live/id/ZmluY29uc2dyb3VwLmNvbUAyMDI3IERhdGFsZWFrcw==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
+   },
+   {
+    "title": "fmg.co.nz",
+    "group": "2027 Dataleaks",
+    "date": "2026-12-21T17:54:51Z",
+    "country": "NZ",
+    "sector": "Financial Services",
+    "domain": "fmg.co.nz",
+    "url": "https://www.ransomware.live/id/Zm1nLmNvLm56QDIwMjcgRGF0YWxlYWtz",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "ioncor-batteries.com",
+    "group": "2027 Dataleaks",
+    "date": "2026-12-21T17:54:17Z",
+    "country": "DE",
+    "sector": "Manufacturing",
+    "domain": "ioncor-batteries.com",
+    "url": "https://www.ransomware.live/id/aW9uY29yLWJhdHRlcmllcy5jb21AMjAyNyBEYXRhbGVha3M=",
+    "france": false,
+    "source": "ransomware.live"
    }
   ],
-  "week_total": 148,
+  "week_total": 135,
   "week_capped": true,
-  "sample": 148,
+  "sample": 135,
   "groups": [
    {
     "name": "2027 dataleaks",
@@ -318,10 +324,6 @@
    {
     "name": "rhysida",
     "count": 10
-   },
-   {
-    "name": "medusalocker",
-    "count": 9
    },
    {
     "name": "ven0m",
@@ -337,6 +339,10 @@
    },
    {
     "name": "global secret group",
+    "count": 3
+   },
+   {
+    "name": "dark project",
     "count": 3
    }
   ],
@@ -398,29 +404,11 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
-    "url": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
-    "date": "2026-12-21T16:25:33Z",
-    "source": "Zataz",
-    "summary": "Piratage du Crédit Mutuel Arkéa : neuf mises en examen. Des pirates d'à peine 20 ans, spécialistes de la crypto. Cet article Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Opper au cœur d’une cyberattaque touchant plus de 100 journaux",
     "url": "https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/",
     "date": "2026-12-21T15:48:52Z",
     "source": "Cyberattaque.org",
     "summary": "Opper, entreprise française spécialisée dans les logiciels de gestion des abonnements pour les médias, est au cœur d’une... L’article Opper au cœur d’une cyberattaque touchant plus de 100 journaux est apparu en premier…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Carte de presse : une fuite menace les journalistes",
-    "url": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
-    "date": "2026-12-21T15:45:30Z",
-    "source": "Zataz",
-    "summary": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français. Cet article Carte de presse : une fuite menace les journalistes est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -511,6 +499,24 @@
     "date": "2026-12-20T18:57:51Z",
     "source": "Cyberattaque.org",
     "summary": "Le magazine français de vulgarisation scientifique Pour la Science est touché par les conséquences d’une cyberattaque survenue chez... L’article Le magazine Pour la Science contraint de réinitialiser tous les mots de…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Maison Thiriet : des données RH exposées après une cyberattaque",
+    "url": "https://www.cyberattaque.org/maison-thiriet-des-donnees-rh-exposees-apres-une-cyberattaque/",
+    "date": "2026-12-20T12:51:14Z",
+    "source": "Cyberattaque.org",
+    "summary": "Spécialisée dans la fabrication et la distribution de produits surgelés, la Maison Thiriet informe d’anciens candidats à ses... L’article Maison Thiriet : des données RH exposées après une cyberattaque est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Unis-Cité : un hacker diffuse plus de 21 000 documents confidentiels",
+    "url": "https://www.cyberattaque.org/unis-cite-un-hacker-diffuse-plus-de-21-000-documents-confidentiels/",
+    "date": "2026-12-20T11:45:22Z",
+    "source": "Cyberattaque.org",
+    "summary": "Cyberattaque.org révèle qu’un pirate a mis en ligne, dimanche 20 décembre 2026, une archive attribuée à Unis-Cité, l’association... L’article Unis-Cité : un hacker diffuse plus de 21 000 documents confidentiels est…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1204,7 +1210,7 @@
    "repo": "ollama/ollama",
    "repo_meta": {
     "stars": 190966,
-    "pushed": "2026-12-21T21:20:36Z",
+    "pushed": "2026-12-21T22:07:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1328,8 +1334,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157413,
-    "pushed": "2026-12-21T21:05:00Z",
+    "stars": 157414,
+    "pushed": "2026-12-21T22:02:40Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1548,7 +1554,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2213,6 +2219,10 @@
      "lang": "en",
      "also": [
       {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTnhqSFQwN3VXSWYwYjljSkIwenZBdS1iS1ItM3pGMXF1RjlTYWpXeHJvenpMc21YTGx5djNCbXZwWFJPdTZGQ2xYNC1mTmJHSUhoVFRzN0RqaXpTTGxRUkUtWUcyQjNvSXdhYXd0Wmo5ZDVRSS1JaWVaelB2OVpibUNIZFZuZUpNZ3c?oc=5"
+      },
+      {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUJGaV9DRGo1dl9sU01CNFJ3dUIzcWVhSGI3SzFERm5TSHB0RUwzZDVjX0FYMjdrMnJjZlZoTC1UdzB0MWc4TEpTZHBDeHFENFhWSUVsQlNDeF8zUGhiQ1ZGRGRaYWlEbktMR194WHpoNjktM1ZHWmZsVU1UV295ZmFWSFlTekc3THdjODZROUd6YUJEX2ZaOXNLRTZhQ0ZfczNwV09KaVVBR2RPTzVnXw?oc=5"
       },
@@ -2264,7 +2274,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -2414,7 +2424,7 @@
      "new": false
     }
    ],
-   "news_count": 32,
+   "news_count": 31,
    "links": [
     {
      "label": "Site officiel",
@@ -3090,6 +3100,15 @@
      "new": true
     },
     {
+     "title": "OpenVPN sera entièrement abandonné le 15 janvier 2026, les utilisateurs sont invités à passer à WireGuard",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rbmE1VEs1UVZOSTcwWWdJXzNtaXlEQWRSMnlycjNOVG5CSmRzcGhxUFVFMlZ2RGd1OXNteFVuX3hIbXBMOE5MNG9YTDJveXRCX21lV2k5MnkyOVAzSS1yUjlTeEVpenJjTER2MzNpQVdTTDVrcDlhUWFKYkluOXM?oc=5",
+     "date": "2026-12-17T13:18:51Z",
+     "source": "TechRitual",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
      "date": "2026-12-15T14:03:14Z",
@@ -3150,14 +3169,14 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.wireguard.com"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3175,7 +3194,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27803,
+    "stars": 27804,
     "pushed": "2026-12-21T14:44:50Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3312,7 +3331,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47155,
+    "stars": 47157,
     "pushed": "2026-12-21T15:12:11Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3382,8 +3401,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41344,
-    "pushed": "2026-12-21T20:53:52Z",
+    "stars": 41347,
+    "pushed": "2026-12-21T21:56:44Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3732,7 +3751,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7926,
-    "pushed": "2026-12-21T18:29:48Z",
+    "pushed": "2026-12-21T21:44:56Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -4121,8 +4140,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 25,
-  "news": 98,
-  "new": 12,
+  "news": 99,
+  "new": 13,
   "releases_week": 10
  },
  "history": {
