@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:37:13Z",
+ "generated_at": "2026-12-21T18:07:14Z",
  "threats": {
   "posts": [
    {
@@ -253,6 +253,28 @@
     "source": "RansomLook"
    },
    {
+    "title": "Punjab Milk Foods",
+    "group": "moneymessage",
+    "date": "2026-12-21T13:41:35Z",
+    "country": "IN",
+    "sector": "Agriculture and Food Production",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/UHVuamFiIE1pbGsgRm9vZHNAbW9uZXltZXNzYWdl",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "m5 Marketing Communications",
+    "group": "moneymessage",
+    "date": "2026-12-21T13:41:00Z",
+    "country": null,
+    "sector": "Professional Services",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/bTUgTWFya2V0aW5nIENvbW11bmljYXRpb25zQG1vbmV5bWVzc2FnZQ==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
     "title": "Momentum Textiles & Wallcovering",
     "group": "ransomhouse",
     "date": "2026-12-21T12:44:35Z",
@@ -284,26 +306,6 @@
     "url": "https://www.ransomware.live/id/U3BhbmlzY2hlIEFnZW50dXIgZsO8ciBpbnRlcm5hdGlvbmFsZSBFbnR3aWNrbHVuZ0BFY2xpcHNl",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Clickbus & Hospital Albert Einstein",
-    "group": "whitearmor",
-    "date": "2026-12-21T10:19:18Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/post/clickbus-hospital-albert-einstein",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Royal Boskalis B.V. (Origin: SDJ Design Engineering Limited)",
-    "group": "space bears",
-    "date": "2026-12-21T10:19:12Z",
-    "country": null,
-    "sector": null,
-    "url": "http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/companies/97/royal-boskalis-bv-origin-sdj-design-engineering-limited",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 140,
@@ -382,6 +384,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Apple visé par une cyberattaque : des plans confidentiels de ses derniers produits exposés",
+    "url": "https://www.cyberattaque.org/cyberattaque-apple-ransomware-safepay/",
+    "date": "2026-12-21T17:40:13Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le groupe de cybercriminels SafePay a publié ce lundi 21 décembre 2026 une revendication visant Apple. Il affirme... L’article Apple visé par une cyberattaque : des plans confidentiels de ses derniers produits exposés…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Helios, la filiale de Younited, coupe l’accès aux comptes après une cyberattaque",
     "url": "https://www.cyberattaque.org/helios-la-filiale-de-younited-coupe-lacces-aux-comptes-apres-une-cyberattaque/",
@@ -505,15 +516,6 @@
     "date": "2026-12-20T18:57:51Z",
     "source": "Cyberattaque.org",
     "summary": "Le magazine français de vulgarisation scientifique Pour la Science est touché par les conséquences d’une cyberattaque survenue chez... L’article Le magazine Pour la Science contraint de réinitialiser tous les mots de…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Maison Thiriet : des données RH exposées après une cyberattaque",
-    "url": "https://www.cyberattaque.org/maison-thiriet-des-donnees-rh-exposees-apres-une-cyberattaque/",
-    "date": "2026-12-20T12:51:14Z",
-    "source": "Cyberattaque.org",
-    "summary": "Spécialisée dans la fabrication et la distribution de produits surgelés, la Maison Thiriet informe d’anciens candidats à ses... L’article Maison Thiriet : des données RH exposées après une cyberattaque est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -819,7 +821,7 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -873,7 +875,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24370,
+    "stars": 24371,
     "pushed": "2026-12-21T17:20:55Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1197,8 +1199,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190953,
-    "pushed": "2026-12-21T16:45:02Z",
+    "stars": 190954,
+    "pushed": "2026-12-21T18:03:44Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1317,7 +1319,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157412,
-    "pushed": "2026-12-21T17:32:44Z",
+    "pushed": "2026-12-21T17:42:59Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1536,7 +1538,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -2340,7 +2342,7 @@
      "official": true,
      "also": [
       {
-       "source": "next.ink",
+       "source": "Next.ink",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
       },
       {
@@ -2781,19 +2783,19 @@
      "new": false
     },
     {
+     "title": "Proxmox VE 9.3 : base Debian 13.8 avec vue SAN centralisée, identités uniques des invités, haute disponibilité via le Web, Linux 7.3 et plus encore.",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLU85Q21PVTVLYXFaN3NzMmZuTFVQVVBoZFVvZ0cybzdabGdGd1RvajFHSEtVMmVtZkNxcDBnVVgyZjA3ZjNaT1k4Y1VOT1RTLVVzdlNlOEdOMVhuTml0c1QyOTdGc0k5emJKQ25oR3AwVm5TR0QweGNyVFJiVUxPaU8xUi0tNWRWdGNNRnJqeFJNRjFWelJfSXJkeDRfUUszQVA0eGx3?oc=5",
+     "date": "2026-12-09T15:34:00Z",
+     "source": "Desde Linux",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
      "date": "2026-12-07T09:55:00Z",
      "source": "SecurityBrief UK",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Leaving VMware: Backups as the Bridge to Proxmox VE",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb254NElqNVlkQzYxYTRUNjVld19oTWo4YjB6cTdIUVUzN3lBUzFyUm5ubVlQcVdVWEdhX0hZcTlGdEYyWWRSLTNudl9IaFJqR2h0SEt1RUpsZTY5SnZxM1B0MWotZ3dLTm5BelpPVXVDYUZPWE53d0xJMlFkUFZiejJqZGQwVWRwZy1VM05BOWhaMFZRd1ZLWmln?oc=5",
-     "date": "2026-12-02T09:23:40Z",
-     "source": "Cloudmagazin",
      "summary": "",
      "lang": "en",
      "new": false
@@ -2814,13 +2816,21 @@
      "new": false
     },
     {
-     "title": "Proxmox VE 9.3 released with a SAN view and production LVM snapshots",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFJkcV9wLXpUTnNqa1cxTS1lOXUyb2FiNFAzQ2RjODMtMlE3VlR4ZkhIQmlCM05kUzJlbzE1WmZUb1pfQWFEdl9vdk9SZ0dHTldWcUJoYnlibEUyVUxPNTZod09UWHhkM0hxQ0lpTFlJQXdNdng5c09Eb2NpdEVkVF9lTjJ6RTlMT2VPVzln?oc=5",
+     "title": "Sortie de Proxmox VE 9.3, vue SAN et snapshots LVM prêts pour la production",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQll3eFFmMF9IaWxMOU0tNVp5MGoxZG1teXBhRWkzNC1sVEk1dFFRX25VTW53anV5ZmYzeGVINmhUMWxnRW9zSEVmRndYa0F0b1JwLUFvTmhhejU5OVREMlZuZHdNcU5lWEFVSm1pY19jODdETFVSdExYcmxmQmRHMXc1ZVI0bzQ?oc=5",
      "date": "2026-11-25T08:00:00Z",
      "source": "Pasquale Pillitteri",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "also": [
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFJkcV9wLXpUTnNqa1cxTS1lOXUyb2FiNFAzQ2RjODMtMlE3VlR4ZkhIQmlCM05kUzJlbzE1WmZUb1pfQWFEdl9vdk9SZ0dHTldWcUJoYnlibEUyVUxPNTZod09UWHhkM0hxQ0lpTFlJQXdNdng5c09Eb2NpdEVkVF9lTjJ6RTlMT2VPVzln?oc=5"
+      },
+      {
+       "source": "StorageReview.com",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQTVWa2lMRkFJb0hfb3FCalJ5UnJQeG1SZkduUUJwT0RYZk93ckZzcm9jc1JoaEJoTlh1ZnFXbW12NUc2QnZOSVl3ZVF0aTdwRjB1WkFfYzFFOFE1SkdvNjZ2a1FlV3o5STIwRnVGSUMwVUxVeC04N0Y5QURORkpuYzd2Sm5SNENsb0tnd2lJSjJtTkZ6MGVIaEd30gGfAUFVX3lxTE84QTZFeThDQ1B1aHhWdm1PNVNhRE1qQzRRTF92SVgxaHhrYmt0OFl1a3NsNFhkR3ZEbDJYSjl1cXhQZGdDR2RPal9mSzRib2hXcVluVzdYc1Y4SXVuMVhyOFRLQ09GemhndThWWTlkRVVVMDU2RU1XcmVpd1Mzb0REQmViT1FvZkNKc2FDWGVZQy1IeG1wcHV1dFFoZjJuZw?oc=5"
+      },
       {
        "source": "StorageReview.com",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHhUYkVRZTNwVkVpS3hfX3lGMjQtd3RXd1llNW1VRTJyS0FfOEtNRnZTUjYwUld1clVTUEJJOUlDeVFXaEppc1haNkFuWEtaS3Z6SnU5eVU4UDNlLVhfV1U5OGJYb3dPNVoydVhDVnZSZ0xvZlJxX2RXOXRwd0tFeXlqTGFLMFZkblZYbHdmeUprUWg0M2fSAZsBQVVfeXFMUHVKTXlhanZLampzWTVzTkNOeFRnNVpEdHBkQXM2c3Z2WWh3Y1FWU2pCeWNWWExtcm9KNDdPcDJQSDExOE1mdHd5VF9fSllMNkR5Q1d5emhkUFNweGV6UDB6cGpwYTNzYWJRT3hmS1U4NWZhQ1hzQ3Byck1VUkpMZjRqbHJfQUdhMWxtejB0WVhQdGtUVzlQX3N0QjQ?oc=5"
@@ -2833,7 +2843,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -3336,7 +3346,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41332,
+    "stars": 41333,
     "pushed": "2026-12-21T15:02:10Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3686,7 +3696,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7923,
-    "pushed": "2026-12-21T17:07:43Z",
+    "pushed": "2026-12-21T17:38:58Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3814,7 +3824,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5070,
+    "stars": 5071,
     "pushed": "2026-12-19T10:11:10Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
