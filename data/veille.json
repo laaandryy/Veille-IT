@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-22T01:07:14Z",
+ "generated_at": "2026-12-22T01:37:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "Seneca Insurance",
+    "group": "inc ransom",
+    "date": "2026-12-22T02:19:34Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/?id=47fe3b7b-be59-41b4-803a-fdcad3f33ba7",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "ITS InfoCom",
     "group": "qilin",
@@ -33,16 +43,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "Premier Care Dental Management & Dental 365",
-    "group": "dark project",
-    "date": "2026-12-21T23:18:42Z",
-    "country": null,
-    "sector": null,
-    "url": "http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=premier-care-dental-management-dental-365",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "Tennsco LLC",
     "group": "global secret group",
     "date": "2026-12-21T22:20:14Z",
@@ -64,23 +64,36 @@
    },
    {
     "title": "Totowa Public Schools",
-    "group": "dark project",
-    "date": "2026-12-21T22:20:09Z",
-    "country": null,
-    "sector": null,
-    "url": "http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=totowa-public-schools",
+    "group": "Dark Project",
+    "date": "2026-12-21T21:23:00Z",
+    "country": "US",
+    "sector": "Education",
+    "domain": "www.totowa.k12.nj.us",
+    "url": "https://www.ransomware.live/id/VG90b3dhIFB1YmxpYyBTY2hvb2xzQERhcmsgUHJvamVjdA==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Casa Pacifica",
-    "group": "dark project",
-    "date": "2026-12-21T22:20:08Z",
-    "country": null,
-    "sector": null,
-    "url": "http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=casa-pacifica",
+    "group": "Dark Project",
+    "date": "2026-12-21T21:22:19Z",
+    "country": "US",
+    "sector": "Hospitality",
+    "domain": "www.casapacifica.org",
+    "url": "https://www.ransomware.live/id/Q2FzYSBQYWNpZmljYUBEYXJrIFByb2plY3Q=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Premier Care Dental Management & Dental 365",
+    "group": "Dark Project",
+    "date": "2026-12-21T21:21:36Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "www.pcdentalmgmt.com",
+    "url": "https://www.ransomware.live/id/UHJlbWllciBDYXJlIERlbnRhbCBNYW5hZ2VtZW50ICYgRGVudGFsIDM2NUBEYXJrIFByb2plY3Q=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "INTERLAB S.A.",
@@ -307,21 +320,11 @@
     "url": "https://www.ransomlook.io/group/payoutsking",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "C****y",
-    "group": "payoutsking",
-    "date": "2026-12-21T18:22:18Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/payoutsking",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 125,
+  "week_total": 123,
   "week_capped": true,
-  "sample": 125,
+  "sample": 123,
   "groups": [
    {
     "name": "2027 dataleaks",
@@ -872,7 +875,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24361,
-    "pushed": "2026-12-22T00:36:52Z",
+    "pushed": "2026-12-22T01:22:03Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1205,7 +1208,7 @@
    "repo": "ollama/ollama",
    "repo_meta": {
     "stars": 190977,
-    "pushed": "2026-12-22T00:04:54Z",
+    "pushed": "2026-12-22T01:34:25Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1472,7 +1475,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72439,
+    "stars": 72440,
     "pushed": "2026-12-21T21:02:43Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -2072,7 +2075,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -2453,7 +2456,7 @@
      "new": false
     }
    ],
-   "news_count": 32,
+   "news_count": 33,
    "links": [
     {
      "label": "Site officiel",
@@ -3129,6 +3132,15 @@
      "new": false
     },
     {
+     "title": "OpenVPN sera entièrement abandonné le 15 janvier 2026, les utilisateurs sont invités à passer à WireGuard",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rbmE1VEs1UVZOSTcwWWdJXzNtaXlEQWRSMnlycjNOVG5CSmRzcGhxUFVFMlZ2RGd1OXNteFVuX3hIbXBMOE5MNG9YTDJveXRCX21lV2k5MnkyOVAzSS1yUjlTeEVpenJjTER2MzNpQVdTTDVrcDlhUWFKYkluOXM?oc=5",
+     "date": "2026-12-17T13:18:51Z",
+     "source": "TechRitual",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
      "date": "2026-12-15T14:03:14Z",
@@ -3189,7 +3201,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3268,7 +3280,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11872,
+    "stars": 11873,
     "pushed": "2026-12-20T15:51:39Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3351,7 +3363,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47160,
+    "stars": 47162,
     "pushed": "2026-12-21T15:12:11Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3421,7 +3433,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41354,
+    "stars": 41355,
     "pushed": "2026-12-21T23:05:16Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3665,7 +3677,7 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24554,
-    "pushed": "2026-12-22T00:04:11Z",
+    "pushed": "2026-12-22T01:32:18Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3771,7 +3783,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7929,
-    "pushed": "2026-12-21T21:44:56Z",
+    "pushed": "2026-12-22T01:30:11Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3800,17 +3812,13 @@
    ],
    "news": [
     {
-     "title": "Un rapport d'audit de sécurité des services de paiement et de compte de Mullvad révèle cinq problèmes liés à la sécurité",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PYjItM3p6OUlrTEZrWnJ0ODBQZUZLQXNIWHdiemNUb19OdGxLOVA1empQS1VYWWJKVW9GTmdlbGRZMWNYSldyQ05ISmdmOUEzcmFGYzVDWE1yXzQ0cGVLVm02YUJmMTBTM0E?oc=5",
-     "date": "2026-12-17T11:49:19Z",
+     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
+     "date": "2026-12-17T08:00:00Z",
      "source": "TechRitual",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "also": [
-      {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5"
-      },
       {
        "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlU1eC1pcVFWYzhkNUhEdWZaWEpydXE5Z3ZMbTBVYVN0N2s5M1h2Z3JtOTlDenUteldpbnNCVkRENXRZaFlIaktRemJkVzlPT1dtY013YWtnVVduYXFmeWpERXI4c2gwUXNCNE0xN20xMzZXSzNEY2lZazd1c3hXMFgyOGJldw?oc=5"
@@ -3899,7 +3907,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5072,
+    "stars": 5073,
     "pushed": "2026-12-19T10:11:10Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -4160,7 +4168,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 25,
-  "news": 98,
+  "news": 99,
   "new": 0,
   "releases_week": 8
  },
