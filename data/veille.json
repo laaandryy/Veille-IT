@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:07:16Z",
+ "generated_at": "2026-12-22T00:37:15Z",
  "threats": {
   "posts": [
    {
@@ -93,16 +93,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "Dagmar Wensink Physio & Training",
-    "group": "dark project",
-    "date": "2026-12-21T21:18:03Z",
-    "country": null,
-    "sector": null,
-    "url": "http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=dagmar-wensink-physio-training",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "Spring Run Golf Club",
     "group": "aoqin leaks",
     "date": "2026-12-21T21:17:58Z",
@@ -121,6 +111,17 @@
     "url": "#AHCC",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Dagmar Wensink Physio & Training",
+    "group": "Dark Project",
+    "date": "2026-12-21T20:21:33Z",
+    "country": "DE",
+    "sector": "Healthcare",
+    "domain": "www.dagmar-physio.de",
+    "url": "https://www.ransomware.live/id/RGFnbWFyIFdlbnNpbmsgUGh5c2lvICYgVHJhaW5pbmdARGFyayBQcm9qZWN0",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Stillman Law Office",
@@ -318,9 +319,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 126,
+  "week_total": 125,
   "week_capped": true,
-  "sample": 126,
+  "sample": 125,
   "groups": [
    {
     "name": "2027 dataleaks",
@@ -343,16 +344,16 @@
     "count": 5
    },
    {
-    "name": "qilin",
-    "count": 4
-   },
-   {
     "name": "space bears",
     "count": 4
    },
    {
     "name": "barracuda",
     "count": 4
+   },
+   {
+    "name": "qilin",
+    "count": 3
    }
   ],
   "france": [
@@ -366,26 +367,11 @@
     "url": "https://www.ransomware.live/id/QXV0byBDb250csO0bGUgU2F2b3lhcmRAQWxkdWlu",
     "france": true,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Office Public de l'Habitat d'Aubervilliers",
-    "group": "qilin",
-    "date": "2026-12-19T23:16:24Z",
-    "country": "FR",
-    "sector": "Other",
-    "domain": "www.oph-aubervilliers.fr",
-    "url": "https://www.ransomware.live/id/T2ZmaWNlIFB1YmxpYyBkZSBsJ0hhYml0YXQgZCdBdWJlcnZpbGxpZXJzQHFpbGlu",
-    "france": true,
-    "source": "ransomware.live"
    }
   ],
   "france_sectors": [
    [
     "Manufacturing",
-    1
-   ],
-   [
-    "Other",
     1
    ]
   ],
@@ -394,6 +380,42 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Telegram : 7,6 millions de données sur les cadeaux échangés",
+    "url": "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/",
+    "date": "2026-12-22T00:07:00Z",
+    "source": "Zataz",
+    "summary": "Telegram : 7,6 millions d'enregistrements exposent les échanges de cadeaux numériques entre utilisateurs. Cet article Telegram : 7,6 millions de données sur les cadeaux échangés est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "ShinyHunters : les révélations de la justice néerlandaise",
+    "url": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/",
+    "date": "2026-12-21T23:38:19Z",
+    "source": "Zataz",
+    "summary": "ShinyHunters : un \"chef\" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir. Cet article ShinyHunters : les révélations de la justice néerlandaise est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Cyberattaque : les données d’AlphaTango dérobées",
+    "url": "https://www.zataz.com/alphatango/",
+    "date": "2026-12-21T23:11:33Z",
+    "source": "Zataz",
+    "summary": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d’AlphaTango dérobées est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "ShinyHunters : deux Français inculpés aux États-Unis",
+    "url": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
+    "date": "2026-12-21T21:46:33Z",
+    "source": "Zataz",
+    "summary": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Apple visé par une cyberattaque : des plans confidentiels de ses derniers produits exposés",
     "url": "https://www.cyberattaque.org/cyberattaque-apple-ransomware-safepay/",
@@ -413,11 +435,29 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
+    "url": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
+    "date": "2026-12-21T16:25:33Z",
+    "source": "Zataz",
+    "summary": "Piratage du Crédit Mutuel Arkéa : neuf mises en examen. Des pirates d'à peine 20 ans, spécialistes de la crypto. Cet article Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa est apparu en premier sur…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Opper au cœur d’une cyberattaque touchant plus de 100 journaux",
     "url": "https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/",
     "date": "2026-12-21T15:48:52Z",
     "source": "Cyberattaque.org",
     "summary": "Opper, entreprise française spécialisée dans les logiciels de gestion des abonnements pour les médias, est au cœur d’une... L’article Opper au cœur d’une cyberattaque touchant plus de 100 journaux est apparu en premier…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Carte de presse : une fuite menace les journalistes",
+    "url": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
+    "date": "2026-12-21T15:45:30Z",
+    "source": "Zataz",
+    "summary": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français. Cet article Carte de presse : une fuite menace les journalistes est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -472,60 +512,6 @@
     "date": "2026-12-21T08:37:00Z",
     "source": "Cyberattaque.org",
     "summary": "Le fabricant européen d’équipements domotiques Shelly a confirmé avoir été victime d’une cyberattaque visant son infrastructure cloud. Un... L’article Une cyberattaque chez Shelly menace la confidentialité des maisons…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque chez Bolttech : les clients de la Fnac, Back Market et 14 autres enseignes concernés",
-    "url": "https://www.cyberattaque.org/cyberattaque-chez-bolttech-les-clients-de-la-fnac-back-market-et-14-autres-enseignes-concernes/",
-    "date": "2026-12-21T06:53:33Z",
-    "source": "Cyberattaque.org",
-    "summary": "Trois jours après avoir revendiqué le vol de données de clients de Digitec Galaxus, le groupe de hackers... L’article Cyberattaque chez Bolttech : les clients de la Fnac, Back Market et 14 autres enseignes concernés…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Contrôle technique : 670 000 enregistrements d’automobilistes menacés de fuite en Savoie",
-    "url": "https://www.cyberattaque.org/auto-controle-savoyard-670000-enregistrements-menaces-de-fuite/",
-    "date": "2026-12-21T05:59:52Z",
-    "source": "Cyberattaque.org",
-    "summary": "Auto Contrôle Savoyard, une entreprise spécialisée dans le contrôle technique automobile située à Aix-les-Bains, en Savoie, est visée... L’article Contrôle technique : 670 000 enregistrements d’automobilistes menacés…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
-    "date": "2026-12-21T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Le magazine Pour la Science contraint de réinitialiser tous les mots de passe après une cyberattaque",
-    "url": "https://www.cyberattaque.org/le-magazine-pour-la-science-contraint-de-reinitialiser-tous-les-mots-de-passe-apres-une-cyberattaque/",
-    "date": "2026-12-20T18:57:51Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le magazine français de vulgarisation scientifique Pour la Science est touché par les conséquences d’une cyberattaque survenue chez... L’article Le magazine Pour la Science contraint de réinitialiser tous les mots de…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Maison Thiriet : des données RH exposées après une cyberattaque",
-    "url": "https://www.cyberattaque.org/maison-thiriet-des-donnees-rh-exposees-apres-une-cyberattaque/",
-    "date": "2026-12-20T12:51:14Z",
-    "source": "Cyberattaque.org",
-    "summary": "Spécialisée dans la fabrication et la distribution de produits surgelés, la Maison Thiriet informe d’anciens candidats à ses... L’article Maison Thiriet : des données RH exposées après une cyberattaque est apparu en…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Unis-Cité : un hacker diffuse plus de 21 000 documents confidentiels",
-    "url": "https://www.cyberattaque.org/unis-cite-un-hacker-diffuse-plus-de-21-000-documents-confidentiels/",
-    "date": "2026-12-20T11:45:22Z",
-    "source": "Cyberattaque.org",
-    "summary": "Cyberattaque.org révèle qu’un pirate a mis en ligne, dimanche 20 décembre 2026, une archive attribuée à Unis-Cité, l’association... L’article Unis-Cité : un hacker diffuse plus de 21 000 documents confidentiels est…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -885,8 +871,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24360,
-    "pushed": "2026-12-21T23:21:04Z",
+    "stars": 24361,
+    "pushed": "2026-12-22T00:36:52Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1218,7 +1204,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190972,
+    "stars": 190976,
     "pushed": "2026-12-22T00:04:54Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1343,8 +1329,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157415,
-    "pushed": "2026-12-21T22:50:07Z",
+    "stars": 157417,
+    "pushed": "2026-12-22T00:22:20Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1563,7 +1549,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2086,7 +2072,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2266,12 +2252,20 @@
      "lang": "en",
      "also": [
       {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTnhqSFQwN3VXSWYwYjljSkIwenZBdS1iS1ItM3pGMXF1RjlTYWpXeHJvenpMc21YTGx5djNCbXZwWFJPdTZGQ2xYNC1mTmJHSUhoVFRzN0RqaXpTTGxRUkUtWUcyQjNvSXdhYXd0Wmo5ZDVRSS1JaWVaelB2OVpibUNIZFZuZUpNZ3c?oc=5"
+      },
+      {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUJGaV9DRGo1dl9sU01CNFJ3dUIzcWVhSGI3SzFERm5TSHB0RUwzZDVjX0FYMjdrMnJjZlZoTC1UdzB0MWc4TEpTZHBDeHFENFhWSUVsQlNDeF8zUGhiQ1ZGRGRaYWlEbktMR194WHpoNjktM1ZHWmZsVU1UV295ZmFWSFlTekc3THdjODZROUd6YUJEX2ZaOXNLRTZhQ0ZfczNwV09KaVVBR2RPTzVnXw?oc=5"
       },
       {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUpqZFlNZGRaSlR3N3RycFdKZ3FMVlFJcVJmQTMzdHdHcU1LR2o4X3NoQ3RkZTQ3WjFLVW04MUgwNzg0bmowamxIcWtuSkxJREJBak9GTlRBNDNiOEZTR2taUkdiVjRocGdXX1BLTEp2N24ycEQzWkJGWWtUcWg0dUtmSU5ncGc0R2xmdk1TSkI3enpfdENVaWZkY0JITzdhSmtz?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Kc2QtSGE3dVFBWWtxeVRCaHVDak9FYnFZRWpRay0tcVZRQ0pHR1dTMFJKb0NoVFZ2NkhTUExzVnhGZi0yaGNXYmlnSC1GWVZ2cjJhM2JFaUtBYVpVbS1QTGZ0eFQ?oc=5"
       }
      ],
      "new": false
@@ -2317,7 +2311,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2399,14 +2393,6 @@
       {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oUGFRMnFTRFplVGNaNW5jYUJyUzJ2cEIwLVNIenNrMzhjZWN5a2toblJqSks2cnY5cUlVMjBtZXMtb3RTNWNHdGhvV2hlNXlqN01JWXBuUFBrZzBpM01yZ2JXZFhqbTNaVEE?oc=5"
-      },
-      {
-       "source": "How-To Geek",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlk0aXBOWWpxLXhQMnlGV3E2ZGNoTGVMUExhOWcyYjRkWnAwaHVHMFd3MGU4aEdIZnF1MUFxSWlvMWI5SHlzZ282M0d5ZUtCd3M0U2JuR1hGLVBuTGNsaE5kWm5PS2VDeGg1eWV0akZzZnRCcFc1Y2tOQ1h1c2hGaHZ1MHQ5QkduT2NFclg5QWE?oc=5"
-      },
-      {
-       "source": "OMG! Ubuntu",
-       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1X0ltUnhEaThVSGZrNThzWk5meU5maXVubkt4bkh5TVV4N0E0S2V1THdZRWQ3YmFSNGJUTnlfNXdacW91Z2oyMzF6OWZCbkRBSVF2VmI5VjRnSWx4QUlyWjlVT2FoRTZjTGVrWXd0LXhLZ9IBd0FVX3lxTE5fQ2xqcmg2aU82U2FoMzhSLTllS1ZHT09CSnNTM1RSem54WVZYOVIwaTNLdDJJbGEtanR4NXp1Y05HOXNac0J4V0FqeXAtaThUTGdZZnQ3elZlQkNFdjJFcDZuWmR0bVc5OVk1aWlObXhtNXBGaUtJ?oc=5"
       },
       {
        "source": "9to5Linux",
