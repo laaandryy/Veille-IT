@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:37:13Z",
+ "generated_at": "2026-12-22T12:07:15Z",
  "threats": {
   "posts": [
    {
@@ -1171,7 +1171,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191031,
+    "stars": 191036,
     "pushed": "2026-12-22T08:28:19Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -2010,7 +2010,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
@@ -2508,6 +2508,21 @@
    "releases": [],
    "news": [
     {
+     "title": "Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkFHamtaR2VVV25lQ2RvaUFwNWRYNGhZRTM1SWw2NF9wU3N2amV0ZE16UVBLNFE3aHRfNk5FUHUwdE1Rd3UzY3RTS28zTUhoRzdaeTcwclVtdzJ2MXdjekNPSk1KZEE1VHU5UXNveFlFdURneUctWHNXVTFLUVZGVUFYQVlZMGZWM2lpNTRjODFfYjcyc0swd2FrODB3emdzSG9BTg?oc=5",
+     "date": "2026-12-22T07:55:41Z",
+     "source": "9to5Linux",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdXNsZzlydXduTklTTWk3R0kxdVowNUc1MjBJVUVtTTJmcThrMzhseVFSRkYyS2JUTzF4alcxaWt1dzlsTnNYWFNaR3JvUVdsZ3VvUzNQNU01R1I5Z2hnbFhmZ3JRbDBVbkRTdlU2cW9ZYjZnaXBUbGxlQWJPTmZESzNHeXpHaEtueERmOW9BSXhYcXBaUkE?oc=5"
+      }
+     ],
+     "new": true
+    },
+    {
      "title": "Delays in onboarding",
      "url": "https://archlinux.org/news/delays-in-onboarding/",
      "date": "2026-12-08T15:42:33Z",
@@ -2515,16 +2530,58 @@
      "summary": "Onboarding of new users to our GitLab has been slow over the past months, with many new accounts still stuck in the process. We are currently working on resolving this matter. The underlying problems are a tricky…",
      "official": true,
      "new": false
+    },
+    {
+     "title": "Shelly 3.4.3 Arch Linux Package Manager Expands Terminal Interface",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTJkSDQ0VmNReUVEQUJVcFlyMEl0Y2V1X2IwcTZQV19rU1RVX0xYSkh4WU82UUF6N19sdnZlNldmRzIyVXgyMTk2YzlYd0JzcFROX1lqVkxLN05ITUtuNFNDQUJkdFl0SWVSa0VqMWVSb1lfTFFYaVpIaW0tekN4Qk1wd25YdERReGNsMzRCbWJPdw?oc=5",
+     "date": "2026-12-07T08:00:00Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Arch Linux Releases December 2026 ISO Powered by Linux Kernel 7.3.6",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazJZOVd0QTlKbERHMmJLcjNjR2JKTUt4OUtxMkVaN1R5dE0tVlBvd0F5NnRJOXpzVFFUVjN2N1hDTzNSbVNjNklvVjFrNGxaa0UtNUlsdkNaUUR2RXlyamwwUmQ3Z2w0S2dwM0Y3VTVwZUlGMzdyQjAtQ2hicXdkaThUdXJEakk2WTVOWGtwMEVKeU0?oc=5",
+     "date": "2026-12-01T08:00:00Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Installer Arch Linux avec archinstall et le maintenir à jour",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkRQaGdmdXlkTk55X1pLM3JnbXdiQ2k2WGFjZ01nM2htMmc5Zjdzd19ZRTZrd0MzZGl3bWtjOVlpellTTzFUajMweTdEX0J0bEtQTjdDX19HVVJjRk1nQ0tQWWdiMzJFYnVweDEtalp0Rk5hMklaWExvRGcyUWh3RTRnaDlaR2JPeHExcElqbHJfdFU?oc=5",
+     "date": "2026-12-01T08:00:00Z",
+     "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Shelly 3.4.2 Package Manager for Arch Linux Distros Adds TUI Mouse Support",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGpZZWtxWGxEaFFzd2hiTEF2bXRETnh3LUFrdENGc0pFY05UNmtnaWVNYUx1cDVqX3RLN3luMUNoM0RPS2J2VlI3R2g4Z2VVNjhFZnRnakpPZ0g3UWFoXzUxVF9zeVZQTjR5UU5kTVRpY2VxSHNZdzJJb1pxV3NMaTlfRHdCSG1XbzBfVnJ0bUkwSG4zZlNJamtDXzk?oc=5",
+     "date": "2026-11-26T08:00:00Z",
+     "source": "9to5Linux",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHdTaUpmUlRsMXBFZ0kyc3lXeVpzOUdVUmxCTUdPcDl3bmFGQjF4aFdwT0REMERfa1I4T1lBaHpsNXluUXg4OEROa3pVWTZ3TFpXMDRuRWdhc3hZd1diSXI2cFRsRWtEcWJEdGI1WlpUMGlLYkhyZmNRZ3BXamV1ZWJTTXY0R0xjZFJZUXREeno?oc=5"
+      }
+     ],
+     "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://archlinux.org/news/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2573,7 +2630,7 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTndHVml6eUFwcGp0ZE5ySDRFZUNQX1ZYX3JxOW1XcGdVMmt0SFBzWTMxMGZ1V2ZhXzlEcDVCVC1odm1Jd2t1N0oxRkpvRFA3blRZYUVVeFFlNVVPSE4zaTMwWTNBdXRJSGg4?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcU1wTVJQdVg5X0xLMmRWY0psNnNyaThZUTQ5dGh6Vm1iT1dFLVczQXFWaWtrWXRaM1pkQXo2a1pWckxBeDdIUVBtS2pwb2NOTW1QeERyTklWbC1RdVF1eDBWWG1TV0Y4SEhF?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -3248,7 +3305,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47182,
+    "stars": 47185,
     "pushed": "2026-12-22T09:09:16Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3318,7 +3375,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41399,
+    "stars": 41401,
     "pushed": "2026-12-21T23:05:16Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3571,7 +3628,7 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24562,
-    "pushed": "2026-12-22T04:03:59Z",
+    "pushed": "2026-12-22T12:04:01Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3677,7 +3734,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7935,
-    "pushed": "2026-12-22T11:28:58Z",
+    "pushed": "2026-12-22T11:38:53Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -4062,8 +4119,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 25,
-  "news": 96,
-  "new": 2,
+  "news": 101,
+  "new": 3,
   "releases_week": 8
  },
  "history": {
