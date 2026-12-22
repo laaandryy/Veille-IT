@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-22T21:37:13Z",
+ "generated_at": "2026-12-22T22:07:17Z",
  "threats": {
   "posts": [
+   {
+    "title": "Costanzo Pepper",
+    "group": "the gentlemen",
+    "date": "2026-12-22T22:48:23Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/the%20gentlemen",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Hardin County Schools",
+    "group": "the gentlemen",
+    "date": "2026-12-22T22:48:22Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/the%20gentlemen",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Big 5 Electronics",
     "group": "the gentlemen",
@@ -233,36 +253,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "RCO Services",
-    "group": "play",
-    "date": "2026-12-22T18:18:55Z",
-    "country": null,
-    "sector": null,
-    "url": "topic.php?id=nvRUpQqiRKhl39",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "HE Profilcenter",
-    "group": "play",
-    "date": "2026-12-22T18:18:54Z",
-    "country": null,
-    "sector": null,
-    "url": "topic.php?id=fLitt4MPPEk3Hy",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Oralhome",
-    "group": "play",
-    "date": "2026-12-22T18:18:53Z",
-    "country": null,
-    "sector": null,
-    "url": "topic.php?id=ID8SAVXMcPW02",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "Pollak Food & Medical Distributors",
     "group": "aoqin leaks",
     "date": "2026-12-22T18:18:25Z",
@@ -273,45 +263,57 @@
     "source": "RansomLook"
    },
    {
-    "title": "Kangra Coal",
-    "group": "Eclipse",
-    "date": "2026-12-22T16:52:21Z",
-    "country": "ZA",
-    "sector": "Energy & Utilities",
-    "domain": "www.kangracoal.co.za",
-    "url": "https://www.ransomware.live/id/S2FuZ3JhIENvYWxARWNsaXBzZQ==",
+    "title": "Reinova S.p.A.",
+    "group": "Climax Inc",
+    "date": "2026-12-22T17:51:28Z",
+    "country": "IT",
+    "sector": "Manufacturing",
+    "domain": "reinova.tech",
+    "url": "https://www.ransomware.live/id/UmVpbm92YSBTLnAuQS5AQ2xpbWF4IEluYw==",
     "france": false,
     "source": "ransomware.live"
    },
    {
-    "title": "Pollak Food & Medical Distributors",
-    "group": "Aoqin",
-    "date": "2026-12-22T16:50:52Z",
+    "title": "RCO Services",
+    "group": "play",
+    "date": "2026-12-22T17:41:26Z",
     "country": "US",
-    "sector": "Agriculture and Food Production",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/UG9sbGFrIEZvb2QgJiBNZWRpY2FsIERpc3RyaWJ1dG9yc0BBb3Fpbg==",
+    "sector": "Professional Services",
+    "domain": "www.rco.com",
+    "url": "https://www.ransomware.live/id/UkNPIFNlcnZpY2VzQHBsYXk=",
     "france": false,
     "source": "ransomware.live"
    },
    {
-    "title": "Company #9www.c**********.org",
-    "group": "obsoft",
-    "date": "2026-12-22T16:19:16Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/obsoft",
+    "title": "HE Profilcenter",
+    "group": "play",
+    "date": "2026-12-22T17:40:52Z",
+    "country": "DE",
+    "sector": "Manufacturing",
+    "domain": "www.he-profilcenter.de",
+    "url": "https://www.ransomware.live/id/SEUgUHJvZmlsY2VudGVyQHBsYXk=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Oralhome",
+    "group": "play",
+    "date": "2026-12-22T17:40:17Z",
+    "country": "CO",
+    "sector": "Healthcare",
+    "domain": "www.oralhome.com.co",
+    "url": "https://www.ransomware.live/id/T3JhbGhvbWVAcGxheQ==",
+    "france": false,
+    "source": "ransomware.live"
    }
   ],
-  "week_total": 196,
+  "week_total": 195,
   "week_capped": true,
-  "sample": 196,
+  "sample": 195,
   "groups": [
    {
     "name": "the gentlemen",
-    "count": 71
+    "count": 73
    },
    {
     "name": "2027 dataleaks",
@@ -326,10 +328,6 @@
     "count": 6
    },
    {
-    "name": "rhysida",
-    "count": 6
-   },
-   {
     "name": "spacebears",
     "count": 6
    },
@@ -339,6 +337,10 @@
    },
    {
     "name": "brain cipher",
+    "count": 4
+   },
+   {
+    "name": "aoqin",
     "count": 4
    }
   ],
@@ -851,12 +853,19 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24381,
-    "pushed": "2026-12-22T21:20:50Z",
+    "stars": 24382,
+    "pushed": "2026-12-22T21:52:35Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
    "releases": [
+    {
+     "version": "1.16.2",
+     "tag": "v1.16.2",
+     "date": "2026-12-22T21:52:36Z",
+     "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.16.2",
+     "new": true
+    },
     {
      "version": "1.15.1",
      "tag": "v1.15.1",
@@ -869,13 +878,6 @@
      "tag": "v1.15.0",
      "date": "2026-11-02T15:39:05Z",
      "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.0",
-     "new": false
-    },
-    {
-     "version": "1.14.5",
-     "tag": "v1.14.5",
-     "date": "2026-10-22T21:19:14Z",
-     "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.14.5",
      "new": false
     }
    ],
@@ -936,10 +938,6 @@
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXdXQXZXS2JfaUExMXpvWmZVSFVZOUdFa1MwOFRBdVhSdnlJOTIxdlVNUl8xdTBfalNGam1mVV9va3NEbzlOVjZpb1ZtLTFYYmRESk9ucnZsWjcyajhnMXhRMXp6emJpdDRLWmVWVW5TTVpBWE8xZTFrZW5vQjMwdkI1OF8yUkVLb3R6UnNfdExuRTdSNnJjRXNKVi0zVms1ZklNTkFSNkZ6R1FRcHc?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcDJUUlFJSUdNdTUyZ2FPQjgxZ2x1QkI3TXoxN21OQjdpZGdQTlRwQnFkRmVYdF9VdTBtTjlIN0RWMXh6a05ub3ItN0JhVS11UVBkY3J5RlotbE42MWl5UjVKc3BFSGxVX0NYcFZMendmSk16VG9BQnhwY3VGMXZNWl9B?oc=5"
       }
      ],
      "new": false
@@ -960,7 +958,7 @@
      "url": null
     }
    ],
-   "new_count": 2,
+   "new_count": 3,
    "cves": [
     {
      "status": "cna",
@@ -1085,9 +1083,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "LM Studio Beginner Guide: How to Chat With Local AI Models on Your PC",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkhIYTVRcmFfRTBjcWh4dzhMbHdOaE0zTktib2pnLTd3Z1Z1WHB3N2xaWWVpT0NyWHVnNVpINjJLQ2FLOUJNbEhyRnJZa2NXREVRSkloZkE1LUIwcFZ6NXZRdU5jOU43LXNFQUR3Q3hITzdkZWwxYXd4aHFtdThmWFRwYVpiQQ?oc=5",
+     "date": "2026-12-01T08:00:00Z",
+     "source": "Online Tech Tips",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -1187,7 +1194,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191082,
+    "stars": 191083,
     "pushed": "2026-12-22T21:02:34Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1313,7 +1320,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157437,
-    "pushed": "2026-12-22T21:20:03Z",
+    "pushed": "2026-12-22T21:37:28Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1455,7 +1462,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72476,
+    "stars": 72477,
     "pushed": "2026-12-21T21:02:43Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -2443,12 +2450,6 @@
      "source": "alpinelinux.org",
      "summary": "Alpine 3.25.1 released",
      "official": true,
-     "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2I2Mlh1dEVmQ1B1aXZaY2pVU0FXU1M1b0xzSDAzZnhnMGk1VmEwR0plTDNPT0J5T1hxdUV5dldrUUs0TDNKcm9KbmpOSjZULVVfdUplY3VUdjhNQ0JOUDEyOEZXQ0NTbzhNUjAyWHFYM0sxRXNCTkFWWEI4VHhKSng3STdPUWNOMW9JaE5uUnJXUmdFN3NNeg?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -3308,7 +3309,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47205,
+    "stars": 47206,
     "pushed": "2026-12-22T09:09:16Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -4118,9 +4119,9 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 100,
-  "new": 13,
-  "releases_week": 9
+  "news": 101,
+  "new": 14,
+  "releases_week": 10
  },
  "history": {
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tOFNBWFhYQXZqOXgybnhfa2FTU1h2aU5XdEVjX25wTkdEVTA1R3ZOWk1UNmFVSkNETlEtWkhzNUVtTFRaQnBLLUc1TzY2N2JvSENXVzhHMkVldw?oc=5": "2026-11-04",
@@ -5213,6 +5214,7 @@
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzdJdW9zaVJLVGZ3YmFDOHJBZ2xORk5WX19iWTJjUWtNbU1USGxKRXpaclRIWTBkV05CenlGcm9jazhCOWZaZjd1eHVraWxiNVBYdHFEMVd1R0xiWTlBbU1hcEdacmdQVHlrRFpNYUt1SXNSVEVTUXJuZFVocVNYdnZMZnJEUGI0SVhrYl9rZTVCUFdvZXlIV3NFZjdrY0k?oc=5": "2026-12-22",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMUFKLXVrOXNjQkpZM25jM0R5VnNleVM3c092T0NBNzZDcGM2ZHA4eGhqQ2dMOFZTQVpFWEMyLS1vWWhPVmZEUk9CUXo5Mk5UWDZxRngwWXJuNVF0M2dHYzRnN0JUdEo3Y3hTSW9wMkR3YWF1djRBLTg0RlRxT3pZUklMUDF1S19oLXZCRDJFSXFOOGZHYlIzSEtHREhSQmpPS2tuMmEzMmstSi01cnpmZzRXeEpGQXZjNi1ZSA?oc=5": "2026-12-22",
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdjNEV2FkUzZrMUU0TERBVjVWa3JMNF9pLS15UUlYcHdyTjJRRTZtQmR4TDdCVUMwd19vaFBMZ0VQZTBNQ2tYQ0xVVWlwUFg3NDVoS1R4MS0tYzBxU2ZLM0h1MW5kUDFXczc1U044SlluMVF3TTFubjZ2QmtVNHlJOU1BVTBnOTRWSFhF?oc=5": "2026-12-22",
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkowZ2xpdkNCUW1wb0NpRnVnRF9XMF9RcmY3c3J5eXJ6N2FKQktXUnRJbEhtamNkTVAyOV9wQVlzdnYyQkNOcm04cWx4NnBqSEIzR29nUVFKNElvZEZpaXdxMjZxMHZUTEZPbVRQY050bVB0c2NpVVlSUV9tZ1hvU0xVblIxV0FsZi1sWmlKNnJSeWh5Wk1MeDh4eHVWZng1aVQ2TEd2Rzc5LU5kbFE?oc=5": "2026-12-22"
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkowZ2xpdkNCUW1wb0NpRnVnRF9XMF9RcmY3c3J5eXJ6N2FKQktXUnRJbEhtamNkTVAyOV9wQVlzdnYyQkNOcm04cWx4NnBqSEIzR29nUVFKNElvZEZpaXdxMjZxMHZUTEZPbVRQY050bVB0c2NpVVlSUV9tZ1hvU0xVblIxV0FsZi1sWmlKNnJSeWh5Wk1MeDh4eHVWZng1aVQ2TEd2Rzc5LU5kbFE?oc=5": "2026-12-22",
+  "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.16.2": "2026-12-22"
  }
 }
