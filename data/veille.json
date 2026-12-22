@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-22T10:07:17Z",
+ "generated_at": "2026-12-22T10:37:16Z",
  "threats": {
   "posts": [
+   {
+    "title": "Bay Area Community Health",
+    "group": "morpheus",
+    "date": "2026-12-22T11:20:00Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/morpheus",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Anderson Industrial Engines Co., Inc.",
     "group": "run some wares",
@@ -310,21 +320,11 @@
     "url": "http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/companies/99/interlab-sa",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Spring Run Golf Club",
-    "group": "aoqin leaks",
-    "date": "2026-12-21T21:17:58Z",
-    "country": null,
-    "sector": null,
-    "url": "#Spring%20Run%20Golf%20Club",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 123,
+  "week_total": 124,
   "week_capped": true,
-  "sample": 123,
+  "sample": 124,
   "groups": [
    {
     "name": "2027 dataleaks",
@@ -366,6 +366,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Renault : les plaques d’immatriculation de ses clients exposées après une cyberattaque",
+    "url": "https://www.cyberattaque.org/renault-les-plaques-dimmatriculation-de-ses-clients-exposees-apres-une-cyberattaque/",
+    "date": "2026-12-22T10:29:42Z",
+    "source": "Cyberattaque.org",
+    "summary": "Renault Retail Group (RRG), filiale de distribution automobile du groupe Renault, informe ses clients d’une cyberattaque survenue chez... L’article Renault : les plaques d’immatriculation de ses clients exposées après…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Apple corrige une faille zero-day de l’iPhone soupçonnée d’avoir été exploitée dans des cyberattaques ciblées",
     "url": "https://www.cyberattaque.org/apple-corrige-une-faille-zero-day-de-liphone-soupconnee-davoir-ete-exploitee-dans-des-cyberattaques-ciblees/",
@@ -489,15 +498,6 @@
     "date": "2026-12-21T14:38:37Z",
     "source": "Hackers-Arise",
     "summary": "We examined recent attacks on our water and power systems to understand how they work and how to defend against them. The post SCADA (ICS) Hacking and Security: How Hackers Flood PLCs with False Data and Rewrite…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Fnac Darty confirme une cyberattaque : les données de ses clients en fuite",
-    "url": "https://www.cyberattaque.org/fnac-darty-confirme-une-cyberattaque/",
-    "date": "2026-12-21T13:00:00Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le groupe Fnac Darty est confronté à une cyberattaque ayant entraîné l’extraction de données personnelles de ses clients.... L’article Fnac Darty confirme une cyberattaque : les données de ses clients en fuite est…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -803,7 +803,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -858,7 +858,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24371,
-    "pushed": "2026-12-22T08:23:51Z",
+    "pushed": "2026-12-22T10:21:14Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1190,7 +1190,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191022,
+    "stars": 191025,
     "pushed": "2026-12-22T08:28:19Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1224,6 +1224,15 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
      "date": "2026-12-18T07:47:14Z",
      "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
+     "date": "2026-12-10T18:50:37Z",
+     "source": "news.lavx.hu",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -1268,22 +1277,16 @@
      "new": false
     },
     {
-     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Hostinger",
+     "title": "Coder avec une IA locale gratuite : Qwen, Ollama et OpenCode peuvent-ils remplacer Claude Code",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUNQTi1yQmFnX083b3lNTHZzTUhoeE9jSWFHY25WVzBpYXkxS2prSGd4ckxrTUNHR1ljVjBaYVk5aWdVY05GX3VVNWlTX1RmTmIxN3ZLU2w4dUtjOXhIMGRTNThPUWdXckdRbllqamVhOXVoeTZyLU9teWJ3NXh0T19VTUxnN3FPQmVaNlp0Y055NE5rd0JmOTc0ZTZLd2VNa3gwNGZlSkVBc3Z4RndSa3VYVGxtc1YxME9SSnFoOWxIWng0UlVQdU5ja2c?oc=5",
+     "date": "2026-11-24T08:00:00Z",
+     "source": "ZDNET",
      "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Hostinger",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QbEM1WXlLX0w0a3hHaEpJVWkyYUc4SGJuM1FfY3F5SEU2dFJDMzFoM2J3Qmg3MGtoVXlqZ1RCRUVNcG9WVU1JcjZMSGhyT01Ma3NhdFJ1ZHhYQ1l1SUsyMVJoUGNTODVRWGNv?oc=5"
-      }
-     ],
+     "lang": "fr",
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1455,7 +1458,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72457,
+    "stars": 72460,
     "pushed": "2026-12-21T21:02:43Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -2411,7 +2414,7 @@
      "new": false
     }
    ],
-   "news_count": 32,
+   "news_count": 33,
    "links": [
     {
      "label": "Site officiel",
@@ -2451,51 +2454,12 @@
    ],
    "news": [
     {
-     "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
-     "date": "2026-12-18T08:00:00Z",
-     "source": "eSecurity Planet",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Alpine 3.25.1 released",
      "url": "https://alpinelinux.org/posts/alpine-3.25.1-released/",
      "date": "2026-12-15T00:00:00Z",
      "source": "alpinelinux.org",
      "summary": "Alpine 3.25.1 released",
      "official": true,
-     "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2I2Mlh1dEVmQ1B1aXZaY2pVU0FXU1M1b0xzSDAzZnhnMGk1VmEwR0plTDNPT0J5T1hxdUV5dldrUUs0TDNKcm9KbmpOSjZULVVfdUplY3VUdjhNQ0JOUDEyOEZXQ0NTbzhNUjAyWHFYM0sxRXNCTkFWWEI4VHhKSng3STdPUWNOMW9JaE5uUnJXUmdFN3NNeg?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "Alpine Linux gives the all clear for AI-assisted code",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5",
-     "date": "2026-12-08T08:00:00Z",
-     "source": "The Register",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Alpine Linux 3.25 Lands with Kernel 7.3 LTS and Updated Desktops",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONnpHNG5aV3RZdDM3Skk2MFplMDl1VGpVS2tlRUZ1NTRvMWdyMkFSMVQtQVVsNzF1QlJSakx6YlVCY0hSMF9rbzdNN3YyNDlwWFVZY1ExVFVYVlRMbVBySmNNTkYtMndnQ0U1VFBXLURvLTMzVzZDaDNyZk1BQ0szek1ENGs2ZmRDR19JYTVsaw?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "Linuxiac",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Linux Journal",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTl9VcVlzcUtyYzJyb2o5aWFrVFNkbThZajNHc1pBa2xwTFNZTzE5SVpMazlfZGl1d1lZU0Z4WExWTDNjWGwtMkdiSWc2a3R6emJlX0Vua1ZSSE1FTHFBRnIxNGRNalBrSTlYSWNZdXlXTGVPR0xVQU5KM0F2SkJZZWhWSmVMZlE1T1BVWjc0dndXNHBoSmNMU2c5UXJtdnl1Z0lXbjFWWWFEb2wxbzhlYWRGUnYxdmN6eXdr?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -2508,7 +2472,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -2630,15 +2594,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Kali Linux 2021.1 released with initial support for ARM Macs, several new tools",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa285WGp2eGNZRzFQNk1SUnR1T1hRc3NqbTcxcHhkb0NuMEpNbktaUUkwbU5qekNsV3E0ZU1ndUdEMVdkb1YzYWNSMmJnR2tpMjh5anlBYjdDN1hRc19tYWVWTllhLXlkVjFfbFFhZ0xiUFF6SF91R0pWUzBReGVjWlN5SnJKVG1HaW1NR3hxUmNMNThZaEpCT0R3cnpnR0xkNjJBV0tCdmVNREtueFRBb3QxTzdQMG1iMFpwZXZBb2o3WF9TMHR4VDdyaDkyNk4y?oc=5",
-     "date": "2026-12-20T09:27:56Z",
-     "source": "HT Tech",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
      "date": "2026-12-06T08:00:00Z",
@@ -2655,18 +2610,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcU1wTVJQdVg5X0xLMmRWY0psNnNyaThZUTQ5dGh6Vm1iT1dFLVczQXFWaWtrWXRaM1pkQXo2a1pWckxBeDdIUVBtS2pwb2NOTW1QeERyTklWbC1RdVF1eDBWWG1TV0Y4SEhF?oc=5",
-     "date": "2026-11-23T08:00:00Z",
-     "source": "Hostinger",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3333,7 +3279,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47178,
+    "stars": 47180,
     "pushed": "2026-12-22T09:09:16Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3403,7 +3349,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41392,
+    "stars": 41398,
     "pushed": "2026-12-21T23:05:16Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3890,7 +3836,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5078,
+    "stars": 5079,
     "pushed": "2026-12-19T10:11:10Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -4050,7 +3996,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -4147,7 +4093,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 25,
-  "news": 100,
+  "news": 96,
   "new": 3,
   "releases_week": 8
  },
