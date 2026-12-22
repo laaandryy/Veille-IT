@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-22T18:07:16Z",
+ "generated_at": "2026-12-22T18:37:15Z",
  "threats": {
   "posts": [
+   {
+    "title": "Reinova S.p.A.",
+    "group": "climax",
+    "date": "2026-12-22T19:18:46Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/p/6eaed9f7-1551-432b-bfb9-fdb03cf785d1/",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "RCO Services",
     "group": "play",
@@ -81,6 +91,17 @@
     "url": "#Dragasur%20C.A",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Dragasur C.A",
+    "group": "Aoqin",
+    "date": "2026-12-22T14:20:42Z",
+    "country": "VE",
+    "sector": "Other",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/RHJhZ2FzdXIgQy5BQEFvcWlu",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Premier Medical Laboratory, Inc",
@@ -282,31 +303,11 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Quadient Neopost",
-    "group": "the gentlemen",
-    "date": "2026-12-22T12:30:04Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "NORR Group",
-    "group": "the gentlemen",
-    "date": "2026-12-22T12:30:03Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 185,
+  "week_total": 186,
   "week_capped": true,
-  "sample": 185,
+  "sample": 186,
   "groups": [
    {
     "name": "the gentlemen",
@@ -711,6 +712,15 @@
    "releases": [],
    "news": [
     {
+     "title": "États-Unis : Brynlee, 14 ans, poussée à la mort par un prédateur rencontré sur Discord",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZmZJY1ZrREVYTGJwQTRpaUYzay1ha284QWhnSHRmQVhaVnR4MExLUkctNU5SNHlfZk44R2tFbDItbklpWE1CUUpYRXNWck91TTF2XzBCY3g1STRaVmtsVHNTcHNkVzUweTdLbmJrMDd2UWJ4UFRwUVVkeVRaR25wdXE0dGFYbkpzUTZ3OFd6VkRBdkFGcTk2TGZTMnlWWWFKLWVtUzlSZHhocXhuSlp4ZFFvMFp0SGVvYnZiUHJkRnUyVFRt?oc=5",
+     "date": "2026-12-22T12:20:00Z",
+     "source": "Le Nouveau Détective",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "Comparer Slack à Microsoft Teams, Discord, Mattermost et Google Chat",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUnBqUG1LY2tTT3ZQNm9ScUNZaWx2bk9UenZKdXY5cmpfMUpWRzlZUm4xTzVKWUdVN3A0bFpUSVVxRUhDbzRmY1laRE5VLV9RbHN6MVZuemRsQnBQcjJFM0RkOUlsLVc2X0RqSkNqeHRqbkVWWkUyWUh6RU9YWk15RUVKNGhIbFgtMWRRY2NIMERXcXFfemNj?oc=5",
      "date": "2026-12-22T10:36:03Z",
@@ -774,25 +784,16 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "War Thunder ferme son forum officiel et bascule sur Discord",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYkw1Z2FaNzhlOVRMMG5vNFN0WDFKNTJIeEJXMUVsWkE5Ui1CSTJFV1lWM3JEaU8tRG9wM1ZFcHRydkVCSnFEeERCLUZET1ZWSDZONm95RW5rSV9MamJPSEk3eUpiSHY3UVNfTFNfaktiS3dQSHlXNlRB?oc=5",
-     "date": "2026-12-08T08:00:00Z",
-     "source": "Always For Keyboard",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 10,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [
     {
      "status": "cna",
@@ -840,7 +841,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24379,
-    "pushed": "2026-12-22T17:21:35Z",
+    "pushed": "2026-12-22T18:23:20Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1002,7 +1003,7 @@
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
     "stars": 933,
-    "pushed": "2026-12-22T18:06:02Z",
+    "pushed": "2026-12-22T18:36:42Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
    },
@@ -1172,8 +1173,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191068,
-    "pushed": "2026-12-22T17:48:27Z",
+    "stars": 191071,
+    "pushed": "2026-12-22T18:08:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1297,8 +1298,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157436,
-    "pushed": "2026-12-22T18:00:03Z",
+    "stars": 157437,
+    "pushed": "2026-12-22T18:33:09Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1440,7 +1441,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72474,
+    "stars": 72475,
     "pushed": "2026-12-21T21:02:43Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -2677,7 +2678,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9582,
+    "stars": 9583,
     "pushed": "2026-12-22T06:13:52Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -3008,7 +3009,7 @@
    "cve_total": 54,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 21,
+   "cves_cna": 20,
    "kev": []
   },
   {
@@ -3292,7 +3293,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47198,
+    "stars": 47200,
     "pushed": "2026-12-22T09:09:16Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3363,7 +3364,7 @@
    "repo": "tailscale/tailscale",
    "repo_meta": {
     "stars": 41419,
-    "pushed": "2026-12-22T16:12:59Z",
+    "pushed": "2026-12-22T18:33:45Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3916,17 +3917,22 @@
    "releases": [],
    "news": [
     {
-     "title": "SOMBRAS sur Steam Deck : le patch 1.16 débloque le jeu, sans attendre le badge de Valve",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYS1rdWQwTm1adHc2M0N2Mi1mRFcxV05uSjd1SXMzY2Q4QlFMWWVfT0l5QnowbHdERThlVlBVWmJ6V3E5Y0M1VnlHR1R4TXNpSlNxZUI5aGdGYVE0MVA4MWNTd004Vmp4OHJVcktIdjQ4YXd3NlVvOF9venJpaGJPLUVWR001S2VjaG1OODFUYjlvdTVTSDF6VFI5ZmUyMjJiVVVhVTA5WXBxQQ?oc=5",
-     "date": "2026-12-21T08:57:00Z",
-     "source": "Menow",
+     "title": "Decky Loader 4.0.0 : le cadeau de décembre pour les bidouilleurs du Steam Frame",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2lTUEJ3eXl5cENjVDlXV0YtWlM2V2NnYlA3dUtpbl9GUWsyWm14dE1NQUVzOUxRQUh6bTFTNjFsNUhFUnFUcm5lQ0l0SElrTUlGamY4N2NjNDVGb0cybU5mdUVyZmc3THpEOXpldzV5R3BIZC1qeV9IWlBjWEx3cGNrQlJFX1I0UHFBaXRXSnFrY0ZUWC1VUzRsbGlUWjRjWVAyWU1KcjVVVUx2X3UtWmF3?oc=5",
+     "date": "2026-12-21T08:35:00Z",
+     "source": "realite-virtuelle.com",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Une mise à jour du Steam Deck corrige une limitation frustrante du mode hors ligne qui remontait à 2022",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOVRGVEpQdlY4d0Z6R3lEUm1aRWtaSmczYTcwb201WUtubU5SQkJQRUdhN29zS0VxbVlrMmdlT2txTTVlV2kyR1FwOEdseXZpMWtZczhnc0xqbkNYZWUzMEVvRkZJbU01elhPazJxY3VHdFdmLVVtX1NfaTNuN0VnYXhnTVMzVG5qT2FZY2tTRjR3anM0aE1vT2h3aTNVMllUaWs4TXljaFpPdHJEcE1wd0VYTmhnS0pubGxNNnNSbmREUUJnOU1FT0x3X3dJTGRnSnIwSmhxVEwxOGltWFZSUE9B?oc=5",
+     "date": "2026-12-17T13:27:00Z",
+     "source": "Notebookcheck.fr",
      "summary": "",
      "lang": "fr",
      "also": [
-      {
-       "source": "Notebookcheck.fr",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOVRGVEpQdlY4d0Z6R3lEUm1aRWtaSmczYTcwb201WUtubU5SQkJQRUdhN29zS0VxbVlrMmdlT2txTTVlV2kyR1FwOEdseXZpMWtZczhnc0xqbkNYZWUzMEVvRkZJbU01elhPazJxY3VHdFdmLVVtX1NfaTNuN0VnYXhnTVMzVG5qT2FZY2tTRjR3anM0aE1vT2h3aTNVMllUaWs4TXljaFpPdHJEcE1wd0VYTmhnS0pubGxNNnNSbmREUUJnOU1FT0x3X3dJTGRnSnIwSmhxVEwxOGltWFZSUE9B?oc=5"
-      },
       {
        "source": "news.lavx.hu",
        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNFVDcTFrdDl2U0FPb2ZBalNlamQ3WjRRd2J4clBGMWZMeEdISVZXYUxQZXNBeS13c0NpRlphYXh5a3JERFlQMUE0UUxnQVNSQlgzVnB6SWdCX0hIN2dJVkJmN1JQdTQ5ems1VmNMbmd5VEtQR3J1VFozYldfUmFCVWRFM0ctUDkwc3NVcER1bHFTTHlIYmtKNTZEdUF1RzVoUFRub1NSZE1lQm81TkdMYjFsSkc2YUlBaGFzdnBhYkFacmc?oc=5"
@@ -3960,15 +3966,6 @@
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMmlqSTQ5VEJDQmY4WUNuZnZZcFVLdTRKX2p3dFRoTW5zM0JvSmpRX0IzSTc2T2kydVhVbUxSODlGTTMtUkt2aG9TMHFicGwtTngzMnh1bElsRGdHbEpBX1FBNWpuZl9EN3EzbzJjS0NlWVFNeGZZM0FfQkdxam0yTE5lTnpUMndGYjRzaDZiS3UyMHZxS096NDA1Y2p6QUdhbzVLODlVVHBWd1o2SGRzSEtIN1BoRDJIWUtkVU8tMA?oc=5"
       }
      ],
-     "new": false
-    },
-    {
-     "title": "Decky Loader 4.0.0 : le cadeau de décembre pour les bidouilleurs du Steam Frame",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2lTUEJ3eXl5cENjVDlXV0YtWlM2V2NnYlA3dUtpbl9GUWsyWm14dE1NQUVzOUxRQUh6bTFTNjFsNUhFUnFUcm5lQ0l0SElrTUlGamY4N2NjNDVGb0cybU5mdUVyZmc3THpEOXpldzV5R3BIZC1qeV9IWlBjWEx3cGNrQlJFX1I0UHFBaXRXSnFrY0ZUWC1VUzRsbGlUWjRjWVAyWU1KcjVVVUx2X3UtWmF3?oc=5",
-     "date": "2026-12-21T08:35:00Z",
-     "source": "realite-virtuelle.com",
-     "summary": "",
-     "lang": "fr",
      "new": false
     },
     {
@@ -4049,7 +4046,7 @@
    "category": "Réseau & sécurité",
    "repo": "apache/guacamole-server",
    "repo_meta": {
-    "stars": 4090,
+    "stars": 4089,
     "pushed": "2026-12-15T17:31:54Z",
     "url": "https://github.com/apache/guacamole-server",
     "description": "The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support."
@@ -4107,7 +4104,7 @@
   "exploited": 2,
   "cves_critical": 24,
   "news": 100,
-  "new": 9,
+  "new": 10,
   "releases_week": 9
  },
  "history": {
@@ -5196,6 +5193,7 @@
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUnBqUG1LY2tTT3ZQNm9ScUNZaWx2bk9UenZKdXY5cmpfMUpWRzlZUm4xTzVKWUdVN3A0bFpUSVVxRUhDbzRmY1laRE5VLV9RbHN6MVZuemRsQnBQcjJFM0RkOUlsLVc2X0RqSkNqeHRqbkVWWkUyWUh6RU9YWk15RUVKNGhIbFgtMWRRY2NIMERXcXFfemNj?oc=5": "2026-12-22",
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5": "2026-12-22",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd01qNEgzbTFPSlJTd2sta1Z2cW8wcmVVOE4tWmV6STlQS0lBek91REIyLVFnb0dJOG9fOU5Ed0pGbWcwU01RUHBPYnlZQkMxYkZXdVNWZ1gtenZxYmxyWjEwZk1ETjFIS25SYzNSUW16Q0hSdXBCb2ZlXzlicDUwTW5iMkxCQQ?oc=5": "2026-12-22",
-  "https://github.com/brave/brave-browser/releases/tag/v1.101.68": "2026-12-22"
+  "https://github.com/brave/brave-browser/releases/tag/v1.101.68": "2026-12-22",
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZmZJY1ZrREVYTGJwQTRpaUYzay1ha284QWhnSHRmQVhaVnR4MExLUkctNU5SNHlfZk44R2tFbDItbklpWE1CUUpYRXNWck91TTF2XzBCY3g1STRaVmtsVHNTcHNkVzUweTdLbmJrMDd2UWJ4UFRwUVVkeVRaR25wdXE0dGFYbkpzUTZ3OFd6VkRBdkFGcTk2TGZTMnlWWWFKLWVtUzlSZHhocXhuSlp4ZFFvMFp0SGVvYnZiUHJkRnUyVFRt?oc=5": "2026-12-22"
  }
 }
