@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:07:15Z",
+ "generated_at": "2026-12-22T12:37:33Z",
  "threats": {
   "posts": [
    {
@@ -348,6 +348,15 @@
   ],
   "news": [
    {
+    "title": "Cyberattaque chez Interhome : les données de réservation des vacanciers en fuite",
+    "url": "https://www.cyberattaque.org/cyberattaque-chez-interhome-les-donnees-de-reservation-des-vacanciers-en-fuite/",
+    "date": "2026-12-22T12:27:32Z",
+    "source": "Cyberattaque.org",
+    "summary": "Interhome, spécialiste de la location de maisons et d’appartements de vacances appartenant au groupe HomeToGo, informe ses clients... L’article Cyberattaque chez Interhome : les données de réservation des vacanciers en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Renault : les plaques d’immatriculation de ses clients exposées après une cyberattaque",
     "url": "https://www.cyberattaque.org/renault-les-plaques-dimmatriculation-de-ses-clients-exposees-apres-une-cyberattaque/",
     "date": "2026-12-22T10:29:42Z",
@@ -470,15 +479,6 @@
     "date": "2026-12-21T15:36:52Z",
     "source": "Cyberattaque.org",
     "summary": "Charlie Hebdo, l’hebdomadaire satirique français, confirme que des données personnelles appartenant à ses abonnés ont été dérobées lors... L’article Charlie Hebdo confirme une fuite de données personnelles de ses…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "SCADA (ICS) Hacking and Security: How Hackers Flood PLCs with False Data and Rewrite Program Logic",
-    "url": "https://hackers-arise.com/scada-ics-hacking-and-security-how-hackers-flood-plcs-with-false-data-and-rewrite-program-logic/",
-    "date": "2026-12-21T14:38:37Z",
-    "source": "Hackers-Arise",
-    "summary": "We examined recent attacks on our water and power systems to understand how they work and how to defend against them. The post SCADA (ICS) Hacking and Security: How Hackers Flood PLCs with False Data and Rewrite…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -838,8 +838,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24373,
-    "pushed": "2026-12-22T11:21:35Z",
+    "stars": 24374,
+    "pushed": "2026-12-22T12:25:30Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1171,7 +1171,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191036,
+    "stars": 191039,
     "pushed": "2026-12-22T08:28:19Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1205,15 +1205,6 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
      "date": "2026-12-18T07:47:14Z",
      "source": "Pasquale Pillitteri",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
-     "date": "2026-12-10T18:50:37Z",
-     "source": "news.lavx.hu",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -1265,9 +1256,24 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5",
+     "date": "2026-11-23T08:00:00Z",
+     "source": "Hostinger",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Hostinger",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QbEM1WXlLX0w0a3hHaEpJVWkyYUc4SGJuM1FfY3F5SEU2dFJDMzFoM2J3Qmg3MGtoVXlqZ1RCRUVNcG9WVU1JcjZMSGhyT01Ma3NhdFJ1ZHhYQ1l1SUsyMVJoUGNTODVRWGNv?oc=5"
+      }
+     ],
+     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1296,8 +1302,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157425,
-    "pushed": "2026-12-22T07:20:32Z",
+    "stars": 157429,
+    "pushed": "2026-12-22T12:26:38Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1439,7 +1445,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72464,
+    "stars": 72466,
     "pushed": "2026-12-21T21:02:43Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1828,8 +1834,20 @@
        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tVnl4cjh3YnF5eXA0c2xBcHZzOC1Edmw2Y3d5dHZJZm1rLUhrY3Z5bGFxU1cxUURUUVluM2tJWDF0NHNHNFpHZUtqbkNiQXo5OGRmRG5rWjlPU3FYMi1rMzhUay00MHZNUHVRTTdMSTFZUE5iX0ZrOVBYSnJNbWM?oc=5"
       },
       {
+       "source": "SecurityWeek",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPenFyTXotbWdKTzQtbDZEMEJmVldnZjZVUlVCeHQ2ZkJUVXFVdGZUeXpsZ0RTWU9TWlNsWTg1eURXUk9TbXJXWGZYbFhiMTZxcFRvTHNaaVd6cWZ3RzV3d1pISzRJX3luQXJDa3RwU1B3djR5UDZGNHRLcmxnaEtCbjBicDJkQlZtcDJua2pIY3I1X1V5eDFkdnlrMVI0TTTSAaQBQVVfeXFMTzE3ZHM1bE5FVGJVTk9qMDJlUWlzNWg0cGpZd0NTemIzUGFsSUVYc2swRlk5WVU0ZUJ6RDZqdzM1SzFRa0piSkxLVkg5ZldHMWhQY2xHVm43ekVJVUNLUjBsR2RlU1VFWWtLMF9TOHc0Rk84SFNvQjlnUkZoRGpjbEo3RHVqaTVOM1hmdjE5ZXVPaTc2Z1Zadi1pR29DUmphMnQ3Z18?oc=5"
+      },
+      {
+       "source": "Security Affairs",
+       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSW5ZeTBBWWd6a01CNWxtWW1oY1VhbFA5Rkw4dEQtRGg5Q3lROWMxZnVaVDh5cm01UE5iU1RyNFRJM1Atc1lRMzBzT3lTeWt6VVJpdzZxVVZXaVlSM2JJcGJGLWRoeTZfelM5dE9tX2I3T0lNcnc4Z3c5Mm9DdklWaHRCZktjVlhrNzRaT3M1VFVoaS1mbmNCLV9iZVFFcnRZWXR2LVVpTDRHVi1DbFQtdmQ2SkRpOVBGZXdBSHFFOGtBVFBQX08wWUFJT2FBMzV5SzZleFQ1azBza1VhT2t3RjUtY21FVTNFdkt0UnZScWRYQkl2bl9ONVUtUXJQZ0pibVRZWmJRUDFOQnVVQTh5QzJqc1VOSFB5alZjR1U5Ni3SAaYCQVVfeXFMTXFUV2FKWmo0RjNwYkdFOENuVkJTelR1bUxsOE5NMDlhbUhMSFJ6NWN3ODdSQXlsS0xLUXBDcnJQWlZiMkJmTm9wdk5yNTVDdVZMQjdRTVlJTTlBdDV2ekRmWk5UbHB1R1pBLWZ0R1lteDhhSTg2U0JMXzFvc1ZIOTRieG9mU3liVjlqMUlqM3UyaXVtMVFVYjR4TWtFM2hlcjMxLUZGZ0llSThJTllvNE1oekdXZGtFdTVLRUJhMndTbHROZnRmWmczQ25CQXNUMDNSVXQ1amNJRU9JaVNhUWh3TXhaTV9NOXdrMzZJaUlVaGFzWmRLWWxtWEdJS0ZsUE5ZNmFYcDJqb1QzZlZ6SzJnYi1laFNTdTJRX25BdGx6dEJNUWln?oc=5"
+      },
+      {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmR2UFkzVXpsOTNzVHZWTnlsa0E4a2RNd3VERnlPUFlNQkZJemJGTFNnc05vQWRNcXd2TEFYRGFBQ3V6NEdtbVliX1MtclVLanpfSE1wM1Jfelg3VXpEMmJqVkowZTFRVlVJQ2xtUlY2RXVRNDNNR0d2SmlHZGkwcjVzOXBYUlRTeUlpMGlsWDRTZw?oc=5"
+      },
+      {
+       "source": "The Register",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZmtBNkNZdG9obFh2NDRhdW53d0JnQnJZMUhLODhwQU5NeTFkY2tiVXZ1UldGQmtIRFlaZmMybFV6ZHcteWRRUUJWOVFfZDlCRktRUVhUMnhRbzl3cmNvbFhVLWZfNXJmNWdIeVNSMFBYbmFJVTZZbklJcVctNVh2VHh1RFVhSzhhWC1MVEdabjEzbkRZSzQyRnhNbzE1SjRNN3NaU1dOX3JpZEYtRXBIZS1vTGtvdnVDQlZqZzd4cjg0enhobDF0Q2M2bjVJNkZl?oc=5"
       },
       {
        "source": "Technology Org",
@@ -2010,7 +2028,7 @@
      "new": false
     }
    ],
-   "news_count": 29,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2383,7 +2401,7 @@
      "new": false
     }
    ],
-   "news_count": 33,
+   "news_count": 34,
    "links": [
     {
      "label": "Site officiel",
@@ -2523,15 +2541,6 @@
      "new": true
     },
     {
-     "title": "Delays in onboarding",
-     "url": "https://archlinux.org/news/delays-in-onboarding/",
-     "date": "2026-12-08T15:42:33Z",
-     "source": "archlinux.org",
-     "summary": "Onboarding of new users to our GitLab has been slow over the past months, with many new accounts still stuck in the process. We are currently working on resolving this matter. The underlying problems are a tricky…",
-     "official": true,
-     "new": false
-    },
-    {
      "title": "Shelly 3.4.3 Arch Linux Package Manager Expands Terminal Interface",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTJkSDQ0VmNReUVEQUJVcFlyMEl0Y2V1X2IwcTZQV19rU1RVX0xYSkh4WU82UUF6N19sdnZlNldmRzIyVXgyMTk2YzlYd0JzcFROX1lqVkxLN05ITUtuNFNDQUJkdFl0SWVSa0VqMWVSb1lfTFFYaVpIaW0tekN4Qk1wd25YdERReGNsMzRCbWJPdw?oc=5",
      "date": "2026-12-07T08:00:00Z",
@@ -2574,7 +2583,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3627,8 +3636,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24562,
-    "pushed": "2026-12-22T12:04:01Z",
+    "stars": 24563,
+    "pushed": "2026-12-22T12:34:09Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3734,7 +3743,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7935,
-    "pushed": "2026-12-22T11:38:53Z",
+    "pushed": "2026-12-22T12:36:00Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3929,71 +3938,6 @@
    "releases": [],
    "news": [
     {
-     "title": "SOMBRAS sur Steam Deck : le patch 1.16 débloque le jeu, sans attendre le badge de Valve",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYS1rdWQwTm1adHc2M0N2Mi1mRFcxV05uSjd1SXMzY2Q4QlFMWWVfT0l5QnowbHdERThlVlBVWmJ6V3E5Y0M1VnlHR1R4TXNpSlNxZUI5aGdGYVE0MVA4MWNTd004Vmp4OHJVcktIdjQ4YXd3NlVvOF9venJpaGJPLUVWR001S2VjaG1OODFUYjlvdTVTSDF6VFI5ZmUyMjJiVVVhVTA5WXBxQQ?oc=5",
-     "date": "2026-12-21T08:57:00Z",
-     "source": "Menow",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "Notebookcheck.fr",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOVRGVEpQdlY4d0Z6R3lEUm1aRWtaSmczYTcwb201WUtubU5SQkJQRUdhN29zS0VxbVlrMmdlT2txTTVlV2kyR1FwOEdseXZpMWtZczhnc0xqbkNYZWUzMEVvRkZJbU01elhPazJxY3VHdFdmLVVtX1NfaTNuN0VnYXhnTVMzVG5qT2FZY2tTRjR3anM0aE1vT2h3aTNVMllUaWs4TXljaFpPdHJEcE1wd0VYTmhnS0pubGxNNnNSbmREUUJnOU1FT0x3X3dJTGRnSnIwSmhxVEwxOGltWFZSUE9B?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNFVDcTFrdDl2U0FPb2ZBalNlamQ3WjRRd2J4clBGMWZMeEdISVZXYUxQZXNBeS13c0NpRlphYXh5a3JERFlQMUE0UUxnQVNSQlgzVnB6SWdCX0hIN2dJVkJmN1JQdTQ5ems1VmNMbmd5VEtQR3J1VFozYldfUmFCVWRFM0ctUDkwc3NVcER1bHFTTHlIYmtKNTZEdUF1RzVoUFRub1NSZE1lQm81TkdMYjFsSkc2YUlBaGFzdnBhYkFacmc?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGlwb0hJN2lVWVZjX3c0OVFfaWJhZDNTN0hITkRxSGs4ZWtBVHpXaDJ6bjVUdTJTb3pTeERZNHZaRHBtczBaZEdhYThmZHduTjZZVHRtX0gxckQwOHFrN0dtYUNZRnpib2pGVjVudVhUNWdDZHNONlFHdVE4RWlZejNnWnVoR1JtbFBvQUZNX0JyczF3bkFxaV83ajdBRFFwRTFRdnRJd1BOdkJrV0ozX3FKanN2YURxMzdpcW0xNA?oc=5"
-      },
-      {
-       "source": "Notebookcheck.fr",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3kybUNtX2tCMTVOM0RsX29GQTFmZ18zRHN2OWdTVTNHaG0xNjNfR2k2c2hFYmJUVDJZV2RoQ3BMRVltTXFZekllcjBNTTFWRTFvZnJmcS1OdzhHTi1oa3VXR1g4dHlaazFoSGFYUjhtZGRkcUpzVHE0MG16a0xiNjE3TmYxQy1XQnB4UWFFVDJfdlpIeUdFX2UtRXZNMjIwZ1BWSkcxTUpjcmE5eEF2RFhLaEhqMm9x?oc=5"
-      },
-      {
-       "source": "Menow",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oY1JsdEcyaGFtb1IteVgyeEhxYjE3bUtKWldBU3hnYnUyMnV3azFhbXpSZm84M2pPbVpvejlnUFY1dVVTNENRdkFNaWd2ODBaWUtGUU13aWxZcWs2bVBFYW5lTVBqc1RjUzdYUFRwaG5jMkZhbUE?oc=5"
-      },
-      {
-       "source": "realite-virtuelle.com",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2JyM2dHSDV2T2pMMXlMcldSOVlsMUlQZm1la2N0SG5KMnlmQWNJZFpNQ2R5WWMxdE9fZkoxb2JOeGlZdkZkT0FyMVJLdWRXaE1xbjlzVm1vai1CQk5KQ1BONGhnNGxkYXBuN2d1enVYa05KTmdNcll5cnhfbHhUeldFa2pSTkVrdWF0RTFMRElpODhFOExDZTdqaDR1RjZhM3daNmtkZ1lqaEdQUWdzR3Y3bFY?oc=5"
-      },
-      {
-       "source": "pro-gamer.fr",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rQTAtSUVoSDdLbWN6ay13dHltS1NKXzhmcGhrUm9CTE9hN3hNbVZZbFVpWk5aV29wNEl4bU1UWHJ3b1RkSHlLcXZpLURIc2dGS1dsY0V6X2ZldUxZbDBnOVNaM1ZLOTls?oc=5"
-      },
-      {
-       "source": "jeu.video",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UQ0RiZ1d4MEJOdjRpQmx6TVdqOEdIRjE3U0xhZTlGdnUtZnNVVTNsMzlYLUN5aVV6UkJCWmNoSVdoY2Jxd2Vsd2JrdEpYbk1SODJyT0hrQlM3Qmx6QkFmUFpZUlVORTRYcVE?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMmlqSTQ5VEJDQmY4WUNuZnZZcFVLdTRKX2p3dFRoTW5zM0JvSmpRX0IzSTc2T2kydVhVbUxSODlGTTMtUkt2aG9TMHFicGwtTngzMnh1bElsRGdHbEpBX1FBNWpuZl9EN3EzbzJjS0NlWVFNeGZZM0FfQkdxam0yTE5lTnpUMndGYjRzaDZiS3UyMHZxS096NDA1Y2p6QUdhbzVLODlVVHBWd1o2SGRzSEtIN1BoRDJIWUtkVU8tMA?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "Decky Loader 4.0.0 : le cadeau de décembre pour les bidouilleurs du Steam Frame",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2lTUEJ3eXl5cENjVDlXV0YtWlM2V2NnYlA3dUtpbl9GUWsyWm14dE1NQUVzOUxRQUh6bTFTNjFsNUhFUnFUcm5lQ0l0SElrTUlGamY4N2NjNDVGb0cybU5mdUVyZmc3THpEOXpldzV5R3BIZC1qeV9IWlBjWEx3cGNrQlJFX1I0UHFBaXRXSnFrY0ZUWC1VUzRsbGlUWjRjWVAyWU1KcjVVVUx2X3UtWmF3?oc=5",
-     "date": "2026-12-21T08:35:00Z",
-     "source": "realite-virtuelle.com",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Mise à jour SteamOS 3.10.2 : correctifs Preview",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUkNWbUYtQXRRek5mTWRsemV6U1NvR3NNUVkwbnBvQ04zdW5DRXhzak9odTFVZUlBY1dVTlctSHRjNkFjSHdPWEtTWlNQMUpINUQycXctcnhvUjBxcXRGUzE4Q25Sd3NLYlRPX0JjOVB3VWdyVk9rbnVNeDF6Vkx3UWhrN2hBZw?oc=5",
-     "date": "2026-12-15T23:38:37Z",
-     "source": "NeoTeo",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "s&box devient gratuit et revient aux sources de Garry's Mod",
      "url": "https://korben.info/sbox-gratuit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
      "date": "2026-12-15T22:09:41Z",
@@ -4004,15 +3948,6 @@
      "new": false
     },
     {
-     "title": "Alors que l’espoir d’avoir des nouvelles de Half-Life 3 s’amenuise, la collection The Orange Box est mise à jour dans le backend de Steam",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNWtRekFiSXFlaEFpR3hRNW1abkkydUQxZ0xFUnh6aG5ZYUh0VGpHaE1MX1hxdVFqblh0d0FfYjdMMFJONnA4N3M2THI3eVNWeWpHUE9KZjJJcEREbGdBU2wxN0VqYXRkYnV4blIwOThSUzBjSXhwVG0wVVFEMXo4U3RueFRudlctYk44VE02d3pfd29NaFhOOXJJNXpFdmNfVnRpYlRsQXp0eVdQczZVam9fZEdQM18xUFRCNENLQThqZE45dTRGZkgwbDBxWGlVbDhKQjJ3Uk5EQWVkRnViVklqUUZGemwxXzVWdU94RGJIaEZSYmdxRDh0YWlmM3BmbWV4dXFLYzhlR1paSkE?oc=5",
-     "date": "2026-12-10T08:00:00Z",
-     "source": "Notebookcheck.fr",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Steam gamers issued warning over major exploit that can leave your PC vulnerable",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckgwSnJsOUowREY4bnNJUFFfRDNmMXlJQ0xqeml0OFNiZWVUSVJSTm1pNjVrNVVXaWdMeEZRc1VyaEtaREZYWngxVHZ1ZzZzNVVIemFDVUtTcEpXQW1HeXlsNmtxMmVvTllKdklzZ3FmcTl4VlFLZ1otS1NMWnliSHpfaXZRaFJ3UGZhWjA5RG5KdXU3Umc?oc=5",
      "date": "2026-12-06T08:00:00Z",
@@ -4020,9 +3955,27 @@
      "summary": "",
      "lang": "en",
      "new": false
+    },
+    {
+     "title": "Fortnite on Linux Beta: Why the Steam Deck Is Left Out",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CdVZDdEJoaWtBUDdsXzI0ZXRyTGJqNHF0eUdmb1kwNlZuYXJxRE1hX3ZkaUV0QnFveEwzNzhQanF6ZV92dHQ2SkJNWEIwWUpVdzdNYU9xU1FCQUdnYV9DWTVvZG9uQ1cyLWx2TDBtTUJZZEVhSjdTZFBB?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "GameLuster",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Steam Awards 2026 nominations are open with a new Hall of Fame category",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QdDRidmhpdTZrSEQxUV9weFN1SF9sZ3NkaFI5MjNrb3BNaEtGendwdzdHdHpnUGZfamZDNVNDendoNEMxXzRCa25zdkstTlJqbklyVTctR0RmSWNHZlU2bmttM3pjSmdxdURncmlVSmQxOUhvUTd0TTUxMA?oc=5",
+     "date": "2026-11-24T08:00:00Z",
+     "source": "GameLuster",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -4119,7 +4072,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 25,
-  "news": 101,
+  "news": 98,
   "new": 3,
   "releases_week": 8
  },
