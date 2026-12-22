@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-22T20:07:15Z",
+ "generated_at": "2026-12-22T20:37:15Z",
  "threats": {
   "posts": [
+   {
+    "title": "Cracks in the Cloud....",
+    "group": "whitearmor",
+    "date": "2026-12-22T21:21:03Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/cracks-in-the-cloud",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Usha Fire",
+    "group": "netrunner",
+    "date": "2026-12-22T21:20:57Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/view/ushafire",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Opus Packaging",
+    "group": "global secret group",
+    "date": "2026-12-22T21:20:36Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/project/UD7i89foBgHKgCCg/",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "rba.es",
+    "group": "brain cipher",
+    "date": "2026-12-22T21:20:30Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/n/rba-es",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "isoskele.fr",
+    "group": "brain cipher",
+    "date": "2026-12-22T21:20:29Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/n/isoskele-fr",
+    "france": true,
+    "source": "RansomLook"
+   },
+   {
+    "title": "ascendlaboratories.com",
+    "group": "brain cipher",
+    "date": "2026-12-22T21:20:28Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/n/ascendlaboratories-com",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "dcwater.com",
+    "group": "brain cipher",
+    "date": "2026-12-22T21:20:27Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/n/dcwater-com",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "JBAConsulting (JBA Group)",
     "group": "whitearmor",
@@ -234,81 +304,11 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Trevali",
-    "group": "the gentlemen",
-    "date": "2026-12-22T12:30:15Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "SDG Group",
-    "group": "the gentlemen",
-    "date": "2026-12-22T12:30:14Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Diamonds Factory",
-    "group": "the gentlemen",
-    "date": "2026-12-22T12:30:13Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "BioCatch",
-    "group": "the gentlemen",
-    "date": "2026-12-22T12:30:12Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "ABIOMED",
-    "group": "the gentlemen",
-    "date": "2026-12-22T12:30:11Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "National Chimney",
-    "group": "the gentlemen",
-    "date": "2026-12-22T12:30:10Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Ezgi Tekstil",
-    "group": "the gentlemen",
-    "date": "2026-12-22T12:30:09Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 188,
+  "week_total": 192,
   "week_capped": true,
-  "sample": 188,
+  "sample": 192,
   "groups": [
    {
     "name": "the gentlemen",
@@ -316,11 +316,15 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 30
+    "count": 29
    },
    {
     "name": "n0n",
     "count": 20
+   },
+   {
+    "name": "global secret group",
+    "count": 6
    },
    {
     "name": "rhysida",
@@ -331,19 +335,26 @@
     "count": 6
    },
    {
-    "name": "global secret group",
-    "count": 5
-   },
-   {
     "name": "dark project",
     "count": 5
    },
    {
-    "name": "aoqin leaks",
+    "name": "brain cipher",
     "count": 4
    }
   ],
-  "france": [],
+  "france": [
+   {
+    "title": "isoskele.fr",
+    "group": "brain cipher",
+    "date": "2026-12-22T21:20:29Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/n/isoskele-fr",
+    "france": true,
+    "source": "RansomLook"
+   }
+  ],
   "france_sectors": [],
   "sources": [
    "RansomLook",
@@ -746,6 +757,24 @@
      "new": false
     },
     {
+     "title": "Une fuite de données chez Discord expose les identifiants utilisateurs, les informations de facturation et les pièces d’identité en photo",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUVZ2aVd2cEI0OFNPb1FPdlRueEdxWVk2U1dtbW5TYVZRSlJDeHYtbGo1M01EYnZ2d2wwcmk3TzYwTjN0Ml90cU1fVGtUS1QwOEVLVzZ1MEhEYWdiVVdwRVJhbHIzalFsUFRBRm5PUERUZXp4SmliQXRUS3FaRG5iY2IydXNYTHVFaVRza0M2TnhjSEFhT04yaG9rbXR6bEZ0dHI0TUZFRnViVzJHZ0NBZnJORW1SV0NpZktKbTA2V2R4OVZlUjRXcldSNHhJUDNWdXdVU2V2dHNxOWVVUHRWZTQ1ekFPYmx6QVVGR19Jb2lZUzA?oc=5",
+     "date": "2026-12-18T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
+     "title": "Discord Minecraft",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
+     "date": "2026-12-14T21:25:05Z",
+     "source": "Minecraft-France",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
      "date": "2026-12-14T11:08:06Z",
@@ -767,34 +796,16 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Discord Minecraft",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
-     "date": "2026-12-14T08:00:00Z",
-     "source": "Minecraft-France",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "McDonald's débarque sur Discord pour livrer des burgers aux joueurs en pleine partie",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFNITHY1MmpOZmViR1c2ZGRVUmRVam9XV0NmOWhvVzBuWDlBUXRac3VsRnRSY0xlWDZrTzYxbVltbnFwQTI2TnJRQ1ZoOVNFZEFwa2dzSEhlS1MxMzlXX1Axa3U1QmhldjRfWk55OGJyWGpEUzhDVmtNaUl1OVVFX1A4NHhzWThqaXQyM2xDczJkbWdKQ3oxR3prbGNoVXdNM3czTFo3S1NFanhHelJPaGFvM1ZxQQ?oc=5",
-     "date": "2026-12-13T08:00:00Z",
-     "source": "French Breaches",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 10,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 2,
+   "new_count": 3,
    "cves": [
     {
      "status": "cna",
@@ -842,7 +853,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24380,
-    "pushed": "2026-12-22T19:21:12Z",
+    "pushed": "2026-12-22T20:21:52Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -998,7 +1009,7 @@
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
     "stars": 933,
-    "pushed": "2026-12-22T19:57:46Z",
+    "pushed": "2026-12-22T20:37:26Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
    },
@@ -1059,6 +1070,15 @@
    "releases": [],
    "news": [
     {
+     "title": "LM Studio porte ses agents Bionic sur iPhone et iPad",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdjNEV2FkUzZrMUU0TERBVjVWa3JMNF9pLS15UUlYcHdyTjJRRTZtQmR4TDdCVUMwd19vaFBMZ0VQZTBNQ2tYQ0xVVWlwUFg3NDVoS1R4MS0tYzBxU2ZLM0h1MW5kUDFXczc1U044SlluMVF3TTFubjZ2QmtVNHlJOU1BVTBnOTRWSFhF?oc=5",
+     "date": "2026-12-22T20:09:06Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "LM Studio relie Bionic 1.2.4 aux services Google",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHhyWXVsRzhLVXh2aFF4Q0ZLUE5uQnFOc3l4ajEyWVFlVUZHWDhlM3pJZVZJdE9yWFRMR3MwRHl5QUdnbXpkamdRVVdJS0ZrTVI5cUR1WGZxWUdoZEVtazNWck1UekZLdTFZNEttVlB4OVh4clN4Vm9ndEY5QlZIbTBJWU1XUQ?oc=5",
      "date": "2026-12-03T23:04:54Z",
@@ -1068,7 +1088,7 @@
      "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1079,7 +1099,7 @@
      "url": "https://github.com/lmstudio-ai/lms"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -1168,7 +1188,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191078,
+    "stars": 191080,
     "pushed": "2026-12-22T19:50:34Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1294,7 +1314,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157438,
-    "pushed": "2026-12-22T20:07:08Z",
+    "pushed": "2026-12-22T20:25:24Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1641,49 +1661,17 @@
    ],
    "news": [
     {
-     "title": "Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !",
-     "url": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/",
-     "date": "2026-12-21T21:19:00Z",
-     "source": "IT-Connect",
-     "summary": "Linux 7.4 est disponible : le pilote Binder d'Android passe entièrement à Rust, ext4 accélère et Hyper-V 2012 est abandonné. Voici l'essentiel. Le post Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012……",
-     "reference": true,
-     "ref_kind": "it",
-     "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMUptTXJIQkZZWU9oZlNiLWFydFhYRTE1a0JpR3c4cm1fVU1oVFptM0tKd0ZuUHQyWjdFUFk2RTBFRTBRMUJ6bUFSM3JKc2ZvVkR6a1F2VHlDQUtuaGw0bnNGUEl5anIzVUgyX3k0R3NsV1hqYjl6V0pKQXJmdjNDbQ?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUcxZXJuVkFreTZ4TzhOV0ZWTVI0VmVaSzlaUXNUeUVHY2dEaFc0Ny1pdGNueTU5bkNabFUyc210dXZqNTM1N3FRZ3J3ZUtuMkUyY1RjMlItQ2hSZ3ZZTkdxT0hKbFVnQXI1R0ZCVXVKNm1JTEc4bkJVTUc0Yl94R3V3TnhpWlV3bjRKVUxnbWV1aUJWNUwzVFQtbG53UQ?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmVmVnZDWkJ0RGQyR3dKQV82dTB6V0Z2d2xyQVdnMnBVMkhvMHJIXzBlb1I2UUtjbUZSYlZHaFFFeHA2MnNydWtpVXB4NWJpMkQyLVdURG9JYlZHb3doeldMaC1lWHRCVlhScWFFYUtQeGFhZ3IzR1JyR1FkaFo3MDA3MmE2aXNFTnhLaVVZSjBadkIzQi1Xbl9uY2psTXB3MVlvbU5rekJxeV85YTBtVW9LaVU3cHYtcXZJYTZPTQ?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbzVxQXlNcDAtSUtFaVd2TWk4ellMYjVVNlRIUkd1YUdDa2RSNlJubTBuOW5Od0ZETG5OU0JmT1VET3hzSEpzT3ZTQzRiUUR0aGZTRDYyWHVnWTZFYVNubldGakJBSHp4eHB2RXJ4dmtFRnNtc0I5amdxYThOTnNMc1VyWmVPMWtycGZmQ2ZBZmlhT1py?oc=5"
-      },
-      {
-       "source": "Adafruit",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaVRmRUpUSlFkb3k2TXhTVDlIaWNOTFh5WjkzQ2JHRVNLaGc5dWJFSHBLZl9ZWFdpMk93WmM2OGFXSEFUWnNSNUJCYUhkSmU4MW1hbTFSczFMWXBIalE1Y2RERGtPa0tfaWFiaXB5MndONVpSN29hME5jN1VlWXN1c0lYVXpjS0gta3JJNUFCa1pxRnhjN1NDVVZ0Y05LWmVBc1BzdWRFV28xaU9WOEZ6Q3ZlcEhuN3VRS0pvQ2pjTnh3VzRFdDZMRQ?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "CVE-2026-98432 du noyau Linux, le bug TCP est aussi atteignable sans MPTCP",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQkNHZTdmUTlRVC04aXdGMGMzZnRkdlNxa2UtZTFyS0dOc00wYTRXelNRZFhVYWI1M0FOd3c2RG1CRDlQLWtYWWZQTWRKb19veGFFRFMxNmw2aUhxY2ZHbnJRcUxiZ3p1Q1Rld0tFZDAwa3pUMXI1ZmwwZEg0YUFYbnR3?oc=5",
-     "date": "2026-12-20T10:16:45Z",
-     "source": "Meteora Web",
+     "title": "Dirty Wrap is the latest in a string of Linux kernel vulnerabilities",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkowZ2xpdkNCUW1wb0NpRnVnRF9XMF9RcmY3c3J5eXJ6N2FKQktXUnRJbEhtamNkTVAyOV9wQVlzdnYyQkNOcm04cWx4NnBqSEIzR29nUVFKNElvZEZpaXdxMjZxMHZUTEZPbVRQY050bVB0c2NpVVlSUV9tZ1hvU0xVblIxV0FsZi1sWmlKNnJSeWh5Wk1MeDh4eHVWZng1aVQ2TEd2Rzc5LU5kbFE?oc=5",
+     "date": "2026-12-22T20:30:45Z",
+     "source": "Ars Technica",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "also": [
+      {
+       "source": "Meteora Web",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQkNHZTdmUTlRVC04aXdGMGMzZnRkdlNxa2UtZTFyS0dOc00wYTRXelNRZFhVYWI1M0FOd3c2RG1CRDlQLWtYWWZQTWRKb19veGFFRFMxNmw2aUhxY2ZHbnJRcUxiZ3p1Q1Rld0tFZDAwa3pUMXI1ZmwwZEg0YUFYbnR3?oc=5"
+      },
       {
        "source": "Meteora Web",
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcGNoTHBaTjdQTVdGRVVSb3U4U1VrR043VFJRdlpySzZ5UFI2eUgzbDBuaGNVLWRYVnlnNjVmUWtjVlNCTjNpMGxaM01PTjNDTzIwVUpjMTBOWGpBTzdlLXlIWklCUnUyZHUyMGpySEh5TkhkQXNmTWdlZEZaNFFQNDRtZVdxTWM?oc=5"
@@ -1739,6 +1727,18 @@
       {
        "source": "CCB Belgium",
        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUNCUUZPRXpPYWVmbHJERjVkaTdwRVpCQVo2cTNEUG9fbU5ZRFNEVkxSVmp4MFF5RGg4MGRNWDlxV2Rra0JyVUJEbGUyVF9jV0xDMEQ1dkZZa1RjdXVlWm9sUVpVZTF5cDhUWnQxTmtURXN2T0sxaE5zN1Z6REprTFRmeEVTZmRlTUpIZkdUcnVGTnZjZzlJLUNDUDZwSWJLQ01oVFRuZmJMaWlzWDBWc0JZbDhtdTk1?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zWHZSNXZxOTlIVzRrYXNORzEwYVI1X0l1aFlMQkx0SFBPZXZCa2pjamlHRV9PWEJZZlFSd3R6eVpYeUNZeGc2ZmxWUFdjcjZLNEdWUTRyZU9qczB4N1huQTd1dWJNbjQ?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UTXFrWkZEQ3h3cy1uNG5JdDBDbV9MSkJ4a05yZ251aDVNZ3FuV25hZnlueWRBRl9Ma3FWbG9QeTh2NE84Mm5KQXZqd2ZCbGdfdmxSZmVZLVRaQUxXM2dfMQ?oc=5"
+      },
+      {
+       "source": "Samsung Semiconductor",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTBFQ1VqbkxXcGJER2JNempGYUEzWGY4SUVBeXFQMnh1YVJnUjB2RXYwVFJFTkI5bTRKZFhBU0NRWkhHLWpCWEZ6T0I5VGwzLWNra28xNHBUV2U0LXNyc3Y0Z0k3Q091VzRTRnE0ejBLaWN1eUVfa2hIVEEzY21wcDRadWR0anRUMk5hSXNJU3BPcWFLd1d1eHczQ0ZYaEE?oc=5"
       },
       {
        "source": "Phoronix",
@@ -1917,6 +1917,42 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaE5rQUowalBJeG5fU3d2TlpyRFRvUFNZbzFudW9ubkJpYTg1aFpydVctSVhUSnB1U1NDVXZYNjUyY2k2em1FOTA5cGhwOThrbHgwbEZjWEVvdHQ1azVvbzlWc1NyMGo0UlJHeFBXZWV6UXJZeHpHUGZ5ckFobGZUUHVNTks4RUZPMTVVdTV5XzI4ZUMyWGJWOWdGTXE0djEzSGZsLUlZOThmazVOU2N2YVNB?oc=5"
       }
      ],
+     "new": true
+    },
+    {
+     "title": "Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !",
+     "url": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/",
+     "date": "2026-12-21T21:19:00Z",
+     "source": "IT-Connect",
+     "summary": "Linux 7.4 est disponible : le pilote Binder d'Android passe entièrement à Rust, ext4 accélère et Hyper-V 2012 est abandonné. Voici l'essentiel. Le post Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012……",
+     "reference": true,
+     "ref_kind": "it",
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMUptTXJIQkZZWU9oZlNiLWFydFhYRTE1a0JpR3c4cm1fVU1oVFptM0tKd0ZuUHQyWjdFUFk2RTBFRTBRMUJ6bUFSM3JKc2ZvVkR6a1F2VHlDQUtuaGw0bnNGUEl5anIzVUgyX3k0R3NsV1hqYjl6V0pKQXJmdjNDbQ?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUcxZXJuVkFreTZ4TzhOV0ZWTVI0VmVaSzlaUXNUeUVHY2dEaFc0Ny1pdGNueTU5bkNabFUyc210dXZqNTM1N3FRZ3J3ZUtuMkUyY1RjMlItQ2hSZ3ZZTkdxT0hKbFVnQXI1R0ZCVXVKNm1JTEc4bkJVTUc0Yl94R3V3TnhpWlV3bjRKVUxnbWV1aUJWNUwzVFQtbG53UQ?oc=5"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmVmVnZDWkJ0RGQyR3dKQV82dTB6V0Z2d2xyQVdnMnBVMkhvMHJIXzBlb1I2UUtjbUZSYlZHaFFFeHA2MnNydWtpVXB4NWJpMkQyLVdURG9JYlZHb3doeldMaC1lWHRCVlhScWFFYUtQeGFhZ3IzR1JyR1FkaFo3MDA3MmE2aXNFTnhLaVVZSjBadkIzQi1Xbl9uY2psTXB3MVlvbU5rekJxeV85YTBtVW9LaVU3cHYtcXZJYTZPTQ?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbzVxQXlNcDAtSUtFaVd2TWk4ellMYjVVNlRIUkd1YUdDa2RSNlJubTBuOW5Od0ZETG5OU0JmT1VET3hzSEpzT3ZTQzRiUUR0aGZTRDYyWHVnWTZFYVNubldGakJBSHp4eHB2RXJ4dmtFRnNtc0I5amdxYThOTnNMc1VyWmVPMWtycGZmQ2ZBZmlhT1py?oc=5"
+      },
+      {
+       "source": "Adafruit",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaVRmRUpUSlFkb3k2TXhTVDlIaWNOTFh5WjkzQ2JHRVNLaGc5dWJFSHBLZl9ZWFdpMk93WmM2OGFXSEFUWnNSNUJCYUhkSmU4MW1hbTFSczFMWXBIalE1Y2RERGtPa0tfaWFiaXB5MndONVpSN29hME5jN1VlWXN1c0lYVXpjS0gta3JJNUFCa1pxRnhjN1NDVVZ0Y05LWmVBc1BzdWRFV28xaU9WOEZ6Q3ZlcEhuN3VRS0pvQ2pjTnh3VzRFdDZMRQ?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2026,7 +2062,7 @@
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -2891,9 +2927,18 @@
      "summary": "",
      "lang": "en",
      "new": false
+    },
+    {
+     "title": "Using PowerShell to Track Hyper-V VM Performance Anomalies, Part 2",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMHMxalZyYkU4UzRMUEktWHFIUG0tblNUNmtUczRsNFpOVlBIajhrSnNwWl9OTVdxeGF6NHA2UF9EbEh5TVJVYVVZeVRjOG5xc2NWNDI4T0xWN29zZ2VJblBnNXE3NTQ4YVQtTTBvX0R1UWVFMVJPSy1PdUY0cmF2YWJhZjJFT2lGdE50eUZWUFdIQk1mUE84d0NfaXM4ZWpFR2ZKdnhFcVd2VXc?oc=5",
+     "date": "2026-12-07T20:29:47Z",
+     "source": "Redmondmag.com",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3260,7 +3305,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47201,
+    "stars": 47202,
     "pushed": "2026-12-22T09:09:16Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3331,7 +3376,7 @@
    "repo": "tailscale/tailscale",
    "repo_meta": {
     "stars": 41422,
-    "pushed": "2026-12-22T18:33:45Z",
+    "pushed": "2026-12-22T20:34:16Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3582,7 +3627,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24566,
+    "stars": 24567,
     "pushed": "2026-12-22T16:09:35Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3817,7 +3862,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5083,
+    "stars": 5084,
     "pushed": "2026-12-19T10:11:10Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -4070,8 +4115,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 98,
-  "new": 10,
+  "news": 100,
+  "new": 13,
   "releases_week": 9
  },
  "history": {
@@ -5163,6 +5208,8 @@
   "https://github.com/brave/brave-browser/releases/tag/v1.101.68": "2026-12-22",
   "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZmZJY1ZrREVYTGJwQTRpaUYzay1ha284QWhnSHRmQVhaVnR4MExLUkctNU5SNHlfZk44R2tFbDItbklpWE1CUUpYRXNWck91TTF2XzBCY3g1STRaVmtsVHNTcHNkVzUweTdLbmJrMDd2UWJ4UFRwUVVkeVRaR25wdXE0dGFYbkpzUTZ3OFd6VkRBdkFGcTk2TGZTMnlWWWFKLWVtUzlSZHhocXhuSlp4ZFFvMFp0SGVvYnZiUHJkRnUyVFRt?oc=5": "2026-12-22",
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzdJdW9zaVJLVGZ3YmFDOHJBZ2xORk5WX19iWTJjUWtNbU1USGxKRXpaclRIWTBkV05CenlGcm9jazhCOWZaZjd1eHVraWxiNVBYdHFEMVd1R0xiWTlBbU1hcEdacmdQVHlrRFpNYUt1SXNSVEVTUXJuZFVocVNYdnZMZnJEUGI0SVhrYl9rZTVCUFdvZXlIV3NFZjdrY0k?oc=5": "2026-12-22",
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMUFKLXVrOXNjQkpZM25jM0R5VnNleVM3c092T0NBNzZDcGM2ZHA4eGhqQ2dMOFZTQVpFWEMyLS1vWWhPVmZEUk9CUXo5Mk5UWDZxRngwWXJuNVF0M2dHYzRnN0JUdEo3Y3hTSW9wMkR3YWF1djRBLTg0RlRxT3pZUklMUDF1S19oLXZCRDJFSXFOOGZHYlIzSEtHREhSQmpPS2tuMmEzMmstSi01cnpmZzRXeEpGQXZjNi1ZSA?oc=5": "2026-12-22"
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMUFKLXVrOXNjQkpZM25jM0R5VnNleVM3c092T0NBNzZDcGM2ZHA4eGhqQ2dMOFZTQVpFWEMyLS1vWWhPVmZEUk9CUXo5Mk5UWDZxRngwWXJuNVF0M2dHYzRnN0JUdEo3Y3hTSW9wMkR3YWF1djRBLTg0RlRxT3pZUklMUDF1S19oLXZCRDJFSXFOOGZHYlIzSEtHREhSQmpPS2tuMmEzMmstSi01cnpmZzRXeEpGQXZjNi1ZSA?oc=5": "2026-12-22",
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdjNEV2FkUzZrMUU0TERBVjVWa3JMNF9pLS15UUlYcHdyTjJRRTZtQmR4TDdCVUMwd19vaFBMZ0VQZTBNQ2tYQ0xVVWlwUFg3NDVoS1R4MS0tYzBxU2ZLM0h1MW5kUDFXczc1U044SlluMVF3TTFubjZ2QmtVNHlJOU1BVTBnOTRWSFhF?oc=5": "2026-12-22",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkowZ2xpdkNCUW1wb0NpRnVnRF9XMF9RcmY3c3J5eXJ6N2FKQktXUnRJbEhtamNkTVAyOV9wQVlzdnYyQkNOcm04cWx4NnBqSEIzR29nUVFKNElvZEZpaXdxMjZxMHZUTEZPbVRQY050bVB0c2NpVVlSUV9tZ1hvU0xVblIxV0FsZi1sWmlKNnJSeWh5Wk1MeDh4eHVWZng1aVQ2TEd2Rzc5LU5kbFE?oc=5": "2026-12-22"
  }
 }
