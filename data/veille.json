@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T08:37:16Z",
+ "generated_at": "2026-12-22T09:07:15Z",
  "threats": {
   "posts": [
    {
@@ -1190,7 +1190,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191017,
+    "stars": 191019,
     "pushed": "2026-12-22T08:28:19Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1224,15 +1224,6 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
      "date": "2026-12-18T07:47:14Z",
      "source": "Pasquale Pillitteri",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
-     "date": "2026-12-10T18:50:37Z",
-     "source": "news.lavx.hu",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -1284,9 +1275,24 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Ollama CLI tutorial: Learn how to use Ollama in the terminal",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qcnUxd3pOc19KTGJMOGlpWXFDeTZBSHRoaVVFbUdXYzM0WTJsQ0pvaWpSdmpSd1ZacnF2MEZ4a0dHZzU4a3pfbk5JMjM1Mkd4N1l1bWNyQldtVE9IYXFBVElKSW01MnJCOGNB?oc=5",
+     "date": "2026-11-23T08:00:00Z",
+     "source": "Hostinger",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Hostinger",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QbEM1WXlLX0w0a3hHaEpJVWkyYUc4SGJuM1FfY3F5SEU2dFJDMzFoM2J3Qmg3MGtoVXlqZ1RCRUVNcG9WVU1JcjZMSGhyT01Ma3NhdFJ1ZHhYQ1l1SUsyMVJoUGNTODVRWGNv?oc=5"
+      }
+     ],
+     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1458,7 +1464,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72454,
+    "stars": 72455,
     "pushed": "2026-12-21T21:02:43Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1516,16 +1522,6 @@
      "new": false
     },
     {
-     "title": "OpenMRS - Le dossier médical libre des cliniques et des hôpitaux",
-     "url": "https://korben.info/openmrs-dossier-medical-open-source.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-     "date": "2026-12-15T08:43:05Z",
-     "source": "Korben",
-     "summary": "OpenMRS, le dossier patient libre né au Kenya pour suivre les malades du VIH, revendique plus de 8 000 établissements. Démo, Docker et vrai coût d'un logiciel gratuit.",
-     "reference": true,
-     "ref_kind": "it",
-     "new": false
-    },
-    {
      "title": "Ito.ai is Joining Docker",
      "url": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
      "date": "2026-12-09T15:00:00Z",
@@ -1533,9 +1529,18 @@
      "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams…",
      "official": true,
      "new": false
+    },
+    {
+     "title": "Docker and the move to post-quantum cryptography",
+     "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+     "date": "2026-12-04T18:07:50Z",
+     "source": "docker.com",
+     "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
+     "official": true,
+     "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -1714,10 +1719,6 @@
       {
        "source": "The 420.in",
        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xU3RXdnRtRGtoaWxDV0lES2JvOUZCQ0tFM3FlUXJadVpBd3g2b2Z4TEFWeF96aU5Mb2ZkcFZ2QXN6eGxvWFNTR1JPd3Y5bVNFRjBlN191N1RrV1FpVmZfUWgwSE1CRlRtWkFTdEt3ZGVKUG8?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbVNfYm1CTzhOYTEzVWlMVllhemNXTjVCWlRHVWR4UVZEZUs4bmZmYUZTVnNDUGFFZV95aTRBYWtKODRkbkZ3aUVhem1WMXo0ZzdMUEI5Vk1IVHlVd1d5UHZGOEwyeDhtLTNNTzFDX1VuNWVFV3lzZjJabmxKLU5FNXlhdzJhTlFjMnZKTFhhQmVqdUk1ZllpUEd3Y0tSNEszRkhWMWl6Y2FfajlJdmdMdTE3VXNNVU1ZRmc?oc=5"
       },
       {
        "source": "KarloBag.eu",
@@ -2419,7 +2420,7 @@
      "new": false
     }
    ],
-   "news_count": 32,
+   "news_count": 33,
    "links": [
     {
      "label": "Site officiel",
@@ -3204,7 +3205,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27807,
+    "stars": 27808,
     "pushed": "2026-12-21T14:44:50Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3342,7 +3343,7 @@
    "repo": "juanfont/headscale",
    "repo_meta": {
     "stars": 47174,
-    "pushed": "2026-12-22T08:32:38Z",
+    "pushed": "2026-12-22T09:07:23Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
    },
@@ -3411,7 +3412,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41389,
+    "stars": 41390,
     "pushed": "2026-12-21T23:05:16Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3761,7 +3762,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7935,
-    "pushed": "2026-12-22T08:33:46Z",
+    "pushed": "2026-12-22T08:55:30Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3889,7 +3890,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5076,
+    "stars": 5077,
     "pushed": "2026-12-19T10:11:10Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3998,10 +3999,6 @@
       {
        "source": "KarloBag.eu",
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMmlqSTQ5VEJDQmY4WUNuZnZZcFVLdTRKX2p3dFRoTW5zM0JvSmpRX0IzSTc2T2kydVhVbUxSODlGTTMtUkt2aG9TMHFicGwtTngzMnh1bElsRGdHbEpBX1FBNWpuZl9EN3EzbzJjS0NlWVFNeGZZM0FfQkdxam0yTE5lTnpUMndGYjRzaDZiS3UyMHZxS096NDA1Y2p6QUdhbzVLODlVVHBWd1o2SGRzSEtIN1BoRDJIWUtkVU8tMA?oc=5"
-      },
-      {
-       "source": "JeuxVideo.com",
-       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQV2FGVXByQUsxaW9qZmxteldXU3FVdFBzYlZiclFweVRuRl9fTWdlSkRMNzViX3hwMGplSHlOMWQ3UXhfbkl2SVBRNVJwRXB4OEU0WGRxZ0RSakp3dGlNRHBPQTFsY0lTeHRVNE5PMm42cS14RGlmM2RrY25GMU1kTlFsNThhbU5DQVU2Xy04YkNGZ1Vmc19YbWdGeGQyU0dLU25KVHhKRlNyX2NuZ21fU1dDU1A5WXNmU1NhN0ExNjRsZUh0WjNqdUl6RUlyTVlNZVVMb0JOYTZqNU9tUXIxa0tCZm1rYTVLdzZrOHFsU252LU0?oc=5"
       }
      ],
      "new": false
@@ -4037,7 +4034,7 @@
     {
      "title": "Alors que l’espoir d’avoir des nouvelles de Half-Life 3 s’amenuise, la collection The Orange Box est mise à jour dans le backend de Steam",
      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNWtRekFiSXFlaEFpR3hRNW1abkkydUQxZ0xFUnh6aG5ZYUh0VGpHaE1MX1hxdVFqblh0d0FfYjdMMFJONnA4N3M2THI3eVNWeWpHUE9KZjJJcEREbGdBU2wxN0VqYXRkYnV4blIwOThSUzBjSXhwVG0wVVFEMXo4U3RueFRudlctYk44VE02d3pfd29NaFhOOXJJNXpFdmNfVnRpYlRsQXp0eVdQczZVam9fZEdQM18xUFRCNENLQThqZE45dTRGZkgwbDBxWGlVbDhKQjJ3Uk5EQWVkRnViVklqUUZGemwxXzVWdU94RGJIaEZSYmdxRDh0YWlmM3BmbWV4dXFLYzhlR1paSkE?oc=5",
-     "date": "2026-12-10T04:15:00Z",
+     "date": "2026-12-10T08:00:00Z",
      "source": "Notebookcheck.fr",
      "summary": "",
      "lang": "fr",
