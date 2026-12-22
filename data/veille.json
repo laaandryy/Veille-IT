@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:37:37Z",
+ "generated_at": "2026-12-22T08:07:19Z",
  "threats": {
   "posts": [
    {
@@ -484,20 +484,20 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "SCADA (ICS) Hacking and Security: How Hackers Flood PLCs with False Data and Rewrite Program Logic",
+    "url": "https://hackers-arise.com/scada-ics-hacking-and-security-how-hackers-flood-plcs-with-false-data-and-rewrite-program-logic/",
+    "date": "2026-12-21T14:38:37Z",
+    "source": "Hackers-Arise",
+    "summary": "We examined recent attacks on our water and power systems to understand how they work and how to defend against them. The post SCADA (ICS) Hacking and Security: How Hackers Flood PLCs with False Data and Rewrite…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Fnac Darty confirme une cyberattaque : les données de ses clients en fuite",
     "url": "https://www.cyberattaque.org/fnac-darty-confirme-une-cyberattaque/",
     "date": "2026-12-21T13:00:00Z",
     "source": "Cyberattaque.org",
     "summary": "Le groupe Fnac Darty est confronté à une cyberattaque ayant entraîné l’extraction de données personnelles de ses clients.... L’article Fnac Darty confirme une cyberattaque : les données de ses clients en fuite est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Carrefour confirme une cyberattaque en Belgique : les données des clients du programme de fidélité exposées",
-    "url": "https://www.cyberattaque.org/apres-e-leclerc-les-cartes-de-fidelite-de-carrefour-belgique-visees-par-une-cyberattaque/",
-    "date": "2026-12-21T11:25:00Z",
-    "source": "Cyberattaque.org",
-    "summary": "Deux jours après la cyberattaque ayant touché le programme de fidélité d’E.Leclerc en France, c’est au tour de... L’article Carrefour confirme une cyberattaque en Belgique : les données des clients du programme de…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -857,7 +857,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24367,
+    "stars": 24368,
     "pushed": "2026-12-22T06:29:41Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -887,9 +887,9 @@
    ],
    "news": [
     {
-     "title": "Choisir entre Obsidian gratuit, Sync Standard, Plus et Publish",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaTIyRlR2clV0VDROMHJ0WWVxemlHdk1nV0paMl83NjZBQUxiSVhLNGZLby1iOHBnNVd6M1hrMzRENXI2WEFCS0VEQXp0Q19rdUplVnhIZ2JSS3NUdFBQQVVxTExWVEc5QjNGNldJbkdSNW9GVWVfUGJLNlZwcjNKV1piVzI2c21BcWc?oc=5",
-     "date": "2026-12-22T07:16:03Z",
+     "title": "Comparer Obsidian à Logseq, Joplin, OneNote et Apple Notes",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOE9DMmNSb3hPYnVjNWlRRmpSMWdKb3pkcFR0UU9tTXBrckFGU1A1bWVoZXpYZm15b2tfckpsZnRSOTRrZjRYY3E3RXpvY1hySFpsZWY5ejJmMmhldVFERDctYVpkTG1kZEJKZjc2NmpyXzNQNEtxLS1Pb2F2UktCN0ZRLXpub3AzRVE?oc=5",
+     "date": "2026-12-22T07:56:03Z",
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
@@ -957,7 +957,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1088,18 +1088,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWgzMTBuR2FtTGdnYXdQWEF0cHVibDZwMm85ZFBMamoyckRERUFrUTZKWjgyMU1nZVRpMHpwSFJBYUJVQ1VaWTN5aFRJdFpVLUZ5NEc3dEtld3VaSW5MUUx0V09ZdEpFWGRYSXU5MlJEMEVXN214MW43SExHRVF5c0x6eXlac1RjVUZfbmpkWDBTNmJ2Ny1ieTdYNzlsclFsa2VLeUpIMGhVell0c3otNA?oc=5",
-     "date": "2026-11-22T08:00:00Z",
-     "source": "SitePoint",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -1199,8 +1190,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191014,
-    "pushed": "2026-12-22T07:29:48Z",
+    "stars": 191017,
+    "pushed": "2026-12-22T08:00:58Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1295,7 +1286,7 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1785,10 +1776,6 @@
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYVlwUjFzWGZ6RWNFYlBtb3kzVHFFcU5oNUtvd1JLelRXOHRpY25ETGtMbnV5bEZNa0VrSmh6cExlcUhRZnZCVUM1X3RJR3pLVU5PUG42TUMxQ3VoRDFoby1iczNrdGxkRGVLcW42c0ZsZUJ6NWlxZVA4TFNiclRCaUFHR2ZXemNLTExmN3otTVZodmZEUGxNamZCdUduZnpZMnJHSGdrZw?oc=5"
       },
       {
-       "source": "Crypto Briefing",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCalFtT2dVWFVZTG9NM19hYzhRM1F3RDdkOXVzTXpCMjZVelV1VktmTDNtRy1zQjVVZzRZdXRIZS1aYlNQR2dEMjdxNy1ZemYzQmRubm4wS3RhbVlwZ3JGX2dFSTQxcnNNU1lNUWhIOUVlMVF3NHUtdA?oc=5"
-      },
-      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5"
       },
@@ -1843,6 +1830,10 @@
       {
        "source": "Techzine Global",
        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1dDa3QzN1FRZlprNFcwZy02bGstbWpOMHA1S0p5cHZuRDNjZTV6SVpJMFR1VlZ2eUtZcHdKSGR2QVNsOHhFQ0R5cG0ycWR2ZlZBcW9GTC1vUEZwdDN1UGJhZGhBcTBjQTl1ZmdsTVpITzhnQjZIMzdMT1Nvb09wZzZTVTdIeGdHNUFiLWZncHpkVlYxLVFpM05WZkFLbTZqWmtuMXdJX1dveHZoNkxUcjhCaw?oc=5"
+      },
+      {
+       "source": "Crypto Briefing",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCalFtT2dVWFVZTG9NM19hYzhRM1F3RDdkOXVzTXpCMjZVelV1VktmTDNtRy1zQjVVZzRZdXRIZS1aYlNQR2dEMjdxNy1ZemYzQmRubm4wS3RhbVlwZ3JGX2dFSTQxcnNNU1lNUWhIOUVlMVF3NHUtdA?oc=5"
       },
       {
        "source": "The Hacker News",
@@ -2055,7 +2046,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2428,7 +2419,7 @@
      "new": false
     }
    ],
-   "news_count": 33,
+   "news_count": 32,
    "links": [
     {
      "label": "Site officiel",
@@ -2468,51 +2459,12 @@
    ],
    "news": [
     {
-     "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
-     "date": "2026-12-18T08:00:00Z",
-     "source": "eSecurity Planet",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Alpine 3.25.1 released",
      "url": "https://alpinelinux.org/posts/alpine-3.25.1-released/",
      "date": "2026-12-15T00:00:00Z",
      "source": "alpinelinux.org",
      "summary": "Alpine 3.25.1 released",
      "official": true,
-     "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2I2Mlh1dEVmQ1B1aXZaY2pVU0FXU1M1b0xzSDAzZnhnMGk1VmEwR0plTDNPT0J5T1hxdUV5dldrUUs0TDNKcm9KbmpOSjZULVVfdUplY3VUdjhNQ0JOUDEyOEZXQ0NTbzhNUjAyWHFYM0sxRXNCTkFWWEI4VHhKSng3STdPUWNOMW9JaE5uUnJXUmdFN3NNeg?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "Alpine Linux gives the all clear for AI-assisted code",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5",
-     "date": "2026-12-08T08:00:00Z",
-     "source": "The Register",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Alpine Linux 3.25 Lands with Kernel 7.3 LTS and Updated Desktops",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONnpHNG5aV3RZdDM3Skk2MFplMDl1VGpVS2tlRUZ1NTRvMWdyMkFSMVQtQVVsNzF1QlJSakx6YlVCY0hSMF9rbzdNN3YyNDlwWFVZY1ExVFVYVlRMbVBySmNNTkYtMndnQ0U1VFBXLURvLTMzVzZDaDNyZk1BQ0szek1ENGs2ZmRDR19JYTVsaw?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "Linuxiac",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Linux Journal",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTl9VcVlzcUtyYzJyb2o5aWFrVFNkbThZajNHc1pBa2xwTFNZTzE5SVpMazlfZGl1d1lZU0Z4WExWTDNjWGwtMkdiSWc2a3R6emJlX0Vua1ZSSE1FTHFBRnIxNGRNalBrSTlYSWNZdXlXTGVPR0xVQU5KM0F2SkJZZWhWSmVMZlE1T1BVWjc0dndXNHBoSmNMU2c5UXJtdnl1Z0lXbjFWWWFEb2wxbzhlYWRGUnYxdmN6eXdr?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -2525,7 +2477,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -2553,12 +2505,18 @@
    "releases": [],
    "news": [
     {
-     "title": "Shelly 3.4.4 Arch Linux Package Manager Gets a Revamped GTK Interface",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdXNsZzlydXduTklTTWk3R0kxdVowNUc1MjBJVUVtTTJmcThrMzhseVFSRkYyS2JUTzF4alcxaWt1dzlsTnNYWFNaR3JvUVdsZ3VvUzNQNU01R1I5Z2hnbFhmZ3JRbDBVbkRTdlU2cW9ZYjZnaXBUbGxlQWJPTmZESzNHeXpHaEtueERmOW9BSXhYcXBaUkE?oc=5",
-     "date": "2026-12-22T07:23:27Z",
-     "source": "Linuxiac",
+     "title": "Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkFHamtaR2VVV25lQ2RvaUFwNWRYNGhZRTM1SWw2NF9wU3N2amV0ZE16UVBLNFE3aHRfNk5FUHUwdE1Rd3UzY3RTS28zTUhoRzdaeTcwclVtdzJ2MXdjekNPSk1KZEE1VHU5UXNveFlFdURneUctWHNXVTFLUVZGVUFYQVlZMGZWM2lpNTRjODFfYjcyc0swd2FrODB3emdzSG9BTg?oc=5",
+     "date": "2026-12-22T07:55:41Z",
+     "source": "9to5Linux",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdXNsZzlydXduTklTTWk3R0kxdVowNUc1MjBJVUVtTTJmcThrMzhseVFSRkYyS2JUTzF4alcxaWt1dzlsTnNYWFNaR3JvUVdsZ3VvUzNQNU01R1I5Z2hnbFhmZ3JRbDBVbkRTdlU2cW9ZYjZnaXBUbGxlQWJPTmZESzNHeXpHaEtueERmOW9BSXhYcXBaUkE?oc=5"
+      }
+     ],
      "new": true
     },
     {
@@ -2568,6 +2526,15 @@
      "source": "archlinux.org",
      "summary": "Onboarding of new users to our GitLab has been slow over the past months, with many new accounts still stuck in the process. We are currently working on resolving this matter. The underlying problems are a tricky…",
      "official": true,
+     "new": false
+    },
+    {
+     "title": "Shelly 3.4.3 Arch Linux Package Manager Expands Terminal Interface",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTJkSDQ0VmNReUVEQUJVcFlyMEl0Y2V1X2IwcTZQV19rU1RVX0xYSkh4WU82UUF6N19sdnZlNldmRzIyVXgyMTk2YzlYd0JzcFROX1lqVkxLN05ITUtuNFNDQUJkdFl0SWVSa0VqMWVSb1lfTFFYaVpIaW0tekN4Qk1wd25YdERReGNsMzRCbWJPdw?oc=5",
+     "date": "2026-12-07T08:00:00Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -3134,8 +3101,40 @@
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
       },
       {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
+      },
+      {
+       "source": "SC Media",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1JHQ1d3WlkwV205UmNtRVJfNXhCZktTVFdKQjU0MW9JZ0t4ZWZhZU1jWUVLbWpzWG5PMklYZ3Q5YmdSQXNmZFFmUjB6NTVfelBXak5lNlJMTGZXaVp4dVRVN3Q4bk9Ia203N0FmaXJ0U2ZqZkVVWVc5cTNBLXlYX1hFYXRDbFpWbDNSRUFuVVJEZTNhYi1Z?oc=5"
+      },
+      {
        "source": "news.lavx.hu",
        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOEFGVG9sNnhsaGs1NlpCUkM1dEdJNkQ3ZlYzQWNhU2FuMkQ4Y2FmRnltcUNMSGNoM1RpUHZ2d052UllCVm9BUl9jb01zUVZwRGwyd3BXaFQ1dnJnLXo0X0JVdEJyaVRsZDA0R05ST01IWGFxUS1qTkowYWowLXNidjBiNEYydDk0MTJiU3poOTZsbmpzRDBUa1FNeVhwQXRXYzdjRU5WSVNuZERuTW5TTjdzanp3ckdUeWlmTHB5WVVvNXd0OHNRcy0zSm9BemlYczBQZnhWZDc4QW1J?oc=5"
+      },
+      {
+       "source": "Notebookcheck",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3ktazhzUHR2YllSVFBjMDIteHA4U1VNT0Exd2dpamlSNnpIOVdpNFozVmhCMnRqN1lXMnRqd0RMc3d3a1VJYlFZOVh0X3lNWnVqd3dNQTByX0w3dVZsSkZHek9NVU9jUmM4WUhjTlRzMG9ReFhKWVktcnFWRWxQRFJua3k?oc=5"
+      },
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0VvWnVBRll6RTRZMXJndS0xbTJkeWhsZHQ0Mzh5OTdrMzFkd2NYSnJxdXJVYmM5LTJKZ3NoU01WTXVCQjdnUm9tYUhqQzl0S1VuTndWSXFmUzh6dURvMnY0eHNKLUFMRW16WG5OS1h4UkxmdDI0Q2ZSMmdPQ3pfWmlTd3R6N0pPOG55anBTOFJMNHdDX0NFNzFUd1lfRlNZS2pXWA?oc=5"
+      },
+      {
+       "source": "App Developer Magazine",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVBkb29uOE5aRnAzU2RfTEcxRk5PNF9DWmZnS1V4d0ZxXzcybnJzTVlPRWpMYlc0TDdrbmd3bWhKaGVlV2VLZ2U5RHpheGpFaWZ3U1lCRGlIa1hEU2JKbVZfTzgxTURna0pjME9feklMaUQzMjkyc0FseTdRcW53bHQzcWNzOXJvYWROdFJtUzRUemt4X3ZaWmpRWHk?oc=5"
+      },
+      {
+       "source": "MLQ.ai",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVpDYm9wTUZMb3hJc3pCTnEtaEYtNFZOVkFGS2JQM0twYXo0aVJMRHpCWHNHRnJ6MW01NkhEbXV2SXpiOHRleVA5bEJ4VFd6RFhLamVDTjVnVHZKcUFYemlzeVlGdU9RVUxrTE9wMGNIemI3ZU1oN1lXVWxGSzlDdkh1aFZwODhoRmllNGJiRQ?oc=5"
+      },
+      {
+       "source": "Technology Org",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmVFU0ZESndJQTFTYU43N3o5LUtybjJKSE8zdFQyQ0pleHd1RkVpRGR0YTZ3S0lYLXFaSVBwc00wRDNvOXZySDMzN0ZmcWdiNjZucDRIeTBWdGRWbG1Oa29tRGFzNHdnWVhUVncwN2w0bFVZbUlVMl9ycnBPeXpHOHZ6cVFRVU5KVE1oX0tZeEE5SmZqQ0RVZ1JIRzVMWUMzcVFrTUpZQ01DYU1ad3lHdXhB?oc=5"
       }
      ],
      "new": false
@@ -3220,7 +3219,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11874,
+    "stars": 11873,
     "pushed": "2026-12-20T15:51:39Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3373,7 +3372,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41385,
+    "stars": 41386,
     "pushed": "2026-12-21T23:05:16Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3702,7 +3701,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -4121,7 +4120,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 25,
-  "news": 101,
+  "news": 98,
   "new": 3,
   "releases_week": 8
  },
@@ -5201,6 +5200,8 @@
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcGNoTHBaTjdQTVdGRVVSb3U4U1VrR043VFJRdlpySzZ5UFI2eUgzbDBuaGNVLWRYVnlnNjVmUWtjVlNCTjNpMGxaM01PTjNDTzIwVUpjMTBOWGpBTzdlLXlIWklCUnUyZHUyMGpySEh5TkhkQXNmTWdlZEZaNFFQNDRtZVdxTWM?oc=5": "2026-12-22",
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5": "2026-12-22",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaTIyRlR2clV0VDROMHJ0WWVxemlHdk1nV0paMl83NjZBQUxiSVhLNGZLby1iOHBnNVd6M1hrMzRENXI2WEFCS0VEQXp0Q19rdUplVnhIZ2JSS3NUdFBQQVVxTExWVEc5QjNGNldJbkdSNW9GVWVfUGJLNlZwcjNKV1piVzI2c21BcWc?oc=5": "2026-12-22",
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdXNsZzlydXduTklTTWk3R0kxdVowNUc1MjBJVUVtTTJmcThrMzhseVFSRkYyS2JUTzF4alcxaWt1dzlsTnNYWFNaR3JvUVdsZ3VvUzNQNU01R1I5Z2hnbFhmZ3JRbDBVbkRTdlU2cW9ZYjZnaXBUbGxlQWJPTmZESzNHeXpHaEtueERmOW9BSXhYcXBaUkE?oc=5": "2026-12-22"
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdXNsZzlydXduTklTTWk3R0kxdVowNUc1MjBJVUVtTTJmcThrMzhseVFSRkYyS2JUTzF4alcxaWt1dzlsTnNYWFNaR3JvUVdsZ3VvUzNQNU01R1I5Z2hnbFhmZ3JRbDBVbkRTdlU2cW9ZYjZnaXBUbGxlQWJPTmZESzNHeXpHaEtueERmOW9BSXhYcXBaUkE?oc=5": "2026-12-22",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOE9DMmNSb3hPYnVjNWlRRmpSMWdKb3pkcFR0UU9tTXBrckFGU1A1bWVoZXpYZm15b2tfckpsZnRSOTRrZjRYY3E3RXpvY1hySFpsZWY5ejJmMmhldVFERDctYVpkTG1kZEJKZjc2NmpyXzNQNEtxLS1Pb2F2UktCN0ZRLXpub3AzRVE?oc=5": "2026-12-22",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkFHamtaR2VVV25lQ2RvaUFwNWRYNGhZRTM1SWw2NF9wU3N2amV0ZE16UVBLNFE3aHRfNk5FUHUwdE1Rd3UzY3RTS28zTUhoRzdaeTcwclVtdzJ2MXdjekNPSk1KZEE1VHU5UXNveFlFdURneUctWHNXVTFLUVZGVUFYQVlZMGZWM2lpNTRjODFfYjcyc0swd2FrODB3emdzSG9BTg?oc=5": "2026-12-22"
  }
 }
