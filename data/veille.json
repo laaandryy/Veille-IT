@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-22T08:07:19Z",
+ "generated_at": "2026-12-22T08:37:16Z",
  "threats": {
   "posts": [
    {
-    "title": "MediCard | AIA",
-    "group": "spirals",
-    "date": "2026-12-22T04:19:43Z",
+    "title": "DOMAR Construction & Development Ltd, Yehud, Israel",
+    "group": "rhysida",
+    "date": "2026-12-22T09:19:25Z",
     "country": null,
     "sector": null,
-    "url": "https://www.ransomlook.io/group/spirals",
+    "url": "archive.php?company=353",
     "france": false,
     "source": "RansomLook"
    },
@@ -41,6 +41,17 @@
     "url": "https://www.ransomlook.io/group/obsoft",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "MediCard | AIA",
+    "group": "Spirals",
+    "date": "2026-12-22T04:00:53Z",
+    "country": "PH",
+    "sector": "Healthcare",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/TWVkaUNhcmQgfCBBSUFAU3BpcmFscw==",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "L & Co PLT",
@@ -309,17 +320,6 @@
     "url": "#AHCC",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Dagmar Wensink Physio & Training",
-    "group": "Dark Project",
-    "date": "2026-12-21T20:21:33Z",
-    "country": "DE",
-    "sector": "Healthcare",
-    "domain": "www.dagmar-physio.de",
-    "url": "https://www.ransomware.live/id/RGFnbWFyIFdlbnNpbmsgUGh5c2lvICYgVHJhaW5pbmdARGFyayBQcm9qZWN0",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 123,
@@ -335,15 +335,15 @@
     "count": 20
    },
    {
+    "name": "rhysida",
+    "count": 7
+   },
+   {
     "name": "space bears",
     "count": 6
    },
    {
     "name": "spacebears",
-    "count": 6
-   },
-   {
-    "name": "rhysida",
     "count": 6
    },
    {
@@ -857,8 +857,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24368,
-    "pushed": "2026-12-22T06:29:41Z",
+    "stars": 24370,
+    "pushed": "2026-12-22T08:23:51Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1191,7 +1191,7 @@
    "repo": "ollama/ollama",
    "repo_meta": {
     "stars": 191017,
-    "pushed": "2026-12-22T08:00:58Z",
+    "pushed": "2026-12-22T08:28:19Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1458,7 +1458,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72452,
+    "stars": 72454,
     "pushed": "2026-12-21T21:02:43Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1535,7 +1535,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -1772,10 +1772,6 @@
        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUNCUUZPRXpPYWVmbHJERjVkaTdwRVpCQVo2cTNEUG9fbU5ZRFNEVkxSVmp4MFF5RGg4MGRNWDlxV2Rra0JyVUJEbGUyVF9jV0xDMEQ1dkZZa1RjdXVlWm9sUVpVZTF5cDhUWnQxTmtURXN2T0sxaE5zN1Z6REprTFRmeEVTZmRlTUpIZkdUcnVGTnZjZzlJLUNDUDZwSWJLQ01oVFRuZmJMaWlzWDBWc0JZbDhtdTk1?oc=5"
       },
       {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYVlwUjFzWGZ6RWNFYlBtb3kzVHFFcU5oNUtvd1JLelRXOHRpY25ETGtMbnV5bEZNa0VrSmh6cExlcUhRZnZCVUM1X3RJR3pLVU5PUG42TUMxQ3VoRDFoby1iczNrdGxkRGVLcW42c0ZsZUJ6NWlxZVA4TFNiclRCaUFHR2ZXemNLTExmN3otTVZodmZEUGxNamZCdUduZnpZMnJHSGdrZw?oc=5"
-      },
-      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GcjdDRXM2cl9jeWRzclhsRkxZOFdvUldnUWsxNC1BNXpvZ0pUemx4Sk1Dd3dTNUdGNW1sV3hsRUJPQnpONkdNVy1oWjVLdGc2bVBNUFFzZmpyWkU1anFXNHphYw?oc=5"
       },
@@ -1830,6 +1826,10 @@
       {
        "source": "Techzine Global",
        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1dDa3QzN1FRZlprNFcwZy02bGstbWpOMHA1S0p5cHZuRDNjZTV6SVpJMFR1VlZ2eUtZcHdKSGR2QVNsOHhFQ0R5cG0ycWR2ZlZBcW9GTC1vUEZwdDN1UGJhZGhBcTBjQTl1ZmdsTVpITzhnQjZIMzdMT1Nvb09wZzZTVTdIeGdHNUFiLWZncHpkVlYxLVFpM05WZkFLbTZqWmtuMXdJX1dveHZoNkxUcjhCaw?oc=5"
+      },
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYVlwUjFzWGZ6RWNFYlBtb3kzVHFFcU5oNUtvd1JLelRXOHRpY25ETGtMbnV5bEZNa0VrSmh6cExlcUhRZnZCVUM1X3RJR3pLVU5PUG42TUMxQ3VoRDFoby1iczNrdGxkRGVLcW42c0ZsZUJ6NWlxZVA4TFNiclRCaUFHR2ZXemNLTExmN3otTVZodmZEUGxNamZCdUduZnpZMnJHSGdrZw?oc=5"
       },
       {
        "source": "Crypto Briefing",
@@ -2459,12 +2459,51 @@
    ],
    "news": [
     {
+     "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
+     "date": "2026-12-18T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Alpine 3.25.1 released",
      "url": "https://alpinelinux.org/posts/alpine-3.25.1-released/",
      "date": "2026-12-15T00:00:00Z",
      "source": "alpinelinux.org",
      "summary": "Alpine 3.25.1 released",
      "official": true,
+     "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2I2Mlh1dEVmQ1B1aXZaY2pVU0FXU1M1b0xzSDAzZnhnMGk1VmEwR0plTDNPT0J5T1hxdUV5dldrUUs0TDNKcm9KbmpOSjZULVVfdUplY3VUdjhNQ0JOUDEyOEZXQ0NTbzhNUjAyWHFYM0sxRXNCTkFWWEI4VHhKSng3STdPUWNOMW9JaE5uUnJXUmdFN3NNeg?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
+     "title": "Alpine Linux gives the all clear for AI-assisted code",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5",
+     "date": "2026-12-08T08:00:00Z",
+     "source": "The Register",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Alpine Linux 3.25 Lands with Kernel 7.3 LTS and Updated Desktops",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONnpHNG5aV3RZdDM3Skk2MFplMDl1VGpVS2tlRUZ1NTRvMWdyMkFSMVQtQVVsNzF1QlJSakx6YlVCY0hSMF9rbzdNN3YyNDlwWFVZY1ExVFVYVlRMbVBySmNNTkYtMndnQ0U1VFBXLURvLTMzVzZDaDNyZk1BQ0szek1ENGs2ZmRDR19JYTVsaw?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Linux Journal",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTl9VcVlzcUtyYzJyb2o5aWFrVFNkbThZajNHc1pBa2xwTFNZTzE5SVpMazlfZGl1d1lZU0Z4WExWTDNjWGwtMkdiSWc2a3R6emJlX0Vua1ZSSE1FTHFBRnIxNGRNalBrSTlYSWNZdXlXTGVPR0xVQU5KM0F2SkJZZWhWSmVMZlE1T1BVWjc0dndXNHBoSmNMU2c5UXJtdnl1Z0lXbjFWWWFEb2wxbzhlYWRGUnYxdmN6eXdr?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2477,7 +2516,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -2627,7 +2666,7 @@
     },
     {
      "title": "Kali Linux tutorial: Manage tools and run security tests",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcU1wTVJQdVg5X0xLMmRWY0psNnNyaThZUTQ5dGh6Vm1iT1dFLVczQXFWaWtrWXRaM1pkQXo2a1pWckxBeDdIUVBtS2pwb2NOTW1QeERyTklWbC1RdVF1eDBWWG1TV0Y4SEhF?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLTndHVml6eUFwcGp0ZE5ySDRFZUNQX1ZYX3JxOW1XcGdVMmt0SFBzWTMxMGZ1V2ZhXzlEcDVCVC1odm1Jd2t1N0oxRkpvRFA3blRZYUVVeFFlNVVPSE4zaTMwWTNBdXRJSGg4?oc=5",
      "date": "2026-11-23T08:00:00Z",
      "source": "Hostinger",
      "summary": "",
@@ -3165,7 +3204,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27806,
+    "stars": 27807,
     "pushed": "2026-12-21T14:44:50Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3303,7 +3342,7 @@
    "repo": "juanfont/headscale",
    "repo_meta": {
     "stars": 47174,
-    "pushed": "2026-12-22T07:26:13Z",
+    "pushed": "2026-12-22T08:32:38Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
    },
@@ -3372,7 +3411,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41386,
+    "stars": 41389,
     "pushed": "2026-12-21T23:05:16Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3690,18 +3729,9 @@
      "summary": "",
      "lang": "en",
      "new": false
-    },
-    {
-     "title": "Brave’s debit card waitlist tops 320,000 sign-ups",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMFJ1emRaeDVudXZHMzM4LWRIb0pTeDVCRGtXdVBrS0NJRE5pNllpRk1lZXVqWEpES1l1Z0dtc2k5S0JDODRmSk9jYUtvVmJSVzFjWkVVYWdhZw?oc=5",
-     "date": "2026-12-02T08:00:00Z",
-     "source": "Cryptonews.net",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3731,7 +3761,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7935,
-    "pushed": "2026-12-22T03:54:17Z",
+    "pushed": "2026-12-22T08:33:46Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -4120,7 +4150,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 25,
-  "news": 98,
+  "news": 100,
   "new": 3,
   "releases_week": 8
  },
