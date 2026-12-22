@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:07:17Z",
+ "generated_at": "2026-12-22T04:37:16Z",
  "threats": {
   "posts": [
    {
@@ -872,8 +872,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24362,
-    "pushed": "2026-12-22T03:22:33Z",
+    "stars": 24363,
+    "pushed": "2026-12-22T04:22:32Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1205,8 +1205,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190995,
-    "pushed": "2026-12-22T01:53:03Z",
+    "stars": 190998,
+    "pushed": "2026-12-22T04:20:56Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1330,7 +1330,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157417,
+    "stars": 157418,
     "pushed": "2026-12-22T00:22:20Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1550,7 +1550,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2263,6 +2263,10 @@
       {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUpqZFlNZGRaSlR3N3RycFdKZ3FMVlFJcVJmQTMzdHdHcU1LR2o4X3NoQ3RkZTQ3WjFLVW04MUgwNzg0bmowamxIcWtuSkxJREJBak9GTlRBNDNiOEZTR2taUkdiVjRocGdXX1BLTEp2N24ycEQzWkJGWWtUcWg0dUtmSU5ncGc0R2xmdk1TSkI3enpfdENVaWZkY0JITzdhSmtz?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Kc2QtSGE3dVFBWWtxeVRCaHVDak9FYnFZRWpRay0tcVZRQ0pHR1dTMFJKb0NoVFZ2NkhTUExzVnhGZi0yaGNXYmlnSC1GWVZ2cjJhM2JFaUtBYVpVbS1QTGZ0eFQ?oc=5"
       }
      ],
      "new": false
@@ -2308,7 +2312,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2450,7 +2454,7 @@
      "new": false
     }
    ],
-   "news_count": 33,
+   "news_count": 32,
    "links": [
     {
      "label": "Site officiel",
@@ -3220,7 +3224,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27805,
+    "stars": 27806,
     "pushed": "2026-12-21T14:44:50Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3358,7 +3362,7 @@
    "repo": "juanfont/headscale",
    "repo_meta": {
     "stars": 47165,
-    "pushed": "2026-12-21T15:12:11Z",
+    "pushed": "2026-12-22T04:35:04Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
    },
@@ -3427,7 +3431,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41363,
+    "stars": 41365,
     "pushed": "2026-12-21T23:05:16Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3500,9 +3504,24 @@
      "summary": "Plus: Apple TV shortcuts and setup, Linux efficiencies, and iPhone Duo support.",
      "official": true,
      "new": false
+    },
+    {
+     "title": "Post-quantum key exchange in Tailscale v1.106",
+     "url": "https://tailscale.com/blog/pqc-key-exchange",
+     "date": "2026-12-03T18:00:07Z",
+     "source": "tailscale.com",
+     "summary": "New PQC protection against “harvest now, decrypt later” attacks",
+     "official": true,
+     "also": [
+      {
+       "source": "MLQ.ai",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYjBkLS1PdTFZUmtxWDIwWS1JRWYxbjgzWHZZN1BscWxkT3R0R0twTHZzbXozMUw4Y0MweU9BUGlLX0V2UW5lRm50SWRBQjZwNVI4WHYxVU0tV3RwSDFBMlR1anlOUzZoM0Nfa1BKYUpLRUlnaVUtZGkxRjE1R1lQNW5mc1ZlS3dhNkNIMFR3?oc=5"
+      }
+     ],
+     "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -3555,6 +3574,15 @@
      "new": false
     },
     {
+     "title": "Journal VirtualBox est cliniquement mort. Vive VirtualBox !!",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUF9LSHZTOGZqSFVmbmFoUTJnSno0akJvUS1QYmF5YzBYWXk0U3lVRkhVbmIxczlIMmREcFVkZGJyY3RrV183VkY5MDhaVTFYYkFmTzBCTEx1WTJSOXFkd1FGYXRuNXItQVpCbFNlU2RSdVktY214Y1JuVXFJTktlX3Y2MFpLZjQ1a2xoeFdMS1Q4TVd2VEZSLXUzZm5QQ0h4bGFpUXZZOEt3SzNH?oc=5",
+     "date": "2026-12-18T21:17:14Z",
+     "source": "LinuxFr.org",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "VirtualBox - Bientôt la fin ?",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vLXMycktidlg5NzJ1bzBGS1B3SlIyaEtOREw4NzAzVE9DOHlkNjVleTRWbmRMVmg5QkxnY0plTlp0bF8xTWl0SERhc3hzMkpyQnBOTHd4OHJEQQ?oc=5",
      "date": "2026-12-16T07:30:00Z",
@@ -3573,14 +3601,14 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.virtualbox.org/wiki/Changelog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3723,16 +3751,16 @@
      "new": false
     },
     {
-     "title": "What is Basic Attention Token (BAT)? | Brave's BAT Guide",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdHhBb0ppX2I4cW1rWmRnMVZhejdGaC1UUXNHWUhGVmdHR1hSN01MWlQ5d2xLTW5rV3ZMQTRUQVpqSGR4X2hFYVFjUFlxcHBJcGt3SVZZdXhyYThDLVBQaTBTZW5sUGZjbWtaZG81RlhLMXZhVWtiRjlqdUExRlV4S2dBLW5YdldDTk1Yb1gtQkhXaWNONjlWZXpXUGJGZ0Nla25VRA?oc=5",
-     "date": "2026-11-22T08:00:00Z",
-     "source": "Bitcoin.com",
+     "title": "Brave’s debit card waitlist tops 320,000 sign-ups",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMFJ1emRaeDVudXZHMzM4LWRIb0pTeDVCRGtXdVBrS0NJRE5pNllpRk1lZXVqWEpES1l1Z0dtc2k5S0JDODRmSk9jYUtvVmJSVzFjWkVVYWdhZw?oc=5",
+     "date": "2026-12-02T08:00:00Z",
+     "source": "Cryptonews.net",
      "summary": "",
      "lang": "en",
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -3761,7 +3789,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7932,
+    "stars": 7933,
     "pushed": "2026-12-22T03:54:17Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -4151,8 +4179,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 25,
-  "news": 98,
-  "new": 0,
+  "news": 100,
+  "new": 1,
   "releases_week": 8
  },
  "history": {
@@ -5226,6 +5254,7 @@
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNzA4UmZKZVdrZVJHMm9QT01RTjg0cE9OTUstVDRhNk1VMWNtMDljQ2RfUUNaUVlPaExJTl85UjR2TUwyX25pdFdQVnFJWjNNMEcyam83SWJXYzJBVlFwQmI0ZmJQS05VMzV6NDZjd2Z0SWR3SG9qMjRMYTM5dHNoQ2J5bE4ydTZBMG44VU5DRmRkRmxGU08ySlE2SEtsXzJ1bDBsTWFzTnJoMU9NbXhScmNnSHA2ZV80WVFRMWhKckZQMWs?oc=5": "2026-12-21",
   "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/": "2026-12-21",
   "https://github.com/Regncreative/PulseDiagnostics/releases/tag/v1.6.2": "2026-12-21",
-  "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/": "2026-12-21"
+  "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/": "2026-12-21",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUF9LSHZTOGZqSFVmbmFoUTJnSno0akJvUS1QYmF5YzBYWXk0U3lVRkhVbmIxczlIMmREcFVkZGJyY3RrV183VkY5MDhaVTFYYkFmTzBCTEx1WTJSOXFkd1FGYXRuNXItQVpCbFNlU2RSdVktY214Y1JuVXFJTktlX3Y2MFpLZjQ1a2xoeFdMS1Q4TVd2VEZSLXUzZm5QQ0h4bGFpUXZZOEt3SzNH?oc=5": "2026-12-22"
  }
 }
