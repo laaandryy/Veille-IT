@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:37:15Z",
+ "generated_at": "2026-12-22T23:07:13Z",
  "threats": {
   "posts": [
    {
@@ -253,26 +253,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "Blauer",
-    "group": "global secret group",
-    "date": "2026-12-22T20:19:02Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/project/mtJPa9vUhcDHUKLn/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "The Northwest Group, LLC",
-    "group": "global secret group",
-    "date": "2026-12-22T20:19:01Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/project/rAh3R3e8SffUq8ej/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "Reinova S.p.A.",
     "group": "climax",
     "date": "2026-12-22T19:18:46Z",
@@ -281,6 +261,28 @@
     "url": "https://www.ransomlook.io/p/6eaed9f7-1551-432b-bfb9-fdb03cf785d1/",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Blauer",
+    "group": "Global Secret Group",
+    "date": "2026-12-22T18:54:24Z",
+    "country": "US",
+    "sector": "Manufacturing",
+    "domain": "www.blauer.com",
+    "url": "https://www.ransomware.live/id/QmxhdWVyQEdsb2JhbCBTZWNyZXQgR3JvdXA=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "The Northwest Group, LLC",
+    "group": "Global Secret Group",
+    "date": "2026-12-22T18:53:16Z",
+    "country": "US",
+    "sector": "Other",
+    "domain": "www.thenorthwest.com",
+    "url": "https://www.ransomware.live/id/VGhlIE5vcnRod2VzdCBHcm91cCwgTExDQEdsb2JhbCBTZWNyZXQgR3JvdXA=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Pollak Food & Medical Distributors",
@@ -304,9 +306,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 196,
+  "week_total": 194,
   "week_capped": true,
-  "sample": 196,
+  "sample": 194,
   "groups": [
    {
     "name": "the gentlemen",
@@ -755,6 +757,15 @@
      "new": false
     },
     {
+     "title": "Une fuite de données chez Discord expose les identifiants utilisateurs, les informations de facturation et les pièces d’identité en photo",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUVZ2aVd2cEI0OFNPb1FPdlRueEdxWVk2U1dtbW5TYVZRSlJDeHYtbGo1M01EYnZ2d2wwcmk3TzYwTjN0Ml90cU1fVGtUS1QwOEVLVzZ1MEhEYWdiVVdwRVJhbHIzalFsUFRBRm5PUERUZXp4SmliQXRUS3FaRG5iY2IydXNYTHVFaVRza0M2TnhjSEFhT04yaG9rbXR6bEZ0dHI0TUZFRnViVzJHZ0NBZnJORW1SV0NpZktKbTA2V2R4OVZlUjRXcldSNHhJUDNWdXdVU2V2dHNxOWVVUHRWZTQ1ekFPYmx6QVVGR19Jb2lZUzA?oc=5",
+     "date": "2026-12-18T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "Discord Minecraft",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
      "date": "2026-12-14T21:25:05Z",
@@ -785,25 +796,16 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "McDonald's débarque sur Discord pour livrer des burgers aux joueurs en pleine partie",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFNITHY1MmpOZmViR1c2ZGRVUmRVam9XV0NmOWhvVzBuWDlBUXRac3VsRnRSY0xlWDZrTzYxbVltbnFwQTI2TnJRQ1ZoOVNFZEFwa2dzSEhlS1MxMzlXX1Axa3U1QmhldjRfWk55OGJyWGpEUzhDVmtNaUl1OVVFX1A4NHhzWThqaXQyM2xDczJkbWdKQ3oxR3prbGNoVXdNM3czTFo3S1NFanhHelJPaGFvM1ZxQQ?oc=5",
-     "date": "2026-12-13T08:00:00Z",
-     "source": "French Breaches",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 10,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 2,
+   "new_count": 3,
    "cves": [
     {
      "status": "cna",
@@ -935,10 +937,6 @@
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXdXQXZXS2JfaUExMXpvWmZVSFVZOUdFa1MwOFRBdVhSdnlJOTIxdlVNUl8xdTBfalNGam1mVV9va3NEbzlOVjZpb1ZtLTFYYmRESk9ucnZsWjcyajhnMXhRMXp6emJpdDRLWmVWVW5TTVpBWE8xZTFrZW5vQjMwdkI1OF8yUkVLb3R6UnNfdExuRTdSNnJjRXNKVi0zVms1ZklNTkFSNkZ6R1FRcHc?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcDJUUlFJSUdNdTUyZ2FPQjgxZ2x1QkI3TXoxN21OQjdpZGdQTlRwQnFkRmVYdF9VdTBtTjlIN0RWMXh6a05ub3ItN0JhVS11UVBkY3J5RlotbE42MWl5UjVKc3BFSGxVX0NYcFZMendmSk16VG9BQnhwY3VGMXZNWl9B?oc=5"
       }
      ],
      "new": false
@@ -1186,7 +1184,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191083,
+    "stars": 191084,
     "pushed": "2026-12-22T22:37:26Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1282,7 +1280,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1312,7 +1310,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157440,
-    "pushed": "2026-12-22T22:12:45Z",
+    "pushed": "2026-12-22T22:56:33Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1558,6 +1556,20 @@
      "percentile": 0.15429
     },
     {
+     "status": "pending",
+     "affects": null,
+     "id": "CVE-2026-145592",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145592",
+     "date": "2026-12-06T01:18:12Z",
+     "severity": "MEDIUM",
+     "score": 6.9,
+     "exploited": false,
+     "summary": "Crawl4AI before 0.9.6 contains a server-side request forgery vulnerability in its Docker API server that allows API clients to bypass the egress check by supplying crawl URLs containing a userinfo part. Attackers can enable fetch_ssl_certificate so…",
+     "new": false,
+     "epss": 0.00249,
+     "percentile": 0.16819
+    },
+    {
      "status": "cna",
      "affects": null,
      "id": "CVE-2026-138002",
@@ -1598,25 +1610,11 @@
      "new": false,
      "epss": 0.00309,
      "percentile": 0.25126
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-133304",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133304",
-     "date": "2026-12-02T20:20:31Z",
-     "severity": "MEDIUM",
-     "score": 5.7,
-     "exploited": false,
-     "summary": "Docker Desktop versions before 4.101.0 insufficiently restricted internal network addresses, allowing a malicious container to impersonate the host endpoint used by host.docker.internal. A user-defined bridge network encompassing the internal IPv4 network…",
-     "new": false,
-     "epss": 0.00246,
-     "percentile": 0.16527
     }
    ],
-   "cve_total": 26,
+   "cve_total": 27,
    "cves_affecting": 0,
-   "cves_pending": 0,
+   "cves_pending": 1,
    "cves_cna": 26,
    "kev": []
   },
@@ -1727,8 +1725,8 @@
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYeEdZUTlQN3Z1bXVmdy10YXdTN0FLcnFHQVd4c1Mwamw3UHlENnFqa084bVlkSXR3YUpuVE9kM3pwOWRyeVU2VDQ1T0VuT3RrWWFfYVNWX25RTlltVXhBYU1kcnlkWUhCMy1Db3MzbW5iSTRlVXdr?oc=5"
       },
       {
-       "source": "CCB Belgium",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUNCUUZPRXpPYWVmbHJERjVkaTdwRVpCQVo2cTNEUG9fbU5ZRFNEVkxSVmp4MFF5RGg4MGRNWDlxV2Rra0JyVUJEbGUyVF9jV0xDMEQ1dkZZa1RjdXVlWm9sUVpVZTF5cDhUWnQxTmtURXN2T0sxaE5zN1Z6REprTFRmeEVTZmRlTUpIZkdUcnVGTnZjZzlJLUNDUDZwSWJLQ01oVFRuZmJMaWlzWDBWc0JZbDhtdTk1?oc=5"
+       "source": "TechRitual",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Jb3dRVWpDN2FmSGZ3YnFPRS1wY0dmdnZkbG9wUHctMnpMX1VqNFpJaW1JeUJaNFFmVTlVdDRlSXBQSGxCUDdBN3NhaGo4ellZVHNjOFdHeXJWTVdrOGlOMzdYOVlJYkx5SW03SE01QTIxOXllUDQ0?oc=5"
       },
       {
        "source": "Phoronix",
@@ -2342,10 +2340,6 @@
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGlNZGJsZzA1eEtINHdxdHBPWmlzSnNhcHRYN1hnOXIyRC1ZRGZHQUJlSzNzb1llcXhyRXh5dmNfa2Rka242R2tzUDdfVVpwT1RFNjZxVlRqNWxpRDR4ckVSTUgzZlhILVpNN1RTYlFtVGpGOUlFQzNvRGNwWUhXZ21PSEw4T2gySC10cURxeVl3STFUX1VN?oc=5"
       },
       {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0azRpbmRPSGdIT2h3RWhrQjVneWlXWlRtRHFlRnRxaVhGdEp1YUR6LTFuN2phVDRiMFNiaGYzUlpNZlYyc3Zld2VMMEdFSTBYU0VtMVh1SWE4UTh1amc?oc=5"
-      },
-      {
        "source": "www.embedded.com",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZE9DbTNpMk80dDh3QnZ0ekxXLUROTGxNMmFqNUFNYkg2MkhuWlFaSVd1YXdxY2NZQk1TMnJUb1dxa0IzRlhvVGpFZWpQQzZwSTZURm5GWDRXZjlaaWNVbngySkRodmtOOGVSVFJIOXZRZkZBTGdMWlR4eUl1aFBpeDZVbw?oc=5"
       }
@@ -2923,9 +2917,18 @@
      "summary": "",
      "lang": "en",
      "new": false
+    },
+    {
+     "title": "Using PowerShell to Track Hyper-V VM Performance Anomalies, Part 2",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMHMxalZyYkU4UzRMUEktWHFIUG0tblNUNmtUczRsNFpOVlBIajhrSnNwWl9OTVdxeGF6NHA2UF9EbEh5TVJVYVVZeVRjOG5xc2NWNDI4T0xWN29zZ2VJblBnNXE3NTQ4YVQtTTBvX0R1UWVFMVJPSy1PdUY0cmF2YWJhZjJFT2lGdE50eUZWUFdIQk1mUE84d0NfaXM4ZWpFR2ZKdnhFcVd2VXc?oc=5",
+     "date": "2026-12-07T20:29:47Z",
+     "source": "Redmondmag.com",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3155,7 +3158,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27811,
+    "stars": 27812,
     "pushed": "2026-12-22T15:05:46Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3209,7 +3212,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11873,
+    "stars": 11872,
     "pushed": "2026-12-20T15:51:39Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3362,7 +3365,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41427,
+    "stars": 41429,
     "pushed": "2026-12-22T22:08:54Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -4155,9 +4158,9 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 99,
-  "new": 13,
-  "releases_week": 10
+  "news": 100,
+  "new": 14,
+  "releases_week": 9
  },
  "history": {
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tOFNBWFhYQXZqOXgybnhfa2FTU1h2aU5XdEVjX25wTkdEVTA1R3ZOWk1UNmFVSkNETlEtWkhzNUVtTFRaQnBLLUc1TzY2N2JvSENXVzhHMkVldw?oc=5": "2026-11-04",
