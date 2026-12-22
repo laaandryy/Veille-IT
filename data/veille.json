@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-22T03:07:19Z",
+ "generated_at": "2026-12-22T03:37:32Z",
  "threats": {
   "posts": [
+   {
+    "title": "MediCard | AIA",
+    "group": "spirals",
+    "date": "2026-12-22T04:19:43Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/spirals",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Hallmark Luxury Care Homes",
+    "group": "space bears",
+    "date": "2026-12-22T04:19:42Z",
+    "country": null,
+    "sector": null,
+    "url": "http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/companies/101/hallmark-luxury-care-homes",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Athena Care Homes (UK) Limited",
+    "group": "space bears",
+    "date": "2026-12-22T04:19:41Z",
+    "country": null,
+    "sector": null,
+    "url": "http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/companies/102/athena-care-homes-uk-limited",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Company #9www.co********it.org",
+    "group": "obsoft",
+    "date": "2026-12-22T04:19:36Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/obsoft",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "L & Co PLT",
     "group": "inc ransom",
@@ -278,55 +318,11 @@
     "url": "https://www.ransomware.live/id/c2FuYXRvcml1bS1raWxjaGJlcmcuY2hAMjAyNyBEYXRhbGVha3M=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "securex.be",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-21T18:54:48Z",
-    "country": "BE",
-    "sector": "Technology",
-    "domain": "securex.be",
-    "url": "https://www.ransomware.live/id/c2VjdXJleC5iZUAyMDI3IERhdGFsZWFrcw==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "sw-au.com",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-21T18:54:15Z",
-    "country": "AU",
-    "sector": "Not Found",
-    "domain": "sw-au.com",
-    "url": "https://www.ransomware.live/id/c3ctYXUuY29tQDIwMjcgRGF0YWxlYWtz",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "thebartonpartnership.com",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-21T18:53:42Z",
-    "country": "GB",
-    "sector": "Professional Services",
-    "domain": "thebartonpartnership.com",
-    "url": "https://www.ransomware.live/id/dGhlYmFydG9ucGFydG5lcnNoaXAuY29tQDIwMjcgRGF0YWxlYWtz",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "tonkin.com.au",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-21T18:53:10Z",
-    "country": "AU",
-    "sector": "Other",
-    "domain": "tonkin.com.au",
-    "url": "https://www.ransomware.live/id/dG9ua2luLmNvbS5hdUAyMDI3IERhdGFsZWFrcw==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 121,
+  "week_total": 124,
   "week_capped": true,
-  "sample": 121,
+  "sample": 124,
   "groups": [
    {
     "name": "2027 dataleaks",
@@ -335,6 +331,10 @@
    {
     "name": "n0n",
     "count": 20
+   },
+   {
+    "name": "space bears",
+    "count": 6
    },
    {
     "name": "rhysida",
@@ -347,10 +347,6 @@
    {
     "name": "ven0m",
     "count": 5
-   },
-   {
-    "name": "space bears",
-    "count": 4
    },
    {
     "name": "spacebears",
@@ -386,6 +382,15 @@
   ],
   "news": [
    {
+    "title": "Apple corrige une faille zero-day de l’iPhone soupçonnée d’avoir été exploitée dans des cyberattaques ciblées",
+    "url": "https://www.cyberattaque.org/apple-corrige-une-faille-zero-day-de-liphone-soupconnee-davoir-ete-exploitee-dans-des-cyberattaques-ciblees/",
+    "date": "2026-12-22T03:23:33Z",
+    "source": "Cyberattaque.org",
+    "summary": "Apple a publié le lundi 21 décembre 2026 une série de mises à jour de sécurité pour ses... L’article Apple corrige une faille zero-day de l’iPhone soupçonnée d’avoir été exploitée dans des cyberattaques ciblées est…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Google Gemini exposait les titres des conversations privées de ses utilisateurs",
     "url": "https://www.cyberattaque.org/google-gemini-exposait-les-titres-des-conversations-privees-de-ses-utilisateurs/",
     "date": "2026-12-22T02:54:30Z",
@@ -400,42 +405,6 @@
     "date": "2026-12-22T02:21:06Z",
     "source": "Cyberattaque.org",
     "summary": "CominGaïa, plateforme française spécialisée dans la mise en relation de particuliers avec des jardiniers et paysagistes professionnels, est... L’article Cyberattaque contre CominGaïa : des pièces d’identité et des IBAN…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Telegram : 7,6 millions de données sur les cadeaux échangés",
-    "url": "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/",
-    "date": "2026-12-22T00:07:00Z",
-    "source": "Zataz",
-    "summary": "Telegram : 7,6 millions d'enregistrements exposent les échanges de cadeaux numériques entre utilisateurs. Cet article Telegram : 7,6 millions de données sur les cadeaux échangés est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "ShinyHunters : les révélations de la justice néerlandaise",
-    "url": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/",
-    "date": "2026-12-21T23:38:19Z",
-    "source": "Zataz",
-    "summary": "ShinyHunters : un \"chef\" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir. Cet article ShinyHunters : les révélations de la justice néerlandaise est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque : les données d’AlphaTango dérobées",
-    "url": "https://www.zataz.com/alphatango/",
-    "date": "2026-12-21T23:11:33Z",
-    "source": "Zataz",
-    "summary": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d’AlphaTango dérobées est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "ShinyHunters : deux Français inculpés aux États-Unis",
-    "url": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
-    "date": "2026-12-21T21:46:33Z",
-    "source": "Zataz",
-    "summary": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -458,15 +427,6 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
-    "url": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
-    "date": "2026-12-21T16:25:33Z",
-    "source": "Zataz",
-    "summary": "Piratage du Crédit Mutuel Arkéa : neuf mises en examen. Des pirates d'à peine 20 ans, spécialistes de la crypto. Cet article Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Opper au cœur d’une cyberattaque touchant plus de 100 journaux",
     "url": "https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/",
     "date": "2026-12-21T15:48:52Z",
@@ -476,29 +436,11 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Carte de presse : une fuite menace les journalistes",
-    "url": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
-    "date": "2026-12-21T15:45:30Z",
-    "source": "Zataz",
-    "summary": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français. Cet article Carte de presse : une fuite menace les journalistes est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Charlie Hebdo confirme une fuite de données personnelles de ses lecteurs",
     "url": "https://www.cyberattaque.org/charlie-hebdo-confirme-une-fuite-de-donnees/",
     "date": "2026-12-21T15:36:52Z",
     "source": "Cyberattaque.org",
     "summary": "Charlie Hebdo, l’hebdomadaire satirique français, confirme que des données personnelles appartenant à ses abonnés ont été dérobées lors... L’article Charlie Hebdo confirme une fuite de données personnelles de ses…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "SCADA (ICS) Hacking and Security: How Hackers Flood PLCs with False Data and Rewrite Program Logic",
-    "url": "https://hackers-arise.com/scada-ics-hacking-and-security-how-hackers-flood-plcs-with-false-data-and-rewrite-program-logic/",
-    "date": "2026-12-21T14:38:37Z",
-    "source": "Hackers-Arise",
-    "summary": "We examined recent attacks on our water and power systems to understand how they work and how to defend against them. The post SCADA (ICS) Hacking and Security: How Hackers Flood PLCs with False Data and Rewrite…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -517,6 +459,60 @@
     "date": "2026-12-21T11:25:00Z",
     "source": "Cyberattaque.org",
     "summary": "Deux jours après la cyberattaque ayant touché le programme de fidélité d’E.Leclerc en France, c’est au tour de... L’article Carrefour confirme une cyberattaque en Belgique : les données des clients du programme de…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Carte de presse : les données personnelles des journalistes français en fuite",
+    "url": "https://www.cyberattaque.org/ccijp-fuite-de-donnees-des-journalistes-francais-cyberattaque/",
+    "date": "2026-12-21T10:12:33Z",
+    "source": "Cyberattaque.org",
+    "summary": "La Commission de la carte d’identité des journalistes professionnels (CCIJP), l’organisme chargé de délivrer les cartes de presse... L’article Carte de presse : les données personnelles des journalistes français en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Une cyberattaque chez Shelly menace la confidentialité des maisons connectées",
+    "url": "https://www.cyberattaque.org/une-cyberattaque-chez-shelly-menace-la-confidentialite-des-maisons-connectees/",
+    "date": "2026-12-21T08:37:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le fabricant européen d’équipements domotiques Shelly a confirmé avoir été victime d’une cyberattaque visant son infrastructure cloud. Un... L’article Une cyberattaque chez Shelly menace la confidentialité des maisons…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Cyberattaque chez Bolttech : les clients de la Fnac, Back Market et 14 autres enseignes concernés",
+    "url": "https://www.cyberattaque.org/cyberattaque-chez-bolttech-les-clients-de-la-fnac-back-market-et-14-autres-enseignes-concernes/",
+    "date": "2026-12-21T06:53:33Z",
+    "source": "Cyberattaque.org",
+    "summary": "Trois jours après avoir revendiqué le vol de données de clients de Digitec Galaxus, le groupe de hackers... L’article Cyberattaque chez Bolttech : les clients de la Fnac, Back Market et 14 autres enseignes concernés…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Contrôle technique : 670 000 enregistrements d’automobilistes menacés de fuite en Savoie",
+    "url": "https://www.cyberattaque.org/auto-controle-savoyard-670000-enregistrements-menaces-de-fuite/",
+    "date": "2026-12-21T05:59:52Z",
+    "source": "Cyberattaque.org",
+    "summary": "Auto Contrôle Savoyard, une entreprise spécialisée dans le contrôle technique automobile située à Aix-les-Bains, en Savoie, est visée... L’article Contrôle technique : 670 000 enregistrements d’automobilistes menacés…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+    "date": "2026-12-21T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Le magazine Pour la Science contraint de réinitialiser tous les mots de passe après une cyberattaque",
+    "url": "https://www.cyberattaque.org/le-magazine-pour-la-science-contraint-de-reinitialiser-tous-les-mots-de-passe-apres-une-cyberattaque/",
+    "date": "2026-12-20T18:57:51Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le magazine français de vulgarisation scientifique Pour la Science est touché par les conséquences d’une cyberattaque survenue chez... L’article Le magazine Pour la Science contraint de réinitialiser tous les mots de…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -877,7 +873,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24362,
-    "pushed": "2026-12-22T02:24:48Z",
+    "pushed": "2026-12-22T03:22:33Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1209,7 +1205,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 190984,
+    "stars": 190987,
     "pushed": "2026-12-22T01:53:03Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -2077,7 +2073,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2257,20 +2253,12 @@
      "lang": "en",
      "also": [
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTnhqSFQwN3VXSWYwYjljSkIwenZBdS1iS1ItM3pGMXF1RjlTYWpXeHJvenpMc21YTGx5djNCbXZwWFJPdTZGQ2xYNC1mTmJHSUhoVFRzN0RqaXpTTGxRUkUtWUcyQjNvSXdhYXd0Wmo5ZDVRSS1JaWVaelB2OVpibUNIZFZuZUpNZ3c?oc=5"
-      },
-      {
        "source": "Foro3D",
        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUJGaV9DRGo1dl9sU01CNFJ3dUIzcWVhSGI3SzFERm5TSHB0RUwzZDVjX0FYMjdrMnJjZlZoTC1UdzB0MWc4TEpTZHBDeHFENFhWSUVsQlNDeF8zUGhiQ1ZGRGRaYWlEbktMR194WHpoNjktM1ZHWmZsVU1UV295ZmFWSFlTekc3THdjODZROUd6YUJEX2ZaOXNLRTZhQ0ZfczNwV09KaVVBR2RPTzVnXw?oc=5"
       },
       {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUpqZFlNZGRaSlR3N3RycFdKZ3FMVlFJcVJmQTMzdHdHcU1LR2o4X3NoQ3RkZTQ3WjFLVW04MUgwNzg0bmowamxIcWtuSkxJREJBak9GTlRBNDNiOEZTR2taUkdiVjRocGdXX1BLTEp2N24ycEQzWkJGWWtUcWg0dUtmSU5ncGc0R2xmdk1TSkI3enpfdENVaWZkY0JITzdhSmtz?oc=5"
-      },
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Kc2QtSGE3dVFBWWtxeVRCaHVDak9FYnFZRWpRay0tcVZRQ0pHR1dTMFJKb0NoVFZ2NkhTUExzVnhGZi0yaGNXYmlnSC1GWVZ2cjJhM2JFaUtBYVpVbS1QTGZ0eFQ?oc=5"
       }
      ],
      "new": false
@@ -2316,7 +2304,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -2458,7 +2446,7 @@
      "new": false
     }
    ],
-   "news_count": 32,
+   "news_count": 33,
    "links": [
     {
      "label": "Site officiel",
@@ -2750,7 +2738,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9580,
+    "stars": 9581,
     "pushed": "2026-12-21T18:13:02Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -2867,12 +2855,18 @@
      "new": false
     },
     {
-     "title": "Leaving VMware: Backups as the Bridge to Proxmox VE",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb254NElqNVlkQzYxYTRUNjVld19oTWo4YjB6cTdIUVUzN3lBUzFyUm5ubVlQcVdVWEdhX0hZcTlGdEYyWWRSLTNudl9IaFJqR2h0SEt1RUpsZTY5SnZxM1B0MWotZ3dLTm5BelpPVXVDYUZPWE53d0xJMlFkUFZiejJqZGQwVWRwZy1VM05BOWhaMFZRd1ZLWmln?oc=5",
-     "date": "2026-12-02T09:23:40Z",
-     "source": "Cloudmagazin",
+     "title": "Proxmox Datacenter Manager 1.2 Released with Integrated Guest Consoles",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNelEyc3phUm9ZM2g4MFMzb3BFMEpCT2M4Q1dibHVRdzFqVklKZG9YUEhYLUxuYjYtQWo4bF9sNzlxS0lpTzFBcC1oN1pwNVJ0a2pJNXNGV0NUdEtlRkU5VzlhUzVWY1VFRnJ6TlRFQS1reG9VVVdnVDFTanE0M2ZqT2JsblZIRlUtOWFzTV9pU01FZDVhbjJn?oc=5",
+     "date": "2026-12-02T08:00:00Z",
+     "source": "Linuxiac",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2886,10 +2880,6 @@
       {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFJkcV9wLXpUTnNqa1cxTS1lOXUyb2FiNFAzQ2RjODMtMlE3VlR4ZkhIQmlCM05kUzJlbzE1WmZUb1pfQWFEdl9vdk9SZ0dHTldWcUJoYnlibEUyVUxPNTZod09UWHhkM0hxQ0lpTFlJQXdNdng5c09Eb2NpdEVkVF9lTjJ6RTlMT2VPVzln?oc=5"
-      },
-      {
-       "source": "Help Net Security",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2pYbTFpMjVsaUNMU0VmSVFUZnk4dXBkQ1FSRXJpVzVsTGZrcjJscVVsanRRRDJvclhBbXljU1g5Q3VBWS1XQm9rNnB6anJWSHpvSXBWdDVyVFFtOEdQTmpZSE5mTjlHMjhRUFhUR2JEYzJqdExxSklxUkJ6SHp3R0RPVU96d202NHlCWWV2WkZLd2xXZWhfR2RiT3hmeEFLa1E?oc=5"
       },
       {
        "source": "StorageReview.com",
@@ -3132,6 +3122,15 @@
      "new": false
     },
     {
+     "title": "OpenVPN sera entièrement abandonné le 15 janvier 2026, les utilisateurs sont invités à passer à WireGuard",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rbmE1VEs1UVZOSTcwWWdJXzNtaXlEQWRSMnlycjNOVG5CSmRzcGhxUFVFMlZ2RGd1OXNteFVuX3hIbXBMOE5MNG9YTDJveXRCX21lV2k5MnkyOVAzSS1yUjlTeEVpenJjTER2MzNpQVdTTDVrcDlhUWFKYkluOXM?oc=5",
+     "date": "2026-12-17T13:18:51Z",
+     "source": "TechRitual",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
      "date": "2026-12-15T14:03:14Z",
@@ -3192,7 +3191,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3354,7 +3353,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47163,
+    "stars": 47165,
     "pushed": "2026-12-21T15:12:11Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3735,16 +3734,16 @@
      "new": false
     },
     {
-     "title": "Brave’s debit card waitlist tops 320,000 sign-ups",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMFJ1emRaeDVudXZHMzM4LWRIb0pTeDVCRGtXdVBrS0NJRE5pNllpRk1lZXVqWEpES1l1Z0dtc2k5S0JDODRmSk9jYUtvVmJSVzFjWkVVYWdhZw?oc=5",
-     "date": "2026-12-02T08:00:00Z",
-     "source": "Cryptonews.net",
+     "title": "What is Basic Attention Token (BAT)? | Brave's BAT Guide",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdHhBb0ppX2I4cW1rWmRnMVZhejdGaC1UUXNHWUhGVmdHR1hSN01MWlQ5d2xLTW5rV3ZMQTRUQVpqSGR4X2hFYVFjUFlxcHBJcGt3SVZZdXhyYThDLVBQaTBTZW5sUGZjbWtaZG81RlhLMXZhVWtiRjlqdUExRlV4S2dBLW5YdldDTk1Yb1gtQkhXaWNONjlWZXpXUGJGZ0Nla25VRA?oc=5",
+     "date": "2026-11-22T08:00:00Z",
+     "source": "Bitcoin.com",
      "summary": "",
      "lang": "en",
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3773,7 +3772,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7931,
+    "stars": 7932,
     "pushed": "2026-12-22T02:42:25Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -4163,7 +4162,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 25,
-  "news": 98,
+  "news": 99,
   "new": 0,
   "releases_week": 8
  },
