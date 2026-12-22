@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:37:15Z",
+ "generated_at": "2026-12-22T19:07:14Z",
  "threats": {
   "posts": [
    {
@@ -745,6 +745,15 @@
      "new": false
     },
     {
+     "title": "Une fuite de données chez Discord expose les identifiants utilisateurs, les informations de facturation et les pièces d’identité en photo",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUVZ2aVd2cEI0OFNPb1FPdlRueEdxWVk2U1dtbW5TYVZRSlJDeHYtbGo1M01EYnZ2d2wwcmk3TzYwTjN0Ml90cU1fVGtUS1QwOEVLVzZ1MEhEYWdiVVdwRVJhbHIzalFsUFRBRm5PUERUZXp4SmliQXRUS3FaRG5iY2IydXNYTHVFaVRza0M2TnhjSEFhT04yaG9rbXR6bEZ0dHI0TUZFRnViVzJHZ0NBZnJORW1SV0NpZktKbTA2V2R4OVZlUjRXcldSNHhJUDNWdXdVU2V2dHNxOWVVUHRWZTQ1ekFPYmx6QVVGR19Jb2lZUzA?oc=5",
+     "date": "2026-12-18T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "Discord Minecraft",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
      "date": "2026-12-14T21:25:05Z",
@@ -775,25 +784,16 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "McDonald's débarque sur Discord pour livrer des burgers aux joueurs en pleine partie",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFNITHY1MmpOZmViR1c2ZGRVUmRVam9XV0NmOWhvVzBuWDlBUXRac3VsRnRSY0xlWDZrTzYxbVltbnFwQTI2TnJRQ1ZoOVNFZEFwa2dzSEhlS1MxMzlXX1Axa3U1QmhldjRfWk55OGJyWGpEUzhDVmtNaUl1OVVFX1A4NHhzWThqaXQyM2xDczJkbWdKQ3oxR3prbGNoVXdNM3czTFo3S1NFanhHelJPaGFvM1ZxQQ?oc=5",
-     "date": "2026-12-13T08:00:00Z",
-     "source": "French Breaches",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 10,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 2,
+   "new_count": 3,
    "cves": [
     {
      "status": "cna",
@@ -916,10 +916,6 @@
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXdXQXZXS2JfaUExMXpvWmZVSFVZOUdFa1MwOFRBdVhSdnlJOTIxdlVNUl8xdTBfalNGam1mVV9va3NEbzlOVjZpb1ZtLTFYYmRESk9ucnZsWjcyajhnMXhRMXp6emJpdDRLWmVWVW5TTVpBWE8xZTFrZW5vQjMwdkI1OF8yUkVLb3R6UnNfdExuRTdSNnJjRXNKVi0zVms1ZklNTkFSNkZ6R1FRcHc?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcDJUUlFJSUdNdTUyZ2FPQjgxZ2x1QkI3TXoxN21OQjdpZGdQTlRwQnFkRmVYdF9VdTBtTjlIN0RWMXh6a05ub3ItN0JhVS11UVBkY3J5RlotbE42MWl5UjVKc3BFSGxVX0NYcFZMendmSk16VG9BQnhwY3VGMXZNWl9B?oc=5"
       }
      ],
      "new": false
@@ -1003,7 +999,7 @@
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
     "stars": 933,
-    "pushed": "2026-12-22T18:36:42Z",
+    "pushed": "2026-12-22T18:44:51Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
    },
@@ -1173,8 +1169,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191071,
-    "pushed": "2026-12-22T18:08:23Z",
+    "stars": 191073,
+    "pushed": "2026-12-22T18:53:07Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1299,7 +1295,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157437,
-    "pushed": "2026-12-22T18:33:09Z",
+    "pushed": "2026-12-22T19:07:00Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1481,6 +1477,15 @@
      "new": false
     },
     {
+     "title": "La faille de Docker (CVE-2026-34040) permet de contourner les contrôles de sécurité et de prendre le contrôle des hôtes",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd0l4bHlpUUlJT20xdTRqc3dBeGZaQmxuMldKTlgwd202Z3JycHo5VlVBRUo4SnpQU0lCSV8xOUVqWk9mSzJIZkRCbzV3Y1FUWjQ4azlGZGN3RWdkWXZBX2VYd1ItbXJPRlZ0YTNUQlFYd3ZPQ0V5WXd6aXR5SmRaUVo1dlJDWmV3cllPSzZGc05PVHJYVFFoQVJ3cURoVW9JUXBoaHV4VHo3S3dPNFpOX2VGSHBROUxhS25BUTJQLWdqNWxJUDZzM0lFX0ZkWDFJVXNlLWpVR1VYbjdBeHVJRlQ3V2MwRGw0TFhmeUU0ZGJMNDA?oc=5",
+     "date": "2026-12-21T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "What we shipped on Docker Hub in 2026",
      "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
      "date": "2026-12-18T17:00:00Z",
@@ -1506,18 +1511,9 @@
      "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams…",
      "official": true,
      "new": false
-    },
-    {
-     "title": "Docker and the move to post-quantum cryptography",
-     "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
-     "date": "2026-12-04T18:07:50Z",
-     "source": "docker.com",
-     "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
-     "official": true,
-     "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2020,7 +2016,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -3210,7 +3206,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11874,
+    "stars": 11873,
     "pushed": "2026-12-20T15:51:39Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3363,7 +3359,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41419,
+    "stars": 41422,
     "pushed": "2026-12-22T18:33:45Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -4104,7 +4100,7 @@
   "exploited": 2,
   "cves_critical": 24,
   "news": 100,
-  "new": 10,
+  "new": 11,
   "releases_week": 9
  },
  "history": {
