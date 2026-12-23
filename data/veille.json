@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T08:07:15Z",
+ "generated_at": "2026-12-23T08:37:34Z",
  "threats": {
   "posts": [
    {
-    "title": "Bridgeway, Inc. Data Breach",
-    "group": "hyflock",
-    "date": "2026-12-23T06:19:53Z",
+    "title": "Collins Law",
+    "group": "qilin",
+    "date": "2026-12-23T09:19:52Z",
     "country": null,
     "sector": null,
-    "url": "https://www.ransomlook.io/blog/view/1797999283176812913_4DrmqGpu",
+    "url": "https://www.ransomlook.io/site/blog?uuid=59de95e9-65b7-4707-99f6-f52ba9ece1b0",
     "france": false,
     "source": "RansomLook"
    },
@@ -21,6 +21,17 @@
     "url": "https://www.ransomlook.io/group/spirals",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Bridgeway, Inc. Data Breach",
+    "group": "HYFLOCK",
+    "date": "2026-12-23T04:22:54Z",
+    "country": "US",
+    "sector": "Financial Services",
+    "domain": "bway.org",
+    "url": "https://www.ransomware.live/id/QnJpZGdld2F5LCBJbmMuIERhdGEgQnJlYWNoQEhZRkxPQ0s=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Miriam Minas Mercedes Benz",
@@ -295,26 +306,15 @@
     "url": "https://www.ransomware.live/id/RnJlZWRvbSBNb3J0Z2FnZUBSZWR3aXJl",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Coyote Logistics",
-    "group": "Redwire",
-    "date": "2026-12-22T21:34:59Z",
-    "country": "US",
-    "sector": "Transportation",
-    "domain": "coyote.com",
-    "url": "https://www.ransomware.live/id/Q295b3RlIExvZ2lzdGljc0BSZWR3aXJl",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 190,
+  "week_total": 189,
   "week_capped": true,
-  "sample": 190,
+  "sample": 189,
   "groups": [
    {
     "name": "the gentlemen",
-    "count": 73
+    "count": 72
    },
    {
     "name": "2027 dataleaks",
@@ -334,7 +334,7 @@
    },
    {
     "name": "spacebears",
-    "count": 6
+    "count": 5
    },
    {
     "name": "dark project",
@@ -452,15 +452,6 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware",
-    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-scanning-hugging-face-gguf-models-for-malware/",
-    "date": "2026-12-22T15:37:52Z",
-    "source": "Hackers-Arise",
-    "summary": "Learn how to detect malicious code hidden inside GGUF language models downloaded from Hugging Face. The post Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware first…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Clarens Automobiles : premier distributeur Stellantis en France victime d’une cyberattaque",
     "url": "https://www.cyberattaque.org/clarens-automobiles-premier-distributeur-stellantis-en-france-victime-dune-cyberattaque/",
     "date": "2026-12-22T13:22:18Z",
@@ -511,6 +502,15 @@
     "date": "2026-12-22T03:23:33Z",
     "source": "Cyberattaque.org",
     "summary": "Apple a publié le lundi 21 décembre 2026 une série de mises à jour de sécurité pour ses... L’article Apple corrige une faille zero-day de l’iPhone soupçonnée d’avoir été exploitée dans des cyberattaques ciblées est…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Google Gemini exposait les titres des conversations privées de ses utilisateurs",
+    "url": "https://www.cyberattaque.org/google-gemini-exposait-les-titres-des-conversations-privees-de-ses-utilisateurs/",
+    "date": "2026-12-22T02:54:30Z",
+    "source": "Cyberattaque.org",
+    "summary": "Google a corrigé une importante faille de confidentialité affectant Gemini, son assistant d’intelligence artificielle. La vulnérabilité permettait à... L’article Google Gemini exposait les titres des conversations…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -775,10 +775,10 @@
      "new": false
     },
     {
-     "title": "Discord Minecraft",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
-     "date": "2026-12-14T21:25:05Z",
-     "source": "Minecraft-France",
+     "title": "Une fuite de données chez Discord expose les identifiants utilisateurs, les informations de facturation et les pièces d’identité en photo",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUVZ2aVd2cEI0OFNPb1FPdlRueEdxWVk2U1dtbW5TYVZRSlJDeHYtbGo1M01EYnZ2d2wwcmk3TzYwTjN0Ml90cU1fVGtUS1QwOEVLVzZ1MEhEYWdiVVdwRVJhbHIzalFsUFRBRm5PUERUZXp4SmliQXRUS3FaRG5iY2IydXNYTHVFaVRza0M2TnhjSEFhT04yaG9rbXR6bEZ0dHI0TUZFRnViVzJHZ0NBZnJORW1SV0NpZktKbTA2V2R4OVZlUjRXcldSNHhJUDNWdXdVU2V2dHNxOWVVUHRWZTQ1ekFPYmx6QVVGR19Jb2lZUzA?oc=5",
+     "date": "2026-12-18T08:00:00Z",
+     "source": "eSecurity Planet",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -786,19 +786,11 @@
     {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
-     "date": "2026-12-14T11:08:06Z",
+     "date": "2026-12-14T08:00:00Z",
      "source": "Next.ink",
      "summary": "",
      "lang": "fr",
      "also": [
-      {
-       "source": "eSecurity Planet",
-       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUVZ2aVd2cEI0OFNPb1FPdlRueEdxWVk2U1dtbW5TYVZRSlJDeHYtbGo1M01EYnZ2d2wwcmk3TzYwTjN0Ml90cU1fVGtUS1QwOEVLVzZ1MEhEYWdiVVdwRVJhbHIzalFsUFRBRm5PUERUZXp4SmliQXRUS3FaRG5iY2IydXNYTHVFaVRza0M2TnhjSEFhT04yaG9rbXR6bEZ0dHI0TUZFRnViVzJHZ0NBZnJORW1SV0NpZktKbTA2V2R4OVZlUjRXcldSNHhJUDNWdXdVU2V2dHNxOWVVUHRWZTQ1ekFPYmx6QVVGR19Jb2lZUzA?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVY1TFJ6Y0thYXR4eklySDFjQ253SklxNDBzZTdyZUJHQWQwZlVMdUdvbS1waWsyS1RidkFnWTRHWXhVVzZXWEdkWlFaRGNmQWdueW90bWhxZTllM0tYR2l5TTgyYjRoUG43bi1LRGhleXFhT0hlaURDdU4zUEpsWUt5ZF93aFc0ME9kVjdWOUdGSUhrSXFjYmdObjRpYXhmaTBXYTlMLWJQaWFocldFRzVDQlNKRmw2aEpyQXF1dw?oc=5"
-      },
       {
        "source": "fr.qz.com",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5"
@@ -811,16 +803,16 @@
      "new": false
     },
     {
-     "title": "McDonald's débarque sur Discord pour livrer des burgers aux joueurs en pleine partie",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFNITHY1MmpOZmViR1c2ZGRVUmRVam9XV0NmOWhvVzBuWDlBUXRac3VsRnRSY0xlWDZrTzYxbVltbnFwQTI2TnJRQ1ZoOVNFZEFwa2dzSEhlS1MxMzlXX1Axa3U1QmhldjRfWk55OGJyWGpEUzhDVmtNaUl1OVVFX1A4NHhzWThqaXQyM2xDczJkbWdKQ3oxR3prbGNoVXdNM3czTFo3S1NFanhHelJPaGFvM1ZxQQ?oc=5",
-     "date": "2026-12-13T08:00:00Z",
-     "source": "French Breaches",
+     "title": "Discord Minecraft",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
+     "date": "2026-12-14T08:00:00Z",
+     "source": "Minecraft-France",
      "summary": "",
      "lang": "fr",
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
@@ -874,8 +866,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24390,
-    "pushed": "2026-12-23T07:22:58Z",
+    "stars": 24392,
+    "pushed": "2026-12-23T08:23:50Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1220,7 +1212,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191126,
+    "stars": 191131,
     "pushed": "2026-12-23T06:38:42Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1345,7 +1337,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157445,
+    "stars": 157446,
     "pushed": "2026-12-23T01:53:39Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1528,15 +1520,6 @@
      "new": false
     },
     {
-     "title": "La faille de Docker (CVE-2026-34040) permet de contourner les contrôles de sécurité et de prendre le contrôle des hôtes",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd0l4bHlpUUlJT20xdTRqc3dBeGZaQmxuMldKTlgwd202Z3JycHo5VlVBRUo4SnpQU0lCSV8xOUVqWk9mSzJIZkRCbzV3Y1FUWjQ4azlGZGN3RWdkWXZBX2VYd1ItbXJPRlZ0YTNUQlFYd3ZPQ0V5WXd6aXR5SmRaUVo1dlJDWmV3cllPSzZGc05PVHJYVFFoQVJ3cURoVW9JUXBoaHV4VHo3S3dPNFpOX2VGSHBROUxhS25BUTJQLWdqNWxJUDZzM0lFX0ZkWDFJVXNlLWpVR1VYbjdBeHVJRlQ3V2MwRGw0TFhmeUU0ZGJMNDA?oc=5",
-     "date": "2026-12-21T08:00:00Z",
-     "source": "eSecurity Planet",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "What we shipped on Docker Hub in 2026",
      "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
      "date": "2026-12-18T17:00:00Z",
@@ -1562,9 +1545,18 @@
      "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams…",
      "official": true,
      "new": false
+    },
+    {
+     "title": "Docker and the move to post-quantum cryptography",
+     "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+     "date": "2026-12-04T18:07:50Z",
+     "source": "docker.com",
+     "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
+     "official": true,
+     "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -1793,10 +1785,6 @@
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYeEdZUTlQN3Z1bXVmdy10YXdTN0FLcnFHQVd4c1Mwamw3UHlENnFqa084bVlkSXR3YUpuVE9kM3pwOWRyeVU2VDQ1T0VuT3RrWWFfYVNWX25RTlltVXhBYU1kcnlkWUhCMy1Db3MzbW5iSTRlVXdr?oc=5"
       },
       {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Jb3dRVWpDN2FmSGZ3YnFPRS1wY0dmdnZkbG9wUHctMnpMX1VqNFpJaW1JeUJaNFFmVTlVdDRlSXBQSGxCUDdBN3NhaGo4ellZVHNjOFdHeXJWTVdrOGlOMzdYOVlJYkx5SW03SE01QTIxOXllUDQ0?oc=5"
-      },
-      {
        "source": "Ars Technica",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkowZ2xpdkNCUW1wb0NpRnVnRF9XMF9RcmY3c3J5eXJ6N2FKQktXUnRJbEhtamNkTVAyOV9wQVlzdnYyQkNOcm04cWx4NnBqSEIzR29nUVFKNElvZEZpaXdxMjZxMHZUTEZPbVRQY050bVB0c2NpVVlSUV9tZ1hvU0xVblIxV0FsZi1sWmlKNnJSeWh5Wk1MeDh4eHVWZng1aVQ2TEd2Rzc5LU5kbFE?oc=5"
       },
@@ -1967,10 +1955,6 @@
       {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2NQSWZUUG9PaTRSZVpvN3pkOVVWVmxpb1RraGNzQjBneG1pQU9KQXpHZGQ3bjhMSXhNUmhYNmpMVk9VYW0zcm9oakVDMWwyd2N3ejg2cUdrNzhpczJMUUpLbXZGelhZZWl3UU56cHAzbGJ6TVZnVm5DeUtfVUZRdXpocnk0YWRGSHpnb2xqcVo5Tm1pUy1KdXZyX0lzLXRKREdiQQ?oc=5"
-      },
-      {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVk9OckRiSkVsVDNYUzNKbWdERkh5NFppY3MxMTNvUC0yVlU4ZnFWek1WekQxQlBfaFlXNS1zc1ViQzlUNnVwSFdTX2FKejU0T1V3WUZTRXd2UUFJRnNKdVhfTkt4NnY3bzZIOVc4SmJVVFFHS09xbjBKN2RZMV80dFB5Q1NuZFU?oc=5"
       },
       {
        "source": "Phoronix",
@@ -2295,7 +2279,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -2376,6 +2360,10 @@
      "official": true,
      "also": [
       {
+       "source": "OMG! Ubuntu",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTZ5WTVienpFN0xKLVRXOFhzc3Z1MTBudE13a1pya2RxOGNlVnozY1pLaGdrcGRLc29FU0pULW1SQlFyZ1pxMkFIRmozbDhVMHdOOU1Sb0JOdVlsdUkzak1Pd01ESVY0TkcwWGxtTk9CZUM2SmZGRkMxVzd1aHB6RWJwWGNtM2PSAYwBQVVfeXFMTm5lX0Q4QjRjVWUyTjg1ZFJsRzg3RThidnRyMVFxNHh5Q3ZZVVg4TVBwU2tXTm04d2JtZXZ6WDR5aWpGMF8ySlNlY19fYXRyVTNUTDVhLUdLOXI4SWJ5ckVDdjA4Nko5b2w5cWFRODQ5RmdlZ0xCQmh3aWg3cmYzY1RVdTM0dEQySm1sX3A?oc=5"
+      },
+      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fcEhRZDhCdlVUeGZZUFBiRVBoR19hZXJ2VHdVY2JQVl9SOXlOSlVPdmlMTU0xQy1Md3BOQzV2QlRlUDNiWTJtTkJKNGJVN3JLa2F4ekEyZ2w5eGswTGxSbHZ5T3VpX28x?oc=5"
       }
@@ -2402,7 +2390,7 @@
      "new": false
     }
    ],
-   "news_count": 35,
+   "news_count": 34,
    "links": [
     {
      "label": "Site officiel",
@@ -2908,6 +2896,21 @@
      "new": false
     },
     {
+     "title": "Red Hat élargit la migration des VM à Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
+     "date": "2026-12-15T09:37:31Z",
+     "source": "Le Monde Informatique",
+     "summary": "",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "The Register",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc1lFaTVjbzBicEE2TXRHVXpfSXRCb1Z4c1I0MGxFV25xbHkycmE3V1NWN3Y2MEJ4Z1FNaU5fN0RvNTBncnYtSnFQYWpuWFBnSjdSbE9sWTJVc25aYXJYLTBIY25oVlNqNUlnVHRTUk1LMDhfVGNZOUlzc3JNZDgtcTd4RTFoVUhyaEMwRW9LSXZSOEZwSXhaRXI1TXlRZVZ3b05ReXo2NFpKTmhCTXYwWVpaUUMtWnR2R0xpWEg2d3BLMjhKa3NMd1hJSFVNaDJPa2dpT1oxMWllNmhULVF4TW9zSExZR195eUNVRzhB?oc=5",
      "date": "2026-12-09T18:02:42Z",
@@ -2917,7 +2920,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -3143,7 +3146,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27815,
+    "stars": 27817,
     "pushed": "2026-12-23T07:40:49Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3280,7 +3283,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47232,
+    "stars": 47235,
     "pushed": "2026-12-23T04:29:36Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3666,7 +3669,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24572,
+    "stars": 24573,
     "pushed": "2026-12-23T04:04:08Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3773,7 +3776,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7943,
-    "pushed": "2026-12-23T06:19:11Z",
+    "pushed": "2026-12-23T08:30:07Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3901,7 +3904,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5089,
+    "stars": 5090,
     "pushed": "2026-12-23T04:25:14Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -4011,10 +4014,6 @@
       {
        "source": "jeu.video",
        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UQ0RiZ1d4MEJOdjRpQmx6TVdqOEdIRjE3U0xhZTlGdnUtZnNVVTNsMzlYLUN5aVV6UkJCWmNoSVdoY2Jxd2Vsd2JrdEpYbk1SODJyT0hrQlM3Qmx6QkFmUFpZUlVORTRYcVE?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMmlqSTQ5VEJDQmY4WUNuZnZZcFVLdTRKX2p3dFRoTW5zM0JvSmpRX0IzSTc2T2kydVhVbUxSODlGTTMtUkt2aG9TMHFicGwtTngzMnh1bElsRGdHbEpBX1FBNWpuZl9EN3EzbzJjS0NlWVFNeGZZM0FfQkdxam0yTE5lTnpUMndGYjRzaDZiS3UyMHZxS096NDA1Y2p6QUdhbzVLODlVVHBWd1o2SGRzSEtIN1BoRDJIWUtkVU8tMA?oc=5"
       },
       {
        "source": "JeuxVideo.com",
@@ -4199,7 +4198,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 98,
+  "news": 99,
   "new": 2,
   "releases_week": 9
  },
