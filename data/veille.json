@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-23T16:07:32Z",
+ "generated_at": "2026-12-23T16:37:17Z",
  "threats": {
   "posts": [
+   {
+    "title": "Merit Software",
+    "group": "rhysida",
+    "date": "2026-12-23T17:19:45Z",
+    "country": null,
+    "sector": null,
+    "url": "archive.php?company=356",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Sante Health System",
     "group": "the gentlemen",
@@ -300,16 +310,6 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "New Tech Global",
-    "group": "the gentlemen",
-    "date": "2026-12-23T00:48:30Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 181,
@@ -318,7 +318,7 @@
   "groups": [
    {
     "name": "the gentlemen",
-    "count": 52
+    "count": 51
    },
    {
     "name": "2027 dataleaks",
@@ -389,6 +389,15 @@
     "date": "2026-12-23T15:28:01Z",
     "source": "Cyberattaque.org",
     "summary": "Le secteur de l’équitation n’échappe pas à la vague de cyberattaques qui touche actuellement le commerce en ligne.... L’article Le spécialiste français de l’équitation Ohlala Sellerie confirme une fuite de données est…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Reconnaissance: Hunting Targets with FOFA (Fingerprint of All)",
+    "url": "https://hackers-arise.com/reconnaissance-hunting-targets-with-fofa-fingerprint-of-all/",
+    "date": "2026-12-23T14:44:13Z",
+    "source": "Hackers-Arise",
+    "summary": "FOFA is a cyberspace search engine. It works much like Shodan: its scanners continuously probe public IP addresses and domains, fingerprint products, and present the data in a searchable format The post Reconnaissance:…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -501,20 +510,11 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Clarens Automobiles : premier distributeur Stellantis en France victime d’une cyberattaque",
-    "url": "https://www.cyberattaque.org/clarens-automobiles-premier-distributeur-stellantis-en-france-victime-dune-cyberattaque/",
-    "date": "2026-12-22T13:22:18Z",
-    "source": "Cyberattaque.org",
-    "summary": "Clarens Automobiles, filiale du Groupe Dubreuil et premier distributeur exclusif des marques Stellantis en France, confirme avoir été... L’article Clarens Automobiles : premier distributeur Stellantis en France victime…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Télépéage : une cyberattaque cible les données bancaires des clients de Fulli",
-    "url": "https://www.cyberattaque.org/telepeage-une-cyberattaque-cible-les-donnees-bancaires-des-clients-de-fulli/",
-    "date": "2026-12-22T13:17:09Z",
-    "source": "Cyberattaque.org",
-    "summary": "Fulli, l’un des principaux acteurs du télépéage autoroutier en France, informe ses clients d’une cyberattaque visant une base... L’article Télépéage : une cyberattaque cible les données bancaires des clients de Fulli…",
+    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware",
+    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-scanning-hugging-face-gguf-models-for-malware/",
+    "date": "2026-12-22T15:37:52Z",
+    "source": "Hackers-Arise",
+    "summary": "Learn how to detect malicious code hidden inside GGUF language models downloaded from Hugging Face. The post Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware first…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -871,7 +871,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24404,
-    "pushed": "2026-12-23T15:21:12Z",
+    "pushed": "2026-12-23T16:21:47Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1216,7 +1216,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191178,
+    "stars": 191181,
     "pushed": "2026-12-23T09:32:18Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1333,7 +1333,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157455,
-    "pushed": "2026-12-23T15:57:12Z",
+    "pushed": "2026-12-23T16:37:26Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1476,7 +1476,7 @@
    "repo": "moby/moby",
    "repo_meta": {
     "stars": 72488,
-    "pushed": "2026-12-23T14:20:11Z",
+    "pushed": "2026-12-23T16:14:04Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
    },
@@ -1679,6 +1679,21 @@
     }
    ],
    "news": [
+    {
+     "title": "Platform Profile Handling Overhauled In Linux 7.5",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zWHZSNXZxOTlIVzRrYXNORzEwYVI1X0l1aFlMQkx0SFBPZXZCa2pjamlHRV9PWEJZZlFSd3R6eVpYeUNZeGc2ZmxWUFdjcjZLNEdWUTRyZU9qczB4N1huQTd1dWJNbjQ?oc=5",
+     "date": "2026-12-22T19:50:00Z",
+     "source": "Phoronix",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UTXFrWkZEQ3h3cy1uNG5JdDBDbV9MSkJ4a05yZ251aDVNZ3FuV25hZnlueWRBRl9Ma3FWbG9QeTh2NE84Mm5KQXZqd2ZCbGdfdmxSZmVZLVRaQUxXM2dfMQ?oc=5"
+      }
+     ],
+     "new": true
+    },
     {
      "title": "Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !",
      "url": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/",
@@ -2049,21 +2064,6 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "SteamOS 3.10.2 Preview fixes Steam Deck gaming issues, improves Wi-Fi, and updates Linux kernel",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNajlQR1VqMWRkRHpMcTVvaUdkRUFXLVJsY1IydGkyMnp5czZlUWEyNTZBamtGNlNQMVQ4ZUZyN21Vd0FkekE1TkhhTVlyTUF0Tm90UUZrN200RUI0MlhFUl9tLUxRbHh1c3lWWnpjQTU2ZVJhaUpsbU1za2FkcDNTTEJsakpLWkJuZUhYYXN1Z0Q2OWZZbThGN2U2cXUyRjFJSC12TTNNMy1nMnlSSlA1Nm8yZUlxUy1nUkN1MA?oc=5",
-     "date": "2026-12-16T14:05:36Z",
-     "source": "Windows Report",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "igor´sLAB",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMURnbXBYVTQ3SUl3aHF4bThKZUZQV1FVc1RSbGphdjJJaEFvRGNKZ3BEc0tmLWRlY3FhN1YzRExrekttX0VGZ3JDNUFrb25zUWFsRlVaQ1o2QThkMWhwV0FPMWxJYmZoNnF5aEF3dlNVcG1HLWJnTTM2WVJ6bmlfb0ZPeWZ1VkpnMmdYaUhLV3VHSmhzeThPU3lGd1RwTG1FUEIxQXF1cEFIa081ckpoZg?oc=5"
-      }
-     ],
-     "new": false
     }
    ],
    "news_count": 25,
@@ -2073,7 +2073,7 @@
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 2,
+   "new_count": 3,
    "cves": [
     {
      "status": "cna",
@@ -2676,7 +2676,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9585,
+    "stars": 9586,
     "pushed": "2026-12-22T06:13:52Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -3151,7 +3151,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27825,
+    "stars": 27826,
     "pushed": "2026-12-23T14:09:19Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3205,7 +3205,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11874,
+    "stars": 11875,
     "pushed": "2026-12-20T15:51:39Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3358,7 +3358,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41495,
+    "stars": 41496,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3903,7 +3903,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5094,
+    "stars": 5095,
     "pushed": "2026-12-23T04:25:14Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -4194,7 +4194,7 @@
   "exploited": 2,
   "cves_critical": 24,
   "news": 97,
-  "new": 6,
+  "new": 7,
   "releases_week": 8
  },
  "history": {
@@ -5298,6 +5298,7 @@
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWRHMDM4Y3ZNOGt2Y3ZfcFZBNDVWdGNkdjZiTlRVeG40OTRZend6djRiVEUzMWNJa0g2TkRKSEpMUzdaSWRDR2prOVRmbk9fVUlVdGtOM1VOVGU2eG9ueUU0b2NuUjJ4RTVuT3d0eEphaDY5WEdBLXUxRGR1MGhNTXJIaWVSSjdNQzk0Y1lPOTRtMnlhcDh3clFIYllnS205azZOSy0ta05mYXBJVVpNUzlZYVlQbVNZNEQydVVR?oc=5": "2026-12-23",
   "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.71": "2026-12-23",
   "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.11": "2026-12-23",
-  "https://tailscale.com/blog/hack-week-2026": "2026-12-23"
+  "https://tailscale.com/blog/hack-week-2026": "2026-12-23",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zWHZSNXZxOTlIVzRrYXNORzEwYVI1X0l1aFlMQkx0SFBPZXZCa2pjamlHRV9PWEJZZlFSd3R6eVpYeUNZeGc2ZmxWUFdjcjZLNEdWUTRyZU9qczB4N1huQTd1dWJNbjQ?oc=5": "2026-12-23"
  }
 }
