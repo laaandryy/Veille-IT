@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:37:26Z",
+ "generated_at": "2026-12-23T15:07:15Z",
  "threats": {
   "posts": [
    {
@@ -155,12 +155,13 @@
    {
     "title": "DVA International GmbH",
     "group": "aurora",
-    "date": "2026-12-23T11:19:19Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/blog/dva-international-gmbh-a00ce202",
+    "date": "2026-12-23T10:52:53Z",
+    "country": "DE",
+    "sector": "Other",
+    "domain": "DVA International GmbH",
+    "url": "https://www.ransomware.live/id/RFZBIEludGVybmF0aW9uYWwgR21iSEBhdXJvcmE=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "BI Management GmbH",
@@ -309,9 +310,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 184,
+  "week_total": 183,
   "week_capped": true,
-  "sample": 184,
+  "sample": 183,
   "groups": [
    {
     "name": "the gentlemen",
@@ -319,7 +320,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 28
+    "count": 27
    },
    {
     "name": "redwire",
@@ -380,6 +381,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Reconnaissance: Hunting Targets with FOFA (Fingerprint of All)",
+    "url": "https://hackers-arise.com/reconnaissance-hunting-targets-with-fofa-fingerprint-of-all/",
+    "date": "2026-12-23T14:44:13Z",
+    "source": "Hackers-Arise",
+    "summary": "FOFA is a cyberspace search engine. It works much like Shodan: its scanners continuously probe public IP addresses and domains, fingerprint products, and present the data in a searchable format The post Reconnaissance:…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Visilab : une cyberattaque expose les données des clients de trois enseignes du géant suisse de l’optique",
     "url": "https://www.cyberattaque.org/visilabgroup-une-cyberattaque-expose-les-donnees-des-clients-de-trois-enseignes-du-geant-suisse-de-loptique/",
@@ -471,6 +481,15 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware",
+    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-scanning-hugging-face-gguf-models-for-malware/",
+    "date": "2026-12-22T15:37:52Z",
+    "source": "Hackers-Arise",
+    "summary": "Learn how to detect malicious code hidden inside GGUF language models downloaded from Hugging Face. The post Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware first…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Clarens Automobiles : premier distributeur Stellantis en France victime d’une cyberattaque",
     "url": "https://www.cyberattaque.org/clarens-automobiles-premier-distributeur-stellantis-en-france-victime-dune-cyberattaque/",
     "date": "2026-12-22T13:22:18Z",
@@ -494,24 +513,6 @@
     "date": "2026-12-22T12:42:17Z",
     "source": "Cyberattaque.org",
     "summary": "Polylang, l’une des extensions de traduction les plus utilisées au monde sur WordPress, confirme avoir été victime d’une... L’article WordPress : Polylang, leader des extensions multilingues victime d’une cyberattaque…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque chez Interhome : les données de réservation des vacanciers en fuite",
-    "url": "https://www.cyberattaque.org/cyberattaque-chez-interhome-les-donnees-de-reservation-des-vacanciers-en-fuite/",
-    "date": "2026-12-22T12:27:32Z",
-    "source": "Cyberattaque.org",
-    "summary": "Interhome, spécialiste de la location de maisons et d’appartements de vacances appartenant au groupe HomeToGo, informe ses clients... L’article Cyberattaque chez Interhome : les données de réservation des vacanciers en…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Renault : les plaques d’immatriculation de ses clients exposées après une cyberattaque",
-    "url": "https://www.cyberattaque.org/renault-les-plaques-dimmatriculation-de-ses-clients-exposees-apres-une-cyberattaque/",
-    "date": "2026-12-22T10:29:42Z",
-    "source": "Cyberattaque.org",
-    "summary": "Renault Retail Group (RRG), filiale de distribution automobile du groupe Renault, informe ses clients d’une cyberattaque survenue chez... L’article Renault : les plaques d’immatriculation de ses clients exposées après…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1074,7 +1075,7 @@
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
     "stars": 5514,
-    "pushed": "2026-12-22T17:42:02Z",
+    "pushed": "2026-12-23T15:01:58Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
    },
@@ -1213,7 +1214,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191169,
+    "stars": 191171,
     "pushed": "2026-12-23T09:32:18Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -2063,7 +2064,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -2386,7 +2387,7 @@
      "new": false
     }
    ],
-   "news_count": 33,
+   "news_count": 34,
    "links": [
     {
      "label": "Site officiel",
@@ -2769,6 +2770,10 @@
      "reference": true,
      "ref_kind": "it",
      "also": [
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFdwLXNvMHNHRWloWHEycnc5SmFWWDJydmt4QVFyVFVSbEI3al82OW02RUt0VFJfRXB0RHJvZWhQX09pU1owWEN6dUhLU1dMaGVhR2VTTy14aEFaY0ltOG5uSWJOaU9wdUFjTTZCeW9raXNYR1BQV0I1N3VpdDF6MG9NTkZOeVdib2lQenV4V3NoaVhhTEhyVGszRVdmNkU?oc=5"
+      },
       {
        "source": "Korben",
        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zM3BlejA1Rnp0VDhISUIwUFloZU56SUM1b1F6cE1MUTd1SGFjanNhSmwxc0sycUhROU1ZbEFDOTdLQy1iRk9Kc3J4RFREZExwYkdIaHVWSmtyV2hVQ2lOTzM1SDFCazdLczQ3UUFn?oc=5"
@@ -3273,7 +3278,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47256,
+    "stars": 47257,
     "pushed": "2026-12-23T04:29:36Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3343,7 +3348,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41489,
+    "stars": 41491,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3372,6 +3377,15 @@
     }
    ],
    "news": [
+    {
+     "title": "Hack Week 2026: a Windows 98 client, jars for bugs, and Slack “RSS”",
+     "url": "https://tailscale.com/blog/hack-week-2026",
+     "date": "2026-12-23T15:00:00Z",
+     "source": "tailscale.com",
+     "summary": "What Tailscalars build when you hand them a week and no roadmap.",
+     "official": true,
+     "new": true
+    },
     {
      "title": "Your workstation, wherever your laptop is: Rune's Tailscale integration",
      "url": "https://tailscale.com/blog/rune-remote-workspace-tsnet",
@@ -3416,24 +3430,9 @@
      "summary": "Plus: Apple TV shortcuts and setup, Linux efficiencies, and iPhone Duo support.",
      "official": true,
      "new": false
-    },
-    {
-     "title": "Post-quantum key exchange in Tailscale v1.106",
-     "url": "https://tailscale.com/blog/pqc-key-exchange",
-     "date": "2026-12-03T18:00:07Z",
-     "source": "tailscale.com",
-     "summary": "New PQC protection against “harvest now, decrypt later” attacks",
-     "official": true,
-     "also": [
-      {
-       "source": "MLQ.ai",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYjBkLS1PdTFZUmtxWDIwWS1JRWYxbjgzWHZZN1BscWxkT3R0R0twTHZzbXozMUw4Y0MweU9BUGlLX0V2UW5lRm50SWRBQjZwNVI4WHYxVU0tV3RwSDFBMlR1anlOUzZoM0Nfa1BKYUpLRUlnaVUtZGkxRjE1R1lQNW5mc1ZlS3dhNkNIMFR3?oc=5"
-      }
-     ],
-     "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -3444,7 +3443,7 @@
      "url": "https://github.com/tailscale/tailscale"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3659,7 +3658,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24575,
+    "stars": 24574,
     "pushed": "2026-12-23T12:34:10Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3766,7 +3765,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7943,
-    "pushed": "2026-12-23T13:02:00Z",
+    "pushed": "2026-12-23T15:04:44Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -4185,7 +4184,7 @@
   "exploited": 2,
   "cves_critical": 24,
   "news": 97,
-  "new": 5,
+  "new": 6,
   "releases_week": 8
  },
  "history": {
@@ -5288,6 +5287,7 @@
   "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/": "2026-12-23",
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWRHMDM4Y3ZNOGt2Y3ZfcFZBNDVWdGNkdjZiTlRVeG40OTRZend6djRiVEUzMWNJa0g2TkRKSEpMUzdaSWRDR2prOVRmbk9fVUlVdGtOM1VOVGU2eG9ueUU0b2NuUjJ4RTVuT3d0eEphaDY5WEdBLXUxRGR1MGhNTXJIaWVSSjdNQzk0Y1lPOTRtMnlhcDh3clFIYllnS205azZOSy0ta05mYXBJVVpNUzlZYVlQbVNZNEQydVVR?oc=5": "2026-12-23",
   "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.71": "2026-12-23",
-  "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.11": "2026-12-23"
+  "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.11": "2026-12-23",
+  "https://tailscale.com/blog/hack-week-2026": "2026-12-23"
  }
 }
