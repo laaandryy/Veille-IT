@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-23T15:07:15Z",
+ "generated_at": "2026-12-23T15:37:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "nh***c.com",
+    "group": "everstake",
+    "date": "2026-12-23T16:18:29Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/about/announcement/df6bcea9-34f8-466c-9f63-8d28294769ee/",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Barry Roofing, Inc.",
     "group": "qilin",
@@ -145,12 +155,13 @@
    {
     "title": "Chesterfield Township Police Department",
     "group": "rhysida",
-    "date": "2026-12-23T11:19:50Z",
-    "country": null,
-    "sector": null,
-    "url": "archive.php?company=354",
+    "date": "2026-12-23T11:04:03Z",
+    "country": "US",
+    "sector": "Government & Defense",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwIFBvbGljZSBEZXBhcnRtZW50QHJoeXNpZGE=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "DVA International GmbH",
@@ -298,29 +309,19 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "SG Stores",
-    "group": "the gentlemen",
-    "date": "2026-12-22T23:24:23Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 183,
+  "week_total": 182,
   "week_capped": true,
-  "sample": 183,
+  "sample": 182,
   "groups": [
    {
     "name": "the gentlemen",
-    "count": 53
+    "count": 52
    },
    {
     "name": "2027 dataleaks",
-    "count": 27
+    "count": 26
    },
    {
     "name": "redwire",
@@ -382,11 +383,11 @@
   ],
   "news": [
    {
-    "title": "Reconnaissance: Hunting Targets with FOFA (Fingerprint of All)",
-    "url": "https://hackers-arise.com/reconnaissance-hunting-targets-with-fofa-fingerprint-of-all/",
-    "date": "2026-12-23T14:44:13Z",
-    "source": "Hackers-Arise",
-    "summary": "FOFA is a cyberspace search engine. It works much like Shodan: its scanners continuously probe public IP addresses and domains, fingerprint products, and present the data in a searchable format The post Reconnaissance:…",
+    "title": "Le spécialiste français de l’équitation Ohlala Sellerie confirme une fuite de données",
+    "url": "https://www.cyberattaque.org/le-specialiste-francais-de-lequitation-ohlala-sellerie-confirme-une-fuite-de-donnees/",
+    "date": "2026-12-23T15:28:01Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le secteur de l’équitation n’échappe pas à la vague de cyberattaques qui touche actuellement le commerce en ligne.... L’article Le spécialiste français de l’équitation Ohlala Sellerie confirme une fuite de données est…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -436,6 +437,24 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
+    "date": "2026-12-23T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "Une vulnérabilité a été découverte dans Evidian Web Access Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+    "date": "2026-12-23T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "Une vulnérabilité a été découverte dans MongoDB Ops Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Cyberattaque chez Enemat : les données fiscales des bénéficiaires de primes énergie exposées",
     "url": "https://www.cyberattaque.org/cyberattaque-chez-enemat-les-donnees-fiscales-des-beneficiaires-de-primes-energie-exposees/",
     "date": "2026-12-22T22:29:27Z",
@@ -481,15 +500,6 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware",
-    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-scanning-hugging-face-gguf-models-for-malware/",
-    "date": "2026-12-22T15:37:52Z",
-    "source": "Hackers-Arise",
-    "summary": "Learn how to detect malicious code hidden inside GGUF language models downloaded from Hugging Face. The post Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware first…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Clarens Automobiles : premier distributeur Stellantis en France victime d’une cyberattaque",
     "url": "https://www.cyberattaque.org/clarens-automobiles-premier-distributeur-stellantis-en-france-victime-dune-cyberattaque/",
     "date": "2026-12-22T13:22:18Z",
@@ -504,15 +514,6 @@
     "date": "2026-12-22T13:17:09Z",
     "source": "Cyberattaque.org",
     "summary": "Fulli, l’un des principaux acteurs du télépéage autoroutier en France, informe ses clients d’une cyberattaque visant une base... L’article Télépéage : une cyberattaque cible les données bancaires des clients de Fulli…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "WordPress : Polylang, leader des extensions multilingues victime d’une cyberattaque",
-    "url": "https://www.cyberattaque.org/wordpress-polylang-leader-des-extensions-multilingues-victime-dune-cyberattaque/",
-    "date": "2026-12-22T12:42:17Z",
-    "source": "Cyberattaque.org",
-    "summary": "Polylang, l’une des extensions de traduction les plus utilisées au monde sur WordPress, confirme avoir été victime d’une... L’article WordPress : Polylang, leader des extensions multilingues victime d’une cyberattaque…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -794,6 +795,10 @@
      "lang": "fr",
      "also": [
       {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVY1TFJ6Y0thYXR4eklySDFjQ253SklxNDBzZTdyZUJHQWQwZlVMdUdvbS1waWsyS1RidkFnWTRHWXhVVzZXWEdkWlFaRGNmQWdueW90bWhxZTllM0tYR2l5TTgyYjRoUG43bi1LRGhleXFhT0hlaURDdU4zUEpsWUt5ZF93aFc0ME9kVjdWOUdGSUhrSXFjYmdObjRpYXhmaTBXYTlMLWJQaWFocldFRzVDQlNKRmw2aEpyQXF1dw?oc=5"
+      },
+      {
        "source": "fr.qz.com",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5"
       },
@@ -868,8 +873,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24403,
-    "pushed": "2026-12-23T13:21:17Z",
+    "stars": 24404,
+    "pushed": "2026-12-23T15:21:12Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1214,7 +1219,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191171,
+    "stars": 191177,
     "pushed": "2026-12-23T09:32:18Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1248,6 +1253,15 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
      "date": "2026-12-18T07:47:14Z",
      "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
+     "date": "2026-12-10T18:50:37Z",
+     "source": "news.lavx.hu",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -1301,7 +1315,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1330,7 +1344,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157453,
+    "stars": 157454,
     "pushed": "2026-12-23T12:49:37Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1473,7 +1487,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72489,
+    "stars": 72488,
     "pushed": "2026-12-23T14:20:11Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1778,10 +1792,6 @@
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYeEdZUTlQN3Z1bXVmdy10YXdTN0FLcnFHQVd4c1Mwamw3UHlENnFqa084bVlkSXR3YUpuVE9kM3pwOWRyeVU2VDQ1T0VuT3RrWWFfYVNWX25RTlltVXhBYU1kcnlkWUhCMy1Db3MzbW5iSTRlVXdr?oc=5"
       },
       {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Jb3dRVWpDN2FmSGZ3YnFPRS1wY0dmdnZkbG9wUHctMnpMX1VqNFpJaW1JeUJaNFFmVTlVdDRlSXBQSGxCUDdBN3NhaGo4ellZVHNjOFdHeXJWTVdrOGlOMzdYOVlJYkx5SW03SE01QTIxOXllUDQ0?oc=5"
-      },
-      {
        "source": "Ars Technica",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZkowZ2xpdkNCUW1wb0NpRnVnRF9XMF9RcmY3c3J5eXJ6N2FKQktXUnRJbEhtamNkTVAyOV9wQVlzdnYyQkNOcm04cWx4NnBqSEIzR29nUVFKNElvZEZpaXdxMjZxMHZUTEZPbVRQY050bVB0c2NpVVlSUV9tZ1hvU0xVblIxV0FsZi1sWmlKNnJSeWh5Wk1MeDh4eHVWZng1aVQ2TEd2Rzc5LU5kbFE?oc=5"
       },
@@ -2064,7 +2074,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 24,
    "links": [
     {
      "label": "Site officiel",
@@ -2387,7 +2397,7 @@
      "new": false
     }
    ],
-   "news_count": 34,
+   "news_count": 35,
    "links": [
     {
      "label": "Site officiel",
@@ -2772,6 +2782,10 @@
      "also": [
       {
        "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZUQ1b2FrU3VITXVubTExZmJZV25BX3hLX2xqbG1HREpsVDA3bGRudVItMmlmOUNQdHV3ZVRMbzhIa0FlS0hmelFIWENUZGhkOGVMNzgyLW1VSmJza3ZudWp6aWpOR05YOFZ1OUNqcXZXNkhtZ28wbWE2QklOTF9WNlpleEh6WkF2bm1Qbzd1a0JYTkt3M2c?oc=5"
+      },
+      {
+       "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFdwLXNvMHNHRWloWHEycnc5SmFWWDJydmt4QVFyVFVSbEI3al82OW02RUt0VFJfRXB0RHJvZWhQX09pU1owWEN6dUhLU1dMaGVhR2VTTy14aEFaY0ltOG5uSWJOaU9wdUFjTTZCeW9raXNYR1BQV0I1N3VpdDF6MG9NTkZOeVdib2lQenV4V3NoaVhhTEhyVGszRVdmNkU?oc=5"
       },
       {
@@ -3081,6 +3095,10 @@
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
       },
       {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
+      },
+      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1JHQ1d3WlkwV205UmNtRVJfNXhCZktTVFdKQjU0MW9JZ0t4ZWZhZU1jWUVLbWpzWG5PMklYZ3Q5YmdSQXNmZFFmUjB6NTVfelBXak5lNlJMTGZXaVp4dVRVN3Q4bk9Ia203N0FmaXJ0U2ZqZkVVWVc5cTNBLXlYX1hFYXRDbFpWbDNSRUFuVVJEZTNhYi1Z?oc=5"
       },
@@ -3091,10 +3109,6 @@
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5"
-      },
-      {
-       "source": "BigGo Finance",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
       },
       {
        "source": "Linuxiac",
@@ -3141,7 +3155,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27824,
+    "stars": 27825,
     "pushed": "2026-12-23T14:09:19Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3278,7 +3292,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47257,
+    "stars": 47259,
     "pushed": "2026-12-23T04:29:36Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3765,7 +3779,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7943,
-    "pushed": "2026-12-23T15:04:44Z",
+    "pushed": "2026-12-23T15:18:47Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -4183,7 +4197,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 97,
+  "news": 98,
   "new": 6,
   "releases_week": 8
  },
