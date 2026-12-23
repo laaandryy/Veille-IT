@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:37:32Z",
+ "generated_at": "2026-12-23T19:07:17Z",
  "threats": {
   "posts": [
    {
@@ -303,9 +303,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 181,
+  "week_total": 179,
   "week_capped": true,
-  "sample": 181,
+  "sample": 179,
   "groups": [
    {
     "name": "the gentlemen",
@@ -313,7 +313,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 25
+    "count": 24
    },
    {
     "name": "n0n",
@@ -329,7 +329,7 @@
    },
    {
     "name": "global secret group",
-    "count": 7
+    "count": 6
    },
    {
     "name": "brain cipher",
@@ -430,6 +430,15 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Reconnaissance: Hunting Targets with FOFA (Fingerprint of All)",
+    "url": "https://hackers-arise.com/reconnaissance-hunting-targets-with-fofa-fingerprint-of-all/",
+    "date": "2026-12-23T14:44:13Z",
+    "source": "Hackers-Arise",
+    "summary": "FOFA is a cyberspace search engine. It works much like Shodan: its scanners continuously probe public IP addresses and domains, fingerprint products, and present the data in a searchable format The post Reconnaissance:…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Visilab : une cyberattaque expose les données des clients de trois enseignes du géant suisse de l’optique",
     "url": "https://www.cyberattaque.org/visilabgroup-une-cyberattaque-expose-les-donnees-des-clients-de-trois-enseignes-du-geant-suisse-de-loptique/",
     "date": "2026-12-23T11:43:16Z",
@@ -507,15 +516,6 @@
     "date": "2026-12-22T22:18:31Z",
     "source": "Cyberattaque.org",
     "summary": "Screwfix, enseigne britannique spécialisée dans la distribution d’outillage et de matériel de bricolage à destination des professionnels et... L’article Screwfix alerte ses clients après une cyberattaque : les…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Isoskèle, filiale de La Poste, visée par une cyberattaque : 500 Go de données revendiqués",
-    "url": "https://www.cyberattaque.org/isoskele-filiale-de-la-poste-visee-par-une-cyberattaque-500-go-de-donnees-revendiques/",
-    "date": "2026-12-22T22:11:47Z",
-    "source": "Cyberattaque.org",
-    "summary": "Isoskèle, filiale du groupe La Poste spécialisée dans le data marketing, la connaissance client et la communication digitale,... L’article Isoskèle, filiale de La Poste, visée par une cyberattaque : 500 Go de données…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -871,7 +871,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24333,
+    "stars": 24312,
     "pushed": "2026-12-23T18:23:51Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1024,7 +1024,7 @@
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
     "stars": 933,
-    "pushed": "2026-12-23T18:01:26Z",
+    "pushed": "2026-12-23T18:58:20Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
    },
@@ -1217,7 +1217,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191190,
+    "stars": 191192,
     "pushed": "2026-12-23T17:37:02Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1251,6 +1251,15 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
      "date": "2026-12-18T07:47:14Z",
      "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
+     "date": "2026-12-10T18:50:37Z",
+     "source": "news.lavx.hu",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -1304,7 +1313,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1334,7 +1343,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157456,
-    "pushed": "2026-12-23T18:36:21Z",
+    "pushed": "2026-12-23T18:51:28Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -2054,7 +2063,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -2228,7 +2237,7 @@
     {
      "title": "Debian 13 with GNOME runs on iPad Pro 2020 (A12Z) via tethered boot exploit",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5",
-     "date": "2026-12-13T03:10:45Z",
+     "date": "2026-12-13T08:00:00Z",
      "source": "news.lavx.hu",
      "summary": "",
      "lang": "en",
@@ -2257,12 +2266,6 @@
      "source": "LinkedIn",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "Observatorio Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2hxNUhTTGxSTkpYS3p4WF9nR3d5b1ZaYndhejdUT0doZmJ6UEtQZ2tlTU9VVGRzTWdyTXdoZ09OZnFqZERqNExTdDJjTGI5SHNHZFBlOGpSb3ktd3Z0dXR1bXBKcDFFZWFIYy1jaW5fWUREaUtHRGNjRmJHZGhUdWR2QTZqNVJxUGxNMUR2cW9UdHd0b3RSbjlTSQ?oc=5"
-      }
-     ],
      "new": false
     }
    ],
@@ -2377,7 +2380,7 @@
      "new": false
     }
    ],
-   "news_count": 36,
+   "news_count": 35,
    "links": [
     {
      "label": "Site officiel",
@@ -2901,12 +2904,12 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc1lFaTVjbzBicEE2TXRHVXpfSXRCb1Z4c1I0MGxFV25xbHkycmE3V1NWN3Y2MEJ4Z1FNaU5fN0RvNTBncnYtSnFQYWpuWFBnSjdSbE9sWTJVc25aYXJYLTBIY25oVlNqNUlnVHRTUk1LMDhfVGNZOUlzc3JNZDgtcTd4RTFoVUhyaEMwRW9LSXZSOEZwSXhaRXI1TXlRZVZ3b05ReXo2NFpKTmhCTXYwWVpaUUMtWnR2R0xpWEg2d3BLMjhKa3NMd1hJSFVNaDJPa2dpT1oxMWllNmhULVF4TW9zSExZR195eUNVRzhB?oc=5",
-     "date": "2026-12-09T18:02:42Z",
-     "source": "MetroWest Daily News",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbXJ1XzNhbjhJV2kzWlN5U05kS0F6RHJsRFZaS184d2E3WE1BLWtYY0JzbHdjbHI2UTNTZVJDZEw1NzlIbG02X0ljSHhrd3daa3NMYUZNVUdNVE5uLXU4TE1VYnp1by01R1l4REVFYTU1S01HNHRWanhzOWxJWnc5YlJmRUJvYTV5anI0N29uMllhejFQZEhIS2ZwTVllY2lmMWtWNGo0SndURGdyVHV3d2EzRU05NWdSMV9RWGpiUmZBMUszMlZ5V0RfQUhxY0M0NmsxeTA4VEpIY2tfdWpXZ0VvNUpOblk?oc=5",
+     "date": "2026-12-09T08:00:00Z",
+     "source": "Akron Beacon Journal",
      "summary": "",
      "lang": "en",
-     "new": false
+     "new": true
     }
    ],
    "news_count": 6,
@@ -2916,7 +2919,7 @@
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [
     {
      "status": "cna",
@@ -3075,6 +3078,10 @@
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
       },
       {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
+      },
+      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1JHQ1d3WlkwV205UmNtRVJfNXhCZktTVFdKQjU0MW9JZ0t4ZWZhZU1jWUVLbWpzWG5PMklYZ3Q5YmdSQXNmZFFmUjB6NTVfelBXak5lNlJMTGZXaVp4dVRVN3Q4bk9Ia203N0FmaXJ0U2ZqZkVVWVc5cTNBLXlYX1hFYXRDbFpWbDNSRUFuVVJEZTNhYi1Z?oc=5"
       },
@@ -3085,10 +3092,6 @@
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5"
-      },
-      {
-       "source": "BigGo Finance",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
       },
       {
        "source": "Linuxiac",
@@ -3272,7 +3275,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47264,
+    "stars": 47265,
     "pushed": "2026-12-23T04:29:36Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3342,7 +3345,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41497,
+    "stars": 41499,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3378,6 +3381,12 @@
      "source": "tailscale.com",
      "summary": "What Tailscalars build when you hand them a week and no roadmap.",
      "official": true,
+     "also": [
+      {
+       "source": "Korben",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wbG4zQlhQb1diNXUyLUpiaHFGNk9NWVJUMlNJem1Hb1hSWmdXNi1COGRWVVotVHhHWXlwZ3dKcHhKSmVHUmVPS2dMWDVyNFlQdkNyN3ZITTdhWWxPV1FtWW1FUVdkQQ?oc=5"
+      }
+     ],
      "new": true
     },
     {
@@ -3652,7 +3661,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24579,
+    "stars": 24580,
     "pushed": "2026-12-23T18:12:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3997,10 +4006,6 @@
       {
        "source": "jeu.video",
        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UQ0RiZ1d4MEJOdjRpQmx6TVdqOEdIRjE3U0xhZTlGdnUtZnNVVTNsMzlYLUN5aVV6UkJCWmNoSVdoY2Jxd2Vsd2JrdEpYbk1SODJyT0hrQlM3Qmx6QkFmUFpZUlVORTRYcVE?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMmlqSTQ5VEJDQmY4WUNuZnZZcFVLdTRKX2p3dFRoTW5zM0JvSmpRX0IzSTc2T2kydVhVbUxSODlGTTMtUkt2aG9TMHFicGwtTngzMnh1bElsRGdHbEpBX1FBNWpuZl9EN3EzbzJjS0NlWVFNeGZZM0FfQkdxam0yTE5lTnpUMndGYjRzaDZiS3UyMHZxS096NDA1Y2p6QUdhbzVLODlVVHBWd1o2SGRzSEtIN1BoRDJIWUtkVU8tMA?oc=5"
       }
      ],
      "new": false
@@ -4177,8 +4182,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 97,
-  "new": 7,
+  "news": 98,
+  "new": 8,
   "releases_week": 8
  },
  "history": {
