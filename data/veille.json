@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:07:16Z",
+ "generated_at": "2026-12-23T02:37:14Z",
  "threats": {
   "posts": [
    {
@@ -872,8 +872,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24387,
-    "pushed": "2026-12-23T01:20:53Z",
+    "stars": 24388,
+    "pushed": "2026-12-23T02:23:49Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -957,10 +957,6 @@
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdXdXQXZXS2JfaUExMXpvWmZVSFVZOUdFa1MwOFRBdVhSdnlJOTIxdlVNUl8xdTBfalNGam1mVV9va3NEbzlOVjZpb1ZtLTFYYmRESk9ucnZsWjcyajhnMXhRMXp6emJpdDRLWmVWVW5TTVpBWE8xZTFrZW5vQjMwdkI1OF8yUkVLb3R6UnNfdExuRTdSNnJjRXNKVi0zVms1ZklNTkFSNkZ6R1FRcHc?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcDJUUlFJSUdNdTUyZ2FPQjgxZ2x1QkI3TXoxN21OQjdpZGdQTlRwQnFkRmVYdF9VdTBtTjlIN0RWMXh6a05ub3ItN0JhVS11UVBkY3J5RlotbE42MWl5UjVKc3BFSGxVX0NYcFZMendmSk16VG9BQnhwY3VGMXZNWl9B?oc=5"
       }
      ],
      "new": false
@@ -1214,8 +1210,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191095,
-    "pushed": "2026-12-23T01:19:57Z",
+    "stars": 191096,
+    "pushed": "2026-12-23T02:33:17Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1482,7 +1478,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72478,
+    "stars": 72479,
     "pushed": "2026-12-21T21:02:43Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1522,6 +1518,15 @@
      "new": false
     },
     {
+     "title": "La faille de Docker (CVE-2026-34040) permet de contourner les contrôles de sécurité et de prendre le contrôle des hôtes",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd0l4bHlpUUlJT20xdTRqc3dBeGZaQmxuMldKTlgwd202Z3JycHo5VlVBRUo4SnpQU0lCSV8xOUVqWk9mSzJIZkRCbzV3Y1FUWjQ4azlGZGN3RWdkWXZBX2VYd1ItbXJPRlZ0YTNUQlFYd3ZPQ0V5WXd6aXR5SmRaUVo1dlJDWmV3cllPSzZGc05PVHJYVFFoQVJ3cURoVW9JUXBoaHV4VHo3S3dPNFpOX2VGSHBROUxhS25BUTJQLWdqNWxJUDZzM0lFX0ZkWDFJVXNlLWpVR1VYbjdBeHVJRlQ3V2MwRGw0TFhmeUU0ZGJMNDA?oc=5",
+     "date": "2026-12-21T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "What we shipped on Docker Hub in 2026",
      "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
      "date": "2026-12-18T17:00:00Z",
@@ -1547,18 +1552,9 @@
      "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams…",
      "official": true,
      "new": false
-    },
-    {
-     "title": "Docker and the move to post-quantum cryptography",
-     "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
-     "date": "2026-12-04T18:07:50Z",
-     "source": "docker.com",
-     "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
-     "official": true,
-     "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -1780,10 +1776,6 @@
       },
       {
        "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT3d1cEFzenVRc0NLSFVfTS1ETExWNU9uX3phS0hDVkpZSnk1Wjc3Ukxya0wzekxzMXdHejVQM2VhSGc3VnVucm5uelQzWHBubGg0UllRbTB2TnBldVRqVnYtN2dLTUhUTWRiVDAtUFl0bW5LTHE0RDZqRUFUeEZTWUZrVDVrM3ZrUkxoM2h4Zl8tSjAyRVVUTkJHNHhyYWx5dFlqenVNUHpNdHJlREtzWjU3b0pwOVdDcUVhazhwQQ?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHVWTXVLVXBERWJabk9LbU1SQ2lnNGotTGhVeVRDUW5XWTdVcExZZ3FRY3ozZzM2ajhpRmN1N0RuTTY0dTRNRnBmWjVGWThwQVdoRmtjWmVYMW1MeXFOdjIxRUpsVk50TnhkeWh1aEZwTHdTRTFFS2lsUERaY0NZbmY0UFlKR0RmZDBvNThkd0d3bUpwUGNWd0F0VTlFazNlSGRXZDlCUGlYdEVrTC0wS3R4T1lKbzZuRXlWUg?oc=5"
       },
       {
@@ -1963,6 +1955,10 @@
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2NQSWZUUG9PaTRSZVpvN3pkOVVWVmxpb1RraGNzQjBneG1pQU9KQXpHZGQ3bjhMSXhNUmhYNmpMVk9VYW0zcm9oakVDMWwyd2N3ejg2cUdrNzhpczJMUUpLbXZGelhZZWl3UU56cHAzbGJ6TVZnVm5DeUtfVUZRdXpocnk0YWRGSHpnb2xqcVo5Tm1pUy1KdXZyX0lzLXRKREdiQQ?oc=5"
       },
       {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVk9OckRiSkVsVDNYUzNKbWdERkh5NFppY3MxMTNvUC0yVlU4ZnFWek1WekQxQlBfaFlXNS1zc1ViQzlUNnVwSFdTX2FKejU0T1V3WUZTRXd2UUFJRnNKdVhfTkt4NnY3bzZIOVc4SmJVVFFHS09xbjBKN2RZMV80dFB5Q1NuZFU?oc=5"
+      },
+      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JZjV2cjVZdGF2VFJod1hlNVpNUFREUFNTWjJEckFnYXRSSkpMdFNWdVhZX2dmYWhlY09MaFB4ZFdjWEFIV0VHLXNpRldZMzJfUjhRVjN0YlU3bmJHUmN4YWRFZ09yZ3pH?oc=5"
       },
@@ -2077,7 +2073,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2412,7 +2408,7 @@
      "new": false
     }
    ],
-   "news_count": 34,
+   "news_count": 35,
    "links": [
     {
      "label": "Site officiel",
@@ -2458,12 +2454,6 @@
      "source": "alpinelinux.org",
      "summary": "Alpine 3.25.1 released",
      "official": true,
-     "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2I2Mlh1dEVmQ1B1aXZaY2pVU0FXU1M1b0xzSDAzZnhnMGk1VmEwR0plTDNPT0J5T1hxdUV5dldrUUs0TDNKcm9KbmpOSjZULVVfdUplY3VUdjhNQ0JOUDEyOEZXQ0NTbzhNUjAyWHFYM0sxRXNCTkFWWEI4VHhKSng3STdPUWNOMW9JaE5uUnJXUmdFN3NNeg?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -2708,7 +2698,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9584,
+    "stars": 9585,
     "pushed": "2026-12-22T06:13:52Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -3290,7 +3280,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47213,
+    "stars": 47215,
     "pushed": "2026-12-22T09:09:16Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3360,7 +3350,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41435,
+    "stars": 41438,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3676,7 +3666,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24571,
+    "stars": 24572,
     "pushed": "2026-12-23T00:04:02Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
