@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-23T10:07:35Z",
+ "generated_at": "2026-12-23T10:37:18Z",
  "threats": {
   "posts": [
+   {
+    "title": "Chesterfield Township Police Department",
+    "group": "rhysida",
+    "date": "2026-12-23T11:19:50Z",
+    "country": null,
+    "sector": null,
+    "url": "archive.php?company=354",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "BI Management GmbH",
+    "group": "aurora",
+    "date": "2026-12-23T11:19:20Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/blog/bi-management-gmbh-fe66d7d7",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "DVA International GmbH",
+    "group": "aurora",
+    "date": "2026-12-23T11:19:19Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/blog/dva-international-gmbh-a00ce202",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Collins Law",
     "group": "qilin",
@@ -274,39 +304,6 @@
     "url": "https://www.ransomware.live/id/TGl0dGxlIE90dGVyIEhlYWx0aEBSZWR3aXJl",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Wellthy",
-    "group": "Redwire",
-    "date": "2026-12-22T21:37:13Z",
-    "country": "US",
-    "sector": "Healthcare",
-    "domain": "wellthy.com",
-    "url": "https://www.ransomware.live/id/V2VsbHRoeUBSZWR3aXJl",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Aster DM Healthcare",
-    "group": "Redwire",
-    "date": "2026-12-22T21:36:29Z",
-    "country": "IN",
-    "sector": "Healthcare",
-    "domain": "asterdmhealthcare.com",
-    "url": "https://www.ransomware.live/id/QXN0ZXIgRE0gSGVhbHRoY2FyZUBSZWR3aXJl",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Freedom Mortgage",
-    "group": "Redwire",
-    "date": "2026-12-22T21:35:44Z",
-    "country": "US",
-    "sector": "Financial Services",
-    "domain": "freedommortgage.com",
-    "url": "https://www.ransomware.live/id/RnJlZWRvbSBNb3J0Z2FnZUBSZWR3aXJl",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 188,
@@ -315,7 +312,7 @@
   "groups": [
    {
     "name": "the gentlemen",
-    "count": 72
+    "count": 69
    },
    {
     "name": "2027 dataleaks",
@@ -462,6 +459,15 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware",
+    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-scanning-hugging-face-gguf-models-for-malware/",
+    "date": "2026-12-22T15:37:52Z",
+    "source": "Hackers-Arise",
+    "summary": "Learn how to detect malicious code hidden inside GGUF language models downloaded from Hugging Face. The post Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware first…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Clarens Automobiles : premier distributeur Stellantis en France victime d’une cyberattaque",
     "url": "https://www.cyberattaque.org/clarens-automobiles-premier-distributeur-stellantis-en-france-victime-dune-cyberattaque/",
     "date": "2026-12-22T13:22:18Z",
@@ -503,15 +509,6 @@
     "date": "2026-12-22T10:29:42Z",
     "source": "Cyberattaque.org",
     "summary": "Renault Retail Group (RRG), filiale de distribution automobile du groupe Renault, informe ses clients d’une cyberattaque survenue chez... L’article Renault : les plaques d’immatriculation de ses clients exposées après…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Apple corrige une faille zero-day de l’iPhone soupçonnée d’avoir été exploitée dans des cyberattaques ciblées",
-    "url": "https://www.cyberattaque.org/apple-corrige-une-faille-zero-day-de-liphone-soupconnee-davoir-ete-exploitee-dans-des-cyberattaques-ciblees/",
-    "date": "2026-12-22T03:23:33Z",
-    "source": "Cyberattaque.org",
-    "summary": "Apple a publié le lundi 21 décembre 2026 une série de mises à jour de sécurité pour ses... L’article Apple corrige une faille zero-day de l’iPhone soupçonnée d’avoir été exploitée dans des cyberattaques ciblées est…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -793,10 +790,6 @@
      "lang": "fr",
      "also": [
       {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVY1TFJ6Y0thYXR4eklySDFjQ253SklxNDBzZTdyZUJHQWQwZlVMdUdvbS1waWsyS1RidkFnWTRHWXhVVzZXWEdkWlFaRGNmQWdueW90bWhxZTllM0tYR2l5TTgyYjRoUG43bi1LRGhleXFhT0hlaURDdU4zUEpsWUt5ZF93aFc0ME9kVjdWOUdGSUhrSXFjYmdObjRpYXhmaTBXYTlMLWJQaWFocldFRzVDQlNKRmw2aEpyQXF1dw?oc=5"
-      },
-      {
        "source": "fr.qz.com",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5"
       },
@@ -872,7 +865,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24396,
-    "pushed": "2026-12-23T09:21:51Z",
+    "pushed": "2026-12-23T10:22:48Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1217,7 +1210,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191136,
+    "stars": 191144,
     "pushed": "2026-12-23T09:32:18Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1265,12 +1258,33 @@
      "new": false
     },
     {
+     "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
+     "date": "2026-12-10T08:00:00Z",
+     "source": "KDnuggets",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlNIMG9RekZCUEhBdTRCWnd3c0RFVzRhWlMtbGl6ZTZIc0lUWVR2TUxndnRUOFA0UE85SGY1V0x4emVIQUphd2RZak1JRmYybC1xZkNiZy1HdzVNbndCdkU2Znk1RXVhOThrR3hSYzR4QWk5eTlnX0ZiV1Zya1hMVG9NbDcwelE2R1N4MTU2djMtZllyd3RSV0I5bjA1eFBJbDhKcnpxaDZkaDM5TVJ5RXJYblFWVDlBNUJSR1VfWQ?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "LLM local sur MacBook Pro : installer Ollama pas à pas",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5",
      "date": "2026-12-07T08:00:00Z",
      "source": "NeoTeo",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLUtVTzNsT1hjemdUQnZyRVhvaG9xUnFMR1JtTlA2YlZ6TU9RcUNGUGF1NHJkaVBSQmVpSDNKVUJxaXVQYkp4WUR0WVdyTFl0bXUtR1NpbmkydVVmVHl2VXlUU1dXaDZ4VU9jRnNSX25tUVNUUGJDY2FMY2NUSjhSY1hWUQ?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -1292,7 +1306,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1321,7 +1335,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157448,
+    "stars": 157449,
     "pushed": "2026-12-23T01:53:39Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1646,6 +1660,13 @@
    "repo_meta": null,
    "releases": [
     {
+     "version": "7.3.11 (stable)",
+     "tag": "7.3.11",
+     "date": "2026-12-23T09:45:53Z",
+     "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.11",
+     "new": true
+    },
+    {
      "version": "6.18.71 (longterm)",
      "tag": "6.18.71",
      "date": "2026-12-23T09:43:43Z",
@@ -1657,13 +1678,6 @@
      "tag": "7.4",
      "date": "2026-12-20T20:38:16Z",
      "url": "https://www.kernel.org",
-     "new": false
-    },
-    {
-     "version": "7.3.10 (stable)",
-     "tag": "7.3.10",
-     "date": "2026-12-19T12:52:04Z",
-     "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.10",
      "new": false
     }
    ],
@@ -2055,14 +2069,14 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [
     {
      "status": "cna",
@@ -2215,10 +2229,6 @@
      "summary": "",
      "lang": "en",
      "also": [
-      {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUJGaV9DRGo1dl9sU01CNFJ3dUIzcWVhSGI3SzFERm5TSHB0RUwzZDVjX0FYMjdrMnJjZlZoTC1UdzB0MWc4TEpTZHBDeHFENFhWSUVsQlNDeF8zUGhiQ1ZGRGRaYWlEbktMR194WHpoNjktM1ZHWmZsVU1UV295ZmFWSFlTekc3THdjODZROUd6YUJEX2ZaOXNLRTZhQ0ZfczNwV09KaVVBR2RPTzVnXw?oc=5"
-      },
       {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUpqZFlNZGRaSlR3N3RycFdKZ3FMVlFJcVJmQTMzdHdHcU1LR2o4X3NoQ3RkZTQ3WjFLVW04MUgwNzg0bmowamxIcWtuSkxJREJBak9GTlRBNDNiOEZTR2taUkdiVjRocGdXX1BLTEp2N24ycEQzWkJGWWtUcWg0dUtmSU5ncGc0R2xmdk1TSkI3enpfdENVaWZkY0JITzdhSmtz?oc=5"
@@ -2394,7 +2404,7 @@
      "new": false
     }
    ],
-   "news_count": 33,
+   "news_count": 32,
    "links": [
     {
      "label": "Site officiel",
@@ -2780,6 +2790,10 @@
       {
        "source": "Korben",
        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zM3BlejA1Rnp0VDhISUIwUFloZU56SUM1b1F6cE1MUTd1SGFjanNhSmwxc0sycUhROU1ZbEFDOTdLQy1iRk9Kc3J4RFREZExwYkdIaHVWSmtyV2hVQ2lOTzM1SDFCazdLczQ3UUFn?oc=5"
+      },
+      {
+       "source": "Korben",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ndXBuSlNYdTRWeVplcEY5U2ZMdHl6eGlwUV9peVVlWEdSa2dVZGN3azJiMXRkMmF3QTJfOUhzTC1IYjhPcEtvYlVzTFF6c19uY3JxenF3cFpmWmZfczhSeXo3TzBxalJORkotZA?oc=5"
       }
      ],
      "new": false
@@ -2900,6 +2914,21 @@
      "new": false
     },
     {
+     "title": "Red Hat élargit la migration des VM à Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
+     "date": "2026-12-15T09:37:31Z",
+     "source": "Le Monde Informatique",
+     "summary": "",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "The Register",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc1lFaTVjbzBicEE2TXRHVXpfSXRCb1Z4c1I0MGxFV25xbHkycmE3V1NWN3Y2MEJ4Z1FNaU5fN0RvNTBncnYtSnFQYWpuWFBnSjdSbE9sWTJVc25aYXJYLTBIY25oVlNqNUlnVHRTUk1LMDhfVGNZOUlzc3JNZDgtcTd4RTFoVUhyaEMwRW9LSXZSOEZwSXhaRXI1TXlRZVZ3b05ReXo2NFpKTmhCTXYwWVpaUUMtWnR2R0xpWEg2d3BLMjhKa3NMd1hJSFVNaDJPa2dpT1oxMWllNmhULVF4TW9zSExZR195eUNVRzhB?oc=5",
      "date": "2026-12-09T18:02:42Z",
@@ -2909,7 +2938,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -3135,7 +3164,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27820,
+    "stars": 27821,
     "pushed": "2026-12-23T07:40:49Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3272,7 +3301,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47239,
+    "stars": 47243,
     "pushed": "2026-12-23T04:29:36Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3342,7 +3371,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41473,
+    "stars": 41475,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3432,7 +3461,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -3765,7 +3794,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7943,
-    "pushed": "2026-12-23T09:48:32Z",
+    "pushed": "2026-12-23T10:35:58Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3893,7 +3922,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5089,
+    "stars": 5091,
     "pushed": "2026-12-23T04:25:14Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -4003,6 +4032,10 @@
       {
        "source": "jeu.video",
        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UQ0RiZ1d4MEJOdjRpQmx6TVdqOEdIRjE3U0xhZTlGdnUtZnNVVTNsMzlYLUN5aVV6UkJCWmNoSVdoY2Jxd2Vsd2JrdEpYbk1SODJyT0hrQlM3Qmx6QkFmUFpZUlVORTRYcVE?oc=5"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMmlqSTQ5VEJDQmY4WUNuZnZZcFVLdTRKX2p3dFRoTW5zM0JvSmpRX0IzSTc2T2kydVhVbUxSODlGTTMtUkt2aG9TMHFicGwtTngzMnh1bElsRGdHbEpBX1FBNWpuZl9EN3EzbzJjS0NlWVFNeGZZM0FfQkdxam0yTE5lTnpUMndGYjRzaDZiS3UyMHZxS096NDA1Y2p6QUdhbzVLODlVVHBWd1o2SGRzSEtIN1BoRDJIWUtkVU8tMA?oc=5"
       },
       {
        "source": "JeuxVideo.com",
@@ -4187,8 +4220,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 97,
-  "new": 4,
+  "news": 99,
+  "new": 5,
   "releases_week": 9
  },
  "history": {
@@ -5290,6 +5323,7 @@
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQkwwZjBrS1RESkYtc0tlOHpQdFo5YXNTTUhrcUhwZFdzZWthWlZDa195YmxvTl9jUnNvNWJqc0VQVkxjZWpFQ2VLZnFhM2lMTXo5VTJTbzlBRnk1SmI0U21vVUJuQkIyZ0N4bXI5dkR1SlFHejlTNGRpb1RaSG9ieHczM0VJQnJhMURkOGpaeWpXQkRlVkpsSlBvWTFGMWNLQVduZE5R?oc=5": "2026-12-23",
   "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/": "2026-12-23",
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWRHMDM4Y3ZNOGt2Y3ZfcFZBNDVWdGNkdjZiTlRVeG40OTRZend6djRiVEUzMWNJa0g2TkRKSEpMUzdaSWRDR2prOVRmbk9fVUlVdGtOM1VOVGU2eG9ueUU0b2NuUjJ4RTVuT3d0eEphaDY5WEdBLXUxRGR1MGhNTXJIaWVSSjdNQzk0Y1lPOTRtMnlhcDh3clFIYllnS205azZOSy0ta05mYXBJVVpNUzlZYVlQbVNZNEQydVVR?oc=5": "2026-12-23",
-  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.71": "2026-12-23"
+  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.71": "2026-12-23",
+  "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.11": "2026-12-23"
  }
 }
