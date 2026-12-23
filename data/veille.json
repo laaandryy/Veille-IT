@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:07:15Z",
+ "generated_at": "2026-12-23T01:37:34Z",
  "threats": {
   "posts": [
    {
@@ -233,80 +233,86 @@
     "source": "RansomLook"
    },
    {
-    "title": "Cracks in the Cloud....",
-    "group": "whitearmor",
-    "date": "2026-12-22T21:21:03Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/post/cracks-in-the-cloud",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Usha Fire",
-    "group": "netrunner",
-    "date": "2026-12-22T21:20:57Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/view/ushafire",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "rba.es",
-    "group": "brain cipher",
-    "date": "2026-12-22T21:20:30Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/n/rba-es",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "isoskele.fr",
-    "group": "brain cipher",
-    "date": "2026-12-22T21:20:29Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/n/isoskele-fr",
-    "france": true,
-    "source": "RansomLook"
-   },
-   {
-    "title": "ascendlaboratories.com",
-    "group": "brain cipher",
-    "date": "2026-12-22T21:20:28Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/n/ascendlaboratories-com",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "dcwater.com",
-    "group": "brain cipher",
-    "date": "2026-12-22T21:20:27Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/n/dcwater-com",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "1-800Accountant",
+    "title": "Freedom Mortgage",
     "group": "Redwire",
-    "date": "2026-12-22T20:31:36Z",
+    "date": "2026-12-22T21:35:44Z",
     "country": "US",
-    "sector": "Professional Services",
-    "domain": "1800accountant.com",
-    "url": "https://www.ransomware.live/id/MS04MDBBY2NvdW50YW50QFJlZHdpcmU=",
+    "sector": "Financial Services",
+    "domain": "freedommortgage.com",
+    "url": "https://www.ransomware.live/id/RnJlZWRvbSBNb3J0Z2FnZUBSZWR3aXJl",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Coyote Logistics",
+    "group": "Redwire",
+    "date": "2026-12-22T21:34:59Z",
+    "country": "US",
+    "sector": "Transportation",
+    "domain": "coyote.com",
+    "url": "https://www.ransomware.live/id/Q295b3RlIExvZ2lzdGljc0BSZWR3aXJl",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Thomson Linear",
+    "group": "Redwire",
+    "date": "2026-12-22T21:34:16Z",
+    "country": "US",
+    "sector": "Manufacturing",
+    "domain": "thomsonlinear.com",
+    "url": "https://www.ransomware.live/id/VGhvbXNvbiBMaW5lYXJAUmVkd2lyZQ==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Keep",
+    "group": "Redwire",
+    "date": "2026-12-22T21:33:33Z",
+    "country": "CN",
+    "sector": "Technology",
+    "domain": "gotokeep.com",
+    "url": "https://www.ransomware.live/id/S2VlcEBSZWR3aXJl",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Saia",
+    "group": "Redwire",
+    "date": "2026-12-22T21:32:29Z",
+    "country": "US",
+    "sector": "Transportation",
+    "domain": "saia.com",
+    "url": "https://www.ransomware.live/id/U2FpYUBSZWR3aXJl",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "CommonSpirit Health",
+    "group": "Redwire",
+    "date": "2026-12-22T21:31:45Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "commonspirit.org",
+    "url": "https://www.ransomware.live/id/Q29tbW9uU3Bpcml0IEhlYWx0aEBSZWR3aXJl",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Pitt Ohio",
+    "group": "Redwire",
+    "date": "2026-12-22T21:31:02Z",
+    "country": "US",
+    "sector": "Transportation",
+    "domain": "pittohio.com",
+    "url": "https://www.ransomware.live/id/UGl0dCBPaGlvQFJlZHdpcmU=",
     "france": false,
     "source": "ransomware.live"
    }
   ],
-  "week_total": 192,
+  "week_total": 190,
   "week_capped": true,
-  "sample": 192,
+  "sample": 190,
   "groups": [
    {
     "name": "the gentlemen",
@@ -317,8 +323,8 @@
     "count": 29
    },
    {
-    "name": "n0n",
-    "count": 16
+    "name": "redwire",
+    "count": 12
    },
    {
     "name": "safepay",
@@ -337,11 +343,22 @@
     "count": 5
    },
    {
-    "name": "brain cipher",
+    "name": "braincipher",
     "count": 4
    }
   ],
   "france": [
+   {
+    "title": "isoskele.fr",
+    "group": "BrainCipher",
+    "date": "2026-12-22T21:22:37Z",
+    "country": "FR",
+    "sector": "Technology",
+    "domain": "isoskele.fr",
+    "url": "https://www.ransomware.live/id/aXNvc2tlbGUuZnJAQnJhaW5DaXBoZXI=",
+    "france": true,
+    "source": "ransomware.live"
+   },
    {
     "title": "isoskele.fr",
     "group": "brain cipher",
@@ -353,7 +370,12 @@
     "source": "RansomLook"
    }
   ],
-  "france_sectors": [],
+  "france_sectors": [
+   [
+    "Technology",
+    1
+   ]
+  ],
   "sources": [
    "RansomLook",
    "ransomware.live"
@@ -401,15 +423,6 @@
     "date": "2026-12-22T16:53:47Z",
     "source": "Cyberattaque.org",
     "summary": "Cegid, l’un des principaux éditeurs français de logiciels de gestion, est confronté à un incident de cybersécurité dont... L’article Une cyberattaque chez Cegid perturbe les services bancaires des entreprises est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware",
-    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-scanning-hugging-face-gguf-models-for-malware/",
-    "date": "2026-12-22T15:37:52Z",
-    "source": "Hackers-Arise",
-    "summary": "Learn how to detect malicious code hidden inside GGUF language models downloaded from Hugging Face. The post Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware first…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -491,6 +504,15 @@
     "date": "2026-12-22T00:07:00Z",
     "source": "Zataz",
     "summary": "Telegram : 7,6 millions d'enregistrements exposent les échanges de cadeaux numériques entre utilisateurs. Cet article Telegram : 7,6 millions de données sur les cadeaux échangés est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+    "date": "2026-12-22T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -851,7 +873,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24384,
-    "pushed": "2026-12-23T00:38:01Z",
+    "pushed": "2026-12-23T01:20:53Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1188,8 +1210,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191092,
-    "pushed": "2026-12-23T00:37:37Z",
+    "stars": 191094,
+    "pushed": "2026-12-23T01:19:57Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1224,12 +1246,6 @@
      "source": "Pasquale Pillitteri",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDdwb3Z5bmJFX25RZjc1bEpiLWVfT250RGl3Y0x2Q1VJX2pzYUxIR0JjbDZfbzVORkVxQm1qODlfc0tpQmJtNGNONll6WWhIbndzVzlQdFZHSU9DTEpvWmxNQXFyT0RzeEtra3Q2SEx4bE90Q3BfRjNuYTNjeEdWNDBVUDNLY2c?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -1320,7 +1336,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157440,
-    "pushed": "2026-12-23T00:22:06Z",
+    "pushed": "2026-12-23T01:33:28Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1538,7 +1554,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -1690,6 +1706,10 @@
       {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbzVxQXlNcDAtSUtFaVd2TWk4ellMYjVVNlRIUkd1YUdDa2RSNlJubTBuOW5Od0ZETG5OU0JmT1VET3hzSEpzT3ZTQzRiUUR0aGZTRDYyWHVnWTZFYVNubldGakJBSHp4eHB2RXJ4dmtFRnNtc0I5amdxYThOTnNMc1VyWmVPMWtycGZmQ2ZBZmlhT1py?oc=5"
+      },
+      {
+       "source": "Dosya Haber",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHNIcVE5UDMxNVBib1dSUjA0VS1nbDcwVUwzdWRFakVVZV9KWktEck1RMWgzY3lGVmNPcjg0c05sOTZMQ2c2MDJXSGFfc1I3dWFCaEZURnUwblg3R2d2RjJuVzZqVEViMUY0RElsV1E0bVhKUnA5dEREOU9JZEp6TFpFTDBWNkdvNVJuQnoxU0JVRnVrNWk2UGQ2NmRadHNOWHZZ?oc=5"
       },
       {
        "source": "Adafruit",
@@ -2053,7 +2073,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -2891,18 +2911,9 @@
      "summary": "",
      "lang": "en",
      "new": false
-    },
-    {
-     "title": "Using PowerShell to Track Hyper-V VM Performance Anomalies, Part 2",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMHMxalZyYkU4UzRMUEktWHFIUG0tblNUNmtUczRsNFpOVlBIajhrSnNwWl9OTVdxeGF6NHA2UF9EbEh5TVJVYVVZeVRjOG5xc2NWNDI4T0xWN29zZ2VJblBnNXE3NTQ4YVQtTTBvX0R1UWVFMVJPSy1PdUY0cmF2YWJhZjJFT2lGdE50eUZWUFdIQk1mUE84d0NfaXM4ZWpFR2ZKdnhFcVd2VXc?oc=5",
-     "date": "2026-12-07T20:29:47Z",
-     "source": "Redmondmag.com",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3339,7 +3350,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41433,
+    "stars": 41434,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3655,7 +3666,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24569,
+    "stars": 24570,
     "pushed": "2026-12-23T00:04:02Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -4188,7 +4199,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 100,
+  "news": 99,
   "new": 1,
   "releases_week": 9
  },
