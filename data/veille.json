@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:37:15Z",
+ "generated_at": "2026-12-23T14:07:28Z",
  "threats": {
   "posts": [
    {
@@ -133,16 +133,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "BI Management GmbH",
-    "group": "aurora",
-    "date": "2026-12-23T11:19:20Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/blog/bi-management-gmbh-fe66d7d7",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "DVA International GmbH",
     "group": "aurora",
     "date": "2026-12-23T11:19:19Z",
@@ -151,6 +141,17 @@
     "url": "https://www.ransomlook.io/blog/dva-international-gmbh-a00ce202",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "BI Management GmbH",
+    "group": "aurora",
+    "date": "2026-12-23T09:44:22Z",
+    "country": "DE",
+    "sector": "Professional Services",
+    "domain": "BI Management GmbH",
+    "url": "https://www.ransomware.live/id/QkkgTWFuYWdlbWVudCBHbWJIQGF1cm9yYQ==",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Adecco Group AG",
@@ -308,9 +309,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 185,
+  "week_total": 184,
   "week_capped": true,
-  "sample": 185,
+  "sample": 184,
   "groups": [
    {
     "name": "the gentlemen",
@@ -318,7 +319,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 29
+    "count": 28
    },
    {
     "name": "redwire",
@@ -470,15 +471,6 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware",
-    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-scanning-hugging-face-gguf-models-for-malware/",
-    "date": "2026-12-22T15:37:52Z",
-    "source": "Hackers-Arise",
-    "summary": "Learn how to detect malicious code hidden inside GGUF language models downloaded from Hugging Face. The post Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware first…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Clarens Automobiles : premier distributeur Stellantis en France victime d’une cyberattaque",
     "url": "https://www.cyberattaque.org/clarens-automobiles-premier-distributeur-stellantis-en-france-victime-dune-cyberattaque/",
     "date": "2026-12-22T13:22:18Z",
@@ -511,6 +503,15 @@
     "date": "2026-12-22T12:27:32Z",
     "source": "Cyberattaque.org",
     "summary": "Interhome, spécialiste de la location de maisons et d’appartements de vacances appartenant au groupe HomeToGo, informe ses clients... L’article Cyberattaque chez Interhome : les données de réservation des vacanciers en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Renault : les plaques d’immatriculation de ses clients exposées après une cyberattaque",
+    "url": "https://www.cyberattaque.org/renault-les-plaques-dimmatriculation-de-ses-clients-exposees-apres-une-cyberattaque/",
+    "date": "2026-12-22T10:29:42Z",
+    "source": "Cyberattaque.org",
+    "summary": "Renault Retail Group (RRG), filiale de distribution automobile du groupe Renault, informe ses clients d’une cyberattaque survenue chez... L’article Renault : les plaques d’immatriculation de ses clients exposées après…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -866,7 +867,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24400,
+    "stars": 24403,
     "pushed": "2026-12-23T13:21:17Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1212,7 +1213,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191162,
+    "stars": 191165,
     "pushed": "2026-12-23T09:32:18Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1246,15 +1247,6 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
      "date": "2026-12-18T07:47:14Z",
      "source": "Pasquale Pillitteri",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
-     "date": "2026-12-10T18:50:37Z",
-     "source": "news.lavx.hu",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -1308,7 +1300,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3001,7 +2993,7 @@
    "cve_total": 54,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 17,
+   "cves_cna": 15,
    "kev": []
   },
   {
@@ -3281,7 +3273,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47253,
+    "stars": 47255,
     "pushed": "2026-12-23T04:29:36Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3351,7 +3343,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41481,
+    "stars": 41484,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -4192,9 +4184,9 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 98,
+  "news": 97,
   "new": 5,
-  "releases_week": 9
+  "releases_week": 8
  },
  "history": {
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tOFNBWFhYQXZqOXgybnhfa2FTU1h2aU5XdEVjX25wTkdEVTA1R3ZOWk1UNmFVSkNETlEtWkhzNUVtTFRaQnBLLUc1TzY2N2JvSENXVzhHMkVldw?oc=5": "2026-11-04",
