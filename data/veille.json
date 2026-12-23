@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:37:14Z",
+ "generated_at": "2026-12-23T03:07:32Z",
  "threats": {
   "posts": [
    {
@@ -427,15 +427,6 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware",
-    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-scanning-hugging-face-gguf-models-for-malware/",
-    "date": "2026-12-22T15:37:52Z",
-    "source": "Hackers-Arise",
-    "summary": "Learn how to detect malicious code hidden inside GGUF language models downloaded from Hugging Face. The post Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware first…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Clarens Automobiles : premier distributeur Stellantis en France victime d’une cyberattaque",
     "url": "https://www.cyberattaque.org/clarens-automobiles-premier-distributeur-stellantis-en-france-victime-dune-cyberattaque/",
     "date": "2026-12-22T13:22:18Z",
@@ -513,6 +504,15 @@
     "date": "2026-12-22T00:07:00Z",
     "source": "Zataz",
     "summary": "Telegram : 7,6 millions d'enregistrements exposent les échanges de cadeaux numériques entre utilisateurs. Cet article Telegram : 7,6 millions de données sur les cadeaux échangés est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+    "date": "2026-12-22T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -872,7 +872,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24388,
+    "stars": 24389,
     "pushed": "2026-12-23T02:23:49Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1210,8 +1210,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191096,
-    "pushed": "2026-12-23T02:33:17Z",
+    "stars": 191099,
+    "pushed": "2026-12-23T03:06:12Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1363,18 +1363,8 @@
      "new": false
     }
    ],
-   "news": [
-    {
-     "title": "Langflow OSS 1.13.1 Fixes 29 CVEs Including Unauthenticated RCE CVE-2026-120068: Update Now",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjVJOG1VYzZuNzJac2xvcUE0NVRhODlNRWlnQTVURU5vYlVkWFRycFBwZnBSYkdsMDRTdDdwQzhRcV9WSWF2eE9BbHh5WVgwbzB2WmdvZHhGQ05NQzZYMkZrbGxsTmFfczFQU3JleW9LZVdmU2lXanRTV1hnZUVNTVFWVmdUaFFtY2s4SGRkQl9fdVRiRVZPekM0aHhyeUs4bUhCb2NYYVF2azlXYWN2LU9oeUR1Qnp3WGo0?oc=5",
-     "date": "2026-12-03T07:04:14Z",
-     "source": "Rescana",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    }
-   ],
-   "news_count": 1,
+   "news": [],
+   "news_count": 0,
    "links": [
     {
      "label": "Site officiel",
@@ -2454,6 +2444,12 @@
      "source": "alpinelinux.org",
      "summary": "Alpine 3.25.1 released",
      "official": true,
+     "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2I2Mlh1dEVmQ1B1aXZaY2pVU0FXU1M1b0xzSDAzZnhnMGk1VmEwR0plTDNPT0J5T1hxdUV5dldrUUs0TDNKcm9KbmpOSjZULVVfdUplY3VUdjhNQ0JOUDEyOEZXQ0NTbzhNUjAyWHFYM0sxRXNCTkFWWEI4VHhKSng3STdPUWNOMW9JaE5uUnJXUmdFN3NNeg?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -3280,7 +3276,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47215,
+    "stars": 47216,
     "pushed": "2026-12-22T09:09:16Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3350,7 +3346,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41438,
+    "stars": 41441,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3666,7 +3662,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24572,
+    "stars": 24573,
     "pushed": "2026-12-23T00:04:02Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3772,7 +3768,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7941,
+    "stars": 7942,
     "pushed": "2026-12-23T01:57:55Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3901,8 +3897,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5085,
-    "pushed": "2026-12-22T22:15:25Z",
+    "stars": 5086,
+    "pushed": "2026-12-23T02:46:00Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
@@ -4199,7 +4195,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 99,
+  "news": 98,
   "new": 1,
   "releases_week": 9
  },
