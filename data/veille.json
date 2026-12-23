@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T08:37:34Z",
+ "generated_at": "2026-12-23T09:07:13Z",
  "threats": {
   "posts": [
    {
@@ -14,13 +14,14 @@
    },
    {
     "title": "MDFlow Systems",
-    "group": "spirals",
-    "date": "2026-12-23T05:19:10Z",
+    "group": "Spirals",
+    "date": "2026-12-23T04:54:01Z",
     "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/spirals",
+    "sector": "Technology",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/TURGbG93IFN5c3RlbXNAU3BpcmFscw==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Bridgeway, Inc. Data Breach",
@@ -308,9 +309,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 189,
+  "week_total": 188,
   "week_capped": true,
-  "sample": 189,
+  "sample": 188,
   "groups": [
    {
     "name": "the gentlemen",
@@ -452,6 +453,15 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware",
+    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-39-scanning-hugging-face-gguf-models-for-malware/",
+    "date": "2026-12-22T15:37:52Z",
+    "source": "Hackers-Arise",
+    "summary": "Learn how to detect malicious code hidden inside GGUF language models downloaded from Hugging Face. The post Artificial Intelligence (AI) in Cybersecurity, Part 39: Scanning Hugging Face GGUF Models for Malware first…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Clarens Automobiles : premier distributeur Stellantis en France victime d’une cyberattaque",
     "url": "https://www.cyberattaque.org/clarens-automobiles-premier-distributeur-stellantis-en-france-victime-dune-cyberattaque/",
     "date": "2026-12-22T13:22:18Z",
@@ -502,15 +512,6 @@
     "date": "2026-12-22T03:23:33Z",
     "source": "Cyberattaque.org",
     "summary": "Apple a publié le lundi 21 décembre 2026 une série de mises à jour de sécurité pour ses... L’article Apple corrige une faille zero-day de l’iPhone soupçonnée d’avoir été exploitée dans des cyberattaques ciblées est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Google Gemini exposait les titres des conversations privées de ses utilisateurs",
-    "url": "https://www.cyberattaque.org/google-gemini-exposait-les-titres-des-conversations-privees-de-ses-utilisateurs/",
-    "date": "2026-12-22T02:54:30Z",
-    "source": "Cyberattaque.org",
-    "summary": "Google a corrigé une importante faille de confidentialité affectant Gemini, son assistant d’intelligence artificielle. La vulnérabilité permettait à... L’article Google Gemini exposait les titres des conversations…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -792,6 +793,10 @@
      "lang": "fr",
      "also": [
       {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVY1TFJ6Y0thYXR4eklySDFjQ253SklxNDBzZTdyZUJHQWQwZlVMdUdvbS1waWsyS1RidkFnWTRHWXhVVzZXWEdkWlFaRGNmQWdueW90bWhxZTllM0tYR2l5TTgyYjRoUG43bi1LRGhleXFhT0hlaURDdU4zUEpsWUt5ZF93aFc0ME9kVjdWOUdGSUhrSXFjYmdObjRpYXhmaTBXYTlMLWJQaWFocldFRzVDQlNKRmw2aEpyQXF1dw?oc=5"
+      },
+      {
        "source": "fr.qz.com",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5"
       },
@@ -866,7 +871,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24392,
+    "stars": 24393,
     "pushed": "2026-12-23T08:23:50Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1212,8 +1217,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191131,
-    "pushed": "2026-12-23T06:38:42Z",
+    "stars": 191134,
+    "pushed": "2026-12-23T09:04:44Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1480,7 +1485,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72483,
+    "stars": 72486,
     "pushed": "2026-12-21T21:02:43Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1520,6 +1525,15 @@
      "new": false
     },
     {
+     "title": "La faille de Docker (CVE-2026-34040) permet de contourner les contrôles de sécurité et de prendre le contrôle des hôtes",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd0l4bHlpUUlJT20xdTRqc3dBeGZaQmxuMldKTlgwd202Z3JycHo5VlVBRUo4SnpQU0lCSV8xOUVqWk9mSzJIZkRCbzV3Y1FUWjQ4azlGZGN3RWdkWXZBX2VYd1ItbXJPRlZ0YTNUQlFYd3ZPQ0V5WXd6aXR5SmRaUVo1dlJDWmV3cllPSzZGc05PVHJYVFFoQVJ3cURoVW9JUXBoaHV4VHo3S3dPNFpOX2VGSHBROUxhS25BUTJQLWdqNWxJUDZzM0lFX0ZkWDFJVXNlLWpVR1VYbjdBeHVJRlQ3V2MwRGw0TFhmeUU0ZGJMNDA?oc=5",
+     "date": "2026-12-21T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "What we shipped on Docker Hub in 2026",
      "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
      "date": "2026-12-18T17:00:00Z",
@@ -1543,15 +1557,6 @@
      "date": "2026-12-09T15:00:00Z",
      "source": "docker.com",
      "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams…",
-     "official": true,
-     "new": false
-    },
-    {
-     "title": "Docker and the move to post-quantum cryptography",
-     "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
-     "date": "2026-12-04T18:07:50Z",
-     "source": "docker.com",
-     "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
      "official": true,
      "new": false
     }
@@ -2067,7 +2072,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2279,7 +2284,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2359,10 +2364,6 @@
      "summary": "Ubuntu Summit 26.10 is a wrap. Here’s to 27.04 in 2027! Automated exoplanet hunting with a dash of Python? Yes! Scaling a hobby notification project to 4 million pushes a day? Done! Talking to your computer to describe…",
      "official": true,
      "also": [
-      {
-       "source": "OMG! Ubuntu",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTZ5WTVienpFN0xKLVRXOFhzc3Z1MTBudE13a1pya2RxOGNlVnozY1pLaGdrcGRLc29FU0pULW1SQlFyZ1pxMkFIRmozbDhVMHdOOU1Sb0JOdVlsdUkzak1Pd01ESVY0TkcwWGxtTk9CZUM2SmZGRkMxVzd1aHB6RWJwWGNtM2PSAYwBQVVfeXFMTm5lX0Q4QjRjVWUyTjg1ZFJsRzg3RThidnRyMVFxNHh5Q3ZZVVg4TVBwU2tXTm04d2JtZXZ6WDR5aWpGMF8ySlNlY19fYXRyVTNUTDVhLUdLOXI4SWJ5ckVDdjA4Nko5b2w5cWFRODQ5RmdlZ0xCQmh3aWg3cmYzY1RVdTM0dEQySm1sX3A?oc=5"
-      },
       {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fcEhRZDhCdlVUeGZZUFBiRVBoR19hZXJ2VHdVY2JQVl9SOXlOSlVPdmlMTU0xQy1Md3BOQzV2QlRlUDNiWTJtTkJKNGJVN3JLa2F4ekEyZ2w5eGswTGxSbHZ5T3VpX28x?oc=5"
@@ -2896,21 +2897,6 @@
      "new": false
     },
     {
-     "title": "Red Hat élargit la migration des VM à Hyper-V",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
-     "date": "2026-12-15T09:37:31Z",
-     "source": "Le Monde Informatique",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc1lFaTVjbzBicEE2TXRHVXpfSXRCb1Z4c1I0MGxFV25xbHkycmE3V1NWN3Y2MEJ4Z1FNaU5fN0RvNTBncnYtSnFQYWpuWFBnSjdSbE9sWTJVc25aYXJYLTBIY25oVlNqNUlnVHRTUk1LMDhfVGNZOUlzc3JNZDgtcTd4RTFoVUhyaEMwRW9LSXZSOEZwSXhaRXI1TXlRZVZ3b05ReXo2NFpKTmhCTXYwWVpaUUMtWnR2R0xpWEg2d3BLMjhKa3NMd1hJSFVNaDJPa2dpT1oxMWllNmhULVF4TW9zSExZR195eUNVRzhB?oc=5",
      "date": "2026-12-09T18:02:42Z",
@@ -2920,7 +2906,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3086,6 +3072,10 @@
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
       },
       {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
+      },
+      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1JHQ1d3WlkwV205UmNtRVJfNXhCZktTVFdKQjU0MW9JZ0t4ZWZhZU1jWUVLbWpzWG5PMklYZ3Q5YmdSQXNmZFFmUjB6NTVfelBXak5lNlJMTGZXaVp4dVRVN3Q4bk9Ia203N0FmaXJ0U2ZqZkVVWVc5cTNBLXlYX1hFYXRDbFpWbDNSRUFuVVJEZTNhYi1Z?oc=5"
       },
@@ -3096,10 +3086,6 @@
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5"
-      },
-      {
-       "source": "BigGo Finance",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
       },
       {
        "source": "Linuxiac",
@@ -3283,7 +3269,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47235,
+    "stars": 47237,
     "pushed": "2026-12-23T04:29:36Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3353,7 +3339,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41467,
+    "stars": 41469,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3669,7 +3655,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24573,
+    "stars": 24574,
     "pushed": "2026-12-23T04:04:08Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3776,7 +3762,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7943,
-    "pushed": "2026-12-23T08:30:07Z",
+    "pushed": "2026-12-23T09:02:24Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -4198,7 +4184,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 99,
+  "news": 98,
   "new": 2,
   "releases_week": 9
  },
