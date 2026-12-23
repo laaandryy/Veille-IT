@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-23T14:07:28Z",
+ "generated_at": "2026-12-23T14:37:26Z",
  "threats": {
   "posts": [
+   {
+    "title": "Barry Roofing, Inc.",
+    "group": "qilin",
+    "date": "2026-12-23T15:19:54Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=bc2c5ee7-69fe-46e5-8716-f95d699480a5",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Wekke/BBM Schoonmaakdiensten",
+    "group": "qilin",
+    "date": "2026-12-23T15:19:53Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=a290329d-7728-4582-a38c-760310b59fec",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Rayus",
     "group": "x corp",
@@ -287,26 +307,6 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "MAG Mannheimer",
-    "group": "the gentlemen",
-    "date": "2026-12-22T23:24:22Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Costanzo Pepper",
-    "group": "the gentlemen",
-    "date": "2026-12-22T22:48:23Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 184,
@@ -315,7 +315,7 @@
   "groups": [
    {
     "name": "the gentlemen",
-    "count": 55
+    "count": 53
    },
    {
     "name": "2027 dataleaks",
@@ -1213,7 +1213,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191165,
+    "stars": 191169,
     "pushed": "2026-12-23T09:32:18Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1473,7 +1473,7 @@
    "repo": "moby/moby",
    "repo_meta": {
     "stars": 72489,
-    "pushed": "2026-12-21T21:02:43Z",
+    "pushed": "2026-12-23T14:20:11Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
    },
@@ -2218,7 +2218,7 @@
     {
      "title": "Debian 14 Aims To Release Sooner, Sets Initial Freeze Dates",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRYUdPWloydlMwRXIwdzZIc3U2Mm50eHpiYnpiNUhwY1BRZTJldTUyM0ZZVUJYUzFHRDRzX0dtQVpMY09rRFIzMzRFOXR1bm9TMlBxYlVwUmU5Q1pSY2hSRFd3?oc=5",
-     "date": "2026-12-15T10:55:00Z",
+     "date": "2026-12-15T08:00:00Z",
      "source": "Phoronix",
      "summary": "",
      "lang": "en",
@@ -3136,8 +3136,8 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27823,
-    "pushed": "2026-12-23T07:40:49Z",
+    "stars": 27824,
+    "pushed": "2026-12-23T14:09:19Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
    },
@@ -3273,7 +3273,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47255,
+    "stars": 47256,
     "pushed": "2026-12-23T04:29:36Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3343,7 +3343,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41484,
+    "stars": 41489,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
