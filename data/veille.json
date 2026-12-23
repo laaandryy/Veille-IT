@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-23T21:07:15Z",
+ "generated_at": "2026-12-23T21:37:15Z",
  "threats": {
   "posts": [
+   {
+    "title": "Detego Global",
+    "group": "metaencryptor",
+    "date": "2026-12-23T22:20:05Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/company/Detego%20Global",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Ivandafish",
     "group": "play",
@@ -291,21 +301,11 @@
     "url": "https://www.ransomlook.io/group/vexy",
     "france": true,
     "source": "RansomLook"
-   },
-   {
-    "title": "Unknown - Netherlands",
-    "group": "vexy",
-    "date": "2026-12-23T18:19:47Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/vexy",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 178,
+  "week_total": 177,
   "week_capped": true,
-  "sample": 178,
+  "sample": 177,
   "groups": [
    {
     "name": "the gentlemen",
@@ -317,7 +317,7 @@
    },
    {
     "name": "2027 dataleaks",
-    "count": 22
+    "count": 21
    },
    {
     "name": "redwire",
@@ -871,7 +871,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24297,
+    "stars": 24283,
     "pushed": "2026-12-23T20:21:22Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1217,8 +1217,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191201,
-    "pushed": "2026-12-23T20:50:19Z",
+    "stars": 191202,
+    "pushed": "2026-12-23T21:27:43Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1251,6 +1251,15 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
      "date": "2026-12-18T07:47:14Z",
      "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
+     "date": "2026-12-10T18:50:37Z",
+     "source": "news.lavx.hu",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -1304,7 +1313,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1333,8 +1342,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157456,
-    "pushed": "2026-12-23T21:06:24Z",
+    "stars": 157458,
+    "pushed": "2026-12-23T21:35:59Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1552,7 +1561,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -1783,6 +1792,10 @@
       {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1h5bU5la1B3d0hBVUVJczlNTXFWbnFGeHozeTJiQm9NR3kzelVGeUc3VTItcHV3Q19QSjBUd3ROdHRFSFBtZnNaa0RWanhjRjJsUEJVUEV5STFramFOZ1N0UWlqc1VmVGk1MGNreDU2R25DYkxPLUplaHM5NkRRb1ZGSlh5WDc5UnNNTk0ybDBKYmhGMmQ3d2sxSWdNQQ?oc=5"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT3d1cEFzenVRc0NLSFVfTS1ETExWNU9uX3phS0hDVkpZSnk1Wjc3Ukxya0wzekxzMXdHejVQM2VhSGc3VnVucm5uelQzWHBubGg0UllRbTB2TnBldVRqVnYtN2dLTUhUTWRiVDAtUFl0bW5LTHE0RDZqRUFUeEZTWUZrVDVrM3ZrUkxoM2h4Zl8tSjAyRVVUTkJHNHhyYWx5dFlqenVNUHpNdHJlREtzWjU3b0pwOVdDcUVhazhwQQ?oc=5"
       },
       {
        "source": "Ars Technica",
@@ -2048,7 +2061,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 24,
    "links": [
     {
      "label": "Site officiel",
@@ -2222,7 +2235,7 @@
     {
      "title": "Debian 13 with GNOME runs on iPad Pro 2020 (A12Z) via tethered boot exploit",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5",
-     "date": "2026-12-13T03:10:45Z",
+     "date": "2026-12-13T08:00:00Z",
      "source": "news.lavx.hu",
      "summary": "",
      "lang": "en",
@@ -2365,7 +2378,7 @@
      "new": false
     }
    ],
-   "news_count": 36,
+   "news_count": 34,
    "links": [
     {
      "label": "Site officiel",
@@ -2768,13 +2781,12 @@
      "new": false
     },
     {
-     "title": "Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?",
-     "url": "https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/",
-     "date": "2026-12-15T16:00:00Z",
-     "source": "IT-Connect",
-     "summary": "Sauvegarde Proxmox VE avec l'appliance Synology DP340 : préparation de l'hôte, compte de service, ajout dans ActiveProtect, première sauvegarde et limites. Le post Synology DP340 : comment sauvegarder Proxmox VE avec…",
-     "reference": true,
-     "ref_kind": "it",
+     "title": "Proxmox VE 9.3 : base Debian 13.8 avec vue SAN centralisée, identités uniques des invités, haute disponibilité via le Web, Linux 7.3 et plus encore.",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLU85Q21PVTVLYXFaN3NzMmZuTFVQVVBoZFVvZ0cybzdabGdGd1RvajFHSEtVMmVtZkNxcDBnVVgyZjA3ZjNaT1k4Y1VOT1RTLVVzdlNlOEdOMVhuTml0c1QyOTdGc0k5emJKQ25oR3AwVm5TR0QweGNyVFJiVUxPaU8xUi0tNWRWdGNNRnJqeFJNRjFWelJfSXJkeDRfUUszQVA0eGx3?oc=5",
+     "date": "2026-12-09T15:34:00Z",
+     "source": "Desde Linux",
+     "summary": "",
+     "lang": "fr",
      "new": false
     },
     {
@@ -2829,7 +2841,7 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -3063,6 +3075,10 @@
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
       },
       {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
+      },
+      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1JHQ1d3WlkwV205UmNtRVJfNXhCZktTVFdKQjU0MW9JZ0t4ZWZhZU1jWUVLbWpzWG5PMklYZ3Q5YmdSQXNmZFFmUjB6NTVfelBXak5lNlJMTGZXaVp4dVRVN3Q4bk9Ia203N0FmaXJ0U2ZqZkVVWVc5cTNBLXlYX1hFYXRDbFpWbDNSRUFuVVJEZTNhYi1Z?oc=5"
       },
@@ -3073,10 +3089,6 @@
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5"
-      },
-      {
-       "source": "BigGo Finance",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
       },
       {
        "source": "Linuxiac",
@@ -3756,7 +3768,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7946,
+    "stars": 7947,
     "pushed": "2026-12-23T18:24:42Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3786,17 +3798,13 @@
    ],
    "news": [
     {
-     "title": "Un rapport d'audit de sécurité des services de paiement et de compte de Mullvad révèle cinq problèmes liés à la sécurité",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PYjItM3p6OUlrTEZrWnJ0ODBQZUZLQXNIWHdiemNUb19OdGxLOVA1empQS1VYWWJKVW9GTmdlbGRZMWNYSldyQ05ISmdmOUEzcmFGYzVDWE1yXzQ0cGVLVm02YUJmMTBTM0E?oc=5",
-     "date": "2026-12-17T11:49:19Z",
+     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
+     "date": "2026-12-17T08:00:00Z",
      "source": "TechRitual",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "also": [
-      {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5"
-      },
       {
        "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlU1eC1pcVFWYzhkNUhEdWZaWEpydXE5Z3ZMbTBVYVN0N2s5M1h2Z3JtOTlDenUteldpbnNCVkRENXRZaFlIaktRemJkVzlPT1dtY013YWtnVVduYXFmeWpERXI4c2gwUXNCNE0xN20xMzZXSzNEY2lZazd1c3hXMFgyOGJldw?oc=5"
@@ -4039,42 +4047,14 @@
        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tYzlhZ0ZWSUxtVHNTSlBDNEd6UXloQ24wbURobXBzVTFGZDN3Rk9oRGhEd1FlWnBFbGkzSjFMSjFvbWwwa25Rd1FxbWNBM0hxcGJXQjlndmRjM1pZUm10UjhOMHNNUXktQ1UxWFB5R1pJTHU2NHFFb0FsSlM?oc=5"
       },
       {
-       "source": "big-n.fr",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTlhZSXVFM0pfSWNWbDlCZHlNNzVHSlJ5eDJ1YUEzQ3JGMTNEMDk5bDVUVUJrUmp5S0FjMmxrY1NrdEhkVHh1a0c5cnFIZ1BJOC01eEdVLVVjV2I1aTFWQUdrM3pPZ09pQ0NYVU0zWTlMUWczTmllbmVwTXlLZlRRdVZEVFJnTWlkSDkxU0ZHMng?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNVJ0ZGtqSHB2Z3J5dWljMFAya2JPSGlINkZIRGFMZXR1NWNoT1o1bEhza3hOajRCNUdZbzVzeUNvVGdPakg3ME9NTlQzTXZSaE5HVG9vSTd4QWlJTDhyM3hySmZEVjlLYTYyLWtYNUlISlB0cWhVaG5jcVBmaUNTLUx5SThBYUtFT3FUcGxXV0dTTl9MQTRaSGdaSVAtOUhCcFd3R0VNam03ZnA1S2ozOFpFTEVjajZSZUpZbzRDQ1NnelFqUGp0U2o5Qkk4WVMtblF1OFlBWEpMX2NHWngxSU84ZUZzUE1O?oc=5"
-      },
-      {
-       "source": "games.gg",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMDJwc0pVa04zYU93MXlUZ2FqenNkdUw2RlE5N3VJY0JkYUktd3RNMlRGQi12UnptTWdhN2tfZk1CbnJFQkhKTW1zR19tVGVENWFMWmZ1S2ZQUXFyWGtudnVucVRCc08zczZRRHB6Q1ZZRF9pTEM5Z2NsWWJ6SEVtSVN6Y2dCSkhBLUpGVjI5MHJDallVbmZ0eVZSbm1yQkdwOWtuXw?oc=5"
-      },
-      {
-       "source": "mobidevices.com",
-       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
-      },
-      {
-       "source": "Always For Keyboard",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEE4ZXhvcmpCZFVHeF9XcUl5R0hLSHhOd3lCaFdkRmk2VW1vZFNkSmJLeERlbkhaaHpKczN6QVBuWEFTT0FRbmpUeE85TXd5dndOcjE5Q0lYVEVsX2d3RHEwM3FBa0cxRU1YUjVtM19KSjhxTkJLUWRPMFRaNU84R0dhMUhMRkk?oc=5"
-      },
-      {
-       "source": "Martin Cid Magazine",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0JCNmpIS2dmWFVYMjVtaFhWdGMtcldfWm1JYjgySl9hWmlpeTU0NVRUYXVSZDN3U0w1cmpOcl9PZ2NwRjVSWUNxNV9Ib3dlb29NbzNMbktIYVBqdlZkN21Kdi1hNmlDOGZBRUM2dkJKVlZ4M3pYRUV2azYyYUFHWFNlQXNtcmYtNktWc25YeFQtUFJHdFpmajFmeDV5NDlyVlpqZ1laM1JYdzZLaTNUQWxR?oc=5"
-      },
-      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlLekNBb0ZGMmFwSlYyUy1yRElZM1NPQ2U0UFVmQ3FUaFR2b3hGMHZabHpQaXJ1cXIzYmRJZUJlRkh4RzFuTE5FQktEcjFvZjhKOExfbUQ3eHc2d1NLbENLZFgwa3o3TVhNQ05Fa01NTW9CUl9jV3FjMG1JZlhjQUYzcw?oc=5"
-      },
-      {
-       "source": "Notebookcheck.fr",
-       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNUhOX0ZCNTdhSzF4clpxMFVkRWo5Ul9yenZpN1hCei1udk9LWlJfOG9OLXZyOFZmclE4TWJZQ0V5T3hoWVM3S3ZuaVJteEg5QVJqc0tpc0NodWFodnpMVm02MVRSbEJac1hOellvaGNkdG1aUlgzcWhfYXNPSWNzWDN2Nm9jTTJaZ3M3YTNScHRjVWd0YkRlLW9UT21fZTIzUkxrVzIwaU9sVVlEWld3VWpmc2NhelNtTXk1MVo1QUJFR19uYVVfUXFfN0V3ZE9rQVVEbGliNnp0YlZ0UnBnVWhEVFNIZ0tNSUZTenVwc1N5Rklndml4bjZKS09xOG8?oc=5"
       }
      ],
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -4171,9 +4151,9 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 97,
+  "news": 98,
   "new": 7,
-  "releases_week": 8
+  "releases_week": 7
  },
  "history": {
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tOFNBWFhYQXZqOXgybnhfa2FTU1h2aU5XdEVjX25wTkdEVTA1R3ZOWk1UNmFVSkNETlEtWkhzNUVtTFRaQnBLLUc1TzY2N2JvSENXVzhHMkVldw?oc=5": "2026-11-04",
