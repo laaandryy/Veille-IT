@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-23T12:37:15Z",
+ "generated_at": "2026-12-23T13:07:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "Apollo Group Management",
+    "group": "paradox",
+    "date": "2026-12-23T14:03:36Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/paradox",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "USRobotics",
     "group": "ransomhouse",
@@ -9,6 +19,16 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/r/c752a8643e7b4ac16dfdebc2c44ff67f20abd7cd",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Morgan Lewis",
+    "group": "paradox",
+    "date": "2026-12-23T13:02:02Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/paradox",
     "france": false,
     "source": "RansomLook"
    },
@@ -85,12 +105,13 @@
    {
     "title": "Collins Law",
     "group": "qilin",
-    "date": "2026-12-23T09:19:52Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=59de95e9-65b7-4707-99f6-f52ba9ece1b0",
+    "date": "2026-12-23T08:51:39Z",
+    "country": "AU",
+    "sector": "Professional Services",
+    "domain": "www.acollinslaw.com",
+    "url": "https://www.ransomware.live/id/Q29sbGlucyBMYXdAcWlsaW4=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "MDFlow Systems",
@@ -283,35 +304,15 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "NeuroCheck",
-    "group": "the gentlemen",
-    "date": "2026-12-22T22:12:37Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Parker Waichman",
-    "group": "the gentlemen",
-    "date": "2026-12-22T22:12:36Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 188,
+  "week_total": 187,
   "week_capped": true,
-  "sample": 188,
+  "sample": 187,
   "groups": [
    {
     "name": "the gentlemen",
-    "count": 64
+    "count": 62
    },
    {
     "name": "2027 dataleaks",
@@ -789,6 +790,10 @@
      "lang": "fr",
      "also": [
       {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVY1TFJ6Y0thYXR4eklySDFjQ253SklxNDBzZTdyZUJHQWQwZlVMdUdvbS1waWsyS1RidkFnWTRHWXhVVzZXWEdkWlFaRGNmQWdueW90bWhxZTllM0tYR2l5TTgyYjRoUG43bi1LRGhleXFhT0hlaURDdU4zUEpsWUt5ZF93aFc0ME9kVjdWOUdGSUhrSXFjYmdObjRpYXhmaTBXYTlMLWJQaWFocldFRzVDQlNKRmw2aEpyQXF1dw?oc=5"
+      },
+      {
        "source": "fr.qz.com",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5"
       },
@@ -863,7 +868,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24397,
+    "stars": 24400,
     "pushed": "2026-12-23T12:25:50Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1209,7 +1214,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191157,
+    "stars": 191158,
     "pushed": "2026-12-23T09:32:18Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1335,7 +1340,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157453,
-    "pushed": "2026-12-23T01:53:39Z",
+    "pushed": "2026-12-23T12:49:37Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1553,7 +1558,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -1780,10 +1785,6 @@
       {
        "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYeEdZUTlQN3Z1bXVmdy10YXdTN0FLcnFHQVd4c1Mwamw3UHlENnFqa084bVlkSXR3YUpuVE9kM3pwOWRyeVU2VDQ1T0VuT3RrWWFfYVNWX25RTlltVXhBYU1kcnlkWUhCMy1Db3MzbW5iSTRlVXdr?oc=5"
-      },
-      {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Jb3dRVWpDN2FmSGZ3YnFPRS1wY0dmdnZkbG9wUHctMnpMX1VqNFpJaW1JeUJaNFFmVTlVdDRlSXBQSGxCUDdBN3NhaGo4ellZVHNjOFdHeXJWTVdrOGlOMzdYOVlJYkx5SW03SE01QTIxOXllUDQ0?oc=5"
       },
       {
        "source": "Ars Technica",
@@ -2391,7 +2392,7 @@
      "new": false
     }
    ],
-   "news_count": 33,
+   "news_count": 32,
    "links": [
     {
      "label": "Site officiel",
@@ -2891,21 +2892,6 @@
      "new": true
     },
     {
-     "title": "Red Hat élargit la migration des VM à Hyper-V",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
-     "date": "2026-12-15T09:37:31Z",
-     "source": "Le Monde Informatique",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc1lFaTVjbzBicEE2TXRHVXpfSXRCb1Z4c1I0MGxFV25xbHkycmE3V1NWN3Y2MEJ4Z1FNaU5fN0RvNTBncnYtSnFQYWpuWFBnSjdSbE9sWTJVc25aYXJYLTBIY25oVlNqNUlnVHRTUk1LMDhfVGNZOUlzc3JNZDgtcTd4RTFoVUhyaEMwRW9LSXZSOEZwSXhaRXI1TXlRZVZ3b05ReXo2NFpKTmhCTXYwWVpaUUMtWnR2R0xpWEg2d3BLMjhKa3NMd1hJSFVNaDJPa2dpT1oxMWllNmhULVF4TW9zSExZR195eUNVRzhB?oc=5",
      "date": "2026-12-09T18:02:42Z",
@@ -2915,7 +2901,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3081,6 +3067,10 @@
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
       },
       {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
+      },
+      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1JHQ1d3WlkwV205UmNtRVJfNXhCZktTVFdKQjU0MW9JZ0t4ZWZhZU1jWUVLbWpzWG5PMklYZ3Q5YmdSQXNmZFFmUjB6NTVfelBXak5lNlJMTGZXaVp4dVRVN3Q4bk9Ia203N0FmaXJ0U2ZqZkVVWVc5cTNBLXlYX1hFYXRDbFpWbDNSRUFuVVJEZTNhYi1Z?oc=5"
       },
@@ -3091,10 +3081,6 @@
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5"
-      },
-      {
-       "source": "BigGo Finance",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MWhYY0hrRUVQZDhjZDJlWkxVMG1kOXFVcHpSOWFkQm9VbFNobWdiUzEwSFRCOTcxR2pvYkJZcWFFdVEyRU80U1hxamMwM0VucjlqczQ3TGxXcTZBS2dpZ1NnS0ZVQ3RFbmpObExKMlk2RjdJSkE?oc=5"
       },
       {
        "source": "Linuxiac",
@@ -3278,7 +3264,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47251,
+    "stars": 47252,
     "pushed": "2026-12-23T04:29:36Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3348,7 +3334,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41481,
+    "stars": 41480,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3770,8 +3756,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7943,
-    "pushed": "2026-12-23T12:34:00Z",
+    "stars": 7944,
+    "pushed": "2026-12-23T13:02:00Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3899,7 +3885,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5092,
+    "stars": 5093,
     "pushed": "2026-12-23T04:25:14Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -4009,10 +3995,6 @@
       {
        "source": "jeu.video",
        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UQ0RiZ1d4MEJOdjRpQmx6TVdqOEdIRjE3U0xhZTlGdnUtZnNVVTNsMzlYLUN5aVV6UkJCWmNoSVdoY2Jxd2Vsd2JrdEpYbk1SODJyT0hrQlM3Qmx6QkFmUFpZUlVORTRYcVE?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMmlqSTQ5VEJDQmY4WUNuZnZZcFVLdTRKX2p3dFRoTW5zM0JvSmpRX0IzSTc2T2kydVhVbUxSODlGTTMtUkt2aG9TMHFicGwtTngzMnh1bElsRGdHbEpBX1FBNWpuZl9EN3EzbzJjS0NlWVFNeGZZM0FfQkdxam0yTE5lTnpUMndGYjRzaDZiS3UyMHZxS096NDA1Y2p6QUdhbzVLODlVVHBWd1o2SGRzSEtIN1BoRDJIWUtkVU8tMA?oc=5"
       }
      ],
      "new": false
@@ -4189,7 +4171,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 98,
+  "news": 97,
   "new": 5,
   "releases_week": 9
  },
