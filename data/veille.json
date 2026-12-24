@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:37:28Z",
+ "generated_at": "2026-12-24T10:07:14Z",
  "threats": {
   "posts": [
    {
@@ -518,6 +518,15 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Reconnaissance: Hunting Targets with FOFA (Fingerprint of All)",
+    "url": "https://hackers-arise.com/reconnaissance-hunting-targets-with-fofa-fingerprint-of-all/",
+    "date": "2026-12-23T14:44:13Z",
+    "source": "Hackers-Arise",
+    "summary": "FOFA is a cyberspace search engine. It works much like Shodan: its scanners continuously probe public IP addresses and domains, fingerprint products, and present the data in a searchable format The post Reconnaissance:…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Visilab : une cyberattaque expose les données des clients de trois enseignes du géant suisse de l’optique",
     "url": "https://www.cyberattaque.org/visilabgroup-une-cyberattaque-expose-les-donnees-des-clients-de-trois-enseignes-du-geant-suisse-de-loptique/",
     "date": "2026-12-23T11:43:16Z",
@@ -541,15 +550,6 @@
     "date": "2026-12-23T07:57:07Z",
     "source": "Cyberattaque.org",
     "summary": "Yodeck, l’un des principaux fournisseurs mondiaux de solutions d’affichage numérique, confirme avoir été victime d’une cyberattaque le 19... L’article Yodeck piraté : une cyberattaque mondiale menace les écrans…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Infflux : la cyberattaque se confirme chez le géant français des logiciels logistiques",
-    "url": "https://www.cyberattaque.org/infflux-la-cyberattaque-se-confirme-chez-le-geant-francais-des-logiciels-logistiques/",
-    "date": "2026-12-23T07:30:42Z",
-    "source": "Cyberattaque.org",
-    "summary": "Près d’un mois après la publication de notre enquête sur la revendication de cyberattaque visant Infflux, les premières... L’article Infflux : la cyberattaque se confirme chez le géant français des logiciels…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1257,7 +1257,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191250,
+    "stars": 191251,
     "pushed": "2026-12-24T04:44:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1364,7 +1364,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157466,
+    "stars": 157464,
     "pushed": "2026-12-24T02:46:45Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1757,10 +1757,6 @@
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHNIcVE5UDMxNVBib1dSUjA0VS1nbDcwVUwzdWRFakVVZV9KWktEck1RMWgzY3lGVmNPcjg0c05sOTZMQ2c2MDJXSGFfc1I3dWFCaEZURnUwblg3R2d2RjJuVzZqVEViMUY0RElsV1E0bVhKUnA5dEREOU9JZEp6TFpFTDBWNkdvNVJuQnoxU0JVRnVrNWk2UGQ2NmRadHNOWHZZ?oc=5"
       },
       {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnVKSlp6aldYeUdLdS1mMGhoUjlhUjVJM21fdkdVbm00UVNiUTdNeC1pVWZJeFhXVU1xcGRBczFQR0JadEhJckhSQVY3SEQzQXFKR0E1bGRHT3FFdFlKNkFJNDdWRjFIR0NiNWt5cVBubnh2MTRkaDlBVzJjQ2owbXp0c0VValdX?oc=5"
-      },
-      {
        "source": "Adafruit",
        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaVRmRUpUSlFkb3k2TXhTVDlIaWNOTFh5WjkzQ2JHRVNLaGc5dWJFSHBLZl9ZWFdpMk93WmM2OGFXSEFUWnNSNUJCYUhkSmU4MW1hbTFSczFMWXBIalE1Y2RERGtPa0tfaWFiaXB5MndONVpSN29hME5jN1VlWXN1c0lYVXpjS0gta3JJNUFCa1pxRnhjN1NDVVZ0Y05LWmVBc1BzdWRFV28xaU9WOEZ6Q3ZlcEhuN3VRS0pvQ2pjTnh3VzRFdDZMRQ?oc=5"
       },
@@ -1778,6 +1774,12 @@
      "source": "explainx.ai",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "LinkedIn",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNHMtbmUtR2xpaVB3ei00WlVxd3lMVm5WSll6UURnU0pfN2NlUGFsRDdWSEstUG9oNGhoSnUza21OdVRwellwSlg2dG94QUlKZXptZDRrMTdSSXcyd3FDXzhja0p2bzhfTklsRVpzb004cVpMdzkxeEdhbklyaW5NWmlmQ0lzNmdGVVFIeg?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2173,7 +2175,7 @@
      "new": false
     }
    ],
-   "news_count": 35,
+   "news_count": 36,
    "links": [
     {
      "label": "Site officiel",
@@ -2390,6 +2392,15 @@
      "new": false
     },
     {
+     "title": "Kali Linux 2026.1: BackTrack Mode & MetasploitMCP Update",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15RzZ0VDRHNUJvX0ZBMF9OTm5DYXhlakRFQkFZOWZBc1hwUVhpSEdRTkxMamhuaEZJUDExRVpRNnFNZHpIVG01aHhVdnVFOVJrT2pidDZZWkNpOUpVNEtxYWQ1ek5zbUo5N25sSHhqUnZaSFFCRUVN0gF3QVVfeXFMTXlHNnRUNEc1Qm9fRkEwX05ObkNheGVqREVCQVk5ZkFzWHBRWGlIR1FOTExqaG5oRklQMTFFWlE2cU1kekhUbTVoeFV2dUU5UmtPamJ0NllaQ2k5SlU0S3FhZDV6TnNtSjk3bmxIeGpSdlpIUUJFRU0?oc=5",
+     "date": "2026-12-18T16:32:41Z",
+     "source": "The Cyber Express",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
      "date": "2026-12-06T08:00:00Z",
@@ -2399,7 +2410,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -2589,18 +2600,12 @@
      "new": false
     },
     {
-     "title": "Proxmox Datacenter Manager 1.2 Released with Integrated Guest Consoles",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNelEyc3phUm9ZM2g4MFMzb3BFMEpCT2M4Q1dibHVRdzFqVklKZG9YUEhYLUxuYjYtQWo4bF9sNzlxS0lpTzFBcC1oN1pwNVJ0a2pJNXNGV0NUdEtlRkU5VzlhUzVWY1VFRnJ6TlRFQS1reG9VVVdnVDFTanE0M2ZqT2JsblZIRlUtOWFzTV9pU01FZDVhbjJn?oc=5",
-     "date": "2026-12-02T08:00:00Z",
-     "source": "Linuxiac",
+     "title": "Leaving VMware: Backups as the Bridge to Proxmox VE",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb254NElqNVlkQzYxYTRUNjVld19oTWo4YjB6cTdIUVUzN3lBUzFyUm5ubVlQcVdVWEdhX0hZcTlGdEYyWWRSLTNudl9IaFJqR2h0SEt1RUpsZTY5SnZxM1B0MWotZ3dLTm5BelpPVXVDYUZPWE53d0xJMlFkUFZiejJqZGQwVWRwZy1VM05BOWhaMFZRd1ZLWmln?oc=5",
+     "date": "2026-12-02T09:23:40Z",
+     "source": "Cloudmagazin",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -2614,6 +2619,10 @@
       {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFJkcV9wLXpUTnNqa1cxTS1lOXUyb2FiNFAzQ2RjODMtMlE3VlR4ZkhIQmlCM05kUzJlbzE1WmZUb1pfQWFEdl9vdk9SZ0dHTldWcUJoYnlibEUyVUxPNTZod09UWHhkM0hxQ0lpTFlJQXdNdng5c09Eb2NpdEVkVF9lTjJ6RTlMT2VPVzln?oc=5"
+      },
+      {
+       "source": "Help Net Security",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2pYbTFpMjVsaUNMU0VmSVFUZnk4dXBkQ1FSRXJpVzVsTGZrcjJscVVsanRRRDJvclhBbXljU1g5Q3VBWS1XQm9rNnB6anJWSHpvSXBWdDVyVFFtOEdQTmpZSE5mTjlHMjhRUFhUR2JEYzJqdExxSklxUkJ6SHp3R0RPVU96d202NHlCWWV2WkZLd2xXZWhfR2RiT3hmeEFLa1E?oc=5"
       },
       {
        "source": "StorageReview.com",
@@ -2919,7 +2928,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27826,
+    "stars": 27827,
     "pushed": "2026-12-23T14:09:19Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3126,7 +3135,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41557,
+    "stars": 41559,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3437,7 +3446,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24585,
+    "stars": 24586,
     "pushed": "2026-12-24T04:04:17Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3855,7 +3864,7 @@
      "new": false
     }
    ],
-   "news_count": 11,
+   "news_count": 12,
    "links": [
     {
      "label": "Site officiel",
@@ -3895,7 +3904,7 @@
    "category": "Réseau & sécurité",
    "repo": "apache/guacamole-server",
    "repo_meta": {
-    "stars": 4091,
+    "stars": 4092,
     "pushed": "2026-12-15T17:31:54Z",
     "url": "https://github.com/apache/guacamole-server",
     "description": "The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support."
@@ -3952,7 +3961,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 93,
+  "news": 94,
   "new": 1,
   "releases_week": 7
  },
