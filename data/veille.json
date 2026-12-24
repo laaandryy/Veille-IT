@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:07:13Z",
+ "generated_at": "2026-12-24T09:37:28Z",
  "threats": {
   "posts": [
    {
@@ -8,7 +8,7 @@
     "date": "2026-12-24T03:35:28Z",
     "country": null,
     "sector": "Financial Services",
-    "domain": "",
+    "domain": "lancerinsurance.com",
     "url": "https://www.ransomware.live/id/TGFuY2VyIEluc3VyYW5jZUBldmVyZXN0",
     "france": false,
     "source": "ransomware.live"
@@ -19,7 +19,7 @@
     "date": "2026-12-24T03:34:52Z",
     "country": null,
     "sector": "Government & Defense",
-    "domain": "",
+    "domain": "pa.gov",
     "url": "https://www.ransomware.live/id/RGVwYXJ0bWVudCBvZiBFbnZpcm9ubWVudGFsIFByb3RlY3Rpb25AZXZlcmVzdA==",
     "france": false,
     "source": "ransomware.live"
@@ -30,7 +30,7 @@
     "date": "2026-12-24T01:47:42Z",
     "country": null,
     "sector": "Financial Services",
-    "domain": "",
+    "domain": "adjustingexpectations.com",
     "url": "https://www.ransomware.live/id/Q05DIENhdGFzdHJvcGhlICYgTmF0aW9uYWwgQ2xhaW1zQGV2ZXJlc3Q=",
     "france": false,
     "source": "ransomware.live"
@@ -63,7 +63,7 @@
     "date": "2026-12-24T01:45:52Z",
     "country": null,
     "sector": "Professional Services",
-    "domain": "",
+    "domain": "bordaslaw.com",
     "url": "https://www.ransomware.live/id/Qm9yZGFzICYgQm9yZGFzQGV2ZXJlc3Q=",
     "france": false,
     "source": "ransomware.live"
@@ -96,7 +96,7 @@
     "date": "2026-12-24T01:44:02Z",
     "country": null,
     "sector": "Financial Services",
-    "domain": "",
+    "domain": "southernoak.com",
     "url": "https://www.ransomware.live/id/U291dGhlcm4gT2FrIEluc3VyYW5jZUBldmVyZXN0",
     "france": false,
     "source": "ransomware.live"
@@ -107,7 +107,7 @@
     "date": "2026-12-24T01:43:24Z",
     "country": null,
     "sector": "Professional Services",
-    "domain": "",
+    "domain": "columncase.com",
     "url": "https://www.ransomware.live/id/Q29sdW1uIENhc2UgTWFuYWdlbWVudEBldmVyZXN0",
     "france": false,
     "source": "ransomware.live"
@@ -118,7 +118,7 @@
     "date": "2026-12-24T01:42:48Z",
     "country": null,
     "sector": "Professional Services",
-    "domain": "",
+    "domain": "answeringlegal.com",
     "url": "https://www.ransomware.live/id/QW5zd2VyaW5nIExlZ2FsQGV2ZXJlc3Q=",
     "france": false,
     "source": "ransomware.live"
@@ -151,7 +151,7 @@
     "date": "2026-12-24T01:40:58Z",
     "country": "US",
     "sector": "Professional Services",
-    "domain": "",
+    "domain": "esquiresolutions.com",
     "url": "https://www.ransomware.live/id/RXNxdWlyZSBEZXBvc2l0aW9uIFNvbHV0aW9uc0BldmVyZXN0",
     "france": false,
     "source": "ransomware.live"
@@ -419,6 +419,15 @@
   ],
   "news": [
    {
+    "title": "Ankama : nouvelle fuite de données chez le créateur de Dofus et Wakfu",
+    "url": "https://www.cyberattaque.org/ankama-nouvelle-fuite-de-donnees-chez-le-createur-de-dofus-et-wakfu/",
+    "date": "2026-12-24T09:34:34Z",
+    "source": "Cyberattaque.org",
+    "summary": "Nouvel incident de cybersécurité chez Ankama. L’éditeur français de jeux vidéo, notamment connu pour ses licences Dofus et... L’article Ankama : nouvelle fuite de données chez le créateur de Dofus et Wakfu est apparu…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Une cyberattaque chez Heymondo expose les numéros de passeport de ses clients",
     "url": "https://www.cyberattaque.org/une-cyberattaque-chez-heymondo-expose-les-numeros-de-passeport-de-ses-clients/",
     "date": "2026-12-24T07:16:28Z",
@@ -505,15 +514,6 @@
     "date": "2026-12-23T15:28:01Z",
     "source": "Cyberattaque.org",
     "summary": "Le secteur de l’équitation n’échappe pas à la vague de cyberattaques qui touche actuellement le commerce en ligne.... L’article Le spécialiste français de l’équitation Ohlala Sellerie confirme une fuite de données est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Reconnaissance: Hunting Targets with FOFA (Fingerprint of All)",
-    "url": "https://hackers-arise.com/reconnaissance-hunting-targets-with-fofa-fingerprint-of-all/",
-    "date": "2026-12-23T14:44:13Z",
-    "source": "Hackers-Arise",
-    "summary": "FOFA is a cyberspace search engine. It works much like Shodan: its scanners continuously probe public IP addresses and domains, fingerprint products, and present the data in a searchable format The post Reconnaissance:…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -906,7 +906,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24296,
-    "pushed": "2026-12-24T08:24:40Z",
+    "pushed": "2026-12-24T09:21:35Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1257,7 +1257,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191248,
+    "stars": 191250,
     "pushed": "2026-12-24T04:44:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1291,15 +1291,6 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
      "date": "2026-12-18T07:47:14Z",
      "source": "Pasquale Pillitteri",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
-     "date": "2026-12-10T18:50:37Z",
-     "source": "news.lavx.hu",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -1344,7 +1335,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -1373,7 +1364,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157465,
+    "stars": 157466,
     "pushed": "2026-12-24T02:46:45Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1516,7 +1507,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72471,
+    "stars": 72472,
     "pushed": "2026-12-23T17:45:29Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1764,6 +1755,10 @@
       {
        "source": "Dosya Haber",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHNIcVE5UDMxNVBib1dSUjA0VS1nbDcwVUwzdWRFakVVZV9KWktEck1RMWgzY3lGVmNPcjg0c05sOTZMQ2c2MDJXSGFfc1I3dWFCaEZURnUwblg3R2d2RjJuVzZqVEViMUY0RElsV1E0bVhKUnA5dEREOU9JZEp6TFpFTDBWNkdvNVJuQnoxU0JVRnVrNWk2UGQ2NmRadHNOWHZZ?oc=5"
+      },
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnVKSlp6aldYeUdLdS1mMGhoUjlhUjVJM21fdkdVbm00UVNiUTdNeC1pVWZJeFhXVU1xcGRBczFQR0JadEhJckhSQVY3SEQzQXFKR0E1bGRHT3FFdFlKNkFJNDdWRjFIR0NiNWt5cVBubnh2MTRkaDlBVzJjQ2owbXp0c0VValdX?oc=5"
       },
       {
        "source": "Adafruit",
@@ -2022,6 +2017,10 @@
      "lang": "en",
      "also": [
       {
+       "source": "Foro3D",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUJGaV9DRGo1dl9sU01CNFJ3dUIzcWVhSGI3SzFERm5TSHB0RUwzZDVjX0FYMjdrMnJjZlZoTC1UdzB0MWc4TEpTZHBDeHFENFhWSUVsQlNDeF8zUGhiQ1ZGRGRaYWlEbktMR194WHpoNjktM1ZHWmZsVU1UV295ZmFWSFlTekc3THdjODZROUd6YUJEX2ZaOXNLRTZhQ0ZfczNwV09KaVVBR2RPTzVnXw?oc=5"
+      },
+      {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUpqZFlNZGRaSlR3N3RycFdKZ3FMVlFJcVJmQTMzdHdHcU1LR2o4X3NoQ3RkZTQ3WjFLVW04MUgwNzg0bmowamxIcWtuSkxJREJBak9GTlRBNDNiOEZTR2taUkdiVjRocGdXX1BLTEp2N24ycEQzWkJGWWtUcWg0dUtmSU5ncGc0R2xmdk1TSkI3enpfdENVaWZkY0JITzdhSmtz?oc=5"
       }
@@ -2174,7 +2173,7 @@
      "new": false
     }
    ],
-   "news_count": 37,
+   "news_count": 35,
    "links": [
     {
      "label": "Site officiel",
@@ -2597,10 +2596,6 @@
      "summary": "",
      "lang": "en",
      "also": [
-      {
-       "source": "StorageReview.com",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5"
-      },
       {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
@@ -3131,7 +3126,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41556,
+    "stars": 41557,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3304,6 +3299,10 @@
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
       },
       {
+       "source": "NewsBreak: Local News & Alerts",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTBuRjlfekh4dEtpcW5sdzloS0NjclI1RHoxZVo5MF9hM1BJM3dmSFB0NENvS0RfTlVqY0t2UGdrWkwyUFctcTllZzdnUnBjOGlFWkxpT0pIcUFYLU1ETko5SU9RS21YcnZwNUtJZW1xRWpjY093dk80akFRcWFYcHM4VWZTX0NncTR5STBYeUZHeTY4NmIzVjIzcEJlWGRuU1VHbjZVeWtWSEg1T0p5eDBBaEFwdUN1eG1USThTcm1aZw?oc=5"
+      },
+      {
        "source": "TechSpot",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODREOXdRVTh1bjlyYllHRVVmRHp1UWc1WjFTd1JtdHBSQlMwcXUzd0tqb3hsdTRTWG91YWpLclJyWUFYTXEtbmZtM2tBaHZ0eGEtSkVabDhESnFqYVBhRnU2REx0elBObV94YWNnSjdHSTFpWU81TVJIQmpxOVRpOVNFZkt3OHJNQ3pMM3dJRTJoWXc?oc=5"
       },
@@ -3318,6 +3317,14 @@
       {
        "source": "Cyber Kendra",
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNWhVb2pYamcyMUZYZW5KSEdUbGtZOC1rSFFpN3hYSk9yajRpVF9XU2pVelg0MlVSOWNUOXg0dXU0WmNZWk5fcnM5bW5udzhpM1puVjN6VjIxQlVsSEdfQzBVb2pTQzh6dlpORElOSWJTRUpGMHdxWF96Tm9wSzAxTHk3NXpkb2M?oc=5"
+      },
+      {
+       "source": "Next.ink",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2Y1TmxlX3Y4SF9pV0NwOTVoaW1Za2p1ZUowMTdQSy1BVmpuUVpDUTJqUDY4TkU3Z3pmNmdPVFFOY0hmWlpNR1RXQ3hyRkVvVnhqdzFVX2diMFgyS0JIT3didEREY2hKaDFBeFFqa3V1UjVyRGNtVmVDb3pRLUhyc0FPanduZ0FsSDFOdU41UHVHb0tTVmU5cUticlplNXotcGFtV1VmaFp5WXN4M0dYRjE3NGpadFVERTMxVDBn?oc=5"
       },
       {
        "source": "KarloBag.eu",
@@ -3339,15 +3346,6 @@
      "new": false
     },
     {
-     "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
-     "date": "2026-12-16T14:34:26Z",
-     "source": "Next.ink",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "VirtualBox - Bientôt la fin ?",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vLXMycktidlg5NzJ1bzBGS1B3SlIyaEtOREw4NzAzVE9DOHlkNjVleTRWbmRMVmg5QkxnY0plTlp0bF8xTWl0SERhc3hzMkpyQnBOTHd4OHJEQQ?oc=5",
      "date": "2026-12-16T07:30:00Z",
@@ -3355,18 +3353,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "VirtualBox : bientôt la fin du célèbre logiciel de virtualisation ?",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oa0FvdGJnaFVuZ1BMRXVNaWIzeTFDRktDNkpCaFg0MFZPa3JRN3BGcGFuVnZXRHFsWnoyaDU3Nmlzczh0T3IyUFRqWGJscnVEdW82N3VXOExFd2RLNjk2TWM5ZVVxNHkx?oc=5",
-     "date": "2026-12-15T11:34:00Z",
-     "source": "JustGeek",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3554,8 +3543,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7951,
-    "pushed": "2026-12-23T23:34:13Z",
+    "stars": 7952,
+    "pushed": "2026-12-24T09:11:21Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3866,7 +3855,7 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
@@ -3963,7 +3952,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 96,
+  "news": 93,
   "new": 1,
   "releases_week": 7
  },
