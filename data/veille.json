@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-24T14:07:11Z",
+ "generated_at": "2026-12-24T14:37:15Z",
  "threats": {
   "posts": [
+   {
+    "title": "Darrois Villey Maillot Brochier",
+    "group": "anubis",
+    "date": "2026-12-24T15:20:44Z",
+    "country": null,
+    "sector": null,
+    "url": "http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/r/5ZqVBUTk0DJLJJMFJdc72SKkHHJRUqesnHMnOSZRP7CSL49HlZiXWjagTVmypO4iyxinwaWKWirxCPZGejLyjBiRG9TRFo0",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Event USA",
+    "group": "inc ransom",
+    "date": "2026-12-24T15:18:55Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/?id=60157c8a-f512-4029-9846-d01a0f9612c3",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "University Hospitals Health System",
     "group": "rhysida",
@@ -31,6 +51,17 @@
     "url": "https://www.ransomlook.io/group/abyss-data",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Community Resource Project",
+    "group": "abyss",
+    "date": "2026-12-24T10:27:59Z",
+    "country": null,
+    "sector": "Healthcare",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Q29tbXVuaXR5IFJlc291cmNlIFByb2plY3RAYWJ5c3M=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Company #10",
@@ -295,39 +326,6 @@
     "url": "https://www.ransomware.live/id/RVogUGF5IEJ1aWxkaW5nc0BwbGF5",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "CARSTAR",
-    "group": "play",
-    "date": "2026-12-23T20:29:48Z",
-    "country": "CA",
-    "sector": "Retail & E-Commerce",
-    "domain": "www.carstar.ca",
-    "url": "https://www.ransomware.live/id/Q0FSU1RBUkBwbGF5",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Pelayo Seguros",
-    "group": "TakeOver",
-    "date": "2026-12-23T20:18:26Z",
-    "country": "ES",
-    "sector": "Financial Services",
-    "domain": "pelayo.com",
-    "url": "https://www.ransomware.live/id/UGVsYXlvIFNlZ3Vyb3NAVGFrZU92ZXI=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "ATICO-Fakhreldin Group",
-    "group": "interlock",
-    "date": "2026-12-23T19:32:27Z",
-    "country": "JO",
-    "sector": "Other",
-    "domain": "atico-jo.com",
-    "url": "https://www.ransomware.live/id/QVRJQ08tRmFraHJlbGRpbiBHcm91cEBpbnRlcmxvY2s=",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 158,
@@ -340,7 +338,7 @@
    },
    {
     "name": "the gentlemen",
-    "count": 20
+    "count": 19
    },
    {
     "name": "everest",
@@ -416,6 +414,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "ANTAI : 2,7 millions de contraventions diffusées sur le darkweb",
+    "url": "https://www.cyberattaque.org/cyberattaque-antai-2-7-millions-de-contraventions-diffusees-sur-le-darkweb/",
+    "date": "2026-12-24T14:25:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le site officiel de paiement des amendes de l’État français, amendes.gouv.fr, est visé par une revendication de cyberattaque... L’article ANTAI : 2,7 millions de contraventions diffusées sur le darkweb est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Cyberattaque : le ministère de l’Intérieur coupe l’accès mobile aux emails de ses agents",
     "url": "https://www.cyberattaque.org/cyberattaque-le-ministere-de-linterieur-coupe-lacces-mobile-aux-emails-de-ses-agents/",
@@ -539,15 +546,6 @@
     "date": "2026-12-23T15:28:01Z",
     "source": "Cyberattaque.org",
     "summary": "Le secteur de l’équitation n’échappe pas à la vague de cyberattaques qui touche actuellement le commerce en ligne.... L’article Le spécialiste français de l’équitation Ohlala Sellerie confirme une fuite de données est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Reconnaissance: Hunting Targets with FOFA (Fingerprint of All)",
-    "url": "https://hackers-arise.com/reconnaissance-hunting-targets-with-fofa-fingerprint-of-all/",
-    "date": "2026-12-23T14:44:13Z",
-    "source": "Hackers-Arise",
-    "summary": "FOFA is a cyberspace search engine. It works much like Shodan: its scanners continuously probe public IP addresses and domains, fingerprint products, and present the data in a searchable format The post Reconnaissance:…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -904,7 +902,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24308,
-    "pushed": "2026-12-24T13:21:02Z",
+    "pushed": "2026-12-24T14:20:55Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1251,7 +1249,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191266,
+    "stars": 191268,
     "pushed": "2026-12-24T04:44:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1358,8 +1356,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157467,
-    "pushed": "2026-12-24T14:04:17Z",
+    "stars": 157468,
+    "pushed": "2026-12-24T14:33:33Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1775,12 +1773,18 @@
      "new": false
     },
     {
-     "title": "FritzOS 8.55 fixes critical Linux kernel vulnerability",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5",
+     "title": "FritzOS 8.55 corrige une faille critique du noyau Linux",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTHBGVHVCWWVQbnR0NmJ0SkF0U2dURGZGNHJGMVNvRHdCLWZJaHZRU2JTejJMUFNUSXNmWFduNXE4RE5Ccm0xZEx2emVTcEhvVkM1YmtNLWVsR1hVY2RMZEhxVC1mcHZMN3JpOWVBSEprMG53TU84c0plM1hPVDR6QVFjbUdfRHNPaGtFdGNtZlREcDl5OEhrMVVHSVFHLU9UVG5KTmJ6dDlaZnlvYTVvbVNGT3Z4UXNBZmZkX1RuQQ?oc=5",
      "date": "2026-12-18T03:22:40Z",
      "source": "KarloBag.eu",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2004,6 +2008,10 @@
      "summary": "",
      "lang": "en",
      "also": [
+      {
+       "source": "Foro3D",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUJGaV9DRGo1dl9sU01CNFJ3dUIzcWVhSGI3SzFERm5TSHB0RUwzZDVjX0FYMjdrMnJjZlZoTC1UdzB0MWc4TEpTZHBDeHFENFhWSUVsQlNDeF8zUGhiQ1ZGRGRaYWlEbktMR194WHpoNjktM1ZHWmZsVU1UV295ZmFWSFlTekc3THdjODZROUd6YUJEX2ZaOXNLRTZhQ0ZfczNwV09KaVVBR2RPTzVnXw?oc=5"
+      },
       {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUpqZFlNZGRaSlR3N3RycFdKZ3FMVlFJcVJmQTMzdHdHcU1LR2o4X3NoQ3RkZTQ3WjFLVW04MUgwNzg0bmowamxIcWtuSkxJREJBak9GTlRBNDNiOEZTR2taUkdiVjRocGdXX1BLTEp2N24ycEQzWkJGWWtUcWg0dUtmSU5ncGc0R2xmdk1TSkI3enpfdENVaWZkY0JITzdhSmtz?oc=5"
@@ -3157,7 +3165,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41572,
+    "stars": 41573,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3699,7 +3707,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5105,
+    "stars": 5106,
     "pushed": "2026-12-23T04:25:14Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3765,6 +3773,15 @@
    "repo_meta": null,
    "releases": [],
    "news": [
+    {
+     "title": "Decky Loader 4.0.0 : le cadeau de décembre pour les bidouilleurs du Steam Frame",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2lTUEJ3eXl5cENjVDlXV0YtWlM2V2NnYlA3dUtpbl9GUWsyWm14dE1NQUVzOUxRQUh6bTFTNjFsNUhFUnFUcm5lQ0l0SElrTUlGamY4N2NjNDVGb0cybU5mdUVyZmc3THpEOXpldzV5R3BIZC1qeV9IWlBjWEx3cGNrQlJFX1I0UHFBaXRXSnFrY0ZUWC1VUzRsbGlUWjRjWVAyWU1KcjVVVUx2X3UtWmF3?oc=5",
+     "date": "2026-12-21T08:35:00Z",
+     "source": "realite-virtuelle.com",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
     {
      "title": "Une mise à jour du Steam Deck corrige une limitation frustrante du mode hors ligne qui remontait à 2022",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOVRGVEpQdlY4d0Z6R3lEUm1aRWtaSmczYTcwb201WUtubU5SQkJQRUdhN29zS0VxbVlrMmdlT2txTTVlV2kyR1FwOEdseXZpMWtZczhnc0xqbkNYZWUzMEVvRkZJbU01elhPazJxY3VHdFdmLVVtX1NfaTNuN0VnYXhnTVMzVG5qT2FZY2tTRjR3anM0aE1vT2h3aTNVMllUaWs4TXljaFpPdHJEcE1wd0VYTmhnS0pubGxNNnNSbmREUUJnOU1FT0x3X3dJTGRnSnIwSmhxVEwxOGltWFZSUE9B?oc=5",
@@ -3837,40 +3854,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Minecraft Dungeons II obtient la certification Steam Deck Verified après une mise à jour majeure et le lancement d’un DLC",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNVJ0ZGtqSHB2Z3J5dWljMFAya2JPSGlINkZIRGFMZXR1NWNoT1o1bEhza3hOajRCNUdZbzVzeUNvVGdPakg3ME9NTlQzTXZSaE5HVG9vSTd4QWlJTDhyM3hySmZEVjlLYTYyLWtYNUlISlB0cWhVaG5jcVBmaUNTLUx5SThBYUtFT3FUcGxXV0dTTl9MQTRaSGdaSVAtOUhCcFd3R0VNam03ZnA1S2ozOFpFTEVjajZSZUpZbzRDQ1NnelFqUGp0U2o5Qkk4WVMtblF1OFlBWEpMX2NHWngxSU84ZUZzUE1O?oc=5",
-     "date": "2026-12-01T08:00:00Z",
-     "source": "news.lavx.hu",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "games.gg",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMDJwc0pVa04zYU93MXlUZ2FqenNkdUw2RlE5N3VJY0JkYUktd3RNMlRGQi12UnptTWdhN2tfZk1CbnJFQkhKTW1zR19tVGVENWFMWmZ1S2ZQUXFyWGtudnVucVRCc08zczZRRHB6Q1ZZRF9pTEM5Z2NsWWJ6SEVtSVN6Y2dCSkhBLUpGVjI5MHJDallVbmZ0eVZSbm1yQkdwOWtuXw?oc=5"
-      },
-      {
-       "source": "mobidevices.com",
-       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
-      },
-      {
-       "source": "Always For Keyboard",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEE4ZXhvcmpCZFVHeF9XcUl5R0hLSHhOd3lCaFdkRmk2VW1vZFNkSmJLeERlbkhaaHpKczN6QVBuWEFTT0FRbmpUeE85TXd5dndOcjE5Q0lYVEVsX2d3RHEwM3FBa0cxRU1YUjVtM19KSjhxTkJLUWRPMFRaNU84R0dhMUhMRkk?oc=5"
-      },
-      {
-       "source": "Martin Cid Magazine",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0JCNmpIS2dmWFVYMjVtaFhWdGMtcldfWm1JYjgySl9hWmlpeTU0NVRUYXVSZDN3U0w1cmpOcl9PZ2NwRjVSWUNxNV9Ib3dlb29NbzNMbktIYVBqdlZkN21Kdi1hNmlDOGZBRUM2dkJKVlZ4M3pYRUV2azYyYUFHWFNlQXNtcmYtNktWc25YeFQtUFJHdFpmajFmeDV5NDlyVlpqZ1laM1JYdzZLaTNUQWxR?oc=5"
-      },
-      {
-       "source": "Notebookcheck.fr",
-       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNUhOX0ZCNTdhSzF4clpxMFVkRWo5Ul9yenZpN1hCei1udk9LWlJfOG9OLXZyOFZmclE4TWJZQ0V5T3hoWVM3S3ZuaVJteEg5QVJqc0tpc0NodWFodnpMVm02MVRSbEJac1hOellvaGNkdG1aUlgzcWhfYXNPSWNzWDN2Nm9jTTJaZ3M3YTNScHRjVWd0YkRlLW9UT21fZTIzUkxrVzIwaU9sVVlEWld3VWpmc2NhelNtTXk1MVo1QUJFR19uYVVfUXFfN0V3ZE9rQVVEbGliNnp0YlZ0UnBnVWhEVFNIZ0tNSUZTenVwc1N5Rklndml4bjZKS09xOG8?oc=5"
-      }
-     ],
-     "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
