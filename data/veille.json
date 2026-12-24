@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:37:14Z",
+ "generated_at": "2026-12-24T02:07:12Z",
  "threats": {
   "posts": [
    {
@@ -125,12 +125,13 @@
    {
     "title": "Detego Global",
     "group": "metaencryptor",
-    "date": "2026-12-23T22:20:05Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/company/Detego%20Global",
+    "date": "2026-12-23T21:42:13Z",
+    "country": "GB",
+    "sector": "Government & Defense",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/RGV0ZWdvIEdsb2JhbEBtZXRhZW5jcnlwdG9y",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Audio-Digest Foundation",
@@ -314,9 +315,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 174,
+  "week_total": 173,
   "week_capped": true,
-  "sample": 174,
+  "sample": 173,
   "groups": [
    {
     "name": "the gentlemen",
@@ -343,11 +344,11 @@
     "count": 7
    },
    {
-    "name": "2027 dataleaks",
-    "count": 7
+    "name": "global secret group",
+    "count": 6
    },
    {
-    "name": "global secret group",
+    "name": "2027 dataleaks",
     "count": 6
    }
   ],
@@ -887,7 +888,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24285,
+    "stars": 24286,
     "pushed": "2026-12-24T01:20:57Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1234,7 +1235,7 @@
    "repo": "ollama/ollama",
    "repo_meta": {
     "stars": 191218,
-    "pushed": "2026-12-24T01:23:24Z",
+    "pushed": "2026-12-24T01:42:08Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1267,15 +1268,6 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
      "date": "2026-12-18T07:47:14Z",
      "source": "Pasquale Pillitteri",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
-     "date": "2026-12-10T18:50:37Z",
-     "source": "news.lavx.hu",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -1329,7 +1321,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -1358,7 +1350,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157459,
+    "stars": 157460,
     "pushed": "2026-12-24T00:22:36Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1501,7 +1493,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72468,
+    "stars": 72469,
     "pushed": "2026-12-23T17:45:29Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1749,10 +1741,6 @@
       {
        "source": "Dosya Haber",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHNIcVE5UDMxNVBib1dSUjA0VS1nbDcwVUwzdWRFakVVZV9KWktEck1RMWgzY3lGVmNPcjg0c05sOTZMQ2c2MDJXSGFfc1I3dWFCaEZURnUwblg3R2d2RjJuVzZqVEViMUY0RElsV1E0bVhKUnA5dEREOU9JZEp6TFpFTDBWNkdvNVJuQnoxU0JVRnVrNWk2UGQ2NmRadHNOWHZZ?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnVKSlp6aldYeUdLdS1mMGhoUjlhUjVJM21fdkdVbm00UVNiUTdNeC1pVWZJeFhXVU1xcGRBczFQR0JadEhJckhSQVY3SEQzQXFKR0E1bGRHT3FFdFlKNkFJNDdWRjFIR0NiNWt5cVBubnh2MTRkaDlBVzJjQ2owbXp0c0VValdX?oc=5"
       },
       {
        "source": "Adafruit",
@@ -2010,10 +1998,6 @@
      "summary": "",
      "lang": "en",
      "also": [
-      {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUJGaV9DRGo1dl9sU01CNFJ3dUIzcWVhSGI3SzFERm5TSHB0RUwzZDVjX0FYMjdrMnJjZlZoTC1UdzB0MWc4TEpTZHBDeHFENFhWSUVsQlNDeF8zUGhiQ1ZGRGRaYWlEbktMR194WHpoNjktM1ZHWmZsVU1UV295ZmFWSFlTekc3THdjODZROUd6YUJEX2ZaOXNLRTZhQ0ZfczNwV09KaVVBR2RPTzVnXw?oc=5"
-      },
       {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUpqZFlNZGRaSlR3N3RycFdKZ3FMVlFJcVJmQTMzdHdHcU1LR2o4X3NoQ3RkZTQ3WjFLVW04MUgwNzg0bmowamxIcWtuSkxJREJBak9GTlRBNDNiOEZTR2taUkdiVjRocGdXX1BLTEp2N24ycEQzWkJGWWtUcWg0dUtmSU5ncGc0R2xmdk1TSkI3enpfdENVaWZkY0JITzdhSmtz?oc=5"
@@ -3135,7 +3119,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41518,
+    "stars": 41519,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3324,14 +3308,6 @@
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNWhVb2pYamcyMUZYZW5KSEdUbGtZOC1rSFFpN3hYSk9yajRpVF9XU2pVelg0MlVSOWNUOXg0dXU0WmNZWk5fcnM5bW5udzhpM1puVjN6VjIxQlVsSEdfQzBVb2pTQzh6dlpORElOSWJTRUpGMHdxWF96Tm9wSzAxTHk3NXpkb2M?oc=5"
       },
       {
-       "source": "Next.ink",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2Y1TmxlX3Y4SF9pV0NwOTVoaW1Za2p1ZUowMTdQSy1BVmpuUVpDUTJqUDY4TkU3Z3pmNmdPVFFOY0hmWlpNR1RXQ3hyRkVvVnhqdzFVX2diMFgyS0JIT3didEREY2hKaDFBeFFqa3V1UjVyRGNtVmVDb3pRLUhyc0FPanduZ0FsSDFOdU41UHVHb0tTVmU5cUticlplNXotcGFtV1VmaFp5WXN4M0dYRjE3NGpadFVERTMxVDBn?oc=5"
-      },
-      {
        "source": "KarloBag.eu",
        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpHdlRSZEt5d3BWQnotelhTVlgtcG5tcThxbm5IaTlwaHNMQWZYeHgyZDBwd1hNV0JFWFhvbjN5VHV0WVZVNjhic1RLZ2xMclAzQkhvdkdFOWZpRE9tZXlPWldNaHhNdzA4OWozVFBZMEJDa3FmcDhIR0tPMGNTV2I0OEVFLUUwM1g4dGRnUjRqWkh1SkJGWjMyejNoYWlmSHN0T091X0I3TVZTZkRBbExOOFViQmw3NlVBQw?oc=5"
       },
@@ -3351,6 +3327,15 @@
      "new": false
     },
     {
+     "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
+     "date": "2026-12-16T14:34:26Z",
+     "source": "Next.ink",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "VirtualBox - Bientôt la fin ?",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vLXMycktidlg5NzJ1bzBGS1B3SlIyaEtOREw4NzAzVE9DOHlkNjVleTRWbmRMVmg5QkxnY0plTlp0bF8xTWl0SERhc3hzMkpyQnBOTHd4OHJEQQ?oc=5",
      "date": "2026-12-16T07:30:00Z",
@@ -3358,9 +3343,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "VirtualBox : bientôt la fin du célèbre logiciel de virtualisation ?",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oa0FvdGJnaFVuZ1BMRXVNaWIzeTFDRktDNkpCaFg0MFZPa3JRN3BGcGFuVnZXRHFsWnoyaDU3Nmlzczh0T3IyUFRqWGJscnVEdW82N3VXOExFd2RLNjk2TWM5ZVVxNHkx?oc=5",
+     "date": "2026-12-15T11:34:00Z",
+     "source": "JustGeek",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -3442,7 +3436,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24582,
+    "stars": 24583,
     "pushed": "2026-12-24T00:04:02Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3935,7 +3929,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 96,
+  "news": 97,
   "new": 0,
   "releases_week": 7
  },
