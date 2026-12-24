@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T05:07:14Z",
+ "generated_at": "2026-12-24T05:37:16Z",
  "threats": {
   "posts": [
    {
@@ -404,6 +404,15 @@
   ],
   "news": [
    {
+    "title": "Cyberattaque contre la MGEN : les données sensibles de ses adhérents compromises",
+    "url": "https://www.cyberattaque.org/cyberattaque-contre-la-mgen-les-donnees-sensibles-de-ses-adherents-compromises/",
+    "date": "2026-12-24T05:33:33Z",
+    "source": "Cyberattaque.org",
+    "summary": "La Mutuelle générale de l’Éducation nationale (MGEN), première mutuelle des agents du service public en France, informe ses... L’article Cyberattaque contre la MGEN : les données sensibles de ses adhérents compromises…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Cyberattaque chez Eudonet : les annuaires des grandes écoles ciblés",
     "url": "https://www.cyberattaque.org/cyberattaque-chez-eudonet-les-annuaires-des-grandes-ecoles-cibles/",
     "date": "2026-12-23T22:28:12Z",
@@ -526,15 +535,6 @@
     "date": "2026-12-23T00:00:00Z",
     "source": "CERT-FR",
     "summary": "Une vulnérabilité a été découverte dans Evidian Web Access Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
-    "date": "2026-12-23T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans MongoDB Ops Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -891,7 +891,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24291,
-    "pushed": "2026-12-24T04:22:59Z",
+    "pushed": "2026-12-24T05:21:44Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1236,7 +1236,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191228,
+    "stars": 191229,
     "pushed": "2026-12-24T04:44:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1352,7 +1352,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157464,
+    "stars": 157463,
     "pushed": "2026-12-24T02:46:45Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1495,7 +1495,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72468,
+    "stars": 72469,
     "pushed": "2026-12-23T17:45:29Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1844,7 +1844,7 @@
      "new": false
     }
    ],
-   "news_count": 24,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -2378,6 +2378,15 @@
      "new": false
     },
     {
+     "title": "Kali Linux 2026.1: BackTrack Mode & MetasploitMCP Update",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15RzZ0VDRHNUJvX0ZBMF9OTm5DYXhlakRFQkFZOWZBc1hwUVhpSEdRTkxMamhuaEZJUDExRVpRNnFNZHpIVG01aHhVdnVFOVJrT2pidDZZWkNpOUpVNEtxYWQ1ek5zbUo5N25sSHhqUnZaSFFCRUVN0gF3QVVfeXFMTXlHNnRUNEc1Qm9fRkEwX05ObkNheGVqREVCQVk5ZkFzWHBRWGlIR1FOTExqaG5oRklQMTFFWlE2cU1kekhUbTVoeFV2dUU5UmtPamJ0NllaQ2k5SlU0S3FhZDV6TnNtSjk3bmxIeGpSdlpIUUJFRU0?oc=5",
+     "date": "2026-12-18T16:32:41Z",
+     "source": "The Cyber Express",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
      "date": "2026-12-06T08:00:00Z",
@@ -2396,7 +2405,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -2682,9 +2691,9 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbXJ1XzNhbjhJV2kzWlN5U05kS0F6RHJsRFZaS184d2E3WE1BLWtYY0JzbHdjbHI2UTNTZVJDZEw1NzlIbG02X0ljSHhrd3daa3NMYUZNVUdNVE5uLXU4TE1VYnp1by01R1l4REVFYTU1S01HNHRWanhzOWxJWnc5YlJmRUJvYTV5anI0N29uMllhejFQZEhIS2ZwTVllY2lmMWtWNGo0SndURGdyVHV3d2EzRU05NWdSMV9RWGpiUmZBMUszMlZ5V0RfQUhxY0M0NmsxeTA4VEpIY2tfdWpXZ0VvNUpOblk?oc=5",
-     "date": "2026-12-09T08:00:00Z",
-     "source": "Akron Beacon Journal",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc1lFaTVjbzBicEE2TXRHVXpfSXRCb1Z4c1I0MGxFV25xbHkycmE3V1NWN3Y2MEJ4Z1FNaU5fN0RvNTBncnYtSnFQYWpuWFBnSjdSbE9sWTJVc25aYXJYLTBIY25oVlNqNUlnVHRTUk1LMDhfVGNZOUlzc3JNZDgtcTd4RTFoVUhyaEMwRW9LSXZSOEZwSXhaRXI1TXlRZVZ3b05ReXo2NFpKTmhCTXYwWVpaUUMtWnR2R0xpWEg2d3BLMjhKa3NMd1hJSFVNaDJPa2dpT1oxMWllNmhULVF4TW9zSExZR195eUNVRzhB?oc=5",
+     "date": "2026-12-09T18:02:42Z",
+     "source": "MetroWest Daily News",
      "summary": "",
      "lang": "en",
      "new": false
@@ -3053,7 +3062,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47287,
+    "stars": 47288,
     "pushed": "2026-12-24T04:37:17Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3123,7 +3132,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41537,
+    "stars": 41539,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3346,18 +3355,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "VirtualBox : bientôt la fin du célèbre logiciel de virtualisation ?",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oa0FvdGJnaFVuZ1BMRXVNaWIzeTFDRktDNkpCaFg0MFZPa3JRN3BGcGFuVnZXRHFsWnoyaDU3Nmlzczh0T3IyUFRqWGJscnVEdW82N3VXOExFd2RLNjk2TWM5ZVVxNHkx?oc=5",
-     "date": "2026-12-15T11:34:00Z",
-     "source": "JustGeek",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3439,7 +3439,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24582,
+    "stars": 24583,
     "pushed": "2026-12-24T04:04:17Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3674,7 +3674,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5100,
+    "stars": 5101,
     "pushed": "2026-12-23T04:25:14Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3758,10 +3758,6 @@
      "lang": "fr",
      "also": [
       {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNFVDcTFrdDl2U0FPb2ZBalNlamQ3WjRRd2J4clBGMWZMeEdISVZXYUxQZXNBeS13c0NpRlphYXh5a3JERFlQMUE0UUxnQVNSQlgzVnB6SWdCX0hIN2dJVkJmN1JQdTQ5ems1VmNMbmd5VEtQR3J1VFozYldfUmFCVWRFM0ctUDkwc3NVcER1bHFTTHlIYmtKNTZEdUF1RzVoUFRub1NSZE1lQm81TkdMYjFsSkc2YUlBaGFzdnBhYkFacmc?oc=5"
-      },
-      {
        "source": "KarloBag.eu",
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGlwb0hJN2lVWVZjX3c0OVFfaWJhZDNTN0hITkRxSGs4ZWtBVHpXaDJ6bjVUdTJTb3pTeERZNHZaRHBtczBaZEdhYThmZHduTjZZVHRtX0gxckQwOHFrN0dtYUNZRnpib2pGVjVudVhUNWdDZHNONlFHdVE4RWlZejNnWnVoR1JtbFBvQUZNX0JyczF3bkFxaV83ajdBRFFwRTFRdnRJd1BOdkJrV0ozX3FKanN2YURxMzdpcW0xNA?oc=5"
       },
@@ -3774,16 +3770,8 @@
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oY1JsdEcyaGFtb1IteVgyeEhxYjE3bUtKWldBU3hnYnUyMnV3azFhbXpSZm84M2pPbVpvejlnUFY1dVVTNENRdkFNaWd2ODBaWUtGUU13aWxZcWs2bVBFYW5lTVBqc1RjUzdYUFRwaG5jMkZhbUE?oc=5"
       },
       {
-       "source": "realite-virtuelle.com",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2JyM2dHSDV2T2pMMXlMcldSOVlsMUlQZm1la2N0SG5KMnlmQWNJZFpNQ2R5WWMxdE9fZkoxb2JOeGlZdkZkT0FyMVJLdWRXaE1xbjlzVm1vai1CQk5KQ1BONGhnNGxkYXBuN2d1enVYa05KTmdNcll5cnhfbHhUeldFa2pSTkVrdWF0RTFMRElpODhFOExDZTdqaDR1RjZhM3daNmtkZ1lqaEdQUWdzR3Y3bFY?oc=5"
-      },
-      {
        "source": "pro-gamer.fr",
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rQTAtSUVoSDdLbWN6ay13dHltS1NKXzhmcGhrUm9CTE9hN3hNbVZZbFVpWk5aV29wNEl4bU1UWHJ3b1RkSHlLcXZpLURIc2dGS1dsY0V6X2ZldUxZbDBnOVNaM1ZLOTls?oc=5"
-      },
-      {
-       "source": "jeu.video",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UQ0RiZ1d4MEJOdjRpQmx6TVdqOEdIRjE3U0xhZTlGdnUtZnNVVTNsMzlYLUN5aVV6UkJCWmNoSVdoY2Jxd2Vsd2JrdEpYbk1SODJyT0hrQlM3Qmx6QkFmUFpZUlVORTRYcVE?oc=5"
       }
      ],
      "new": false
@@ -3835,7 +3823,7 @@
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -3875,7 +3863,7 @@
    "category": "Réseau & sécurité",
    "repo": "apache/guacamole-server",
    "repo_meta": {
-    "stars": 4090,
+    "stars": 4091,
     "pushed": "2026-12-15T17:31:54Z",
     "url": "https://github.com/apache/guacamole-server",
     "description": "The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support."
