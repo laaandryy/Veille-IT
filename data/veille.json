@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:07:18Z",
+ "generated_at": "2026-12-24T21:37:15Z",
  "threats": {
   "posts": [
    {
@@ -9,16 +9,6 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/site/blog?uuid=9333fd31-6a59-42fe-8ee1-0f8bd61e0873",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Conduent Incorporated",
-    "group": "falcon",
-    "date": "2026-12-24T20:20:09Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/falcon",
     "france": false,
     "source": "RansomLook"
    },
@@ -91,6 +81,17 @@
     "url": "https://www.ransomlook.io/place/o1rqufbxfvpgbvfu/",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Conduent Incorporated",
+    "group": "Falcon",
+    "date": "2026-12-24T17:22:03Z",
+    "country": "US",
+    "sector": "Professional Services",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Q29uZHVlbnQgSW5jb3Jwb3JhdGVkQEZhbGNvbg==",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "R...",
@@ -315,9 +316,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 158,
+  "week_total": 157,
   "week_capped": true,
-  "sample": 158,
+  "sample": 157,
   "groups": [
    {
     "name": "n0n",
@@ -889,7 +890,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24314,
-    "pushed": "2026-12-24T20:21:19Z",
+    "pushed": "2026-12-24T21:20:59Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1232,8 +1233,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191288,
-    "pushed": "2026-12-24T21:07:21Z",
+    "stars": 191289,
+    "pushed": "2026-12-24T21:35:54Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1339,8 +1340,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157473,
-    "pushed": "2026-12-24T18:56:28Z",
+    "stars": 157472,
+    "pushed": "2026-12-24T21:20:31Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1712,17 +1713,16 @@
      "new": false
     },
     {
-     "title": "Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !",
-     "url": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/",
-     "date": "2026-12-21T21:19:00Z",
-     "source": "IT-Connect",
-     "summary": "Linux 7.4 est disponible : le pilote Binder d'Android passe entièrement à Rust, ext4 accélère et Hyper-V 2012 est abandonné. Voici l'essentiel. Le post Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012……",
-     "reference": true,
-     "ref_kind": "it",
+     "title": "Linux 7.3 Officially Confirmed as the 2026 LTS Kernel",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMUptTXJIQkZZWU9oZlNiLWFydFhYRTE1a0JpR3c4cm1fVU1oVFptM0tKd0ZuUHQyWjdFUFk2RTBFRTBRMUJ6bUFSM3JKc2ZvVkR6a1F2VHlDQUtuaGw0bnNGUEl5anIzVUgyX3k0R3NsV1hqYjl6V0pKQXJmdjNDbQ?oc=5",
+     "date": "2026-12-22T19:38:39Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
      "also": [
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMUptTXJIQkZZWU9oZlNiLWFydFhYRTE1a0JpR3c4cm1fVU1oVFptM0tKd0ZuUHQyWjdFUFk2RTBFRTBRMUJ6bUFSM3JKc2ZvVkR6a1F2VHlDQUtuaGw0bnNGUEl5anIzVUgyX3k0R3NsV1hqYjl6V0pKQXJmdjNDbQ?oc=5"
+       "source": "IT-Connect",
+       "url": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/"
       },
       {
        "source": "9to5Linux",
@@ -1753,7 +1753,7 @@
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
       }
      ],
-     "new": false
+     "new": true
     },
     {
      "title": "FritzOS 8.55 fixes critical Linux kernel vulnerability",
@@ -1832,7 +1832,7 @@
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [
     {
      "status": "cna",
@@ -2124,8 +2124,40 @@
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTZ5WTVienpFN0xKLVRXOFhzc3Z1MTBudE13a1pya2RxOGNlVnozY1pLaGdrcGRLc29FU0pULW1SQlFyZ1pxMkFIRmozbDhVMHdOOU1Sb0JOdVlsdUkzak1Pd01ESVY0TkcwWGxtTk9CZUM2SmZGRkMxVzd1aHB6RWJwWGNtM2PSAYwBQVVfeXFMTm5lX0Q4QjRjVWUyTjg1ZFJsRzg3RThidnRyMVFxNHh5Q3ZZVVg4TVBwU2tXTm04d2JtZXZ6WDR5aWpGMF8ySlNlY19fYXRyVTNUTDVhLUdLOXI4SWJ5ckVDdjA4Nko5b2w5cWFRODQ5RmdlZ0xCQmh3aWg3cmYzY1RVdTM0dEQySm1sX3A?oc=5"
       },
       {
+       "source": "Next.ink",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeW1uSXBBYlRIRXZXclplVXVPVU54d0x2ZWVZTzJjV3ZXMHVuYktKMGxVTVJOWlBhNVdOM2FOX2ZNNGJpVkx4dng2MGZieVpfakxxOW9aVXFmbi1yd0I0R0h0S1hkMENXWWIxR0Q0ZDB4QjJteVNPa1NObTlFelFWenFUYmFLYU9WVzZqQlYwbWdwd1BoemlJNUtzOGNxOWFr?oc=5"
+      },
+      {
+       "source": "Windows Forum",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOS3JCdjdFZUlqbXJ2WjA1TzlocnBrYUtTTGNGZzJzUXp1WW9KY2UxaFRjS3JSWV9USktoYWRtOFQ2YnFGWG05VVlIYWdJOTk2MEVWYWlEbUlPMkZPY1BxUWJGWHdCVGJTYzJDeTl0SEVDRnZTai1BYjJxdDNJNk1uQUNtbndBdEc2SUVYMHh2SkJGRG9fNllMcEdsbWdka1J6eFNGU3FfZVBVS0luN0dfWENLcVB5ZlVyUkpPRkdYbXpzV1hFamI3a19tNV9RZnk3Y1FUa3hINFpDZw?oc=5"
+      },
+      {
+       "source": "OMG! Ubuntu",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56NGs4cTlEWWlmWHJYMlM4c3R0aVlQc3gxZW9pa2pHMDZaZFJ4UGdFUlNVZ1hOV01QNGMtWEdrOGdCRVVnQXlMM0tmWFpjSmFlSzc5NWozSFdHUGxydDdNNHVic0ZfMTZiZFEteXE2TUlUSncyOTJfSDZ30gF_QVVfeXFMT202bFpHa1JFM1ZfSk11TlJXeG5jTTlqTDBsaFdUbzVxVkFGWHcyb09UdHlOQTlPMnV4M3JLdWR2TEFoczduU1NCeU1EMy1ETkl4VjRSeEc0TWM1QTVZb01LR05oTlVYNnk2YjROZ3htOWx1UXhkTU1oX0hDejhhTQ?oc=5"
+      },
+      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fcEhRZDhCdlVUeGZZUFBiRVBoR19hZXJ2VHdVY2JQVl9SOXlOSlVPdmlMTU0xQy1Md3BOQzV2QlRlUDNiWTJtTkJKNGJVN3JLa2F4ekEyZ2w5eGswTGxSbHZ5T3VpX28x?oc=5"
+      },
+      {
+       "source": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUURycFFnQlJoVlJzS0tpVVJTQUcycEpjZEpLb2FEclFWUHRHLU8yNDVLN2hYYmlFRzBIdHVkR09KVnpGYjNESmhqR3prcmxxOGV1QWdMc1FjU2pjNWZodVV2WEpTMkhQdDNOZ3FZYXhRMWIxblppb3lCY1ZJNWdGeHltd0hycUQ3XzlqZjNOVzhISHpWME5XTzdtQ0RkYmZxRWRta1JyOA?oc=5"
+      },
+      {
+       "source": "Notebookcheck",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkxxeE5VVl9ucFdjX3o0MnRGXzgybE80ZER0UGd4Ylp1WHR4VW9pT1J5ZGdyNkJTNk56RUJrdENSa28tdVA4dXh5Q0paeDdPQVNMUjI3OVkwcmpMSFJKaG5QbmhVYkJvOGh3cjhFZTA3ekVYdDcwRU9PSDVrNnNTUjd1VHZPQXdhcjlaalk4ZXVXb2o3NU9uSWp6YnVnaGszVmc?oc=5"
+      },
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkdYV3NIWWtsbW04QnNKOWNXaEJxT0NRZ2MxZXFPc2xkelJvN0JqRDRReHdNa1hGTExxU3ExdlB0UG5qMk5UMjF3TUFBMjZpQVhnVjhNY3o5OU9aY0hKSTVKaHVhaGNpSzRDZDZxNUlCMXNTTDcwTV9kOFAtODdfd1VOMkVueGdfU2c?oc=5"
       }
      ],
      "new": false
@@ -2150,7 +2182,7 @@
      "new": false
     }
    ],
-   "news_count": 35,
+   "news_count": 33,
    "links": [
     {
      "label": "Site officiel",
@@ -3343,20 +3375,12 @@
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNWhVb2pYamcyMUZYZW5KSEdUbGtZOC1rSFFpN3hYSk9yajRpVF9XU2pVelg0MlVSOWNUOXg0dXU0WmNZWk5fcnM5bW5udzhpM1puVjN6VjIxQlVsSEdfQzBVb2pTQzh6dlpORElOSWJTRUpGMHdxWF96Tm9wSzAxTHk3NXpkb2M?oc=5"
       },
       {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpHdlRSZEt5d3BWQnotelhTVlgtcG5tcThxbm5IaTlwaHNMQWZYeHgyZDBwd1hNV0JFWFhvbjN5VHV0WVZVNjhic1RLZ2xMclAzQkhvdkdFOWZpRE9tZXlPWldNaHhNdzA4OWozVFBZMEJDa3FmcDhIR0tPMGNTV2I0OEVFLUUwM1g4dGRnUjRqWkh1SkJGWjMyejNoYWlmSHN0T091X0I3TVZTZkRBbExOOFViQmw3NlVBQw?oc=5"
-      },
-      {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBScnU0Yk5MT3NXdFdDem9FVlVMM0pyeHFmWnFHMWNaZjZWcHMwNnZIa192WkRFNk1aRTRxcVNuMm9MNDhBRkFnTjNzYTlXSEdjRkJzTzEtYmx5MW9kNEFtY1B1QWluZw?oc=5"
       },
       {
        "source": "MLQ.ai",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMVgxQVR2ek9HRndXNXJNaWZELWZYUzdxOTdCS3JtZV9DMWNXcVF1eEdUMk0zbmItNi02YmVHenp5MnJQakRDV1VFUHBMQnZVZWFnYUxuTVVwSDNfN3FZNUNvZnlnT3FEdFZTYlhkU1FBVVRFV1oyekRKR21UZUJjOXgzS0J3SG9INWRaWDhvRzM0dEk?oc=5"
-      },
-      {
-       "source": "Hardware Busters",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS0NYQXVjd2hLdlM2VVllaWRNWTViTWZiUHdRMzRGS1UtVGFwSEFKd0l2RW5VQXhrbzNWQ2xZY1pxYWJzV1ZzZFZsYW1FSGNWYV9zRkpWZ2NZSWZuTUN5V0prTXZDSkwwSGN5cWFJR3BXSjMyb3RieUd4Qm5XSjQ4YVpUTmllMDdTTmVrUDA1S1JYWHVucU5DX09ZU2o1OEZ2ckdwYmlaMWhCWFRmUWJwelFVMA?oc=5"
       },
       {
        "source": "Phoronix",
@@ -3572,7 +3596,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7958,
+    "stars": 7959,
     "pushed": "2026-12-24T20:24:18Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3768,15 +3792,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Decky Loader 4.0.0 : le cadeau de décembre pour les bidouilleurs du Steam Frame",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ2lTUEJ3eXl5cENjVDlXV0YtWlM2V2NnYlA3dUtpbl9GUWsyWm14dE1NQUVzOUxRQUh6bTFTNjFsNUhFUnFUcm5lQ0l0SElrTUlGamY4N2NjNDVGb0cybU5mdUVyZmc3THpEOXpldzV5R3BIZC1qeV9IWlBjWEx3cGNrQlJFX1I0UHFBaXRXSnFrY0ZUWC1VUzRsbGlUWjRjWVAyWU1KcjVVVUx2X3UtWmF3?oc=5",
-     "date": "2026-12-21T08:35:00Z",
-     "source": "realite-virtuelle.com",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Une mise à jour du Steam Deck corrige une limitation frustrante du mode hors ligne qui remontait à 2022",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOVRGVEpQdlY4d0Z6R3lEUm1aRWtaSmczYTcwb201WUtubU5SQkJQRUdhN29zS0VxbVlrMmdlT2txTTVlV2kyR1FwOEdseXZpMWtZczhnc0xqbkNYZWUzMEVvRkZJbU01elhPazJxY3VHdFdmLVVtX1NfaTNuN0VnYXhnTVMzVG5qT2FZY2tTRjR3anM0aE1vT2h3aTNVMllUaWs4TXljaFpPdHJEcE1wd0VYTmhnS0pubGxNNnNSbmREUUJnOU1FT0x3X3dJTGRnSnIwSmhxVEwxOGltWFZSUE9B?oc=5",
      "date": "2026-12-17T13:27:00Z",
@@ -3848,9 +3863,40 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Minecraft Dungeons II obtient la certification Steam Deck Verified après une mise à jour majeure et le lancement d’un DLC",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNVJ0ZGtqSHB2Z3J5dWljMFAya2JPSGlINkZIRGFMZXR1NWNoT1o1bEhza3hOajRCNUdZbzVzeUNvVGdPakg3ME9NTlQzTXZSaE5HVG9vSTd4QWlJTDhyM3hySmZEVjlLYTYyLWtYNUlISlB0cWhVaG5jcVBmaUNTLUx5SThBYUtFT3FUcGxXV0dTTl9MQTRaSGdaSVAtOUhCcFd3R0VNam03ZnA1S2ozOFpFTEVjajZSZUpZbzRDQ1NnelFqUGp0U2o5Qkk4WVMtblF1OFlBWEpMX2NHWngxSU84ZUZzUE1O?oc=5",
+     "date": "2026-12-01T08:00:00Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "games.gg",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMDJwc0pVa04zYU93MXlUZ2FqenNkdUw2RlE5N3VJY0JkYUktd3RNMlRGQi12UnptTWdhN2tfZk1CbnJFQkhKTW1zR19tVGVENWFMWmZ1S2ZQUXFyWGtudnVucVRCc08zczZRRHB6Q1ZZRF9pTEM5Z2NsWWJ6SEVtSVN6Y2dCSkhBLUpGVjI5MHJDallVbmZ0eVZSbm1yQkdwOWtuXw?oc=5"
+      },
+      {
+       "source": "mobidevices.com",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
+      },
+      {
+       "source": "Always For Keyboard",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEE4ZXhvcmpCZFVHeF9XcUl5R0hLSHhOd3lCaFdkRmk2VW1vZFNkSmJLeERlbkhaaHpKczN6QVBuWEFTT0FRbmpUeE85TXd5dndOcjE5Q0lYVEVsX2d3RHEwM3FBa0cxRU1YUjVtM19KSjhxTkJLUWRPMFRaNU84R0dhMUhMRkk?oc=5"
+      },
+      {
+       "source": "Martin Cid Magazine",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0JCNmpIS2dmWFVYMjVtaFhWdGMtcldfWm1JYjgySl9hWmlpeTU0NVRUYXVSZDN3U0w1cmpOcl9PZ2NwRjVSWUNxNV9Ib3dlb29NbzNMbktIYVBqdlZkN21Kdi1hNmlDOGZBRUM2dkJKVlZ4M3pYRUV2azYyYUFHWFNlQXNtcmYtNktWc25YeFQtUFJHdFpmajFmeDV5NDlyVlpqZ1laM1JYdzZLaTNUQWxR?oc=5"
+      },
+      {
+       "source": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNUhOX0ZCNTdhSzF4clpxMFVkRWo5Ul9yenZpN1hCei1udk9LWlJfOG9OLXZyOFZmclE4TWJZQ0V5T3hoWVM3S3ZuaVJteEg5QVJqc0tpc0NodWFodnpMVm02MVRSbEJac1hOellvaGNkdG1aUlgzcWhfYXNPSWNzWDN2Nm9jTTJaZ3M3YTNScHRjVWd0YkRlLW9UT21fZTIzUkxrVzIwaU9sVVlEWld3VWpmc2NhelNtTXk1MVo1QUJFR19uYVVfUXFfN0V3ZE9rQVVEbGliNnp0YlZ0UnBnVWhEVFNIZ0tNSUZTenVwc1N5Rklndml4bjZKS09xOG8?oc=5"
+      }
+     ],
+     "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -3948,7 +3994,7 @@
   "exploited": 2,
   "cves_critical": 24,
   "news": 97,
-  "new": 9,
+  "new": 10,
   "releases_week": 7
  },
  "history": {
@@ -5071,6 +5117,7 @@
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxObTlKWU1aRHBiNWVpcG1FSHE1MllORHF5TDA0SFJWQVEwZ3ZUZllJQTR0cGpBT19jaUZjLThJeTVJems0SjAtNkhXYkhsbHJTUk0wM2l6WjZCMWxadDF6Rzgya3ZuUGRwX3JYY0pBVFRveVczSUlvV1c0RzVOSnRrM21GZw?oc=5": "2026-12-24",
   "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5": "2026-12-24",
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QZElvbFVPNHVWQXVCZWVZNGFIYUlPZmdhR3lhNEV6OVktWGJJbFd5QVBLSVdsdmY2MHNYUEdoZDNQdDZJRm95MjF6bDllQ2pMY1B1ZjdyZDRGXzBNeDdGSUV4WElFdTZ3MXJic2VqUExLQWhfaHc?oc=5": "2026-12-24",
-  "https://news.google.com/rss/articles/CBMirgJBVV95cUxPREVyRDh6VE5ZT1B4RDlIbGJBV202a1JGZ3ZxeklpZ1JBWUxlWlV3ODg0VzFIdnlOSWdYa2JabXBkX0N4eWpOSV9HSEljS0JVREs2T3l3MlAxWXdldl9PNW11cDFMN3pKSFFEUDhoRWgyT2QyRzRpUEVfdDdhTHdlZDUwdERZUU1yaTN4Tkh2d2MzR1AyV0tHcmg4cXYwUnp1aDcxZkYwSnZQT0VLWG83N1Z4MVFxUGJkV2ZZWmd5V2NjSGNWY285X0plRjJVZWpvYVJkanhGLUhXMVJYdHBCeHlUVVdabnU3T2RlZkl0ekpLV08tN0Z5b2JoQnRwSWVyMExybUdQQndOancwYWZ1NTNvdEFrU2djQkpnVzdwTjBvR050Y0dYaFpXUjJFdw?oc=5": "2026-12-24"
+  "https://news.google.com/rss/articles/CBMirgJBVV95cUxPREVyRDh6VE5ZT1B4RDlIbGJBV202a1JGZ3ZxeklpZ1JBWUxlWlV3ODg0VzFIdnlOSWdYa2JabXBkX0N4eWpOSV9HSEljS0JVREs2T3l3MlAxWXdldl9PNW11cDFMN3pKSFFEUDhoRWgyT2QyRzRpUEVfdDdhTHdlZDUwdERZUU1yaTN4Tkh2d2MzR1AyV0tHcmg4cXYwUnp1aDcxZkYwSnZQT0VLWG83N1Z4MVFxUGJkV2ZZWmd5V2NjSGNWY285X0plRjJVZWpvYVJkanhGLUhXMVJYdHBCeHlUVVdabnU3T2RlZkl0ekpLV08tN0Z5b2JoQnRwSWVyMExybUdQQndOancwYWZ1NTNvdEFrU2djQkpnVzdwTjBvR050Y0dYaFpXUjJFdw?oc=5": "2026-12-24",
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMUptTXJIQkZZWU9oZlNiLWFydFhYRTE1a0JpR3c4cm1fVU1oVFptM0tKd0ZuUHQyWjdFUFk2RTBFRTBRMUJ6bUFSM3JKc2ZvVkR6a1F2VHlDQUtuaGw0bnNGUEl5anIzVUgyX3k0R3NsV1hqYjl6V0pKQXJmdjNDbQ?oc=5": "2026-12-24"
  }
 }
