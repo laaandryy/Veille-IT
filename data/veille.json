@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:07:14Z",
+ "generated_at": "2026-12-24T07:37:14Z",
  "threats": {
   "posts": [
    {
@@ -417,6 +417,15 @@
   ],
   "news": [
    {
+    "title": "Une cyberattaque chez Heymondo expose les numéros de passeport de ses clients",
+    "url": "https://www.cyberattaque.org/une-cyberattaque-chez-heymondo-expose-les-numeros-de-passeport-de-ses-clients/",
+    "date": "2026-12-24T07:16:28Z",
+    "source": "Cyberattaque.org",
+    "summary": "Heymondo, courtier international spécialisé dans les assurances voyage, confirme avoir été victime d’une cyberattaque ayant entraîné le téléchargement... L’article Une cyberattaque chez Heymondo expose les numéros de…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Basware piraté : une cyberattaque frappe un géant mondial de la facturation électronique",
     "url": "https://www.cyberattaque.org/basware-pirate-une-cyberattaque-frappe-un-geant-mondial-de-la-facturation-electronique/",
     "date": "2026-12-24T05:47:50Z",
@@ -498,6 +507,15 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Reconnaissance: Hunting Targets with FOFA (Fingerprint of All)",
+    "url": "https://hackers-arise.com/reconnaissance-hunting-targets-with-fofa-fingerprint-of-all/",
+    "date": "2026-12-23T14:44:13Z",
+    "source": "Hackers-Arise",
+    "summary": "FOFA is a cyberspace search engine. It works much like Shodan: its scanners continuously probe public IP addresses and domains, fingerprint products, and present the data in a searchable format The post Reconnaissance:…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Visilab : une cyberattaque expose les données des clients de trois enseignes du géant suisse de l’optique",
     "url": "https://www.cyberattaque.org/visilabgroup-une-cyberattaque-expose-les-donnees-des-clients-de-trois-enseignes-du-geant-suisse-de-loptique/",
     "date": "2026-12-23T11:43:16Z",
@@ -530,24 +548,6 @@
     "date": "2026-12-23T07:30:42Z",
     "source": "Cyberattaque.org",
     "summary": "Près d’un mois après la publication de notre enquête sur la revendication de cyberattaque visant Infflux, les premières... L’article Infflux : la cyberattaque se confirme chez le géant français des logiciels…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Ma Garantie Auto visée par une cyberattaque : les données 160 000 automobilistes exposées",
-    "url": "https://www.cyberattaque.org/ma-garantie-auto-visee-par-une-cyberattaque-les-donnees-des-automobilistes-exposees/",
-    "date": "2026-12-23T05:40:39Z",
-    "source": "Cyberattaque.org",
-    "summary": "Ma Garantie Auto, spécialiste français de l’assurance couvrant les pannes mécaniques des véhicules d’occasion, est visée par une... L’article Ma Garantie Auto visée par une cyberattaque : les données 160 000…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
-    "date": "2026-12-23T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans Evidian Web Access Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -904,7 +904,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24295,
-    "pushed": "2026-12-24T06:29:34Z",
+    "pushed": "2026-12-24T07:21:22Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -951,15 +951,6 @@
      "new": false
     },
     {
-     "title": "Obsidian Wrapped With Claude Code: Note Insights, Evidence Checks and Privacy Risks",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNzA4UmZKZVdrZVJHMm9QT01RTjg0cE9OTUstVDRhNk1VMWNtMDljQ2RfUUNaUVlPaExJTl85UjR2TUwyX25pdFdQVnFJWjNNMEcyam83SWJXYzJBVlFwQmI0ZmJQS05VMzV6NDZjd2Z0SWR3SG9qMjRMYTM5dHNoQ2J5bE4ydTZBMG44VU5DRmRkRmxGU08ySlE2SEtsXzJ1bDBsTWFzTnJoMU9NbXhScmNnSHA2ZV80WVFRMWhKckZQMWs?oc=5",
-     "date": "2026-12-21T15:52:11Z",
-     "source": "Windows Forum",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Obsidian, Notion or OneNote? I used all 3 for a month, and one clear winner stayed",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUFVGRUtjdTJLMzdUX05nWVZ6LXJMN1I2TWRERVVyZlRJckpyWWFSeW5ZclhGTnJ1eDZpX1VJbjlxbjJ0QktYZHF0LWpELUpYcWE2RXhkY3Z3R1JnMHRIcTNMMHNqdk9YdmJLcklmMnMxNUN3ZkdpcldPNlBoRXA1TEJwa3RkSEg2eEp5NktqMXk1dW53eEd0eEpvWUtFenI1?oc=5",
      "date": "2026-12-17T15:30:15Z",
@@ -991,9 +982,24 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Obsidian Skills - Laissez votre agent IA ranger vos notes",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vSkZDY0xQX2k4N2lTSXN0RVNzSktxWmZPZzJ6Y1VwT3NUXzNuTmpvbnZNaWRoN2l0OXlfWHJ3eks1cnFyTnM1ZjZOcWliRml2WHZuNVlPQkdaNVFkR0JR?oc=5",
+     "date": "2026-11-27T08:00:00Z",
+     "source": "Korben",
+     "summary": "",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "Korben",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tUEpQYVlIbzBzSTE2bFdUZlM2bUdhWXdGblctRFR4UkIwUG1mOXF4OEMxRVJBSTZncUZHS2k1QlhnbnBkSVp4dXVTcmQwZFdVdmpEYnloQzh3Y3FpOFhTQllDSEJkY2ZNX240TlRJQk0?oc=5"
+      }
+     ],
+     "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1056,7 +1062,7 @@
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
     "stars": 933,
-    "pushed": "2026-12-24T06:47:44Z",
+    "pushed": "2026-12-24T07:37:15Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
    },
@@ -1249,7 +1255,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191237,
+    "stars": 191240,
     "pushed": "2026-12-24T04:44:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1283,15 +1289,6 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
      "date": "2026-12-18T07:47:14Z",
      "source": "Pasquale Pillitteri",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
-     "date": "2026-12-10T18:50:37Z",
-     "source": "news.lavx.hu",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -1345,7 +1342,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -2183,7 +2180,7 @@
      "new": false
     }
    ],
-   "news_count": 35,
+   "news_count": 36,
    "links": [
     {
      "label": "Site officiel",
@@ -2590,13 +2587,13 @@
      "new": false
     },
     {
-     "title": "Proxmox VE 9.3 : base Debian 13.8 avec vue SAN centralisée, identités uniques des invités, haute disponibilité via le Web, Linux 7.3 et plus encore.",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLU85Q21PVTVLYXFaN3NzMmZuTFVQVVBoZFVvZ0cybzdabGdGd1RvajFHSEtVMmVtZkNxcDBnVVgyZjA3ZjNaT1k4Y1VOT1RTLVVzdlNlOEdOMVhuTml0c1QyOTdGc0k5emJKQ25oR3AwVm5TR0QweGNyVFJiVUxPaU8xUi0tNWRWdGNNRnJqeFJNRjFWelJfSXJkeDRfUUszQVA0eGx3?oc=5",
-     "date": "2026-12-09T15:34:00Z",
-     "source": "Desde Linux",
+     "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVNfaGV4Rk81ZEJ1QmVkdGY1cE1JdDBUQXVCdVNSSElNZDhjdFFkQi1mZ29LZUkzQ25aQlN5dHhhc1JhcVppeVRSZEgzV0VYdHR0a1gwT2NpNmpxcEpnSzVDUU00eVJrZ25MSDZLVU1pcXdHT3dqSE05VGdMLVpaQllaZHE2bjFURjF5c2JHdFluSGRHd09WaENCLUpnNjJya0d5U0prX1J5QQ?oc=5",
+     "date": "2026-12-18T18:47:45Z",
+     "source": "Le Mag IT",
      "summary": "",
      "lang": "fr",
-     "new": false
+     "new": true
     },
     {
      "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
@@ -2650,14 +2647,14 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.proxmox.com/en/about/company-details/press-releases"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2938,7 +2935,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27827,
+    "stars": 27826,
     "pushed": "2026-12-23T14:09:19Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3075,7 +3072,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47290,
+    "stars": 47292,
     "pushed": "2026-12-24T04:37:17Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3145,7 +3142,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41545,
+    "stars": 41548,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3954,8 +3951,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 97,
-  "new": 1,
+  "news": 96,
+  "new": 2,
   "releases_week": 7
  },
  "history": {
@@ -5064,6 +5061,7 @@
   "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/": "2026-12-23",
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaTM3SU5YeGxFLU5kV0VnaU9NN0tuLUpMV2E4OVRTU3F6d05IXy1mUG5xTnMxYTVySWJ5cWp4TzFsMTJwNmJ4ancxV0FtRUxtT2ZwdUNfTmduV0ZLTGg3b0JOS0xwVVpWSENYSF81ZTBKX0RaMjFOY196elZFMC1HazZNdllYUW11WFYwM2dtajRjZw?oc=5": "2026-12-23",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5": "2026-12-23",
-  "https://github.com/Regncreative/PulseDiagnostics/releases/tag/v1.6.3": "2026-12-24"
+  "https://github.com/Regncreative/PulseDiagnostics/releases/tag/v1.6.3": "2026-12-24",
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVNfaGV4Rk81ZEJ1QmVkdGY1cE1JdDBUQXVCdVNSSElNZDhjdFFkQi1mZ29LZUkzQ25aQlN5dHhhc1JhcVppeVRSZEgzV0VYdHR0a1gwT2NpNmpxcEpnSzVDUU00eVJrZ25MSDZLVU1pcXdHT3dqSE05VGdMLVpaQllaZHE2bjFURjF5c2JHdFluSGRHd09WaENCLUpnNjJya0d5U0prX1J5QQ?oc=5": "2026-12-24"
  }
 }
