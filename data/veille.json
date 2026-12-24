@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T12:37:25Z",
+ "generated_at": "2026-12-24T13:07:15Z",
  "threats": {
   "posts": [
    {
@@ -21,6 +21,17 @@
     "url": "https://www.ransomlook.io/group/abyss-data",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Company #10",
+    "group": "OBSOFT",
+    "date": "2026-12-24T08:53:07Z",
+    "country": "KR",
+    "sector": "Not Found",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Q29tcGFueSAjMTBAT0JTT0ZU",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Lancer Insurance",
@@ -318,17 +329,6 @@
     "url": "https://www.ransomware.live/id/U3Vuc2V0IFJpcHBsZXMgV2VkZGluZ0BWZXh5IFJhbnNvbXdhcmU=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Unknown - France",
-    "group": "Vexy Ransomware",
-    "date": "2026-12-23T19:21:41Z",
-    "country": "FR",
-    "sector": "Not Found",
-    "domain": "None",
-    "url": "https://www.ransomware.live/id/VW5rbm93biAtIEZyYW5jZUBWZXh5IFJhbnNvbXdhcmU=",
-    "france": true,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 158,
@@ -535,20 +535,20 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Reconnaissance: Hunting Targets with FOFA (Fingerprint of All)",
+    "url": "https://hackers-arise.com/reconnaissance-hunting-targets-with-fofa-fingerprint-of-all/",
+    "date": "2026-12-23T14:44:13Z",
+    "source": "Hackers-Arise",
+    "summary": "FOFA is a cyberspace search engine. It works much like Shodan: its scanners continuously probe public IP addresses and domains, fingerprint products, and present the data in a searchable format The post Reconnaissance:…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Visilab : une cyberattaque expose les données des clients de trois enseignes du géant suisse de l’optique",
     "url": "https://www.cyberattaque.org/visilabgroup-une-cyberattaque-expose-les-donnees-des-clients-de-trois-enseignes-du-geant-suisse-de-loptique/",
     "date": "2026-12-23T11:43:16Z",
     "source": "Cyberattaque.org",
     "summary": "VisilabGroup, leader du marché suisse de l’optique et filiale du géant mondial EssilorLuxottica, est confronté à une nouvelle... L’article Visilab : une cyberattaque expose les données des clients de trois enseignes du…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "MyVariations : les données personnelles des clients de la marque française de brosses à dents en fuite",
-    "url": "https://www.cyberattaque.org/myvariations-les-donnees-personnelles-des-clients-de-la-marque-francaise-de-brosses-a-dents-en-fuite/",
-    "date": "2026-12-23T10:03:23Z",
-    "source": "Cyberattaque.org",
-    "summary": "La marque française MyVariations, spécialisée dans les brosses à dents électriques et les produits d’hygiène bucco-dentaire, confirme une... L’article MyVariations : les données personnelles des clients de la marque…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -904,7 +904,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24303,
+    "stars": 24306,
     "pushed": "2026-12-24T12:25:38Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1252,7 +1252,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191259,
+    "stars": 191262,
     "pushed": "2026-12-24T04:44:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1360,7 +1360,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157466,
-    "pushed": "2026-12-24T02:46:45Z",
+    "pushed": "2026-12-24T12:53:21Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -2989,7 +2989,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11876,
+    "stars": 11877,
     "pushed": "2026-12-20T15:51:39Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3072,7 +3072,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47303,
+    "stars": 47304,
     "pushed": "2026-12-24T04:37:17Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3315,10 +3315,6 @@
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
       },
       {
-       "source": "TechSpot",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODREOXdRVTh1bjlyYllHRVVmRHp1UWc1WjFTd1JtdHBSQlMwcXUzd0tqb3hsdTRTWG91YWpLclJyWUFYTXEtbmZtM2tBaHZ0eGEtSkVabDhESnFqYVBhRnU2REx0elBObV94YWNnSjdHSTFpWU81TVJIQmpxOVRpOVNFZkt3OHJNQ3pMM3dJRTJoWXc?oc=5"
-      },
-      {
        "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxblh5ODBaQ1NLanFNTWkwald5ODk2dnA2aWVZbllaOWV1MGZCM29NWjlncEpYMjZnNW10cU5LMmZja3U1Nkh6WGRwS0plbFI1aVU2VDIzQnNaMzRwbGl5akhCRVM0Z0hUQUx2bVI5SldIOXVOVlE?oc=5"
       },
@@ -3329,6 +3325,14 @@
       {
        "source": "Cyber Kendra",
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNWhVb2pYamcyMUZYZW5KSEdUbGtZOC1rSFFpN3hYSk9yajRpVF9XU2pVelg0MlVSOWNUOXg0dXU0WmNZWk5fcnM5bW5udzhpM1puVjN6VjIxQlVsSEdfQzBVb2pTQzh6dlpORElOSWJTRUpGMHdxWF96Tm9wSzAxTHk3NXpkb2M?oc=5"
+      },
+      {
+       "source": "Next.ink",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2Y1TmxlX3Y4SF9pV0NwOTVoaW1Za2p1ZUowMTdQSy1BVmpuUVpDUTJqUDY4TkU3Z3pmNmdPVFFOY0hmWlpNR1RXQ3hyRkVvVnhqdzFVX2diMFgyS0JIT3didEREY2hKaDFBeFFqa3V1UjVyRGNtVmVDb3pRLUhyc0FPanduZ0FsSDFOdU41UHVHb0tTVmU5cUticlplNXotcGFtV1VmaFp5WXN4M0dYRjE3NGpadFVERTMxVDBn?oc=5"
       },
       {
        "source": "KarloBag.eu",
@@ -3350,15 +3354,6 @@
      "new": false
     },
     {
-     "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
-     "date": "2026-12-16T14:34:26Z",
-     "source": "Next.ink",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "VirtualBox - Bientôt la fin ?",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vLXMycktidlg5NzJ1bzBGS1B3SlIyaEtOREw4NzAzVE9DOHlkNjVleTRWbmRMVmg5QkxnY0plTlp0bF8xTWl0SERhc3hzMkpyQnBOTHd4OHJEQQ?oc=5",
      "date": "2026-12-16T07:30:00Z",
@@ -3366,18 +3361,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "VirtualBox : bientôt la fin du célèbre logiciel de virtualisation ?",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oa0FvdGJnaFVuZ1BMRXVNaWIzeTFDRktDNkpCaFg0MFZPa3JRN3BGcGFuVnZXRHFsWnoyaDU3Nmlzczh0T3IyUFRqWGJscnVEdW82N3VXOExFd2RLNjk2TWM5ZVVxNHkx?oc=5",
-     "date": "2026-12-15T11:34:00Z",
-     "source": "JustGeek",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3694,7 +3680,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5104,
+    "stars": 5105,
     "pushed": "2026-12-23T04:25:14Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3962,7 +3948,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 96,
+  "news": 94,
   "new": 2,
   "releases_week": 7
  },
