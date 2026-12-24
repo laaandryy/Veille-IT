@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-24T19:07:15Z",
+ "generated_at": "2026-12-24T19:37:16Z",
  "threats": {
   "posts": [
+   {
+    "title": "Canadian Fruit & Produce",
+    "group": "qilin",
+    "date": "2026-12-24T20:20:33Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=9333fd31-6a59-42fe-8ee1-0f8bd61e0873",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Conduent Incorporated",
+    "group": "falcon",
+    "date": "2026-12-24T20:20:09Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/falcon",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Regard Caméra",
     "group": "vexy",
@@ -163,6 +183,28 @@
     "source": "RansomLook"
    },
    {
+    "title": "GKSS Limited",
+    "group": "interlock",
+    "date": "2026-12-24T15:10:29Z",
+    "country": "GB",
+    "sector": "Manufacturing",
+    "domain": "oseyo.co.uk",
+    "url": "https://www.ransomware.live/id/R0tTUyBMaW1pdGVkQGludGVybG9jaw==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Event USA",
+    "group": "incransom",
+    "date": "2026-12-24T15:09:50Z",
+    "country": "US",
+    "sector": "Hospitality",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/RXZlbnQgVVNBQGluY3JhbnNvbQ==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
     "title": "Access Health Louisiana",
     "group": "Booba Project",
     "date": "2026-12-24T14:52:09Z",
@@ -270,55 +312,11 @@
     "url": "https://www.ransomware.live/id/TGFuY2VyIEluc3VyYW5jZUBldmVyZXN0",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Department of Environmental Protection",
-    "group": "everest",
-    "date": "2026-12-24T03:34:52Z",
-    "country": null,
-    "sector": "Government & Defense",
-    "domain": "pa.gov",
-    "url": "https://www.ransomware.live/id/RGVwYXJ0bWVudCBvZiBFbnZpcm9ubWVudGFsIFByb3RlY3Rpb25AZXZlcmVzdA==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "CNC Catastrophe & National Claims",
-    "group": "everest",
-    "date": "2026-12-24T01:47:42Z",
-    "country": null,
-    "sector": "Financial Services",
-    "domain": "adjustingexpectations.com",
-    "url": "https://www.ransomware.live/id/Q05DIENhdGFzdHJvcGhlICYgTmF0aW9uYWwgQ2xhaW1zQGV2ZXJlc3Q=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "COMPEX",
-    "group": "everest",
-    "date": "2026-12-24T01:47:06Z",
-    "country": null,
-    "sector": "Not Found",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/Q09NUEVYQGV2ZXJlc3Q=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "MCMC",
-    "group": "everest",
-    "date": "2026-12-24T01:46:29Z",
-    "country": "MY",
-    "sector": "Other",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/TUNNQ0BldmVyZXN0",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 157,
+  "week_total": 158,
   "week_capped": true,
-  "sample": 157,
+  "sample": 158,
   "groups": [
    {
     "name": "n0n",
@@ -330,7 +328,7 @@
    },
    {
     "name": "redwire",
-    "count": 15
+    "count": 13
    },
    {
     "name": "safepay",
@@ -341,11 +339,11 @@
     "count": 7
    },
    {
-    "name": "vexy",
+    "name": "qilin",
     "count": 6
    },
    {
-    "name": "the gentlemen",
+    "name": "vexy",
     "count": 6
    },
    {
@@ -452,7 +450,7 @@
     "url": "https://www.cyberattaque.org/spendesk-victime-dune-cyberattaque-les-donnees-bancaires-et-financieres-des-entreprises-menacees/",
     "date": "2026-12-24T14:45:32Z",
     "source": "Cyberattaque.org",
-    "summary": "Spendesk, la licorne française spécialisée dans la gestion des dépenses professionnelles, est victime d’une cyberattaque susceptible d’avoir exposé... L’article Spendesk victime d’une cyberattaque : les données…",
+    "summary": "Spendesk, la licorne française spécialisée dans la gestion des dépenses professionnelles, a été victime d’une cyberattaque ayant exposé... L’article Spendesk victime d’une cyberattaque : les données financières des…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -889,8 +887,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24312,
-    "pushed": "2026-12-24T18:23:09Z",
+    "stars": 24313,
+    "pushed": "2026-12-24T19:21:12Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1048,7 +1046,7 @@
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
     "stars": 933,
-    "pushed": "2026-12-24T19:07:17Z",
+    "pushed": "2026-12-24T19:32:31Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
    },
@@ -1233,8 +1231,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191286,
-    "pushed": "2026-12-24T19:04:53Z",
+    "stars": 191288,
+    "pushed": "2026-12-24T19:27:25Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1559,7 +1557,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 18,
    "links": [
     {
      "label": "Site officiel",
@@ -1688,10 +1686,10 @@
    ],
    "news": [
     {
-     "title": "Linux Kernel Hit By 500+ CVE Disclosures In A Single Day",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNHMtbmUtR2xpaVB3ei00WlVxd3lMVm5WSll6UURnU0pfN2NlUGFsRDdWSEstUG9oNGhoSnUza21OdVRwellwSlg2dG94QUlKZXptZDRrMTdSSXcyd3FDXzhja0p2bzhfTklsRVpzb004cVpMdzkxeEdhbklyaW5NWmlmQ0lzNmdGVVFIeg?oc=5",
-     "date": "2026-12-24T10:00:19Z",
-     "source": "LinkedIn",
+     "title": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaF9hOG9qVEQ1V1N0eW8wU2pJdDhiWVJOcUxqZ2dZRkp5RTZvdXZhZ2VEb3RZOTZSZ1p3MHZiR24wY2w2U2kybE9BZ3RfWEpIMjhsQ0huUjVvNTFCRmoyVFZDQmNzeFNqT1ZTZjl5YkRVOWc1QmJOZnJIWUlmSmJSUllZc01qRWQ0OTY2U0kyQ0NjbkoxNXc?oc=5",
+     "date": "2026-12-24T19:12:11Z",
+     "source": "9to5Linux",
      "summary": "",
      "lang": "en",
      "new": true
@@ -1832,7 +1830,7 @@
      "new": false
     }
    ],
-   "news_count": 24,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -2034,7 +2032,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -2303,6 +2301,21 @@
    "releases": [],
    "news": [
     {
+     "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
+     "url": "https://archlinux.org/news/gcc-libs-to-be-replaced-by-libgcc-libstdc-etc-by-next-gcc-release/",
+     "date": "2026-12-24T19:10:55Z",
+     "source": "archlinux.org",
+     "summary": "Check your pacman -Qi gcc-libs \"Required By\" section. If there are still AUR packages depending on them please point their maintainer to this news item. gcc-libs has been replaced by: libasan libatomic libgfortran…",
+     "official": true,
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5"
+      }
+     ],
+     "new": true
+    },
+    {
      "title": "Arch Linux AUR Will Reopen \"When It's Ready\"",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oYzQ3WmR3OXcwNmRxVUFpNlZUYjFvY1R3Q2MyMUhqeF9VaWt4ODQtS2NlQlRBRktRLXNGMjV0ZFRyeTRveVZLak9BWnJfYldVNUxZblQ5dEZwSUNpM3BSbVZwT1A2UQ?oc=5",
      "date": "2026-12-22T12:36:00Z",
@@ -2352,25 +2365,16 @@
      "summary": "",
      "lang": "en",
      "new": false
-    },
-    {
-     "title": "Installer Arch Linux avec archinstall et le maintenir à jour",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkRQaGdmdXlkTk55X1pLM3JnbXdiQ2k2WGFjZ01nM2htMmc5Zjdzd19ZRTZrd0MzZGl3bWtjOVlpellTTzFUajMweTdEX0J0bEtQTjdDX19HVVJjRk1nQ0tQWWdiMzJFYnVweDEtalp0Rk5hMklaWExvRGcyUWh3RTRnaDlaR2JPeHExcElqbHJfdFU?oc=5",
-     "date": "2026-12-01T08:00:00Z",
-     "source": "Pasquale Pillitteri",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://archlinux.org/news/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2418,7 +2422,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -2615,10 +2619,6 @@
      "summary": "",
      "lang": "en",
      "also": [
-      {
-       "source": "StorageReview.com",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5"
-      },
       {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
@@ -3158,7 +3158,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41583,
+    "stars": 41584,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3357,10 +3357,6 @@
       {
        "source": "MLQ.ai",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMVgxQVR2ek9HRndXNXJNaWZELWZYUzdxOTdCS3JtZV9DMWNXcVF1eEdUMk0zbmItNi02YmVHenp5MnJQakRDV1VFUHBMQnZVZWFnYUxuTVVwSDNfN3FZNUNvZnlnT3FEdFZTYlhkU1FBVVRFV1oyekRKR21UZUJjOXgzS0J3SG9INWRaWDhvRzM0dEk?oc=5"
-      },
-      {
-       "source": "Hardware Busters",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS0NYQXVjd2hLdlM2VVllaWRNWTViTWZiUHdRMzRGS1UtVGFwSEFKd0l2RW5VQXhrbzNWQ2xZY1pxYWJzV1ZzZFZsYW1FSGNWYV9zRkpWZ2NZSWZuTUN5V0prTXZDSkwwSGN5cWFJR3BXSjMyb3RieUd4Qm5XSjQ4YVpUTmllMDdTTmVrUDA1S1JYWHVucU5DX09ZU2o1OEZ2ckdwYmlaMWhCWFRmUWJwelFVMA?oc=5"
       },
       {
        "source": "Phoronix",
@@ -3576,8 +3572,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7956,
-    "pushed": "2026-12-24T15:21:39Z",
+    "stars": 7957,
+    "pushed": "2026-12-24T19:15:32Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3952,7 +3948,7 @@
   "exploited": 2,
   "cves_critical": 24,
   "news": 96,
-  "new": 5,
+  "new": 6,
   "releases_week": 7
  },
  "history": {
@@ -5068,6 +5064,8 @@
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcElDenhqOEpJS3BQMnN1VDJKMUVqNDUzdVdXTU43Mm1OTDhqSkZoMTJyWG5lZEhHZU1vc3k1WmcxSERHSFlRQmgtdC1iTXBMZWRkZnlyRnNuUjVadFpYYXYxcnlwcTE4bGRGMkd0R1dta3p0VVIzbHgyUm5SdzRaUFlVSWVvdFlWbTJnNE5pa0kzZ0tXc21QVTVpdw?oc=5": "2026-12-24",
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNHMtbmUtR2xpaVB3ei00WlVxd3lMVm5WSll6UURnU0pfN2NlUGFsRDdWSEstUG9oNGhoSnUza21OdVRwellwSlg2dG94QUlKZXptZDRrMTdSSXcyd3FDXzhja0p2bzhfTklsRVpzb004cVpMdzkxeEdhbklyaW5NWmlmQ0lzNmdGVVFIeg?oc=5": "2026-12-24",
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzJacF9qamM1MWgzZllOWW14cFlyQVhBMm84bXp3TFhqeWJ4YjU4c3lONlFaY1JmVkJ5aHRTeHF4Zm51cXh2TW5EdXF6TXRXamZDaWl3MERUS3pveGRBdDkxZzR5LVotMWR2VWV2MzRpdk44U1UySTRkSnl2S1NhTWhlYnNJTFJiUW1HQkE0Rlg?oc=5": "2026-12-24",
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUNqOTlMc3RYSGdOSURYS0N0MXpnUGdlY2FLRmxFdVNKeUV4ampndjdMX19iZV8xcjUwVmRNYmFDaGxNaTVhT0hyaUU1ZFRlZ0xCdkN4Z2otZDRMbzhLVWo0RkIwUzZWVU5FcWpxNXRJanpLZUJQRE1faGVRakFjWW9CQ2Ntdmh3V194Tll4Qnl4X0FETkE?oc=5": "2026-12-24"
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUNqOTlMc3RYSGdOSURYS0N0MXpnUGdlY2FLRmxFdVNKeUV4ampndjdMX19iZV8xcjUwVmRNYmFDaGxNaTVhT0hyaUU1ZFRlZ0xCdkN4Z2otZDRMbzhLVWo0RkIwUzZWVU5FcWpxNXRJanpLZUJQRE1faGVRakFjWW9CQ2Ntdmh3V194Tll4Qnl4X0FETkE?oc=5": "2026-12-24",
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaF9hOG9qVEQ1V1N0eW8wU2pJdDhiWVJOcUxqZ2dZRkp5RTZvdXZhZ2VEb3RZOTZSZ1p3MHZiR24wY2w2U2kybE9BZ3RfWEpIMjhsQ0huUjVvNTFCRmoyVFZDQmNzeFNqT1ZTZjl5YkRVOWc1QmJOZnJIWUlmSmJSUllZc01qRWQ0OTY2U0kyQ0NjbkoxNXc?oc=5": "2026-12-24",
+  "https://archlinux.org/news/gcc-libs-to-be-replaced-by-libgcc-libstdc-etc-by-next-gcc-release/": "2026-12-24"
  }
 }
