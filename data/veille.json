@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:37:13Z",
+ "generated_at": "2026-12-24T19:07:15Z",
  "threats": {
   "posts": [
    {
@@ -163,6 +163,50 @@
     "source": "RansomLook"
    },
    {
+    "title": "Access Health Louisiana",
+    "group": "Booba Project",
+    "date": "2026-12-24T14:52:09Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "accesshealthla.org",
+    "url": "https://www.ransomware.live/id/QWNjZXNzIEhlYWx0aCBMb3Vpc2lhbmFAQm9vYmEgUHJvamVjdA==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Eye Associates",
+    "group": "Booba Project",
+    "date": "2026-12-24T14:51:28Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "eye-assoc.com",
+    "url": "https://www.ransomware.live/id/RXllIEFzc29jaWF0ZXNAQm9vYmEgUHJvamVjdA==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Lelie zorggroep",
+    "group": "Booba Project",
+    "date": "2026-12-24T14:51:07Z",
+    "country": "NL",
+    "sector": "Healthcare",
+    "domain": "leliezorggroep.nl",
+    "url": "https://www.ransomware.live/id/TGVsaWUgem9yZ2dyb2VwQEJvb2JhIFByb2plY3Q=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Liewen Dobaussen",
+    "group": "Booba Project",
+    "date": "2026-12-24T14:50:46Z",
+    "country": "LU",
+    "sector": "Other",
+    "domain": "liewen-dobaussen.lu",
+    "url": "https://www.ransomware.live/id/TGlld2VuIERvYmF1c3NlbkBCb29iYSBQcm9qZWN0",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
     "title": "boad.org",
     "group": "lockbit5",
     "date": "2026-12-24T14:08:08Z",
@@ -270,55 +314,11 @@
     "url": "https://www.ransomware.live/id/TUNNQ0BldmVyZXN0",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Bordas & Bordas",
-    "group": "everest",
-    "date": "2026-12-24T01:45:52Z",
-    "country": null,
-    "sector": "Professional Services",
-    "domain": "bordaslaw.com",
-    "url": "https://www.ransomware.live/id/Qm9yZGFzICYgQm9yZGFzQGV2ZXJlc3Q=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Reddy Neumann Brown PC",
-    "group": "everest",
-    "date": "2026-12-24T01:45:16Z",
-    "country": null,
-    "sector": "Professional Services",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/UmVkZHkgTmV1bWFubiBCcm93biBQQ0BldmVyZXN0",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Pacific Coast Title Company",
-    "group": "everest",
-    "date": "2026-12-24T01:44:39Z",
-    "country": null,
-    "sector": "Financial Services",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/UGFjaWZpYyBDb2FzdCBUaXRsZSBDb21wYW55QGV2ZXJlc3Q=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Southern Oak Insurance",
-    "group": "everest",
-    "date": "2026-12-24T01:44:02Z",
-    "country": null,
-    "sector": "Financial Services",
-    "domain": "southernoak.com",
-    "url": "https://www.ransomware.live/id/U291dGhlcm4gT2FrIEluc3VyYW5jZUBldmVyZXN0",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 156,
+  "week_total": 157,
   "week_capped": true,
-  "sample": 156,
+  "sample": 157,
   "groups": [
    {
     "name": "n0n",
@@ -345,12 +345,12 @@
     "count": 6
    },
    {
-    "name": "eclipse",
+    "name": "the gentlemen",
     "count": 6
    },
    {
-    "name": "the gentlemen",
-    "count": 6
+    "name": "eclipse",
+    "count": 5
    }
   ],
   "france": [
@@ -889,7 +889,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24310,
+    "stars": 24312,
     "pushed": "2026-12-24T18:23:09Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1048,7 +1048,7 @@
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
     "stars": 933,
-    "pushed": "2026-12-24T17:31:20Z",
+    "pushed": "2026-12-24T19:07:17Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
    },
@@ -1233,8 +1233,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191285,
-    "pushed": "2026-12-24T18:13:02Z",
+    "stars": 191286,
+    "pushed": "2026-12-24T19:04:53Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1340,8 +1340,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157471,
-    "pushed": "2026-12-24T18:24:27Z",
+    "stars": 157472,
+    "pushed": "2026-12-24T18:56:28Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1483,7 +1483,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72476,
+    "stars": 72477,
     "pushed": "2026-12-24T13:13:19Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1559,7 +1559,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -2034,7 +2034,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -2616,6 +2616,10 @@
      "lang": "en",
      "also": [
       {
+       "source": "StorageReview.com",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5"
+      },
+      {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
       }
@@ -2992,7 +2996,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11877,
+    "stars": 11878,
     "pushed": "2026-12-20T15:51:39Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3327,6 +3331,10 @@
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
       },
       {
+       "source": "NewsBreak: Local News & Alerts",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTBuRjlfekh4dEtpcW5sdzloS0NjclI1RHoxZVo5MF9hM1BJM3dmSFB0NENvS0RfTlVqY0t2UGdrWkwyUFctcTllZzdnUnBjOGlFWkxpT0pIcUFYLU1ETko5SU9RS21YcnZwNUtJZW1xRWpjY093dk80akFRcWFYcHM4VWZTX0NncTR5STBYeUZHeTY4NmIzVjIzcEJlWGRuU1VHbjZVeWtWSEg1T0p5eDBBaEFwdUN1eG1USThTcm1aZw?oc=5"
+      },
+      {
        "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxblh5ODBaQ1NLanFNTWkwald5ODk2dnA2aWVZbllaOWV1MGZCM29NWjlncEpYMjZnNW10cU5LMmZja3U1Nkh6WGRwS0plbFI1aVU2VDIzQnNaMzRwbGl5akhCRVM0Z0hUQUx2bVI5SldIOXVOVlE?oc=5"
       },
@@ -3568,7 +3576,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7955,
+    "stars": 7956,
     "pushed": "2026-12-24T15:21:39Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3846,7 +3854,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
