@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-24T12:07:14Z",
+ "generated_at": "2026-12-24T12:37:25Z",
  "threats": {
   "posts": [
+   {
+    "title": "boad.org",
+    "group": "lockbit5",
+    "date": "2026-12-24T13:19:22Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/931944fe0b6fab4106757d0536492e82",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Community Resource Project",
     "group": "abyss-data",
@@ -319,17 +329,6 @@
     "url": "https://www.ransomware.live/id/VW5rbm93biAtIEZyYW5jZUBWZXh5IFJhbnNvbXdhcmU=",
     "france": true,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Unknown - Netherlands",
-    "group": "Vexy Ransomware",
-    "date": "2026-12-23T19:21:21Z",
-    "country": "NL",
-    "sector": "Not Found",
-    "domain": "None",
-    "url": "https://www.ransomware.live/id/VW5rbm93biAtIE5ldGhlcmxhbmRzQFZleHkgUmFuc29td2FyZQ==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 158,
@@ -342,7 +341,7 @@
    },
    {
     "name": "the gentlemen",
-    "count": 22
+    "count": 21
    },
    {
     "name": "everest",
@@ -536,20 +535,20 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Reconnaissance: Hunting Targets with FOFA (Fingerprint of All)",
-    "url": "https://hackers-arise.com/reconnaissance-hunting-targets-with-fofa-fingerprint-of-all/",
-    "date": "2026-12-23T14:44:13Z",
-    "source": "Hackers-Arise",
-    "summary": "FOFA is a cyberspace search engine. It works much like Shodan: its scanners continuously probe public IP addresses and domains, fingerprint products, and present the data in a searchable format The post Reconnaissance:…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Visilab : une cyberattaque expose les données des clients de trois enseignes du géant suisse de l’optique",
     "url": "https://www.cyberattaque.org/visilabgroup-une-cyberattaque-expose-les-donnees-des-clients-de-trois-enseignes-du-geant-suisse-de-loptique/",
     "date": "2026-12-23T11:43:16Z",
     "source": "Cyberattaque.org",
     "summary": "VisilabGroup, leader du marché suisse de l’optique et filiale du géant mondial EssilorLuxottica, est confronté à une nouvelle... L’article Visilab : une cyberattaque expose les données des clients de trois enseignes du…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "MyVariations : les données personnelles des clients de la marque française de brosses à dents en fuite",
+    "url": "https://www.cyberattaque.org/myvariations-les-donnees-personnelles-des-clients-de-la-marque-francaise-de-brosses-a-dents-en-fuite/",
+    "date": "2026-12-23T10:03:23Z",
+    "source": "Cyberattaque.org",
+    "summary": "La marque française MyVariations, spécialisée dans les brosses à dents électriques et les produits d’hygiène bucco-dentaire, confirme une... L’article MyVariations : les données personnelles des clients de la marque…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -905,8 +904,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24302,
-    "pushed": "2026-12-24T11:20:51Z",
+    "stars": 24303,
+    "pushed": "2026-12-24T12:25:38Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1253,7 +1252,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191258,
+    "stars": 191259,
     "pushed": "2026-12-24T04:44:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1360,7 +1359,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157465,
+    "stars": 157466,
     "pushed": "2026-12-24T02:46:45Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1858,7 +1857,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 24,
    "links": [
     {
      "label": "Site officiel",
@@ -2464,7 +2463,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9587,
+    "stars": 9588,
     "pushed": "2026-12-24T00:20:42Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -2609,6 +2608,10 @@
      "summary": "",
      "lang": "en",
      "also": [
+      {
+       "source": "StorageReview.com",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5"
+      },
       {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
@@ -3069,7 +3072,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47301,
+    "stars": 47303,
     "pushed": "2026-12-24T04:37:17Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3139,7 +3142,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41565,
+    "stars": 41568,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3233,7 +3236,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -3279,7 +3282,7 @@
     {
      "title": "VirtualBox has a new release, but does it have a future?",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRdUtweXdlWXBQMjZraDUxYkgyVGFTRFgzWXUxZVJNMG45SklDdjI0Y09oTHR4RVpvbFlheWZWQkY5RjJzZEhEZFhkekpBWGhadk13RG0zUVRIS0pkVEIybHJYSW85MVV1NmVKSEU2bzg2WHg2cktqX9IBfkFVX3lxTE9TUFc2V1V5dkFtNy1IM3VZYzNBYzJHN295ZkV0ZFllSWd6NmRJNUdXd2wtN3BxbXFtcW04LTBjTV9nLWg1ODZaS0EtbFZqbzNWbVRsdGZpeUtBQVZrYVFWYVNtczBhUzJ1WmtudDdVZTJSdlZwb21ZWC1HWU52Zw?oc=5",
-     "date": "2026-12-21T01:03:45Z",
+     "date": "2026-12-20T08:00:00Z",
      "source": "OMG! Ubuntu",
      "summary": "",
      "lang": "en",
@@ -3310,6 +3313,10 @@
       {
        "source": "dukagjini.com",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
+      },
+      {
+       "source": "TechSpot",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODREOXdRVTh1bjlyYllHRVVmRHp1UWc1WjFTd1JtdHBSQlMwcXUzd0tqb3hsdTRTWG91YWpLclJyWUFYTXEtbmZtM2tBaHZ0eGEtSkVabDhESnFqYVBhRnU2REx0elBObV94YWNnSjdHSTFpWU81TVJIQmpxOVRpOVNFZkt3OHJNQ3pMM3dJRTJoWXc?oc=5"
       },
       {
        "source": "BigGo Finance",
@@ -3359,9 +3366,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "VirtualBox : bientôt la fin du célèbre logiciel de virtualisation ?",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oa0FvdGJnaFVuZ1BMRXVNaWIzeTFDRktDNkpCaFg0MFZPa3JRN3BGcGFuVnZXRHFsWnoyaDU3Nmlzczh0T3IyUFRqWGJscnVEdW82N3VXOExFd2RLNjk2TWM5ZVVxNHkx?oc=5",
+     "date": "2026-12-15T11:34:00Z",
+     "source": "JustGeek",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -3444,7 +3460,7 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24587,
-    "pushed": "2026-12-24T12:03:56Z",
+    "pushed": "2026-12-24T12:34:02Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3946,7 +3962,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 95,
+  "news": 96,
   "new": 2,
   "releases_week": 7
  },
