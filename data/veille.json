@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:37:12Z",
+ "generated_at": "2026-12-24T14:07:11Z",
  "threats": {
   "posts": [
    {
@@ -1251,7 +1251,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191264,
+    "stars": 191266,
     "pushed": "2026-12-24T04:44:23Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1359,7 +1359,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157467,
-    "pushed": "2026-12-24T13:29:46Z",
+    "pushed": "2026-12-24T14:04:17Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1501,7 +1501,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72474,
+    "stars": 72475,
     "pushed": "2026-12-24T13:13:19Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1706,6 +1706,15 @@
    ],
    "news": [
     {
+     "title": "Linux Kernel Hit By 500+ CVE Disclosures In A Single Day",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNHMtbmUtR2xpaVB3ei00WlVxd3lMVm5WSll6UURnU0pfN2NlUGFsRDdWSEstUG9oNGhoSnUza21OdVRwellwSlg2dG94QUlKZXptZDRrMTdSSXcyd3FDXzhja0p2bzhfTklsRVpzb004cVpMdzkxeEdhbklyaW5NWmlmQ0lzNmdGVVFIeg?oc=5",
+     "date": "2026-12-24T10:00:19Z",
+     "source": "LinkedIn",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
      "url": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
      "date": "2026-12-23T18:20:00Z",
@@ -1761,21 +1770,6 @@
       {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "Linux Kernel Security Fixes Up 500% as LLMs Find Bugs",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQllfTkcyT01WWGpuUTJDNHhrbDdvYTc0azZtSUE5YkdNdUFKaERWQXloM3VFZnJBYTBfbDllakdiTEc3Tzg2aDdmczZmLXlGS25TUWtvbE5IWlhKRXlWVy1MSzNwcHd6UHlMTTIyQklUaDMxVXhSWFhFUEUzb3lIX1FzV1pyOGZENDNZb2ZoLUhCRlBSZElnZHJFcFZ2RExtcEJDVTNGSkkyaDJtQVpuVHQ0a2RpdjU4RHRSMEZqWVJ6azRoMmV6eDExMVhNZWs?oc=5",
-     "date": "2026-12-19T00:00:00Z",
-     "source": "explainx.ai",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "LinkedIn",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNHMtbmUtR2xpaVB3ei00WlVxd3lMVm5WSll6UURnU0pfN2NlUGFsRDdWSEstUG9oNGhoSnUza21OdVRwellwSlg2dG94QUlKZXptZDRrMTdSSXcyd3FDXzhja0p2bzhfTklsRVpzb004cVpMdzkxeEdhbklyaW5NWmlmQ0lzNmdGVVFIeg?oc=5"
       }
      ],
      "new": false
@@ -1857,7 +1851,7 @@
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -2201,7 +2195,7 @@
      "new": false
     }
    ],
-   "news_count": 34,
+   "news_count": 33,
    "links": [
     {
      "label": "Site officiel",
@@ -2633,10 +2627,6 @@
      "summary": "",
      "lang": "en",
      "also": [
-      {
-       "source": "StorageReview.com",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5"
-      },
       {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
@@ -3167,7 +3157,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41571,
+    "stars": 41572,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3340,6 +3330,10 @@
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
       },
       {
+       "source": "NewsBreak: Local News & Alerts",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTBuRjlfekh4dEtpcW5sdzloS0NjclI1RHoxZVo5MF9hM1BJM3dmSFB0NENvS0RfTlVqY0t2UGdrWkwyUFctcTllZzdnUnBjOGlFWkxpT0pIcUFYLU1ETko5SU9RS21YcnZwNUtJZW1xRWpjY093dk80akFRcWFYcHM4VWZTX0NncTR5STBYeUZHeTY4NmIzVjIzcEJlWGRuU1VHbjZVeWtWSEg1T0p5eDBBaEFwdUN1eG1USThTcm1aZw?oc=5"
+      },
+      {
        "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxblh5ODBaQ1NLanFNTWkwald5ODk2dnA2aWVZbllaOWV1MGZCM29NWjlncEpYMjZnNW10cU5LMmZja3U1Nkh6WGRwS0plbFI1aVU2VDIzQnNaMzRwbGl5akhCRVM0Z0hUQUx2bVI5SldIOXVOVlE?oc=5"
       },
@@ -3350,6 +3344,14 @@
       {
        "source": "Cyber Kendra",
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNWhVb2pYamcyMUZYZW5KSEdUbGtZOC1rSFFpN3hYSk9yajRpVF9XU2pVelg0MlVSOWNUOXg0dXU0WmNZWk5fcnM5bW5udzhpM1puVjN6VjIxQlVsSEdfQzBVb2pTQzh6dlpORElOSWJTRUpGMHdxWF96Tm9wSzAxTHk3NXpkb2M?oc=5"
+      },
+      {
+       "source": "Next.ink",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2Y1TmxlX3Y4SF9pV0NwOTVoaW1Za2p1ZUowMTdQSy1BVmpuUVpDUTJqUDY4TkU3Z3pmNmdPVFFOY0hmWlpNR1RXQ3hyRkVvVnhqdzFVX2diMFgyS0JIT3didEREY2hKaDFBeFFqa3V1UjVyRGNtVmVDb3pRLUhyc0FPanduZ0FsSDFOdU41UHVHb0tTVmU5cUticlplNXotcGFtV1VmaFp5WXN4M0dYRjE3NGpadFVERTMxVDBn?oc=5"
       },
       {
        "source": "KarloBag.eu",
@@ -3371,15 +3373,6 @@
      "new": false
     },
     {
-     "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
-     "date": "2026-12-16T14:34:26Z",
-     "source": "Next.ink",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "VirtualBox - Bientôt la fin ?",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vLXMycktidlg5NzJ1bzBGS1B3SlIyaEtOREw4NzAzVE9DOHlkNjVleTRWbmRMVmg5QkxnY0plTlp0bF8xTWl0SERhc3hzMkpyQnBOTHd4OHJEQQ?oc=5",
      "date": "2026-12-16T07:30:00Z",
@@ -3389,7 +3382,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3471,7 +3464,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24588,
+    "stars": 24589,
     "pushed": "2026-12-24T12:34:02Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3577,7 +3570,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7954,
+    "stars": 7956,
     "pushed": "2026-12-24T11:06:37Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3781,10 +3774,6 @@
      "lang": "fr",
      "also": [
       {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNFVDcTFrdDl2U0FPb2ZBalNlamQ3WjRRd2J4clBGMWZMeEdISVZXYUxQZXNBeS13c0NpRlphYXh5a3JERFlQMUE0UUxnQVNSQlgzVnB6SWdCX0hIN2dJVkJmN1JQdTQ5ems1VmNMbmd5VEtQR3J1VFozYldfUmFCVWRFM0ctUDkwc3NVcER1bHFTTHlIYmtKNTZEdUF1RzVoUFRub1NSZE1lQm81TkdMYjFsSkc2YUlBaGFzdnBhYkFacmc?oc=5"
-      },
-      {
        "source": "KarloBag.eu",
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGlwb0hJN2lVWVZjX3c0OVFfaWJhZDNTN0hITkRxSGs4ZWtBVHpXaDJ6bjVUdTJTb3pTeERZNHZaRHBtczBaZEdhYThmZHduTjZZVHRtX0gxckQwOHFrN0dtYUNZRnpib2pGVjVudVhUNWdDZHNONlFHdVE4RWlZejNnWnVoR1JtbFBvQUZNX0JyczF3bkFxaV83ajdBRFFwRTFRdnRJd1BOdkJrV0ozX3FKanN2YURxMzdpcW0xNA?oc=5"
       },
@@ -3797,16 +3786,8 @@
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oY1JsdEcyaGFtb1IteVgyeEhxYjE3bUtKWldBU3hnYnUyMnV3azFhbXpSZm84M2pPbVpvejlnUFY1dVVTNENRdkFNaWd2ODBaWUtGUU13aWxZcWs2bVBFYW5lTVBqc1RjUzdYUFRwaG5jMkZhbUE?oc=5"
       },
       {
-       "source": "realite-virtuelle.com",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2JyM2dHSDV2T2pMMXlMcldSOVlsMUlQZm1la2N0SG5KMnlmQWNJZFpNQ2R5WWMxdE9fZkoxb2JOeGlZdkZkT0FyMVJLdWRXaE1xbjlzVm1vai1CQk5KQ1BONGhnNGxkYXBuN2d1enVYa05KTmdNcll5cnhfbHhUeldFa2pSTkVrdWF0RTFMRElpODhFOExDZTdqaDR1RjZhM3daNmtkZ1lqaEdQUWdzR3Y3bFY?oc=5"
-      },
-      {
        "source": "pro-gamer.fr",
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rQTAtSUVoSDdLbWN6ay13dHltS1NKXzhmcGhrUm9CTE9hN3hNbVZZbFVpWk5aV29wNEl4bU1UWHJ3b1RkSHlLcXZpLURIc2dGS1dsY0V6X2ZldUxZbDBnOVNaM1ZLOTls?oc=5"
-      },
-      {
-       "source": "jeu.video",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UQ0RiZ1d4MEJOdjRpQmx6TVdqOEdIRjE3U0xhZTlGdnUtZnNVVTNsMzlYLUN5aVV6UkJCWmNoSVdoY2Jxd2Vsd2JrdEpYbk1SODJyT0hrQlM3Qmx6QkFmUFpZUlVORTRYcVE?oc=5"
       }
      ],
      "new": false
@@ -3889,7 +3870,7 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -3986,8 +3967,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 95,
-  "new": 2,
+  "news": 94,
+  "new": 3,
   "releases_week": 7
  },
  "history": {
@@ -5100,6 +5081,7 @@
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVNfaGV4Rk81ZEJ1QmVkdGY1cE1JdDBUQXVCdVNSSElNZDhjdFFkQi1mZ29LZUkzQ25aQlN5dHhhc1JhcVppeVRSZEgzV0VYdHR0a1gwT2NpNmpxcEpnSzVDUU00eVJrZ25MSDZLVU1pcXdHT3dqSE05VGdMLVpaQllaZHE2bjFURjF5c2JHdFluSGRHd09WaENCLUpnNjJya0d5U0prX1J5QQ?oc=5": "2026-12-24",
   "https://korben.info/desinstalleur-linux-ubuntu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-24",
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1JHQ1d3WlkwV205UmNtRVJfNXhCZktTVFdKQjU0MW9JZ0t4ZWZhZU1jWUVLbWpzWG5PMklYZ3Q5YmdSQXNmZFFmUjB6NTVfelBXak5lNlJMTGZXaVp4dVRVN3Q4bk9Ia203N0FmaXJ0U2ZqZkVVWVc5cTNBLXlYX1hFYXRDbFpWbDNSRUFuVVJEZTNhYi1Z?oc=5": "2026-12-24",
-  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcElDenhqOEpJS3BQMnN1VDJKMUVqNDUzdVdXTU43Mm1OTDhqSkZoMTJyWG5lZEhHZU1vc3k1WmcxSERHSFlRQmgtdC1iTXBMZWRkZnlyRnNuUjVadFpYYXYxcnlwcTE4bGRGMkd0R1dta3p0VVIzbHgyUm5SdzRaUFlVSWVvdFlWbTJnNE5pa0kzZ0tXc21QVTVpdw?oc=5": "2026-12-24"
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcElDenhqOEpJS3BQMnN1VDJKMUVqNDUzdVdXTU43Mm1OTDhqSkZoMTJyWG5lZEhHZU1vc3k1WmcxSERHSFlRQmgtdC1iTXBMZWRkZnlyRnNuUjVadFpYYXYxcnlwcTE4bGRGMkd0R1dta3p0VVIzbHgyUm5SdzRaUFlVSWVvdFlWbTJnNE5pa0kzZ0tXc21QVTVpdw?oc=5": "2026-12-24",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNHMtbmUtR2xpaVB3ei00WlVxd3lMVm5WSll6UURnU0pfN2NlUGFsRDdWSEstUG9oNGhoSnUza21OdVRwellwSlg2dG94QUlKZXptZDRrMTdSSXcyd3FDXzhja0p2bzhfTklsRVpzb004cVpMdzkxeEdhbklyaW5NWmlmQ0lzNmdGVVFIeg?oc=5": "2026-12-24"
  }
 }
