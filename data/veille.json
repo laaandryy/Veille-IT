@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T12:37:13Z",
+ "generated_at": "2026-12-25T13:07:11Z",
  "threats": {
   "posts": [
    {
@@ -31,6 +31,17 @@
     "url": "https://www.ransomlook.io/victim/new-announcement",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Comcast",
+    "group": "TheCabal",
+    "date": "2026-12-25T08:29:21Z",
+    "country": "US",
+    "sector": "Technology",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Q29tY2FzdEBUaGVDYWJhbA==",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "L** T**** L**************",
@@ -312,16 +323,6 @@
     "url": "https://www.ransomware.live/id/SW50ZXJtb3VudGFpbiBIZWFsdGhAUmVkd2lyZQ==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "SouthGobi Resources",
-    "group": "the gentlemen",
-    "date": "2026-12-24T16:24:20Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 147,
@@ -1260,7 +1261,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191354,
+    "stars": 191358,
     "pushed": "2026-12-25T07:29:04Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1290,15 +1291,6 @@
    ],
    "news": [
     {
-     "title": "MolmoWeb 2 débarque sur Ollama, l'agent de navigation ouvert en quatre tailles",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
-     "date": "2026-12-18T07:47:14Z",
-     "source": "Pasquale Pillitteri",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
      "date": "2026-12-10T08:00:00Z",
@@ -1312,36 +1304,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "LLM local sur MacBook Pro : installer Ollama pas à pas",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5",
-     "date": "2026-12-07T08:00:00Z",
-     "source": "NeoTeo",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Ollama : cinq scripts Python pour automatiser les tâches locales",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWlzc0IyenY4OV9IdWRaLWxGaTRFd0FUNFhDYVFKQzNsTjF6a3BrRlVxeWxGTVFIVmFEckNuUl9jakwxazBTUkl4eE9fQTlMX0ktVXJmVDF4RVEyRWVraldIVGtxM1BxNTdSZkcySlJJbXBHbXFrNU5xdGtBTndYTUlpU2xTcUtKTTNJOVJPQ3BOZVBHYjIzMA?oc=5",
-     "date": "2026-12-05T10:07:09Z",
-     "source": "Brief IA",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "explainx.ai",
-     "summary": "",
-     "lang": "en",
-     "new": true
     }
    ],
-   "news_count": 5,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -1352,7 +1317,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1833,10 +1798,6 @@
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHUxU0pvYUhzYW1tOEhiUW01SkxGS3lPLVh3T1dEcXUxTTFsdElfUk5zbUdzNW5pWTU2TFR1dXFMQkY1eHJMOWhMektmQnVGX3dfU1VlcVljR2tvYWVLQllyZlVDNG1zanAzNktQZXRVLWVMTzZybDhaUGExY2phX3hxcUp4ZGF3S3ptWUp6QWtHaXhsSHpXSFBTMjhRWDg2ejJCMUpn?oc=5"
       },
       {
-       "source": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjhiUlZxSTRZMHBjSXdKdHhXd19VQll6WXNlajVxQXNIWkhuci1qZ3VQcHk0MVd1TXVBaEk1VHltSTBNNE5IR1ZTYjNrRExCS1VuaGZMck1iQ0tXLUpoVUtOc3hWU0JPRUVfaDNRYmtUdVl6cV9qMmxZMmZvMnVBbWVzdEw2Y1RBMm1hOV90ZzZkZGpYYkNvRGxXQndVY3JxSV95TGVRb1o5azNFS2JV?oc=5"
-      },
-      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1NjMmJ2SU51cEVrbWtIS0J2U2ZtV21CZ0FYX1BBQi1DUTQ0UUo0UWIyTk1sWDNoU3QyMlNURXNSb0pKWExwdThHQmNfSnVjRDNUSGJlemF1VjA5ZUFVcHNyYkgtc2tibXVQLVQzODF2WUJ5Wkt1aENqbjJINi0zakpzRS1OOVBZN1NrV2pMaDI?oc=5"
       }
@@ -1844,7 +1805,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2028,7 +1989,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 18,
    "links": [
     {
      "label": "Site officiel",
@@ -2415,6 +2376,15 @@
      "new": false
     },
     {
+     "title": "Kali Linux 2021.1 released with initial support for ARM Macs, several new tools",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa285WGp2eGNZRzFQNk1SUnR1T1hRc3NqbTcxcHhkb0NuMEpNbktaUUkwbU5qekNsV3E0ZU1ndUdEMVdkb1YzYWNSMmJnR2tpMjh5anlBYjdDN1hRc19tYWVWTllhLXlkVjFfbFFhZ0xiUFF6SF91R0pWUzBReGVjWlN5SnJKVG1HaW1NR3hxUmNMNThZaEpCT0R3cnpnR0xkNjJBV0tCdmVNREtueFRBb3QxTzdQMG1iMFpwZXZBb2o3WF9TMHR4VDdyaDkyNk4y?oc=5",
+     "date": "2026-12-20T09:27:56Z",
+     "source": "HT Tech",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Kali Linux 2026.1: BackTrack Mode & MetasploitMCP Update",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15RzZ0VDRHNUJvX0ZBMF9OTm5DYXhlakRFQkFZOWZBc1hwUVhpSEdRTkxMamhuaEZJUDExRVpRNnFNZHpIVG01aHhVdnVFOVJrT2pidDZZWkNpOUpVNEtxYWQ1ek5zbUo5N25sSHhqUnZaSFFCRUVN0gF3QVVfeXFMTXlHNnRUNEc1Qm9fRkEwX05ObkNheGVqREVCQVk5ZkFzWHBRWGlIR1FOTExqaG5oRklQMTFFWlE2cU1kekhUbTVoeFV2dUU5UmtPamJ0NllaQ2k5SlU0S3FhZDV6TnNtSjk3bmxIeGpSdlpIUUJFRU0?oc=5",
      "date": "2026-12-18T16:32:41Z",
@@ -2433,7 +2403,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -2629,6 +2599,15 @@
        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ndXBuSlNYdTRWeVplcEY5U2ZMdHl6eGlwUV9peVVlWEdSa2dVZGN3azJiMXRkMmF3QTJfOUhzTC1IYjhPcEtvYlVzTFF6c19uY3JxenF3cFpmWmZfczhSeXo3TzBxalJORkotZA?oc=5"
       }
      ],
+     "new": false
+    },
+    {
+     "title": "Proxmox VE 9.3 : base Debian 13.8 avec vue SAN centralisée, identités uniques des invités, haute disponibilité via le Web, Linux 7.3 et plus encore.",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLU85Q21PVTVLYXFaN3NzMmZuTFVQVVBoZFVvZ0cybzdabGdGd1RvajFHSEtVMmVtZkNxcDBnVVgyZjA3ZjNaT1k4Y1VOT1RTLVVzdlNlOEdOMVhuTml0c1QyOTdGc0k5emJKQ25oR3AwVm5TR0QweGNyVFJiVUxPaU8xUi0tNWRWdGNNRnJqeFJNRjFWelJfSXJkeDRfUUszQVA0eGx3?oc=5",
+     "date": "2026-12-09T15:34:00Z",
+     "source": "Desde Linux",
+     "summary": "",
+     "lang": "fr",
      "new": false
     },
     {
@@ -3085,7 +3064,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47338,
+    "stars": 47341,
     "pushed": "2026-12-25T04:18:12Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3164,7 +3143,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41632,
+    "stars": 41638,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3484,15 +3463,6 @@
    ],
    "news": [
     {
-     "title": "New York Times and others file lawsuit against Brave web browser over content scraping allegations",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90Vko5a3E0dklUY0cwUjlMSnRwTHRGN3BMd2pHX3ZrZ2xPZWp1a3F0dEZYZFZMeE05enhNalU5YjBJbERvdEdmOW5XekFPdkI4UnRPSlN5Z1lvMzlTZThLVndwVnl6S1U5RHpZNWxLenc0UmM?oc=5",
-     "date": "2026-12-18T16:18:50Z",
-     "source": "TechPana",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "From chat to plan: Introducing Boards in Ask Brave",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wc2MxSGd1MWVNV2xYbnBtTnR0ZllOeVRzNjVnNllFV25RX1ZTcVgwdnVhTndVTmdsaFIxU2hScG5OS3c4MXVEblJFRVk4ay1VLWc?oc=5",
      "date": "2026-12-17T17:33:09Z",
@@ -3544,7 +3514,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3603,17 +3573,13 @@
    ],
    "news": [
     {
-     "title": "Un rapport d'audit de sécurité des services de paiement et de compte de Mullvad révèle cinq problèmes liés à la sécurité",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PYjItM3p6OUlrTEZrWnJ0ODBQZUZLQXNIWHdiemNUb19OdGxLOVA1empQS1VYWWJKVW9GTmdlbGRZMWNYSldyQ05ISmdmOUEzcmFGYzVDWE1yXzQ0cGVLVm02YUJmMTBTM0E?oc=5",
-     "date": "2026-12-17T11:49:19Z",
+     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
+     "date": "2026-12-17T08:00:00Z",
      "source": "TechRitual",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "also": [
-      {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5"
-      },
       {
        "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdlU1eC1pcVFWYzhkNUhEdWZaWEpydXE5Z3ZMbTBVYVN0N2s5M1h2Z3JtOTlDenUteldpbnNCVkRENXRZaFlIaktRemJkVzlPT1dtY013YWtnVVduYXFmeWpERXI4c2gwUXNCNE0xN20xMzZXSzNEY2lZazd1c3hXMFgyOGJldw?oc=5"
@@ -3948,8 +3914,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 95,
-  "new": 5,
+  "news": 92,
+  "new": 4,
   "releases_week": 7
  },
  "history": {
