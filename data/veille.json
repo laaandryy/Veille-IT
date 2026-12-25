@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-25T19:07:18Z",
+ "generated_at": "2026-12-25T19:37:16Z",
  "threats": {
   "posts": [
+   {
+    "title": "ESMT (https://www.esmt.com.tw/en)",
+    "group": "qilin",
+    "date": "2026-12-25T20:19:07Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=2e202879-635d-43c7-9d92-dcb1cadb49ed",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Krypton Chemists",
     "group": "rhysida",
@@ -291,21 +301,11 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Melimu",
-    "group": "the gentlemen",
-    "date": "2026-12-25T16:36:39Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 158,
+  "week_total": 159,
   "week_capped": false,
-  "sample": 158,
+  "sample": 159,
   "groups": [
    {
     "name": "everest",
@@ -316,12 +316,12 @@
     "count": 15
    },
    {
-    "name": "the gentlemen",
+    "name": "qilin",
     "count": 13
    },
    {
-    "name": "qilin",
-    "count": 12
+    "name": "the gentlemen",
+    "count": 13
    },
    {
     "name": "redwire",
@@ -855,8 +855,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24335,
-    "pushed": "2026-12-25T18:23:01Z",
+    "stars": 24336,
+    "pushed": "2026-12-25T19:21:11Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1199,7 +1199,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191383,
+    "stars": 191385,
     "pushed": "2026-12-25T18:54:51Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1269,9 +1269,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "explainx.ai",
+     "summary": "",
+     "lang": "en",
+     "new": true
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -1282,7 +1291,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1300,7 +1309,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157497,
+    "stars": 157499,
     "pushed": "2026-12-25T19:00:38Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1804,6 +1813,62 @@
     {
      "status": "cna",
      "affects": null,
+     "id": "CVE-2026-143518",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143518",
+     "date": "2026-12-07T02:18:21Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: nvme-loop: release the target request when SG setup fails nvme_loop_queue_rq() calls nvmet_req_init(), which takes a reference on the submission queue percpu ref, pins the namespace and, for…",
+     "new": false,
+     "epss": 0.00388,
+     "percentile": 0.3479
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-143515",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143515",
+     "date": "2026-12-07T02:18:20Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: nvmet-fcloop: free the LS request when delivery fails fcloop_h2t_ls_req() allocates a fcloop_lsreq from lsreq_cache and hands it to nvmet_fc_rcv_ls_req(). That function only takes ownership…",
+     "new": false,
+     "epss": 0.00374,
+     "percentile": 0.33056
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-143516",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143516",
+     "date": "2026-12-07T02:18:20Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: nvmet-fc: reject duplicate queue IDs on Create Connection nvmet_fc_alloc_target_queue() stores the new queue with WARN_ON(assoc->queues[qid]); assoc->queues[qid] = queue; The queue ID comes…",
+     "new": false,
+     "epss": 0.004,
+     "percentile": 0.36011
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-143517",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143517",
+     "date": "2026-12-07T02:18:20Z",
+     "severity": "HIGH",
+     "score": 7.5,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: nvme: stop asynchronous event work before ANA teardown NVMe ANA work has several producers, including ANA AER completion, namespace scanning and failover processing. An AER completion can…",
+     "new": false,
+     "epss": 0.00849,
+     "percentile": 0.60102
+    },
+    {
+     "status": "cna",
+     "affects": null,
      "id": "CVE-2026-143506",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143506",
      "date": "2026-12-07T02:18:19Z",
@@ -1814,62 +1879,6 @@
      "new": false,
      "epss": 0.00511,
      "percentile": 0.45131
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-143507",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143507",
-     "date": "2026-12-07T02:18:19Z",
-     "severity": "HIGH",
-     "score": 7.5,
-     "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: scsi: target: iscsi: Check for existing sessions only after authentication In the operational-negotiation path (CSG=1), iscsi_target_handle_csg_one() calls…",
-     "new": false,
-     "epss": 0.00809,
-     "percentile": 0.58817
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-143508",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143508",
-     "date": "2026-12-07T02:18:19Z",
-     "severity": null,
-     "score": null,
-     "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: scsi: target: Fix NULL pointer dereference in target_dev_alua_lu_gp_store() Writing \"NULL\" to the alua_lu_gp attribute clears the ALUA LU group association of a device. The attribute can be…",
-     "new": false,
-     "epss": 0.00221,
-     "percentile": 0.12979
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-143509",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143509",
-     "date": "2026-12-07T02:18:19Z",
-     "severity": null,
-     "score": null,
-     "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: scsi: target: Fix NULL pointer dereference in core_alua_do_port_transition() core_alua_do_port_transition() assumes that the device has an ALUA LU group member and that the member is…",
-     "new": false,
-     "epss": 0.00221,
-     "percentile": 0.12978
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-143510",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143510",
-     "date": "2026-12-07T02:18:19Z",
-     "severity": "HIGH",
-     "score": 7.5,
-     "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: nvmet: zero the entire Get Log Page transfer buffer Several fixed-size Get Log Page handlers copy only the log structure and leave the rest of the host buffer untouched. The transport…",
-     "new": false,
-     "epss": 0.01027,
-     "percentile": 0.65497
     }
    ],
    "cve_total": 2000,
@@ -1945,22 +1954,12 @@
      "new": false
     },
     {
-     "title": "Debian 14 Aims To Release Sooner, Sets Initial Freeze Dates",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRYUdPWloydlMwRXIwdzZIc3U2Mm50eHpiYnpiNUhwY1BRZTJldTUyM0ZZVUJYUzFHRDRzX0dtQVpMY09rRFIzMzRFOXR1bm9TMlBxYlVwUmU5Q1pSY2hSRFd3?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "Phoronix",
+     "title": "Debian 13 with GNOME runs on iPad Pro 2020 (A12Z) via tethered boot exploit",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5",
+     "date": "2026-12-13T08:00:00Z",
+     "source": "news.lavx.hu",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "How-To Geek",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUpqZFlNZGRaSlR3N3RycFdKZ3FMVlFJcVJmQTMzdHdHcU1LR2o4X3NoQ3RkZTQ3WjFLVW04MUgwNzg0bmowamxIcWtuSkxJREJBak9GTlRBNDNiOEZTR2taUkdiVjRocGdXX1BLTEp2N24ycEQzWkJGWWtUcWg0dUtmSU5ncGc0R2xmdk1TSkI3enpfdENVaWZkY0JITzdhSmtz?oc=5"
-      },
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Kc2QtSGE3dVFBWWtxeVRCaHVDak9FYnFZRWpRay0tcVZRQ0pHR1dTMFJKb0NoVFZ2NkhTUExzVnhGZi0yaGNXYmlnSC1GWVZ2cjJhM2JFaUtBYVpVbS1QTGZ0eFQ?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -2088,12 +2087,12 @@
        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOS3JCdjdFZUlqbXJ2WjA1TzlocnBrYUtTTGNGZzJzUXp1WW9KY2UxaFRjS3JSWV9USktoYWRtOFQ2YnFGWG05VVlIYWdJOTk2MEVWYWlEbUlPMkZPY1BxUWJGWHdCVGJTYzJDeTl0SEVDRnZTai1BYjJxdDNJNk1uQUNtbndBdEc2SUVYMHh2SkJGRG9fNllMcEdsbWdka1J6eFNGU3FfZVBVS0luN0dfWENLcVB5ZlVyUkpPRkdYbXpzV1hFamI3a19tNV9RZnk3Y1FUa3hINFpDZw?oc=5"
       },
       {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkl4SzBDczVtRjgyZG9qSEZmeGZwVVhTU2tkdExNcVQxaHlScmdSX01RVlVOYmMyWFVyLTl4X2stYmFLYnhDX2hIMTNWZEcwT0xTdTFPQU5xejNtLWd2aFZaZll5X1hqcG5SSmR6X1N0b01sTkZHOUhTR0lQd1dCallqMDFDcWY5STZtSw?oc=5"
-      },
-      {
        "source": "LinkedIn",
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkl4SzBDczVtRjgyZG9qSEZmeGZwVVhTU2tkdExNcVQxaHlScmdSX01RVlVOYmMyWFVyLTl4X2stYmFLYnhDX2hIMTNWZEcwT0xTdTFPQU5xejNtLWd2aFZaZll5X1hqcG5SSmR6X1N0b01sTkZHOUhTR0lQd1dCallqMDFDcWY5STZtSw?oc=5"
       },
       {
        "source": "Linuxiac",
@@ -3482,7 +3481,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24599,
+    "stars": 24600,
     "pushed": "2026-12-25T16:03:54Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3952,9 +3951,9 @@
   "eol_ended": 0,
   "cves_affecting": 0,
   "exploited": 2,
-  "cves_critical": 24,
-  "news": 93,
-  "new": 5,
+  "cves_critical": 23,
+  "news": 94,
+  "new": 6,
   "releases_week": 7
  },
  "history": {
