@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:37:13Z",
+ "generated_at": "2026-12-25T18:07:15Z",
  "threats": {
   "posts": [
    {
@@ -1229,7 +1229,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191373,
+    "stars": 191376,
     "pushed": "2026-12-25T17:15:30Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1299,9 +1299,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "explainx.ai",
+     "summary": "",
+     "lang": "en",
+     "new": true
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -1312,7 +1321,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1330,8 +1339,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157495,
-    "pushed": "2026-12-25T17:35:39Z",
+    "stars": 157496,
+    "pushed": "2026-12-25T18:04:31Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1564,10 +1573,16 @@
      "source": "docker.com",
      "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
      "official": true,
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNXJVTHpGSkdFcmp2WnAzWnBDbkJ3OUpnQjRCXy1DSUg1RkFlRG9BVVRsWURvNjhuN2Y2TW1QWXBUaUdkLURyYVBPUmN0bGc3a1FrT1MxYWRzZjdZRHVlUFhBRzFjRS0yZ0xjcDJVZXdDZlBUZVpWSTdBQzgxbGF2N0hXTnRuMzBHcjZZelllMA?oc=5"
+      }
+     ],
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -2630,10 +2645,6 @@
       {
        "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1FWTXBydFdrTk9KeHctUUVfQUxQQzhSUDlMeTh3V1pxdUVlaVlCSVljSGtDQ2xoTy1tb3JQYkhUZWhBUFhDZnBnRjhOR3FXSzRDV0pQYml6d25uRnd0cE0xUnBsMUJQX25KRWo0bW1remVkOGs3X0gwVEJ5dmV2SDdSbE4?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUNqOTlMc3RYSGdOSURYS0N0MXpnUGdlY2FLRmxFdVNKeUV4ampndjdMX19iZV8xcjUwVmRNYmFDaGxNaTVhT0hyaUU1ZFRlZ0xCdkN4Z2otZDRMbzhLVWo0RkIwUzZWVU5FcWpxNXRJanpLZUJQRE1faGVRakFjWW9CQ2Ntdmh3V194Tll4Qnl4X0FETkE?oc=5"
       }
      ],
      "new": true
@@ -3133,7 +3144,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47354,
+    "stars": 47355,
     "pushed": "2026-12-25T04:18:12Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3212,7 +3223,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41655,
+    "stars": 41658,
     "pushed": "2026-12-25T16:58:42Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3987,8 +3998,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 93,
-  "new": 4,
+  "news": 94,
+  "new": 5,
   "releases_week": 7
  },
  "history": {
