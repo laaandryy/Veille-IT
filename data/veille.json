@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-25T00:07:34Z",
+ "generated_at": "2026-12-25T00:37:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "Medcare",
+    "group": "redwire",
+    "date": "2026-12-25T01:19:49Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/redwire",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "UniNet",
     "group": "vexy",
@@ -35,12 +45,13 @@
    {
     "title": "Canadian Fruit & Produce",
     "group": "qilin",
-    "date": "2026-12-24T20:20:33Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=9333fd31-6a59-42fe-8ee1-0f8bd61e0873",
+    "date": "2026-12-24T20:14:05Z",
+    "country": "CA",
+    "sector": "Agriculture and Food Production",
+    "domain": "www.canadianfruit.com",
+    "url": "https://www.ransomware.live/id/Q2FuYWRpYW4gRnJ1aXQgJiBQcm9kdWNlQHFpbGlu",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Regard Caméra",
@@ -305,22 +316,11 @@
     "url": "https://www.ransomware.live/id/R0tTUyBMaW1pdGVkQGludGVybG9jaw==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Event USA",
-    "group": "incransom",
-    "date": "2026-12-24T15:09:50Z",
-    "country": "US",
-    "sector": "Hospitality",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/RXZlbnQgVVNBQGluY3JhbnNvbQ==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 155,
+  "week_total": 153,
   "week_capped": true,
-  "sample": 155,
+  "sample": 153,
   "groups": [
    {
     "name": "n0n",
@@ -328,7 +328,7 @@
    },
    {
     "name": "redwire",
-    "count": 16
+    "count": 17
    },
    {
     "name": "everest",
@@ -911,7 +911,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24316,
-    "pushed": "2026-12-24T23:20:39Z",
+    "pushed": "2026-12-25T00:13:12Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1255,7 +1255,7 @@
    "repo": "ollama/ollama",
    "repo_meta": {
     "stars": 191296,
-    "pushed": "2026-12-25T00:07:19Z",
+    "pushed": "2026-12-25T00:08:01Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1362,7 +1362,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157477,
-    "pushed": "2026-12-24T21:20:31Z",
+    "pushed": "2026-12-25T00:22:48Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1580,7 +1580,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -1777,12 +1777,18 @@
      "new": false
     },
     {
-     "title": "FritzOS 8.55 fixes critical Linux kernel vulnerability",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5",
+     "title": "FritzOS 8.55 corrige une faille critique du noyau Linux",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTHBGVHVCWWVQbnR0NmJ0SkF0U2dURGZGNHJGMVNvRHdCLWZJaHZRU2JTejJMUFNUSXNmWFduNXE4RE5Ccm0xZEx2emVTcEhvVkM1YmtNLWVsR1hVY2RMZEhxVC1mcHZMN3JpOWVBSEprMG53TU84c0plM1hPVDR6QVFjbUdfRHNPaGtFdGNtZlREcDl5OEhrMVVHSVFHLU9UVG5KTmJ6dDlaZnlvYTVvbVNGT3Z4UXNBZmZkX1RuQQ?oc=5",
      "date": "2026-12-18T03:22:40Z",
      "source": "KarloBag.eu",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -1846,7 +1852,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2633,10 +2639,6 @@
      "lang": "en",
      "also": [
       {
-       "source": "StorageReview.com",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5"
-      },
-      {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
       }
@@ -3096,7 +3098,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47314,
+    "stars": 47315,
     "pushed": "2026-12-24T04:37:17Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3362,6 +3364,10 @@
       {
        "source": "Cyber Kendra",
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNWhVb2pYamcyMUZYZW5KSEdUbGtZOC1rSFFpN3hYSk9yajRpVF9XU2pVelg0MlVSOWNUOXg0dXU0WmNZWk5fcnM5bW5udzhpM1puVjN6VjIxQlVsSEdfQzBVb2pTQzh6dlpORElOSWJTRUpGMHdxWF96Tm9wSzAxTHk3NXpkb2M?oc=5"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpHdlRSZEt5d3BWQnotelhTVlgtcG5tcThxbm5IaTlwaHNMQWZYeHgyZDBwd1hNV0JFWFhvbjN5VHV0WVZVNjhic1RLZ2xMclAzQkhvdkdFOWZpRE9tZXlPWldNaHhNdzA4OWozVFBZMEJDa3FmcDhIR0tPMGNTV2I0OEVFLUUwM1g4dGRnUjRqWkh1SkJGWjMyejNoYWlmSHN0T091X0I3TVZTZkRBbExOOFViQmw3NlVBQw?oc=5"
       },
       {
        "source": "Linuxiac",
@@ -3714,7 +3720,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5106,
+    "stars": 5107,
     "pushed": "2026-12-23T04:25:14Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
