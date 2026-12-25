@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-25T15:07:16Z",
+ "generated_at": "2026-12-25T15:37:15Z",
  "threats": {
   "posts": [
+   {
+    "title": "Melimu",
+    "group": "the gentlemen",
+    "date": "2026-12-25T16:36:39Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/the%20gentlemen",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Greenfield Industries, Inc.",
+    "group": "inc ransom",
+    "date": "2026-12-25T16:19:43Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/?id=2e6fe092-06ac-48c7-ac0d-7f81700ac315",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Ventec Life Systems",
     "group": "rhysida",
@@ -294,33 +314,11 @@
     "url": "https://www.ransomware.live/id/U2hhbmdoYWkgWXV0aWFuIEd1YW5qaWEgVGVjaG5vbG9neSAoIk1vYml0ZWNoIilARWNsaXBzZQ==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Carolina Warehousing LLC",
-    "group": "Eclipse",
-    "date": "2026-12-24T18:22:44Z",
-    "country": "US",
-    "sector": "Transportation",
-    "domain": "carolinawarehousing.com",
-    "url": "https://www.ransomware.live/id/Q2Fyb2xpbmEgV2FyZWhvdXNpbmcgTExDQEVjbGlwc2U=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "ALANOD GmbH & Co. KG",
-    "group": "Eclipse",
-    "date": "2026-12-24T18:22:10Z",
-    "country": "DE",
-    "sector": "Manufacturing",
-    "domain": "www.alanod.de",
-    "url": "https://www.ransomware.live/id/QUxBTk9EIEdtYkggJiBDby4gS0dARWNsaXBzZQ==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 148,
+  "week_total": 149,
   "week_capped": false,
-  "sample": 148,
+  "sample": 149,
   "groups": [
    {
     "name": "n0n",
@@ -819,15 +817,6 @@
      "new": false
     },
     {
-     "title": "Une fuite de données chez Discord expose les identifiants utilisateurs, les informations de facturation et les pièces d’identité en photo",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUVZ2aVd2cEI0OFNPb1FPdlRueEdxWVk2U1dtbW5TYVZRSlJDeHYtbGo1M01EYnZ2d2wwcmk3TzYwTjN0Ml90cU1fVGtUS1QwOEVLVzZ1MEhEYWdiVVdwRVJhbHIzalFsUFRBRm5PUERUZXp4SmliQXRUS3FaRG5iY2IydXNYTHVFaVRza0M2TnhjSEFhT04yaG9rbXR6bEZ0dHI0TUZFRnViVzJHZ0NBZnJORW1SV0NpZktKbTA2V2R4OVZlUjRXcldSNHhJUDNWdXdVU2V2dHNxOWVVUHRWZTQ1ekFPYmx6QVVGR19Jb2lZUzA?oc=5",
-     "date": "2026-12-18T08:00:00Z",
-     "source": "eSecurity Planet",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
      "date": "2026-12-14T08:00:00Z",
@@ -847,16 +836,25 @@
      "new": false
     },
     {
-     "title": "Discord Minecraft",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
-     "date": "2026-12-14T08:00:00Z",
-     "source": "Minecraft-France",
+     "title": "War Thunder ferme son forum officiel et bascule sur Discord",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYkw1Z2FaNzhlOVRMMG5vNFN0WDFKNTJIeEJXMUVsWkE5Ui1CSTJFV1lWM3JEaU8tRG9wM1ZFcHRydkVCSnFEeERCLUZET1ZWSDZONm95RW5rSV9MamJPSEk3eUpiSHY3UVNfTFNfaktiS3dQSHlXNlRB?oc=5",
+     "date": "2026-12-08T08:00:00Z",
+     "source": "Always For Keyboard",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Présentation des nouvelles fonctionnalités sociales et intégration de Discord sur MTG Arena",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFFxZXd3aUlJSEYyV1pyRWFaRUJfXzY1UGNVN0NzRkdBZ2p1WS1xUk1PNEE2V3JKZUZmcUV2ZGdhcWc3SnhPeGtCZ0pJOXZNdU9QRWUwak5FdkdzNUZ6NjNWZC1XTjZ3c3dZSHZYbDZRZUdpSDNIRkRycGFlT0NfMnJIdThlWVpXdkE?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "Magic: The Gathering",
      "summary": "",
      "lang": "fr",
      "new": false
     }
    ],
-   "news_count": 11,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -910,8 +908,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24334,
-    "pushed": "2026-12-25T14:21:02Z",
+    "stars": 24333,
+    "pushed": "2026-12-25T15:21:06Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1254,7 +1252,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191363,
+    "stars": 191364,
     "pushed": "2026-12-25T14:23:29Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1355,7 +1353,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157492,
+    "stars": 157493,
     "pushed": "2026-12-25T04:10:28Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1658,10 +1656,10 @@
      "percentile": 0.16499
     }
    ],
-   "cve_total": 26,
+   "cve_total": 24,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 26,
+   "cves_cna": 24,
    "kev": []
   },
   {
@@ -1992,6 +1990,10 @@
       {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUpqZFlNZGRaSlR3N3RycFdKZ3FMVlFJcVJmQTMzdHdHcU1LR2o4X3NoQ3RkZTQ3WjFLVW04MUgwNzg0bmowamxIcWtuSkxJREJBak9GTlRBNDNiOEZTR2taUkdiVjRocGdXX1BLTEp2N24ycEQzWkJGWWtUcWg0dUtmSU5ncGc0R2xmdk1TSkI3enpfdENVaWZkY0JITzdhSmtz?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Kc2QtSGE3dVFBWWtxeVRCaHVDak9FYnFZRWpRay0tcVZRQ0pHR1dTMFJKb0NoVFZ2NkhTUExzVnhGZi0yaGNXYmlnSC1GWVZ2cjJhM2JFaUtBYVpVbS1QTGZ0eFQ?oc=5"
       }
      ],
      "new": false
@@ -2013,7 +2015,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -2053,13 +2055,17 @@
    ],
    "news": [
     {
-     "title": "Anacron, la backdoor CVE-2026-159651 in Debian et Ubuntu 26.10 donne les droits root",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSUZjc2tmZlcxM0dNekdIN05GSExGVTY2d2RKZEtJOU1LQS05X2Y1U0pxZHE0MFo4QzBuR2tWQ2t2SVpzOE1wa2E3ZDY5bGRLRWVTSkxaZDB6czNtWTJyWm9BN0wxS0NWbGczdXpORl9WZGpWclo2eEdNbVhRelQ2X3RRNHpFaDU0LWMzdTBNQy1Hdw?oc=5",
-     "date": "2026-12-25T06:26:16Z",
-     "source": "Meteora Web",
+     "title": "Ubuntu 26.10 cachait une porte dérobée, la mise à jour la supprime",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVDR4WVFTQmUxTndqTnhfQXRqZ3FJdy1qaVk3TGt0aWNFeThJZzhjODVWTEw2Zzl2d2VaWUNLQ0JRZWtMUFMxRXV0aGNXM1psSndaemV2OTBnbGhwR1JuOW9qeXVicUFiVTBieHRVTVJXTE9BQmg2V1NaUlE0aDVhaG9rQmw0dUd1TGN5RlY2ai1mbnd6amd5cVZ5Tkg4ZGQyb1VWejhn?oc=5",
+     "date": "2026-12-25T15:13:19Z",
+     "source": "Martin Cid Magazine",
      "summary": "",
      "lang": "fr",
      "also": [
+      {
+       "source": "Meteora Web",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSUZjc2tmZlcxM0dNekdIN05GSExGVTY2d2RKZEtJOU1LQS05X2Y1U0pxZHE0MFo4QzBuR2tWQ2t2SVpzOE1wa2E3ZDY5bGRLRWVTSkxaZDB6czNtWTJyWm9BN0wxS0NWbGczdXpORl9WZGpWclo2eEdNbVhRelQ2X3RRNHpFaDU0LWMzdTBNQy1Hdw?oc=5"
+      },
       {
        "source": "Meteora Web",
        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc2hQbE42azgtTnA1aEgzVXpjNENPdGc4RFhKYlhzWnliSXQtTWtzejZfQkVfcXFXUHpINWFUOXJiOVhDUDJIc2V0VW84dW4xa2xsLTN1SDdMQU9Zd3piZHN4RFVQRE1IWG5OVVFsQWdpZVdqcUJ0RFphU0VkcTZOeTk4X1RENmRjaWc?oc=5"
@@ -2166,7 +2172,7 @@
      "new": false
     }
    ],
-   "news_count": 34,
+   "news_count": 33,
    "links": [
     {
      "label": "Site officiel",
@@ -2617,19 +2623,19 @@
      "new": false
     },
     {
+     "title": "Proxmox VE 9.3 : base Debian 13.8 avec vue SAN centralisée, identités uniques des invités, haute disponibilité via le Web, Linux 7.3 et plus encore.",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLU85Q21PVTVLYXFaN3NzMmZuTFVQVVBoZFVvZ0cybzdabGdGd1RvajFHSEtVMmVtZkNxcDBnVVgyZjA3ZjNaT1k4Y1VOT1RTLVVzdlNlOEdOMVhuTml0c1QyOTdGc0k5emJKQ25oR3AwVm5TR0QweGNyVFJiVUxPaU8xUi0tNWRWdGNNRnJqeFJNRjFWelJfSXJkeDRfUUszQVA0eGx3?oc=5",
+     "date": "2026-12-09T15:34:00Z",
+     "source": "Desde Linux",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
      "date": "2026-12-07T08:00:00Z",
      "source": "SecurityBrief UK",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Leaving VMware: Backups as the Bridge to Proxmox VE",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb254NElqNVlkQzYxYTRUNjVld19oTWo4YjB6cTdIUVUzN3lBUzFyUm5ubVlQcVdVWEdhX0hZcTlGdEYyWWRSLTNudl9IaFJqR2h0SEt1RUpsZTY5SnZxM1B0MWotZ3dLTm5BelpPVXVDYUZPWE53d0xJMlFkUFZiejJqZGQwVWRwZy1VM05BOWhaMFZRd1ZLWmln?oc=5",
-     "date": "2026-12-02T09:23:40Z",
-     "source": "Cloudmagazin",
      "summary": "",
      "lang": "en",
      "new": false
@@ -2996,7 +3002,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11880,
+    "stars": 11881,
     "pushed": "2026-12-20T15:51:39Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3079,7 +3085,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47349,
+    "stars": 47351,
     "pushed": "2026-12-25T04:18:12Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3158,7 +3164,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41645,
+    "stars": 41649,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3478,6 +3484,15 @@
    ],
    "news": [
     {
+     "title": "New York Times and others file lawsuit against Brave web browser over content scraping allegations",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90Vko5a3E0dklUY0cwUjlMSnRwTHRGN3BMd2pHX3ZrZ2xPZWp1a3F0dEZYZFZMeE05enhNalU5YjBJbERvdEdmOW5XekFPdkI4UnRPSlN5Z1lvMzlTZThLVndwVnl6S1U5RHpZNWxLenc0UmM?oc=5",
+     "date": "2026-12-18T16:18:50Z",
+     "source": "TechPana",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "From chat to plan: Introducing Boards in Ask Brave",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wc2MxSGd1MWVNV2xYbnBtTnR0ZllOeVRzNjVnNllFV25RX1ZTcVgwdnVhTndVTmdsaFIxU2hScG5OS3c4MXVEblJFRVk4ay1VLWc?oc=5",
      "date": "2026-12-17T17:33:09Z",
@@ -3496,27 +3511,21 @@
      "new": false
     },
     {
-     "title": "Brave Now Gives You 20 Free Email Aliases to Stop Sites Linking Your Accounts Together",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01WWxBZG5nRGRqT3ZsV0RrVUVMR21JVXdIUm9YbFhUdkJPSlJ4X0lneUVKSXpseXZqUDI4T1BGSzNHbEFnN1ZYcTJpQUw3dEFuVVV5X3VGMkpFbnA0SjFpc2x6V0Fic01pcU5aQUkwZVp0bUdxM3Bvdzkwbw?oc=5",
-     "date": "2026-12-07T08:00:00Z",
-     "source": "Reclaim The Net",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Brave",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Navigateur Brave : avis, fonctions, prix et limites",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUk4wM1pYRUwtUk1mazNNaTMxeVlpejdQMUJHNnRhcTljWWdsX2xOMnR1UzVqOVlvU3hFdllpYUVOS2Q3NHg4enhtY3ZiVDhBUWwyQVAzdm4zNUhUMzVOVTBvSzgzc3lsTUdTWEV0bGQ?oc=5",
      "date": "2026-12-03T08:00:00Z",
      "source": "LEPTIDIGITAL",
      "summary": "",
      "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Brave now gives you 20 free email aliases",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "Brave",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -3529,7 +3538,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3558,7 +3567,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7965,
+    "stars": 7966,
     "pushed": "2026-12-25T12:12:12Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3687,7 +3696,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5116,
+    "stars": 5117,
     "pushed": "2026-12-23T04:25:14Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3718,9 +3727,9 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQZkdjWE9Vb3h0b1NlWEFyeWN1R2hnYW51dlRoUGVBempYMWo3RVdLVWNJTEtZeFVwankweU1Hb25aU0I0T2diYnVLMERNbEJwV1RpM2dwRjQ4ZU9MQkZRdUQwVlpVMzlSU3owWVBUWi1BUDluRkZlWjY5SFR0M0gxR0lvVVdjc25oOVpKNWtBOG43Y0ZGaUNROW5aUWVBY3NSbl9pOUZaaEMtVlVDVkxveVZhTTAwQS12OGpRX1BBcGxfclhNWjBqZ0VXaGdqRVR4b3p2czFMdkJxeDR2dk8xUXdPb01tdFB6T3BQVUlYUk1LNmtxUXJxQi1pVy1jclF5LXNHUHpaQjlralB0WU81YnhHRFRReU9TOXBuOE9Mb2w2UlZ0am40M2NQa2tOampPa0hz?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPX1owenlGMy1OM2doc3pBNGJ4d3E0MWtsU19LUlJpc0lCZ3dpelBpWnlKMEtsQzFTQ3g4dmFSZmgwQkt5Tjk4aGNZaDRtbVEzRDZKOW5BeDZCcmJfakJ4QmZrX0hEYS1Tc09zeWREalQyQ0hNbnVQblo2ZFZpNkFJSU41a0UyOTdwYWxxbHpyVUJTM1NTdEFNNWk2Y0l4amNUUjR0T1BIUEEtZjZwQzllZkRmNVpmTTRhNG9EcUZMSFJyVTZWTTlMYkFPV0NFaTRkOUZpVjJMamNsdnBlem9MQkNiN1ZoN1dPczd0cTNMV1ktNGxfV1VEMVBqWTJwNklVRVRmNnh3NFVjRk05eVg2X1h5Y3V6N2p4SGRzUFZWT2V3aWFfa0xfRnBVNDB1LUs3YThTb1NVZktkQQ?oc=5",
      "date": "2026-12-19T03:10:03Z",
-     "source": "MyHorryNews.com",
+     "source": "Cache Valley Daily",
      "summary": "",
      "lang": "en",
      "new": true
@@ -3933,7 +3942,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 94,
+  "news": 95,
   "new": 4,
   "releases_week": 7
  },
@@ -5072,6 +5081,8 @@
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSUZjc2tmZlcxM0dNekdIN05GSExGVTY2d2RKZEtJOU1LQS05X2Y1U0pxZHE0MFo4QzBuR2tWQ2t2SVpzOE1wa2E3ZDY5bGRLRWVTSkxaZDB6czNtWTJyWm9BN0wxS0NWbGczdXpORl9WZGpWclo2eEdNbVhRelQ2X3RRNHpFaDU0LWMzdTBNQy1Hdw?oc=5": "2026-12-25",
   "https://news.google.com/rss/articles/CBMiswJBVV95cUxQZkdjWE9Vb3h0b1NlWEFyeWN1R2hnYW51dlRoUGVBempYMWo3RVdLVWNJTEtZeFVwankweU1Hb25aU0I0T2diYnVLMERNbEJwV1RpM2dwRjQ4ZU9MQkZRdUQwVlpVMzlSU3owWVBUWi1BUDluRkZlWjY5SFR0M0gxR0lvVVdjc25oOVpKNWtBOG43Y0ZGaUNROW5aUWVBY3NSbl9pOUZaaEMtVlVDVkxveVZhTTAwQS12OGpRX1BBcGxfclhNWjBqZ0VXaGdqRVR4b3p2czFMdkJxeDR2dk8xUXdPb01tdFB6T3BQVUlYUk1LNmtxUXJxQi1pVy1jclF5LXNHUHpaQjlralB0WU81YnhHRFRReU9TOXBuOE9Mb2w2UlZ0am40M2NQa2tOampPa0hz?oc=5": "2026-12-25",
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVkp5TURrWmJsaGQxYmEyNEpHd1NqMnU1cGMwV1c2d3lzQkpGV2xJcnRjTWd5ZGItOFVRSnhKRVNlanI0VXhaQzk3NEdXQThIVWJFSlBEeGpabEllUVNxTHlGa3hwZmM1S1ZxRzVqMWVHMVdISnpBTU1QcG1YQ0JzOS1qamVWdTk1UV9V?oc=5": "2026-12-25",
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUU5QXNoR3RGSGJhQlVtYnd5V1pTSk5oTkdESVBWUWNYN2Z1UmtIakRNaDRqbDE5NS0tc0xlOUVxbXBlTG9uVHpLeGhYUWQ1VUU4LUItbVlXSHlsZ2Q1OTh4UHFpcVdOaWNuYlhLSmRYTVlFbUdBV28wQm93SkJHazV1aTFQMnVvWnc?oc=5": "2026-12-25"
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUU5QXNoR3RGSGJhQlVtYnd5V1pTSk5oTkdESVBWUWNYN2Z1UmtIakRNaDRqbDE5NS0tc0xlOUVxbXBlTG9uVHpLeGhYUWQ1VUU4LUItbVlXSHlsZ2Q1OTh4UHFpcVdOaWNuYlhLSmRYTVlFbUdBV28wQm93SkJHazV1aTFQMnVvWnc?oc=5": "2026-12-25",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVDR4WVFTQmUxTndqTnhfQXRqZ3FJdy1qaVk3TGt0aWNFeThJZzhjODVWTEw2Zzl2d2VaWUNLQ0JRZWtMUFMxRXV0aGNXM1psSndaemV2OTBnbGhwR1JuOW9qeXVicUFiVTBieHRVTVJXTE9BQmg2V1NaUlE0aDVhaG9rQmw0dUd1TGN5RlY2ai1mbnd6amd5cVZ5Tkg4ZGQyb1VWejhn?oc=5": "2026-12-25",
+  "https://news.google.com/rss/articles/CBMiugJBVV95cUxPX1owenlGMy1OM2doc3pBNGJ4d3E0MWtsU19LUlJpc0lCZ3dpelBpWnlKMEtsQzFTQ3g4dmFSZmgwQkt5Tjk4aGNZaDRtbVEzRDZKOW5BeDZCcmJfakJ4QmZrX0hEYS1Tc09zeWREalQyQ0hNbnVQblo2ZFZpNkFJSU41a0UyOTdwYWxxbHpyVUJTM1NTdEFNNWk2Y0l4amNUUjR0T1BIUEEtZjZwQzllZkRmNVpmTTRhNG9EcUZMSFJyVTZWTTlMYkFPV0NFaTRkOUZpVjJMamNsdnBlem9MQkNiN1ZoN1dPczd0cTNMV1ktNGxfV1VEMVBqWTJwNklVRVRmNnh3NFVjRk05eVg2X1h5Y3V6N2p4SGRzUFZWT2V3aWFfa0xfRnBVNDB1LUs3YThTb1NVZktkQQ?oc=5": "2026-12-25"
  }
 }
