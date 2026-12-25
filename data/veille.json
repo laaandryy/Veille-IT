@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:07:13Z",
+ "generated_at": "2026-12-25T06:37:14Z",
  "threats": {
   "posts": [
    {
@@ -567,8 +567,8 @@
     "due": "2026-12-26",
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
-    "epss": 0.00457,
-    "percentile": 0.41259,
+    "epss": 0.00868,
+    "percentile": 0.60734,
     "tech": null
    },
    {
@@ -581,8 +581,8 @@
     "due": "2026-12-26",
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-    "epss": 0.00817,
-    "percentile": 0.59096,
+    "epss": 0.01404,
+    "percentile": 0.74183,
     "tech": null
    },
    {
@@ -595,8 +595,8 @@
     "due": "2026-12-26",
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-    "epss": 0.26413,
-    "percentile": 0.98109,
+    "epss": 0.74634,
+    "percentile": 0.99518,
     "tech": null
    },
    {
@@ -609,8 +609,8 @@
     "due": "2026-12-26",
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
-    "epss": 0.00759,
-    "percentile": 0.5719,
+    "epss": 0.01172,
+    "percentile": 0.69279,
     "tech": null
    },
    {
@@ -624,7 +624,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
     "epss": 0.02836,
-    "percentile": 0.87443,
+    "percentile": 0.87455,
     "tech": null
    },
    {
@@ -638,7 +638,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
     "epss": 0.00574,
-    "percentile": 0.48994,
+    "percentile": 0.49023,
     "tech": null
    },
    {
@@ -652,7 +652,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
     "epss": 0.01,
-    "percentile": 0.64712,
+    "percentile": 0.64747,
     "tech": null
    },
    {
@@ -666,7 +666,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
     "epss": 0.03462,
-    "percentile": 0.89708,
+    "percentile": 0.89722,
     "tech": null
    },
    {
@@ -680,7 +680,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
     "epss": 0.03843,
-    "percentile": 0.90722,
+    "percentile": 0.90735,
     "tech": null
    },
    {
@@ -694,7 +694,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
     "epss": 0.01376,
-    "percentile": 0.73664,
+    "percentile": 0.73691,
     "tech": null
    },
    {
@@ -708,7 +708,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
     "epss": 0.02451,
-    "percentile": 0.85316,
+    "percentile": 0.85332,
     "tech": null
    },
    {
@@ -722,7 +722,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
     "epss": 0.03163,
-    "percentile": 0.88735,
+    "percentile": 0.88748,
     "tech": null
    },
    {
@@ -736,7 +736,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
     "epss": 0.01488,
-    "percentile": 0.75567,
+    "percentile": 0.75593,
     "tech": null
    },
    {
@@ -750,7 +750,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
     "epss": 0.0057,
-    "percentile": 0.48731,
+    "percentile": 0.48759,
     "tech": null
    },
    {
@@ -764,7 +764,7 @@
     "ransomware": false,
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
     "epss": 0.01739,
-    "percentile": 0.79053,
+    "percentile": 0.79076,
     "tech": null
    }
   ]
@@ -820,6 +820,15 @@
      "new": false
     },
     {
+     "title": "Une fuite de données chez Discord expose les identifiants utilisateurs, les informations de facturation et les pièces d’identité en photo",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUVZ2aVd2cEI0OFNPb1FPdlRueEdxWVk2U1dtbW5TYVZRSlJDeHYtbGo1M01EYnZ2d2wwcmk3TzYwTjN0Ml90cU1fVGtUS1QwOEVLVzZ1MEhEYWdiVVdwRVJhbHIzalFsUFRBRm5PUERUZXp4SmliQXRUS3FaRG5iY2IydXNYTHVFaVRza0M2TnhjSEFhT04yaG9rbXR6bEZ0dHI0TUZFRnViVzJHZ0NBZnJORW1SV0NpZktKbTA2V2R4OVZlUjRXcldSNHhJUDNWdXdVU2V2dHNxOWVVUHRWZTQ1ekFPYmx6QVVGR19Jb2lZUzA?oc=5",
+     "date": "2026-12-18T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
      "date": "2026-12-14T08:00:00Z",
@@ -839,25 +848,16 @@
      "new": false
     },
     {
-     "title": "War Thunder ferme son forum officiel et bascule sur Discord",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYkw1Z2FaNzhlOVRMMG5vNFN0WDFKNTJIeEJXMUVsWkE5Ui1CSTJFV1lWM3JEaU8tRG9wM1ZFcHRydkVCSnFEeERCLUZET1ZWSDZONm95RW5rSV9MamJPSEk3eUpiSHY3UVNfTFNfaktiS3dQSHlXNlRB?oc=5",
-     "date": "2026-12-08T08:00:00Z",
-     "source": "Always For Keyboard",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Présentation des nouvelles fonctionnalités sociales et intégration de Discord sur MTG Arena",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFFxZXd3aUlJSEYyV1pyRWFaRUJfXzY1UGNVN0NzRkdBZ2p1WS1xUk1PNEE2V3JKZUZmcUV2ZGdhcWc3SnhPeGtCZ0pJOXZNdU9QRWUwak5FdkdzNUZ6NjNWZC1XTjZ3c3dZSHZYbDZRZUdpSDNIRkRycGFlT0NfMnJIdThlWVpXdkE?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "Magic: The Gathering",
+     "title": "Discord Minecraft",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
+     "date": "2026-12-14T08:00:00Z",
+     "source": "Minecraft-France",
      "summary": "",
      "lang": "fr",
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
@@ -878,7 +878,7 @@
      "summary": "The ExpressTechSoftwares Discord Add-on for Paid Memberships Pro WordPress plugin through 2.0.1 does not verify that the targeted user belongs to the requester, nor check any capability, before disconnecting a member's Discord account and changing their…",
      "new": false,
      "epss": 0.00306,
-     "percentile": 0.24791
+     "percentile": 0.2478
     },
     {
      "status": "cna",
@@ -892,7 +892,7 @@
      "summary": "Incorrect Privilege Assignment vulnerability in expresstechsoftware MemberPress Discord Addon expresstechsoftwares-memberpress-discord-add-on allows Privilege Escalation.This issue affects MemberPress Discord Addon: from n/a through 1.1.5.",
      "new": false,
      "epss": 0.00551,
-     "percentile": 0.47641
+     "percentile": 0.47673
     }
    ],
    "cve_total": 2,
@@ -911,8 +911,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24322,
-    "pushed": "2026-12-25T05:21:46Z",
+    "stars": 24323,
+    "pushed": "2026-12-25T06:29:43Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1036,7 +1036,7 @@
      "summary": "Note Toolbar is an Obsidian plugin that adds customizable, context-aware toolbars to notes. Prior to 1.34.13, Note Toolbar substitutes raw note frontmatter values referenced through {{prop_NAME}} in src/Toolbar/VariableResolver.ts replaceVars() before…",
      "new": false,
      "epss": 0.00455,
-     "percentile": 0.41109
+     "percentile": 0.41124
     },
     {
      "status": "cna",
@@ -1050,7 +1050,7 @@
      "summary": "Supernote (Unofficial) is an Obsidian community plugin that integrates Supernote devices with Obsidian vaults. Prior to 3.0.2-beta.25, the device auto-sync workflow accepts a device-controlled uri field from the unauthenticated local HTTP directory listing…",
      "new": false,
      "epss": 0.00307,
-     "percentile": 0.25011
+     "percentile": 0.25001
     }
    ],
    "cve_total": 2,
@@ -1180,7 +1180,7 @@
      "summary": "LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of LM Studio. Authentication is not required to exploit this vulnerability. The…",
      "new": false,
      "epss": 0.01078,
-     "percentile": 0.66929
+     "percentile": 0.66965
     },
     {
      "status": "cna",
@@ -1194,7 +1194,7 @@
      "summary": "LM Studio JSON Schema Server-Side Request Forgery Information Disclosure Vulnerability. This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio. Authentication is not required to exploit this…",
      "new": false,
      "epss": 0.0071,
-     "percentile": 0.55387
+     "percentile": 0.55429
     },
     {
      "status": "cna",
@@ -1208,7 +1208,7 @@
      "summary": "LM Studio JSON Schema Validation Error Message Information Disclosure Vulnerability. This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio. Authentication is not required to exploit this…",
      "new": false,
      "epss": 0.00703,
-     "percentile": 0.55148
+     "percentile": 0.5519
     },
     {
      "status": "cna",
@@ -1222,7 +1222,7 @@
      "summary": "LM Studio Weak Credentials Authentication Bypass Vulnerability. This vulnerability allows remote attackers to bypass authentication on affected installations of LM Studio. Authentication is not required to exploit this vulnerability. The specific flaw exists…",
      "new": false,
      "epss": 0.00666,
-     "percentile": 0.53605
+     "percentile": 0.53647
     },
     {
      "status": "cna",
@@ -1236,7 +1236,7 @@
      "summary": "LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability. This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio. Authentication is required to exploit this vulnerability. The…",
      "new": false,
      "epss": 0.02408,
-     "percentile": 0.85047
+     "percentile": 0.85062
     }
    ],
    "cve_total": 5,
@@ -1255,8 +1255,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191324,
-    "pushed": "2026-12-25T04:58:28Z",
+    "stars": 191327,
+    "pushed": "2026-12-25T06:33:02Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1435,7 +1435,7 @@
      "summary": "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote attacker to cause a denial of service due to uncontrolled resource consumption.",
      "new": false,
      "epss": 0.01028,
-     "percentile": 0.65519
+     "percentile": 0.65554
     },
     {
      "status": "confirmed",
@@ -1449,7 +1449,7 @@
      "summary": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access control.",
      "new": false,
      "epss": 0.006,
-     "percentile": 0.50382
+     "percentile": 0.50413
     },
     {
      "status": "confirmed",
@@ -1463,7 +1463,7 @@
      "summary": "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to cause a denial of service due to improper handling of highly compressed data.",
      "new": false,
      "epss": 0.00939,
-     "percentile": 0.62853
+     "percentile": 0.6289
     },
     {
      "status": "confirmed",
@@ -1477,7 +1477,7 @@
      "summary": "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to obtain sensitive information due to an exposure of sensitive information to an unauthorized actor.",
      "new": false,
      "epss": 0.00751,
-     "percentile": 0.56879
+     "percentile": 0.56922
     },
     {
      "status": "confirmed",
@@ -1491,7 +1491,7 @@
      "summary": "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation.",
      "new": false,
      "epss": 0.00939,
-     "percentile": 0.62852
+     "percentile": 0.6289
     }
    ],
    "cve_total": 72,
@@ -1590,7 +1590,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -1615,7 +1615,7 @@
      "summary": "Docker Desktop Enhanced Container Isolation (ECI) left sensitive VM device nodes world-readable and writable. An attacker in an ECI container given a VM block device, through privileged mode or an explicit device mapping, could read or modify shared VM…",
      "new": false,
      "epss": 0.00238,
-     "percentile": 0.15516
+     "percentile": 0.15491
     },
     {
      "status": "cna",
@@ -1629,7 +1629,7 @@
      "summary": "Sysbox special-volume synchronization did not sufficiently confine image-controlled paths or resolve symlinks within the container's root filesystem. A malicious system-container image or a root process inside a system container could redirect privileged…",
      "new": false,
      "epss": 0.00277,
-     "percentile": 0.21075
+     "percentile": 0.21067
     },
     {
      "status": "cna",
@@ -1643,7 +1643,7 @@
      "summary": "Sysbox-fs remount authorization could be bypassed by spoofing the mount(2) filesystem-type argument, incorrectly exempting read-only procfs/sysfs bind submounts based on their real filesystem type, combining MS_REMOUNT with move or propagation flags that…",
      "new": false,
      "epss": 0.00193,
-     "percentile": 0.09065
+     "percentile": 0.09051
     },
     {
      "status": "cna",
@@ -1657,7 +1657,7 @@
      "summary": "Docker Sandboxes versions since 0.27.0, before 0.55.0 substituted custom-secret placeholders in arbitrary outbound request headers without restricting the destination header or removing reflected values from responses. Code running inside a sandbox could…",
      "new": false,
      "epss": 0.00309,
-     "percentile": 0.25186
+     "percentile": 0.25176
     },
     {
      "status": "cna",
@@ -1671,7 +1671,7 @@
      "summary": "Docker Desktop versions before 4.101.0 insufficiently restricted internal network addresses, allowing a malicious container to impersonate the host endpoint used by host.docker.internal. A user-defined bridge network encompassing the internal IPv4 network…",
      "new": false,
      "epss": 0.00246,
-     "percentile": 0.16612
+     "percentile": 0.16589
     }
    ],
    "cve_total": 26,
@@ -1856,7 +1856,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 24,
    "links": [
     {
      "label": "Site officiel",
@@ -1877,7 +1877,7 @@
      "summary": "In the Linux kernel, the following vulnerability has been resolved: smb: client: do not let the server grow a write subrequest smb2_writev_callback() takes the byte count from the SMB2 WRITE response, masks it with 0xFFFF if it is larger than the request…",
      "new": false,
      "epss": 0.00498,
-     "percentile": 0.44261
+     "percentile": 0.44277
     },
     {
      "status": "cna",
@@ -1891,7 +1891,7 @@
      "summary": "In the Linux kernel, the following vulnerability has been resolved: scsi: target: iscsi: Check for existing sessions only after authentication In the operational-negotiation path (CSG=1), iscsi_target_handle_csg_one() calls…",
      "new": false,
      "epss": 0.00809,
-     "percentile": 0.58832
+     "percentile": 0.58868
     },
     {
      "status": "cna",
@@ -1905,7 +1905,7 @@
      "summary": "In the Linux kernel, the following vulnerability has been resolved: scsi: target: Fix NULL pointer dereference in target_dev_alua_lu_gp_store() Writing \"NULL\" to the alua_lu_gp attribute clears the ALUA LU group association of a device. The attribute can be…",
      "new": false,
      "epss": 0.00221,
-     "percentile": 0.13095
+     "percentile": 0.13082
     },
     {
      "status": "cna",
@@ -1919,7 +1919,7 @@
      "summary": "In the Linux kernel, the following vulnerability has been resolved: scsi: target: Fix NULL pointer dereference in core_alua_do_port_transition() core_alua_do_port_transition() assumes that the device has an ALUA LU group member and that the member is…",
      "new": false,
      "epss": 0.00221,
-     "percentile": 0.13096
+     "percentile": 0.13082
     },
     {
      "status": "cna",
@@ -1933,7 +1933,7 @@
      "summary": "In the Linux kernel, the following vulnerability has been resolved: nvmet: zero the entire Get Log Page transfer buffer Several fixed-size Get Log Page handlers copy only the log structure and leave the rest of the host buffer untouched. The transport…",
      "new": false,
      "epss": 0.01027,
-     "percentile": 0.65478
+     "percentile": 0.65514
     }
    ],
    "cve_total": 2000,
@@ -1952,7 +1952,7 @@
      "ransomware": false,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
      "epss": 0.00668,
-     "percentile": 0.53686
+     "percentile": 0.53728
     },
     {
      "id": "CVE-2026-46300",
@@ -1965,7 +1965,7 @@
      "ransomware": false,
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-46300",
      "epss": 0.23941,
-     "percentile": 0.97948
+     "percentile": 0.97951
     }
    ]
   },
@@ -2482,8 +2482,8 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9590,
-    "pushed": "2026-12-24T00:20:42Z",
+    "stars": 9591,
+    "pushed": "2026-12-25T06:30:10Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
    },
@@ -2754,8 +2754,8 @@
      "exploited": false,
      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
      "new": false,
-     "epss": 0.00267,
-     "percentile": 0.19674
+     "epss": 0.00262,
+     "percentile": 0.18711
     },
     {
      "status": "confirmed",
@@ -2769,7 +2769,7 @@
      "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally.",
      "new": false,
      "epss": 0.0016,
-     "percentile": 0.05121
+     "percentile": 0.05112
     },
     {
      "status": "confirmed",
@@ -2783,7 +2783,7 @@
      "summary": "Use after free in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.",
      "new": false,
      "epss": 0.01462,
-     "percentile": 0.75141
+     "percentile": 0.75166
     },
     {
      "status": "confirmed",
@@ -2797,7 +2797,7 @@
      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
      "new": false,
      "epss": 0.00276,
-     "percentile": 0.20936
+     "percentile": 0.20928
     },
     {
      "status": "confirmed",
@@ -2811,7 +2811,7 @@
      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to disclose information over a network.",
      "new": false,
      "epss": 0.00738,
-     "percentile": 0.56458
+     "percentile": 0.56498
     }
    ],
    "cve_total": 54,
@@ -3078,7 +3078,7 @@
      "summary": "Pi-hole FTL 6.8 with Pi-hole Core before 6.6 contains an SQL injection vulnerability that allows authenticated admins to execute OS commands as the pihole user via the files.gravity setting. Attackers can set a single-quoted payload through PATCH /api/config…",
      "new": false,
      "epss": 0.00834,
-     "percentile": 0.59624
+     "percentile": 0.59662
     }
    ],
    "cve_total": 1,
@@ -3097,7 +3097,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47320,
+    "stars": 47323,
     "pushed": "2026-12-25T04:18:12Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3176,7 +3176,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41608,
+    "stars": 41609,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3365,10 +3365,6 @@
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNWhVb2pYamcyMUZYZW5KSEdUbGtZOC1rSFFpN3hYSk9yajRpVF9XU2pVelg0MlVSOWNUOXg0dXU0WmNZWk5fcnM5bW5udzhpM1puVjN6VjIxQlVsSEdfQzBVb2pTQzh6dlpORElOSWJTRUpGMHdxWF96Tm9wSzAxTHk3NXpkb2M?oc=5"
       },
       {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpHdlRSZEt5d3BWQnotelhTVlgtcG5tcThxbm5IaTlwaHNMQWZYeHgyZDBwd1hNV0JFWFhvbjN5VHV0WVZVNjhic1RLZ2xMclAzQkhvdkdFOWZpRE9tZXlPWldNaHhNdzA4OWozVFBZMEJDa3FmcDhIR0tPMGNTV2I0OEVFLUUwM1g4dGRnUjRqWkh1SkJGWjMyejNoYWlmSHN0T091X0I3TVZTZkRBbExOOFViQmw3NlVBQw?oc=5"
-      },
-      {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBScnU0Yk5MT3NXdFdDem9FVlVMM0pyeHFmWnFHMWNaZjZWcHMwNnZIa192WkRFNk1aRTRxcVNuMm9MNDhBRkFnTjNzYTlXSEdjRkJzTzEtYmx5MW9kNEFtY1B1QWluZw?oc=5"
       },
@@ -3423,7 +3419,7 @@
      "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Difficult to exploit vulnerability allows low privileged attacker with logon to the infrastructure where Oracle VM…",
      "new": false,
      "epss": 0.0022,
-     "percentile": 0.12978
+     "percentile": 0.12966
     },
     {
      "status": "cna",
@@ -3437,7 +3433,7 @@
      "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows unauthenticated attacker with logon to the infrastructure where Oracle VM…",
      "new": false,
      "epss": 0.0027,
-     "percentile": 0.19972
+     "percentile": 0.19961
     },
     {
      "status": "cna",
@@ -3451,7 +3447,7 @@
      "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows unauthenticated attacker with network access via RDP to compromise Oracle…",
      "new": false,
      "epss": 0.00661,
-     "percentile": 0.53394
+     "percentile": 0.53436
     },
     {
      "status": "cna",
@@ -3465,7 +3461,7 @@
      "summary": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows high privileged attacker with logon to the infrastructure where Oracle VM…",
      "new": false,
      "epss": 0.00277,
-     "percentile": 0.21159
+     "percentile": 0.2115
     }
    ],
    "cve_total": 4,
@@ -3485,7 +3481,7 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24593,
-    "pushed": "2026-12-25T04:03:58Z",
+    "pushed": "2026-12-25T06:33:36Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3584,7 +3580,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7963,
-    "pushed": "2026-12-24T23:10:47Z",
+    "pushed": "2026-12-25T06:29:45Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3679,7 +3675,7 @@
      "summary": "Mullvad gotatun 0.1.0 before 0.10.1 contains a denial of service vulnerability that allows unauthenticated remote attackers to crash the Linux UDP receive task by sending an empty datagram. The recvmmsg receive path panics on a zero-length datagram before…",
      "new": false,
      "epss": 0.01585,
-     "percentile": 0.77038
+     "percentile": 0.7706
     },
     {
      "status": "cna",
@@ -3693,7 +3689,7 @@
      "summary": "Mullvad gotatun 0.4.1 before 0.10.1 contains a memory exhaustion vulnerability that allows remote unauthenticated attackers to grow the handshake RateLimiter per-source-IP HashMap without bound. Attackers who know the device public key can craft handshake…",
      "new": false,
      "epss": 0.01526,
-     "percentile": 0.76168
+     "percentile": 0.76194
     }
    ],
    "cve_total": 2,
@@ -3743,9 +3739,9 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOc2E4LVFFZndaRG9MODFXWGg4em5uUlpuMXR5VENCaUJ5aHkyWWxQLXJWZzZsYVd5ZVpta0gxNWx5R0E5c3NIWHJZSlZFaHYtLTZTQm5CVGc1dmx2cXRFazBpdi00RllNcDNlYU03c0VUMXpOZ3F4TGdJYnc3NnZxV0JpRTlaZy0yRVBBellza0tqN1FvNHhJTkU4SDE0ZU1yd3VqbE1ZTTg4WG1IaGFpQ3QzWUtpYWphdHZKbVhwenh3UVViYzBYQ1lUMTdTRkhyTm9aOGE5dklFUnNZaVQ3UFE4MTBlTDk0Mkp3aEw2NzFicjAyaFRuUXdLdmZRV3ppelJJWExPbHpDdi1tVF9TRE1HdWtJcjlDM2hrZDMxQ05JcGVjdWxPNWluLU1lSFU4eVNOR29QY2Fuc2VYNHF3S3RZNkVscTVz?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPREVyRDh6VE5ZT1B4RDlIbGJBV202a1JGZ3ZxeklpZ1JBWUxlWlV3ODg0VzFIdnlOSWdYa2JabXBkX0N4eWpOSV9HSEljS0JVREs2T3l3MlAxWXdldl9PNW11cDFMN3pKSFFEUDhoRWgyT2QyRzRpUEVfdDdhTHdlZDUwdERZUU1yaTN4Tkh2d2MzR1AyV0tHcmg4cXYwUnp1aDcxZkYwSnZQT0VLWG83N1Z4MVFxUGJkV2ZZWmd5V2NjSGNWY285X0plRjJVZWpvYVJkanhGLUhXMVJYdHBCeHlUVVdabnU3T2RlZkl0ekpLV08tN0Z5b2JoQnRwSWVyMExybUdQQndOancwYWZ1NTNvdEFrU2djQkpnVzdwTjBvR050Y0dYaFpXUjJFdw?oc=5",
      "date": "2026-12-19T03:10:03Z",
-     "source": "Daily Gate City",
+     "source": "Finger Lakes Times",
      "summary": "",
      "lang": "en",
      "new": false
@@ -3882,7 +3878,7 @@
      "summary": "The WP Steam Auth plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 0.6.4. This is due to the plugin's OpenID login callback trusting any OpenID provider named in the request's 'openid.claimed_id' parameter,…",
      "new": false,
      "epss": 0.01175,
-     "percentile": 0.69321
+     "percentile": 0.69355
     }
    ],
    "cve_total": 1,
