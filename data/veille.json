@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:37:14Z",
+ "generated_at": "2026-12-25T07:07:15Z",
  "threats": {
   "posts": [
    {
@@ -421,6 +421,15 @@
   ],
   "news": [
    {
+    "title": "Les Contamines-Montjoie : les données des skieurs menacées par une cyberattaque",
+    "url": "https://www.cyberattaque.org/les-contamines-montjoie-les-donnees-des-skieurs-menacees-par-une-cyberattaque/",
+    "date": "2026-12-25T07:01:41Z",
+    "source": "Cyberattaque.org",
+    "summary": "La liste des stations de ski touchées par la cyberattaque contre e-Liberty continue de s’allonger. En pleines vacances... L’article Les Contamines-Montjoie : les données des skieurs menacées par une cyberattaque est…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Dijon : DiviaMobilités confirme le vol de données personnelles des automobilistes",
     "url": "https://www.cyberattaque.org/dijon-diviamobilites-confirme-le-vol-de-donnees-personnelles-des-automobilistes/",
     "date": "2026-12-25T00:46:21Z",
@@ -543,15 +552,6 @@
     "date": "2026-12-24T05:33:33Z",
     "source": "Cyberattaque.org",
     "summary": "La Mutuelle générale de l’Éducation nationale (MGEN), première mutuelle des agents du service public en France, informe ses... L’article Cyberattaque contre la MGEN : les données sensibles de ses adhérents compromises…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
-    "date": "2026-12-24T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1069,7 +1069,7 @@
    "category": "Outils",
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
-    "stars": 937,
+    "stars": 939,
     "pushed": "2026-12-24T20:37:28Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
@@ -1255,8 +1255,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191327,
-    "pushed": "2026-12-25T06:33:02Z",
+    "stars": 191329,
+    "pushed": "2026-12-25T06:57:16Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1371,7 +1371,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157484,
+    "stars": 157485,
     "pushed": "2026-12-25T04:10:28Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1514,7 +1514,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72483,
+    "stars": 72482,
     "pushed": "2026-12-24T13:13:19Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1590,7 +1590,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -2000,10 +2000,10 @@
    ],
    "news": [
     {
-     "title": "Anacron Backdoor CVE-2026-159651 Hits Ubuntu 26.10, Debian",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sTGxQeUdXM0hEM2VUQjdPMEllRWRjWjRMS01aeWZJVWhlS3hYS096YllOWV9SeVM3YjdONW1jcGtMbkg2ZG1hd2lKVVhYZ0l0bkFVZlczMHZKOEJaSUFyemptY0lkMGhBQ1dfUlMzeGZtXzZLalhJUFpSRzIyUQ?oc=5",
-     "date": "2026-12-25T03:17:11Z",
-     "source": "Cyber Kendra",
+     "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa1l2QjZxeE1zeGNCWkZfcUxhSVFkakVOZVRDYVRGQWViWVExSy1sNlJqRHRKRlEtOXNzRFhjNzNGTlJfYm43c29wcWJpU0p1eFlWS3NZWDVTZnhoWHo5NW96RkROSjgxcnFtMWd0dllLNk93Zzlld3lIM0owY3BUUWN3?oc=5",
+     "date": "2026-12-25T05:46:00Z",
+     "source": "The Hacker News",
      "summary": "",
      "lang": "en",
      "new": true
@@ -2175,7 +2175,7 @@
      "new": false
     }
    ],
-   "news_count": 35,
+   "news_count": 36,
    "links": [
     {
      "label": "Site officiel",
@@ -2412,15 +2412,6 @@
      "new": false
     },
     {
-     "title": "Kali Linux 2026.1: BackTrack Mode & MetasploitMCP Update",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15RzZ0VDRHNUJvX0ZBMF9OTm5DYXhlakRFQkFZOWZBc1hwUVhpSEdRTkxMamhuaEZJUDExRVpRNnFNZHpIVG01aHhVdnVFOVJrT2pidDZZWkNpOUpVNEtxYWQ1ek5zbUo5N25sSHhqUnZaSFFCRUVN0gF3QVVfeXFMTXlHNnRUNEc1Qm9fRkEwX05ObkNheGVqREVCQVk5ZkFzWHBRWGlIR1FOTExqaG5oRklQMTFFWlE2cU1kekhUbTVoeFV2dUU5UmtPamJ0NllaQ2k5SlU0S3FhZDV6TnNtSjk3bmxIeGpSdlpIUUJFRU0?oc=5",
-     "date": "2026-12-18T16:32:41Z",
-     "source": "The Cyber Express",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
      "date": "2026-12-06T08:00:00Z",
@@ -2430,7 +2421,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -2960,7 +2951,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27830,
+    "stars": 27832,
     "pushed": "2026-12-23T14:09:19Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3097,7 +3088,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47323,
+    "stars": 47324,
     "pushed": "2026-12-25T04:18:12Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3176,7 +3167,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41609,
+    "stars": 41612,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3365,6 +3356,10 @@
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNWhVb2pYamcyMUZYZW5KSEdUbGtZOC1rSFFpN3hYSk9yajRpVF9XU2pVelg0MlVSOWNUOXg0dXU0WmNZWk5fcnM5bW5udzhpM1puVjN6VjIxQlVsSEdfQzBVb2pTQzh6dlpORElOSWJTRUpGMHdxWF96Tm9wSzAxTHk3NXpkb2M?oc=5"
       },
       {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpHdlRSZEt5d3BWQnotelhTVlgtcG5tcThxbm5IaTlwaHNMQWZYeHgyZDBwd1hNV0JFWFhvbjN5VHV0WVZVNjhic1RLZ2xMclAzQkhvdkdFOWZpRE9tZXlPWldNaHhNdzA4OWozVFBZMEJDa3FmcDhIR0tPMGNTV2I0OEVFLUUwM1g4dGRnUjRqWkh1SkJGWjMyejNoYWlmSHN0T091X0I3TVZTZkRBbExOOFViQmw3NlVBQw?oc=5"
+      },
+      {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBScnU0Yk5MT3NXdFdDem9FVlVMM0pyeHFmWnFHMWNaZjZWcHMwNnZIa192WkRFNk1aRTRxcVNuMm9MNDhBRkFnTjNzYTlXSEdjRkJzTzEtYmx5MW9kNEFtY1B1QWluZw?oc=5"
       },
@@ -3480,7 +3475,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24593,
+    "stars": 24594,
     "pushed": "2026-12-25T06:33:36Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3523,21 +3518,27 @@
      "new": false
     },
     {
+     "title": "Brave Now Gives You 20 Free Email Aliases to Stop Sites Linking Your Accounts Together",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01WWxBZG5nRGRqT3ZsV0RrVUVMR21JVXdIUm9YbFhUdkJPSlJ4X0lneUVKSXpseXZqUDI4T1BGSzNHbEFnN1ZYcTJpQUw3dEFuVVV5X3VGMkpFbnA0SjFpc2x6V0Fic01pcU5aQUkwZVp0bUdxM3Bvdzkwbw?oc=5",
+     "date": "2026-12-07T08:00:00Z",
+     "source": "Reclaim The Net",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Brave",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Navigateur Brave : avis, fonctions, prix et limites",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUk4wM1pYRUwtUk1mazNNaTMxeVlpejdQMUJHNnRhcTljWWdsX2xOMnR1UzVqOVlvU3hFdllpYUVOS2Q3NHg4enhtY3ZiVDhBUWwyQVAzdm4zNUhUMzVOVTBvSzgzc3lsTUdTWEV0bGQ?oc=5",
      "date": "2026-12-03T08:00:00Z",
      "source": "LEPTIDIGITAL",
      "summary": "",
      "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Brave now gives you 20 free email aliases",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "Brave",
-     "summary": "",
-     "lang": "en",
      "new": false
     },
     {
@@ -3708,7 +3709,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5110,
+    "stars": 5111,
     "pushed": "2026-12-23T04:25:14Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3739,9 +3740,9 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPREVyRDh6VE5ZT1B4RDlIbGJBV202a1JGZ3ZxeklpZ1JBWUxlWlV3ODg0VzFIdnlOSWdYa2JabXBkX0N4eWpOSV9HSEljS0JVREs2T3l3MlAxWXdldl9PNW11cDFMN3pKSFFEUDhoRWgyT2QyRzRpUEVfdDdhTHdlZDUwdERZUU1yaTN4Tkh2d2MzR1AyV0tHcmg4cXYwUnp1aDcxZkYwSnZQT0VLWG83N1Z4MVFxUGJkV2ZZWmd5V2NjSGNWY285X0plRjJVZWpvYVJkanhGLUhXMVJYdHBCeHlUVVdabnU3T2RlZkl0ekpLV08tN0Z5b2JoQnRwSWVyMExybUdQQndOancwYWZ1NTNvdEFrU2djQkpnVzdwTjBvR050Y0dYaFpXUjJFdw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOc2E4LVFFZndaRG9MODFXWGg4em5uUlpuMXR5VENCaUJ5aHkyWWxQLXJWZzZsYVd5ZVpta0gxNWx5R0E5c3NIWHJZSlZFaHYtLTZTQm5CVGc1dmx2cXRFazBpdi00RllNcDNlYU03c0VUMXpOZ3F4TGdJYnc3NnZxV0JpRTlaZy0yRVBBellza0tqN1FvNHhJTkU4SDE0ZU1yd3VqbE1ZTTg4WG1IaGFpQ3QzWUtpYWphdHZKbVhwenh3UVViYzBYQ1lUMTdTRkhyTm9aOGE5dklFUnNZaVQ3UFE4MTBlTDk0Mkp3aEw2NzFicjAyaFRuUXdLdmZRV3ppelJJWExPbHpDdi1tVF9TRE1HdWtJcjlDM2hrZDMxQ05JcGVjdWxPNWluLU1lSFU4eVNOR29QY2Fuc2VYNHF3S3RZNkVscTVz?oc=5",
      "date": "2026-12-19T03:10:03Z",
-     "source": "Finger Lakes Times",
+     "source": "Daily Gate City",
      "summary": "",
      "lang": "en",
      "new": false
@@ -3954,7 +3955,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 97,
+  "news": 96,
   "new": 3,
   "releases_week": 7
  },
@@ -5085,6 +5086,7 @@
   "https://github.com/ollama/ollama/releases/tag/v0.40.26": "2026-12-24",
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sTGxQeUdXM0hEM2VUQjdPMEllRWRjWjRMS01aeWZJVWhlS3hYS096YllOWV9SeVM3YjdONW1jcGtMbkg2ZG1hd2lKVVhYZ0l0bkFVZlczMHZKOEJaSUFyemptY0lkMGhBQ1dfUlMzeGZtXzZLalhJUFpSRzIyUQ?oc=5": "2026-12-25",
   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5": "2026-12-25",
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1FWTXBydFdrTk9KeHctUUVfQUxQQzhSUDlMeTh3V1pxdUVlaVlCSVljSGtDQ2xoTy1tb3JQYkhUZWhBUFhDZnBnRjhOR3FXSzRDV0pQYml6d25uRnd0cE0xUnBsMUJQX25KRWo0bW1remVkOGs3X0gwVEJ5dmV2SDdSbE4?oc=5": "2026-12-25"
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1FWTXBydFdrTk9KeHctUUVfQUxQQzhSUDlMeTh3V1pxdUVlaVlCSVljSGtDQ2xoTy1tb3JQYkhUZWhBUFhDZnBnRjhOR3FXSzRDV0pQYml6d25uRnd0cE0xUnBsMUJQX25KRWo0bW1remVkOGs3X0gwVEJ5dmV2SDdSbE4?oc=5": "2026-12-25",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa1l2QjZxeE1zeGNCWkZfcUxhSVFkakVOZVRDYVRGQWViWVExSy1sNlJqRHRKRlEtOXNzRFhjNzNGTlJfYm43c29wcWJpU0p1eFlWS3NZWDVTZnhoWHo5NW96RkROSjgxcnFtMWd0dllLNk93Zzlld3lIM0owY3BUUWN3?oc=5": "2026-12-25"
  }
 }
