@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:37:13Z",
+ "generated_at": "2026-12-25T23:07:12Z",
  "threats": {
   "posts": [
    {
@@ -19,16 +19,6 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/site/blog?uuid=2e202879-635d-43c7-9d92-dcb1cadb49ed",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Krypton Chemists",
-    "group": "rhysida",
-    "date": "2026-12-25T19:19:24Z",
-    "country": null,
-    "sector": null,
-    "url": "archive.php?company=359",
     "france": false,
     "source": "RansomLook"
    },
@@ -61,6 +51,17 @@
     "url": "https://www.ransomlook.io/post/?id=fedde39c-5f6d-42a2-91e6-969c99eaa887",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Krypton Chemists",
+    "group": "rhysida",
+    "date": "2026-12-25T18:32:39Z",
+    "country": null,
+    "sector": "Manufacturing",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/S3J5cHRvbiBDaGVtaXN0c0ByaHlzaWRh",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "NORDSTROM",
@@ -203,6 +204,17 @@
     "source": "RansomLook"
    },
    {
+    "title": "V&A Inc.",
+    "group": "incransom",
+    "date": "2026-12-25T18:28:32Z",
+    "country": "US",
+    "sector": "Professional Services",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/ViZBIEluYy5AaW5jcmFuc29t",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
     "title": "YONGLI Belting",
     "group": "the gentlemen",
     "date": "2026-12-25T17:49:10Z",
@@ -291,29 +303,15 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Secure America",
-    "group": "the gentlemen",
-    "date": "2026-12-25T16:48:27Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 158,
+  "week_total": 157,
   "week_capped": false,
-  "sample": 158,
+  "sample": 157,
   "groups": [
    {
     "name": "everest",
     "count": 16
-   },
-   {
-    "name": "thegentlemen",
-    "count": 14
    },
    {
     "name": "qilin",
@@ -322,6 +320,10 @@
    {
     "name": "the gentlemen",
     "count": 13
+   },
+   {
+    "name": "thegentlemen",
+    "count": 12
    },
    {
     "name": "redwire",
@@ -751,12 +753,31 @@
      "new": false
     },
     {
+     "title": "Une fuite de données chez Discord expose les identifiants utilisateurs, les informations de facturation et les pièces d’identité en photo",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUVZ2aVd2cEI0OFNPb1FPdlRueEdxWVk2U1dtbW5TYVZRSlJDeHYtbGo1M01EYnZ2d2wwcmk3TzYwTjN0Ml90cU1fVGtUS1QwOEVLVzZ1MEhEYWdiVVdwRVJhbHIzalFsUFRBRm5PUERUZXp4SmliQXRUS3FaRG5iY2IydXNYTHVFaVRza0M2TnhjSEFhT04yaG9rbXR6bEZ0dHI0TUZFRnViVzJHZ0NBZnJORW1SV0NpZktKbTA2V2R4OVZlUjRXcldSNHhJUDNWdXdVU2V2dHNxOWVVUHRWZTQ1ekFPYmx6QVVGR19Jb2lZUzA?oc=5",
+     "date": "2026-12-18T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
      "date": "2026-12-14T08:00:00Z",
      "source": "Next.ink",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "fr.qz.com",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRE9iNXRiRzlaby1fT1RJZWFtUmc1ZE16VjdSNmxRQ1pmV2pfRHNvbEVwSjkxVTNuR29menZXNEtWaVRTbVUyWlh0YVJqT2NaNTlPeGFQbE5LcVY1azZrZ1ZQU0dGTXlBVW9XbHRIU0hBYU53Ukl1Y2hobmZHVWRWT2pkOENFQ3VjWGlpaUhlZWpkQVo3by1IN3l5NnVUY0QwT3FoYXFGSzdpRXhDOHQ4RWl1N0xXamNLSmVEdEF2dw?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -773,15 +794,6 @@
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFNITHY1MmpOZmViR1c2ZGRVUmRVam9XV0NmOWhvVzBuWDlBUXRac3VsRnRSY0xlWDZrTzYxbVltbnFwQTI2TnJRQ1ZoOVNFZEFwa2dzSEhlS1MxMzlXX1Axa3U1QmhldjRfWk55OGJyWGpEUzhDVmtNaUl1OVVFX1A4NHhzWThqaXQyM2xDczJkbWdKQ3oxR3prbGNoVXdNM3czTFo3S1NFanhHelJPaGFvM1ZxQQ?oc=5",
      "date": "2026-12-13T08:00:00Z",
      "source": "French Breaches",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "L'application de bureau de Discord obtient Phoenix après des plaintes concernant l'utilisation de la RAM",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5",
-     "date": "2026-12-11T22:38:49Z",
-     "source": "fr.qz.com",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -1186,7 +1198,7 @@
    "repo": "ollama/ollama",
    "repo_meta": {
     "stars": 191400,
-    "pushed": "2026-12-25T22:33:44Z",
+    "pushed": "2026-12-25T23:06:49Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1295,7 +1307,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157501,
+    "stars": 157502,
     "pushed": "2026-12-25T19:00:38Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1969,7 +1981,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -2009,13 +2021,41 @@
    ],
    "news": [
     {
-     "title": "Is Ubuntu affected by the anacron backdoor? Only 26.10, not the LTS releases",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanM2OXc4VVY3QjktdmZ1UWZ4aExUOW9HTm1SQmVwbDd3cWJlcTZ0ZEIzdVplQ1RMcmlKOWNrQndxTWJDZG41QXllWENXMHYxUmZaNHRwMDBtQTk3ay1VRzlGdkZLYVFlNFlhbWVQYVFYQzcydnN6eXE0UVNWa2xBNldvQ3FvYjl1V2xZTjBCb3Z6OHBQSlRxenZFcnU0c0lPMUFhXzRpclpUVy1jQ3NjeWRHXzg?oc=5",
-     "date": "2026-12-25T22:27:33Z",
-     "source": "Nacionale",
-     "summary": "",
-     "lang": "en",
+     "title": "Ubuntu for robotics demo part 2: how to manage robot fleets and updates on Ubuntu",
+     "url": "https://ubuntu.com//blog/ubuntu-for-robotics-demo-part-2-how-to-manage-robot-fleets-and-updates-on-ubuntu",
+     "date": "2026-12-17T07:57:26Z",
+     "source": "ubuntu.com",
+     "summary": "In Part 1, we went from a clean Ubuntu installation to a working leader-follower teleoperation setup using two SO-101 robotic arms, ROS 2, and two modular snaps (so101-bringup and so101-teleop). Without compiling a…",
+     "official": true,
      "also": [
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0azRpbmRPSGdIT2h3RWhrQjVneWlXWlRtRHFlRnRxaVhGdEp1YUR6LTFuN2phVDRiMFNiaGYzUlpNZlYyc3Zld2VMMEdFSTBYU0VtMVh1SWE4UTh1amc?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
+     "title": "Introducing Ubuntu images optimized for Google Cloud Accelerator-optimized machine family, powered by NVIDIA GPUs",
+     "url": "https://ubuntu.com//blog/introducing-ubuntu-images-optimized-for-google-cloud-accelerator-optimized-machine-family-powered-by-nvidia-gpus",
+     "date": "2026-12-16T16:45:26Z",
+     "source": "ubuntu.com",
+     "summary": "New optimized Ubuntu images for next-generation Google Cloud GPU infrastructure. The combination of Ubuntu Accelerator-optimized OS and Google Cloud Accelerator-optimized VMs delivers breakthrough computing power and…",
+     "official": true,
+     "new": false
+    },
+    {
+     "title": "Ubuntu Summit 26.10 is a wrap. Here’s to 27.04!",
+     "url": "https://ubuntu.com//blog/ubuntu-summit-26-10-is-a-wrap-heres-to-27-04",
+     "date": "2026-12-16T09:56:33Z",
+     "source": "ubuntu.com",
+     "summary": "Ubuntu Summit 26.10 is a wrap. Here’s to 27.04 in 2027! Automated exoplanet hunting with a dash of Python? Yes! Scaling a hobby notification project to 4 million pushes a day? Done! Talking to your computer to describe…",
+     "official": true,
+     "also": [
+      {
+       "source": "Nacionale",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanM2OXc4VVY3QjktdmZ1UWZ4aExUOW9HTm1SQmVwbDd3cWJlcTZ0ZEIzdVplQ1RMcmlKOWNrQndxTWJDZG41QXllWENXMHYxUmZaNHRwMDBtQTk3ay1VRzlGdkZLYVFlNFlhbWVQYVFYQzcydnN6eXE0UVNWa2xBNldvQ3FvYjl1V2xZTjBCb3Z6OHBQSlRxenZFcnU0c0lPMUFhXzRpclpUVy1jQ3NjeWRHXzg?oc=5"
+      },
       {
        "source": "Martin Cid Magazine",
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVDR4WVFTQmUxTndqTnhfQXRqZ3FJdy1qaVk3TGt0aWNFeThJZzhjODVWTEw2Zzl2d2VaWUNLQ0JRZWtMUFMxRXV0aGNXM1psSndaemV2OTBnbGhwR1JuOW9qeXVicUFiVTBieHRVTVJXTE9BQmg2V1NaUlE0aDVhaG9rQmw0dUd1TGN5RlY2ai1mbnd6amd5cVZ5Tkg4ZGQyb1VWejhn?oc=5"
@@ -2047,6 +2087,14 @@
       {
        "source": "ubuntu.com",
        "url": "https://ubuntu.com//blog/ubuntu-on-nvidia-rtx-spark"
+      },
+      {
+       "source": "Next.ink",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5"
       },
       {
        "source": "Arageek",
@@ -2085,12 +2133,20 @@
        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOS3JCdjdFZUlqbXJ2WjA1TzlocnBrYUtTTGNGZzJzUXp1WW9KY2UxaFRjS3JSWV9USktoYWRtOFQ2YnFGWG05VVlIYWdJOTk2MEVWYWlEbUlPMkZPY1BxUWJGWHdCVGJTYzJDeTl0SEVDRnZTai1BYjJxdDNJNk1uQUNtbndBdEc2SUVYMHh2SkJGRG9fNllMcEdsbWdka1J6eFNGU3FfZVBVS0luN0dfWENLcVB5ZlVyUkpPRkdYbXpzV1hFamI3a19tNV9RZnk3Y1FUa3hINFpDZw?oc=5"
       },
       {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkl4SzBDczVtRjgyZG9qSEZmeGZwVVhTU2tkdExNcVQxaHlScmdSX01RVlVOYmMyWFVyLTl4X2stYmFLYnhDX2hIMTNWZEcwT0xTdTFPQU5xejNtLWd2aFZaZll5X1hqcG5SSmR6X1N0b01sTkZHOUhTR0lQd1dCallqMDFDcWY5STZtSw?oc=5"
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUzZibDNnME1XUGY2OXgwSmlHUDMtX1A5dEZRbkdNT3RRQzI2Rmp0VjdjQTM5QzlpZHFoQ1RfdUNmczNUZTRDQ2ZlbVM1QjUtYkpBTHhsRzQtS3l0OFdadms1eTQtNlNKU2pZNHJacW9uU0lKdXpSR2JSLWVFajItM2hkckJGQWlWNmxWVE1GNGtnYlZx?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcTZzend1SnlVMkNtcmhHdHU3Q3h5QkVtNUdjdHZNbHB5cVFMZjd6M293VnBybDl0UkJON2J5dmRETExEWWM2bXVobWdGQ3huTFNVZmk1YXlkV1B5cWFpMkpKRHhwX3dJY1M1M3kybm9YYlpFc2VqMGpFZFV5ZkpJenFiQk5fZDFQSlVkbF9QSXIybWUzU0dlaXRaWWJOUjVWQmhxbWlwRXY1SDg?oc=5"
       },
       {
        "source": "LinkedIn",
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkl4SzBDczVtRjgyZG9qSEZmeGZwVVhTU2tkdExNcVQxaHlScmdSX01RVlVOYmMyWFVyLTl4X2stYmFLYnhDX2hIMTNWZEcwT0xTdTFPQU5xejNtLWd2aFZaZll5X1hqcG5SSmR6X1N0b01sTkZHOUhTR0lQd1dCallqMDFDcWY5STZtSw?oc=5"
       },
       {
        "source": "Linuxiac",
@@ -2109,6 +2165,22 @@
        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0NxUVJ1clVrWE4zRW00TGhIZ2Zrb241T0FZbUQ5OXp5Q0l4VG9Ba0djV1VuV09lLVY3bHVoNm1QQWRIUHlrREtfS2ctRFpRM0NzXzZENDBnYjVVOTd1cXlSOXlYUldjaXZUXzJvMm03cGVaTFh2Rnh5Y1U0QkJJeHN2NnlMSDZx?oc=5"
       },
       {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fcEhRZDhCdlVUeGZZUFBiRVBoR19hZXJ2VHdVY2JQVl9SOXlOSlVPdmlMTU0xQy1Md3BOQzV2QlRlUDNiWTJtTkJKNGJVN3JLa2F4ekEyZ2w5eGswTGxSbHZ5T3VpX28x?oc=5"
+      },
+      {
+       "source": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUURycFFnQlJoVlJzS0tpVVJTQUcycEpjZEpLb2FEclFWUHRHLU8yNDVLN2hYYmlFRzBIdHVkR09KVnpGYjNESmhqR3prcmxxOGV1QWdMc1FjU2pjNWZodVV2WEpTMkhQdDNOZ3FZYXhRMWIxblppb3lCY1ZJNWdGeHltd0hycUQ3XzlqZjNOVzhISHpWME5XTzdtQ0RkYmZxRWRta1JyOA?oc=5"
+      },
+      {
+       "source": "Notebookcheck",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkxxeE5VVl9ucFdjX3o0MnRGXzgybE80ZER0UGd4Ylp1WHR4VW9pT1J5ZGdyNkJTNk56RUJrdENSa28tdVA4dXh5Q0paeDdPQVNMUjI3OVkwcmpMSFJKaG5QbmhVYkJvOGh3cjhFZTA3ekVYdDcwRU9PSDVrNnNTUjd1VHZPQXdhcjlaalk4ZXVXb2o3NU9uSWp6YnVnaGszVmc?oc=5"
+      },
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkdYV3NIWWtsbW04QnNKOWNXaEJxT0NRZ2MxZXFPc2xkelJvN0JqRDRReHdNa1hGTExxU3ExdlB0UG5qMk5UMjF3TUFBMjZpQVhnVjhNY3o5OU9aY0hKSTVKaHVhaGNpSzRDZDZxNUlCMXNTTDcwTV9kOFAtODdfd1VOMkVueGdfU2c?oc=5"
+      },
+      {
        "source": "Observatorio Blockchain",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2hxNUhTTGxSTkpYS3p4WF9nR3d5b1ZaYndhejdUT0doZmJ6UEtQZ2tlTU9VVGRzTWdyTXdoZ09OZnFqZERqNExTdDJjTGI5SHNHZFBlOGpSb3ktd3Z0dXR1bXBKcDFFZWFIYy1jaW5fWUREaUtHRGNjRmJHZGhUdWR2QTZqNVJxUGxNMUR2cW9UdHd0b3RSbjlTSQ?oc=5"
       },
@@ -2117,51 +2189,16 @@
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGwxazAxdU9jTWtrUnl2emRsWk1oNk0zWk1RWU1qRDJ5b0Z6emlSTHpOejdyTDdUZzZURnp6YkVuRHdKT2ZFbFgzUHV5STN6ck5EQzlIRUhjOWFGSGxGbXBqODJuOXlzelY5cmdNWkh6Q3EyRmluTVlFbnZVR1E4dWJJdlhMeWE1d3lPc3liRFV6Q242?oc=5"
       },
       {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdGlXNHAybnNHODB6MlNnT1pCR2lwQkdXeTh5SmRDWGtremlnUzBISktadDZPcGo4VXBtalFnQ25pclpadHVkcnQycWloeU5XeG5NOWVmeU1BRURQcTY5NUhkTF9fWDk3bEVPcFVuNXdkcm1jRGxEcEt6ekhlNXNqdG9RbXd2S2gwaUVFcUpRWHEyS0toQU5VeHZ6WXl6YW1EcUE?oc=5"
+      },
+      {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmsxOTRJeEFNQ1A0Yk5sM2h1U0dPbGdEM3BNbUV4a1ZtcDViZ29TOTBWME8zcTZGS0t4THpabENBRjk5SVROZXFkM0RsZldNOFZWR05sZjA5aGpsRUREaFg3Y3NSaUIxNjRQa2N5aG1wMUFmZ1ZBdmpSUGVIaFBrMHFDMA?oc=5"
       },
       {
        "source": "Observatorio Blockchain",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHptbmRsY3ZXd01FQjAydXV6MjBmMWhkcVlQZnZDYjk1ZHZScm5kSWplVTZURVhkbWY5a3ExNzRSc1lSdnA3dHE5VzlzRDhrUlNleHo0aE1LYnQwTU54YVNTbUFBNEg3SXNPb3A0NFVIV1dxSkp1UEdOdmFpemVIS184bGlEcFQxMWZzeE5CemNmZ1U?oc=5"
-      }
-     ],
-     "new": true
-    },
-    {
-     "title": "Ubuntu for robotics demo part 2: how to manage robot fleets and updates on Ubuntu",
-     "url": "https://ubuntu.com//blog/ubuntu-for-robotics-demo-part-2-how-to-manage-robot-fleets-and-updates-on-ubuntu",
-     "date": "2026-12-17T07:57:26Z",
-     "source": "ubuntu.com",
-     "summary": "In Part 1, we went from a clean Ubuntu installation to a working leader-follower teleoperation setup using two SO-101 robotic arms, ROS 2, and two modular snaps (so101-bringup and so101-teleop). Without compiling a…",
-     "official": true,
-     "also": [
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0azRpbmRPSGdIT2h3RWhrQjVneWlXWlRtRHFlRnRxaVhGdEp1YUR6LTFuN2phVDRiMFNiaGYzUlpNZlYyc3Zld2VMMEdFSTBYU0VtMVh1SWE4UTh1amc?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "Introducing Ubuntu images optimized for Google Cloud Accelerator-optimized machine family, powered by NVIDIA GPUs",
-     "url": "https://ubuntu.com//blog/introducing-ubuntu-images-optimized-for-google-cloud-accelerator-optimized-machine-family-powered-by-nvidia-gpus",
-     "date": "2026-12-16T16:45:26Z",
-     "source": "ubuntu.com",
-     "summary": "New optimized Ubuntu images for next-generation Google Cloud GPU infrastructure. The combination of Ubuntu Accelerator-optimized OS and Google Cloud Accelerator-optimized VMs delivers breakthrough computing power and…",
-     "official": true,
-     "new": false
-    },
-    {
-     "title": "Ubuntu Summit 26.10 is a wrap. Here’s to 27.04!",
-     "url": "https://ubuntu.com//blog/ubuntu-summit-26-10-is-a-wrap-heres-to-27-04",
-     "date": "2026-12-16T09:56:33Z",
-     "source": "ubuntu.com",
-     "summary": "Ubuntu Summit 26.10 is a wrap. Here’s to 27.04 in 2027! Automated exoplanet hunting with a dash of Python? Yes! Scaling a hobby notification project to 4 million pushes a day? Done! Talking to your computer to describe…",
-     "official": true,
-     "also": [
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fcEhRZDhCdlVUeGZZUFBiRVBoR19hZXJ2VHdVY2JQVl9SOXlOSlVPdmlMTU0xQy1Md3BOQzV2QlRlUDNiWTJtTkJKNGJVN3JLa2F4ekEyZ2w5eGswTGxSbHZ5T3VpX28x?oc=5"
       }
      ],
      "new": false
@@ -2184,6 +2221,15 @@
      "summary": "Zero-trust security is essential for big data environments to safeguard sensitive datasets from unauthorized access and prevent lateral movement across distributed nodes. Applying zero-trust security to big data…",
      "official": true,
      "new": false
+    },
+    {
+     "title": "Anbox Cloud now supports multiple displays",
+     "url": "https://ubuntu.com//blog/anbox-cloud-now-supports-multiple-displays",
+     "date": "2026-12-08T12:36:01Z",
+     "source": "ubuntu.com",
+     "summary": "One Android instance, many displays Android operating systems (OSs) are capable of handling multiple screens and dispatching apps on each of them. Automotive infotainment systems and industrial applications running on…",
+     "official": true,
+     "new": false
     }
    ],
    "news_count": 31,
@@ -2193,7 +2239,7 @@
      "url": "https://ubuntu.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3092,7 +3138,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47359,
+    "stars": 47360,
     "pushed": "2026-12-25T04:18:12Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3573,7 +3619,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7967,
-    "pushed": "2026-12-25T21:05:32Z",
+    "pushed": "2026-12-25T22:50:22Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3948,7 +3994,7 @@
   "exploited": 2,
   "cves_critical": 23,
   "news": 95,
-  "new": 7,
+  "new": 6,
   "releases_week": 7
  },
  "history": {
