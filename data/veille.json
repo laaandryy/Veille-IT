@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:37:17Z",
+ "generated_at": "2026-12-25T11:07:16Z",
  "threats": {
   "posts": [
    {
@@ -821,6 +821,15 @@
      "new": false
     },
     {
+     "title": "Une fuite de données chez Discord expose les identifiants utilisateurs, les informations de facturation et les pièces d’identité en photo",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUVZ2aVd2cEI0OFNPb1FPdlRueEdxWVk2U1dtbW5TYVZRSlJDeHYtbGo1M01EYnZ2d2wwcmk3TzYwTjN0Ml90cU1fVGtUS1QwOEVLVzZ1MEhEYWdiVVdwRVJhbHIzalFsUFRBRm5PUERUZXp4SmliQXRUS3FaRG5iY2IydXNYTHVFaVRza0M2TnhjSEFhT04yaG9rbXR6bEZ0dHI0TUZFRnViVzJHZ0NBZnJORW1SV0NpZktKbTA2V2R4OVZlUjRXcldSNHhJUDNWdXdVU2V2dHNxOWVVUHRWZTQ1ekFPYmx6QVVGR19Jb2lZUzA?oc=5",
+     "date": "2026-12-18T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
      "date": "2026-12-14T08:00:00Z",
@@ -828,10 +837,6 @@
      "summary": "",
      "lang": "fr",
      "also": [
-      {
-       "source": "eSecurity Planet",
-       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUVZ2aVd2cEI0OFNPb1FPdlRueEdxWVk2U1dtbW5TYVZRSlJDeHYtbGo1M01EYnZ2d2wwcmk3TzYwTjN0Ml90cU1fVGtUS1QwOEVLVzZ1MEhEYWdiVVdwRVJhbHIzalFsUFRBRm5PUERUZXp4SmliQXRUS3FaRG5iY2IydXNYTHVFaVRza0M2TnhjSEFhT04yaG9rbXR6bEZ0dHI0TUZFRnViVzJHZ0NBZnJORW1SV0NpZktKbTA2V2R4OVZlUjRXcldSNHhJUDNWdXdVU2V2dHNxOWVVUHRWZTQ1ekFPYmx6QVVGR19Jb2lZUzA?oc=5"
-      },
       {
        "source": "fr.qz.com",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5"
@@ -851,18 +856,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "McDonald's débarque sur Discord pour livrer des burgers aux joueurs en pleine partie",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFNITHY1MmpOZmViR1c2ZGRVUmRVam9XV0NmOWhvVzBuWDlBUXRac3VsRnRSY0xlWDZrTzYxbVltbnFwQTI2TnJRQ1ZoOVNFZEFwa2dzSEhlS1MxMzlXX1Axa3U1QmhldjRfWk55OGJyWGpEUzhDVmtNaUl1OVVFX1A4NHhzWThqaXQyM2xDczJkbWdKQ3oxR3prbGNoVXdNM3czTFo3S1NFanhHelJPaGFvM1ZxQQ?oc=5",
-     "date": "2026-12-13T08:00:00Z",
-     "source": "FrenchBreaches",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 10,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
@@ -916,7 +912,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24328,
+    "stars": 24329,
     "pushed": "2026-12-25T09:22:16Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1260,7 +1256,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191346,
+    "stars": 191347,
     "pushed": "2026-12-25T07:29:04Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1330,9 +1326,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "explainx.ai",
+     "summary": "",
+     "lang": "en",
+     "new": true
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -1343,7 +1348,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1580,7 +1585,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -1760,6 +1765,10 @@
       {
        "source": "Dosya Haber",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHNIcVE5UDMxNVBib1dSUjA0VS1nbDcwVUwzdWRFakVVZV9KWktEck1RMWgzY3lGVmNPcjg0c05sOTZMQ2c2MDJXSGFfc1I3dWFCaEZURnUwblg3R2d2RjJuVzZqVEViMUY0RElsV1E0bVhKUnA5dEREOU9JZEp6TFpFTDBWNkdvNVJuQnoxU0JVRnVrNWk2UGQ2NmRadHNOWHZZ?oc=5"
+      },
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnVKSlp6aldYeUdLdS1mMGhoUjlhUjVJM21fdkdVbm00UVNiUTdNeC1pVWZJeFhXVU1xcGRBczFQR0JadEhJckhSQVY3SEQzQXFKR0E1bGRHT3FFdFlKNkFJNDdWRjFIR0NiNWt5cVBubnh2MTRkaDlBVzJjQ2owbXp0c0VValdX?oc=5"
       },
       {
        "source": "Adafruit",
@@ -2180,7 +2189,7 @@
      "new": false
     }
    ],
-   "news_count": 34,
+   "news_count": 33,
    "links": [
     {
      "label": "Site officiel",
@@ -2633,19 +2642,19 @@
      "new": false
     },
     {
-     "title": "Proxmox VE 9.3 : base Debian 13.8 avec vue SAN centralisée, identités uniques des invités, haute disponibilité via le Web, Linux 7.3 et plus encore.",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLU85Q21PVTVLYXFaN3NzMmZuTFVQVVBoZFVvZ0cybzdabGdGd1RvajFHSEtVMmVtZkNxcDBnVVgyZjA3ZjNaT1k4Y1VOT1RTLVVzdlNlOEdOMVhuTml0c1QyOTdGc0k5emJKQ25oR3AwVm5TR0QweGNyVFJiVUxPaU8xUi0tNWRWdGNNRnJqeFJNRjFWelJfSXJkeDRfUUszQVA0eGx3?oc=5",
-     "date": "2026-12-09T15:34:00Z",
-     "source": "Desde Linux",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
      "date": "2026-12-07T08:00:00Z",
      "source": "SecurityBrief UK",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Leaving VMware: Backups as the Bridge to Proxmox VE",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb254NElqNVlkQzYxYTRUNjVld19oTWo4YjB6cTdIUVUzN3lBUzFyUm5ubVlQcVdVWEdhX0hZcTlGdEYyWWRSLTNudl9IaFJqR2h0SEt1RUpsZTY5SnZxM1B0MWotZ3dLTm5BelpPVXVDYUZPWE53d0xJMlFkUFZiejJqZGQwVWRwZy1VM05BOWhaMFZRd1ZLWmln?oc=5",
+     "date": "2026-12-02T09:23:40Z",
+     "source": "Cloudmagazin",
      "summary": "",
      "lang": "en",
      "new": false
@@ -2670,7 +2679,7 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -2958,7 +2967,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27832,
+    "stars": 27833,
     "pushed": "2026-12-23T14:09:19Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3095,7 +3104,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47330,
+    "stars": 47334,
     "pushed": "2026-12-25T04:18:12Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3174,7 +3183,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41624,
+    "stars": 41628,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3361,6 +3370,10 @@
       {
        "source": "Cyber Kendra",
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNWhVb2pYamcyMUZYZW5KSEdUbGtZOC1rSFFpN3hYSk9yajRpVF9XU2pVelg0MlVSOWNUOXg0dXU0WmNZWk5fcnM5bW5udzhpM1puVjN6VjIxQlVsSEdfQzBVb2pTQzh6dlpORElOSWJTRUpGMHdxWF96Tm9wSzAxTHk3NXpkb2M?oc=5"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpHdlRSZEt5d3BWQnotelhTVlgtcG5tcThxbm5IaTlwaHNMQWZYeHgyZDBwd1hNV0JFWFhvbjN5VHV0WVZVNjhic1RLZ2xMclAzQkhvdkdFOWZpRE9tZXlPWldNaHhNdzA4OWozVFBZMEJDa3FmcDhIR0tPMGNTV2I0OEVFLUUwM1g4dGRnUjRqWkh1SkJGWjMyejNoYWlmSHN0T091X0I3TVZTZkRBbExOOFViQmw3NlVBQw?oc=5"
       },
       {
        "source": "Linuxiac",
@@ -3958,8 +3971,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 96,
-  "new": 4,
+  "news": 97,
+  "new": 5,
   "releases_week": 7
  },
  "history": {
