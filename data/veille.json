@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:07:16Z",
+ "generated_at": "2026-12-25T11:37:31Z",
  "threats": {
   "posts": [
    {
@@ -55,12 +55,13 @@
    {
     "title": "Instacart",
     "group": "emperador",
-    "date": "2026-12-25T06:56:00Z",
-    "country": null,
-    "sector": null,
-    "url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/instacart/",
+    "date": "2026-12-25T07:22:10Z",
+    "country": "US",
+    "sector": "Retail & E-Commerce",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/SW5zdGFjYXJ0QGVtcGVyYWRvcg==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "CSX Group",
@@ -320,9 +321,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 150,
+  "week_total": 149,
   "week_capped": true,
-  "sample": 150,
+  "sample": 149,
   "groups": [
    {
     "name": "n0n",
@@ -345,15 +346,15 @@
     "count": 6
    },
    {
-    "name": "safepay",
-    "count": 6
-   },
-   {
     "name": "eclipse",
     "count": 5
    },
    {
     "name": "the gentlemen",
+    "count": 5
+   },
+   {
+    "name": "booba team",
     "count": 5
    }
   ],
@@ -422,6 +423,15 @@
   ],
   "news": [
    {
+    "title": "L’aéroport de Nice confirme une fuite de données après une cyberattaque",
+    "url": "https://www.cyberattaque.org/laeroport-de-nice-confirme-une-fuite-de-donnees-apres-une-cyberattaque/",
+    "date": "2026-12-25T11:35:23Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les conséquences de la cyberattaque d’Isoskèle, filiale du groupe La Poste, commencent à se préciser. Ce jeudi 24... L’article L’aéroport de Nice confirme une fuite de données après une cyberattaque est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Clickeat : les données de près d’un million de clients de restaurants en fuite",
     "url": "https://www.cyberattaque.org/clickeat-les-donnees-de-pres-dun-million-de-clients-de-restaurants-en-fuite/",
     "date": "2026-12-25T08:14:39Z",
@@ -481,15 +491,6 @@
     "date": "2026-12-25T00:46:21Z",
     "source": "Cyberattaque.org",
     "summary": "La liste des collectivités touchées par la récente cyberattaque contre les services de gestion du stationnement semble s’allonger.... L’article Dijon : DiviaMobilités confirme le vol de données personnelles des…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 40: T3MP3ST – AI War Room for Pentest",
-    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-40-t3mp3st-ai-war-room-for-pentest/",
-    "date": "2026-12-24T17:09:02Z",
-    "source": "Hackers-Arise",
-    "summary": "Building an AI war room for penetration testing with T3MP3ST. The post Artificial Intelligence (AI) in Cybersecurity, Part 40: T3MP3ST – AI War Room for Pentest first appeared on Hackers Arise .",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -913,7 +914,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24329,
-    "pushed": "2026-12-25T09:22:16Z",
+    "pushed": "2026-12-25T11:20:58Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1124,7 +1125,7 @@
    "category": "IA locale",
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
-    "stars": 5520,
+    "stars": 5521,
     "pushed": "2026-12-23T15:01:58Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
@@ -1256,7 +1257,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191347,
+    "stars": 191348,
     "pushed": "2026-12-25T07:29:04Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1326,18 +1327,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "explainx.ai",
-     "summary": "",
-     "lang": "en",
-     "new": true
     }
    ],
-   "news_count": 5,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -1348,7 +1340,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1585,7 +1577,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -1765,10 +1757,6 @@
       {
        "source": "Dosya Haber",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHNIcVE5UDMxNVBib1dSUjA0VS1nbDcwVUwzdWRFakVVZV9KWktEck1RMWgzY3lGVmNPcjg0c05sOTZMQ2c2MDJXSGFfc1I3dWFCaEZURnUwblg3R2d2RjJuVzZqVEViMUY0RElsV1E0bVhKUnA5dEREOU9JZEp6TFpFTDBWNkdvNVJuQnoxU0JVRnVrNWk2UGQ2NmRadHNOWHZZ?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnVKSlp6aldYeUdLdS1mMGhoUjlhUjVJM21fdkdVbm00UVNiUTdNeC1pVWZJeFhXVU1xcGRBczFQR0JadEhJckhSQVY3SEQzQXFKR0E1bGRHT3FFdFlKNkFJNDdWRjFIR0NiNWt5cVBubnh2MTRkaDlBVzJjQ2owbXp0c0VValdX?oc=5"
       },
       {
        "source": "Adafruit",
@@ -2092,6 +2080,10 @@
        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc2hQbE42azgtTnA1aEgzVXpjNENPdGc4RFhKYlhzWnliSXQtTWtzejZfQkVfcXFXUHpINWFUOXJiOVhDUDJIc2V0VW84dW4xa2xsLTN1SDdMQU9Zd3piZHN4RFVQRE1IWG5OVVFsQWdpZVdqcUJ0RFphU0VkcTZOeTk4X1RENmRjaWc?oc=5"
       },
       {
+       "source": "OMG! Ubuntu",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1dWZ2TGtLbHBrTlpScHlfa1pOOER3dC1uMnJzeU1Pa0R1SWgxbWlMcmpJLXFQWTdiUkFRQjJrTWsxdWdTYTNUNWlEMmFsTXFmbmxOTEI4cmhVaF95QkhxejJ0RGE0bXZrbk9jSTBpZ3BNcjY30gF6QVVfeXFMTy15U1AwRHI0RGI3aU14NW5TbTdSSEZCNHF1TWJQWHNsU28tLUhtRTNMeHd5WXYydlpkWjBPRXFRcDI0N1dMWFVZWXo1UnJRb1dSUjBUcUV0bkNxelY1eVp0dzFhNWVpOWtjemNWdl9LcVlVRjlzbkt4d3c?oc=5"
+      },
+      {
        "source": "Meteora Web",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcElDenhqOEpJS3BQMnN1VDJKMUVqNDUzdVdXTU43Mm1OTDhqSkZoMTJyWG5lZEhHZU1vc3k1WmcxSERHSFlRQmgtdC1iTXBMZWRkZnlyRnNuUjVadFpYYXYxcnlwcTE4bGRGMkd0R1dta3p0VVIzbHgyUm5SdzRaUFlVSWVvdFlWbTJnNE5pa0kzZ0tXc21QVTVpdw?oc=5"
       },
@@ -2333,12 +2325,6 @@
      "source": "9to5Linux",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdXNsZzlydXduTklTTWk3R0kxdVowNUc1MjBJVUVtTTJmcThrMzhseVFSRkYyS2JUTzF4alcxaWt1dzlsTnNYWFNaR3JvUVdsZ3VvUzNQNU01R1I5Z2hnbFhmZ3JRbDBVbkRTdlU2cW9ZYjZnaXBUbGxlQWJPTmZESzNHeXpHaEtueERmOW9BSXhYcXBaUkE?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -2967,7 +2953,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27833,
+    "stars": 27834,
     "pushed": "2026-12-23T14:09:19Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3104,7 +3090,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47334,
+    "stars": 47335,
     "pushed": "2026-12-25T04:18:12Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3183,7 +3169,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41628,
+    "stars": 41629,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3372,10 +3358,6 @@
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNWhVb2pYamcyMUZYZW5KSEdUbGtZOC1rSFFpN3hYSk9yajRpVF9XU2pVelg0MlVSOWNUOXg0dXU0WmNZWk5fcnM5bW5udzhpM1puVjN6VjIxQlVsSEdfQzBVb2pTQzh6dlpORElOSWJTRUpGMHdxWF96Tm9wSzAxTHk3NXpkb2M?oc=5"
       },
       {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpHdlRSZEt5d3BWQnotelhTVlgtcG5tcThxbm5IaTlwaHNMQWZYeHgyZDBwd1hNV0JFWFhvbjN5VHV0WVZVNjhic1RLZ2xMclAzQkhvdkdFOWZpRE9tZXlPWldNaHhNdzA4OWozVFBZMEJDa3FmcDhIR0tPMGNTV2I0OEVFLUUwM1g4dGRnUjRqWkh1SkJGWjMyejNoYWlmSHN0T091X0I3TVZTZkRBbExOOFViQmw3NlVBQw?oc=5"
-      },
-      {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBScnU0Yk5MT3NXdFdDem9FVlVMM0pyeHFmWnFHMWNaZjZWcHMwNnZIa192WkRFNk1aRTRxcVNuMm9MNDhBRkFnTjNzYTlXSEdjRkJzTzEtYmx5MW9kNEFtY1B1QWluZw?oc=5"
       },
@@ -3507,15 +3489,6 @@
    ],
    "news": [
     {
-     "title": "New York Times and others file lawsuit against Brave web browser over content scraping allegations",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90Vko5a3E0dklUY0cwUjlMSnRwTHRGN3BMd2pHX3ZrZ2xPZWp1a3F0dEZYZFZMeE05enhNalU5YjBJbERvdEdmOW5XekFPdkI4UnRPSlN5Z1lvMzlTZThLVndwVnl6S1U5RHpZNWxLenc0UmM?oc=5",
-     "date": "2026-12-18T16:18:50Z",
-     "source": "TechPana",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "From chat to plan: Introducing Boards in Ask Brave",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wc2MxSGd1MWVNV2xYbnBtTnR0ZllOeVRzNjVnNllFV25RX1ZTcVgwdnVhTndVTmdsaFIxU2hScG5OS3c4MXVEblJFRVk4ay1VLWc?oc=5",
      "date": "2026-12-17T17:33:09Z",
@@ -3567,7 +3540,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3971,8 +3944,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 24,
-  "news": 97,
-  "new": 5,
+  "news": 95,
+  "new": 4,
   "releases_week": 7
  },
  "history": {
