@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T03:07:16Z",
+ "generated_at": "2026-12-25T03:37:16Z",
  "threats": {
   "posts": [
    {
@@ -429,6 +429,15 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 40: T3MP3ST – AI War Room for Pentest",
+    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-40-t3mp3st-ai-war-room-for-pentest/",
+    "date": "2026-12-24T17:09:02Z",
+    "source": "Hackers-Arise",
+    "summary": "Building an AI war room for penetration testing with T3MP3ST. The post Artificial Intelligence (AI) in Cybersecurity, Part 40: T3MP3ST – AI War Room for Pentest first appeared on Hackers Arise .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "MaQuestionMedicale : une fuite de données revendiquée",
     "url": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
     "date": "2026-12-24T16:33:58Z",
@@ -542,15 +551,6 @@
     "date": "2026-12-24T00:00:00Z",
     "source": "CERT-FR",
     "summary": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
-    "date": "2026-12-24T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -911,7 +911,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24320,
-    "pushed": "2026-12-25T02:24:24Z",
+    "pushed": "2026-12-25T03:23:30Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1254,7 +1254,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191304,
+    "stars": 191308,
     "pushed": "2026-12-25T01:38:07Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1361,7 +1361,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157481,
+    "stars": 157482,
     "pushed": "2026-12-25T02:13:06Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1504,7 +1504,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72480,
+    "stars": 72481,
     "pushed": "2026-12-24T13:13:19Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1709,15 +1709,6 @@
    ],
    "news": [
     {
-     "title": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaF9hOG9qVEQ1V1N0eW8wU2pJdDhiWVJOcUxqZ2dZRkp5RTZvdXZhZ2VEb3RZOTZSZ1p3MHZiR24wY2w2U2kybE9BZ3RfWEpIMjhsQ0huUjVvNTFCRmoyVFZDQmNzeFNqT1ZTZjl5YkRVOWc1QmJOZnJIWUlmSmJSUllZc01qRWQ0OTY2U0kyQ0NjbkoxNXc?oc=5",
-     "date": "2026-12-24T19:12:11Z",
-     "source": "9to5Linux",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
      "url": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
      "date": "2026-12-23T18:20:00Z",
@@ -1777,18 +1768,27 @@
      "new": false
     },
     {
-     "title": "FritzOS 8.55 corrige une faille critique du noyau Linux",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTHBGVHVCWWVQbnR0NmJ0SkF0U2dURGZGNHJGMVNvRHdCLWZJaHZRU2JTejJMUFNUSXNmWFduNXE4RE5Ccm0xZEx2emVTcEhvVkM1YmtNLWVsR1hVY2RMZEhxVC1mcHZMN3JpOWVBSEprMG53TU84c0plM1hPVDR6QVFjbUdfRHNPaGtFdGNtZlREcDl5OEhrMVVHSVFHLU9UVG5KTmJ6dDlaZnlvYTVvbVNGT3Z4UXNBZmZkX1RuQQ?oc=5",
+     "title": "Linux Kernel Security Fixes Up 500% as LLMs Find Bugs",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQllfTkcyT01WWGpuUTJDNHhrbDdvYTc0azZtSUE5YkdNdUFKaERWQXloM3VFZnJBYTBfbDllakdiTEc3Tzg2aDdmczZmLXlGS25TUWtvbE5IWlhKRXlWVy1MSzNwcHd6UHlMTTIyQklUaDMxVXhSWFhFUEUzb3lIX1FzV1pyOGZENDNZb2ZoLUhCRlBSZElnZHJFcFZ2RExtcEJDVTNGSkkyaDJtQVpuVHQ0a2RpdjU4RHRSMEZqWVJ6azRoMmV6eDExMVhNZWs?oc=5",
+     "date": "2026-12-19T00:00:00Z",
+     "source": "explainx.ai",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "LinkedIn",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNHMtbmUtR2xpaVB3ei00WlVxd3lMVm5WSll6UURnU0pfN2NlUGFsRDdWSEstUG9oNGhoSnUza21OdVRwellwSlg2dG94QUlKZXptZDRrMTdSSXcyd3FDXzhja0p2bzhfTklsRVpzb004cVpMdzkxeEdhbklyaW5NWmlmQ0lzNmdGVVFIeg?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
+     "title": "FritzOS 8.55 fixes critical Linux kernel vulnerability",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5",
      "date": "2026-12-18T03:22:40Z",
      "source": "KarloBag.eu",
      "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5"
-      }
-     ],
+     "lang": "en",
      "new": false
     },
     {
@@ -1852,7 +1852,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -2492,7 +2492,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9589,
+    "stars": 9590,
     "pushed": "2026-12-24T00:20:42Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -2964,7 +2964,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27830,
+    "stars": 27831,
     "pushed": "2026-12-23T14:09:19Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3180,7 +3180,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41596,
+    "stars": 41597,
     "pushed": "2026-12-23T01:04:22Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3367,6 +3367,10 @@
       {
        "source": "Cyber Kendra",
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNWhVb2pYamcyMUZYZW5KSEdUbGtZOC1rSFFpN3hYSk9yajRpVF9XU2pVelg0MlVSOWNUOXg0dXU0WmNZWk5fcnM5bW5udzhpM1puVjN6VjIxQlVsSEdfQzBVb2pTQzh6dlpORElOSWJTRUpGMHdxWF96Tm9wSzAxTHk3NXpkb2M?oc=5"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpHdlRSZEt5d3BWQnotelhTVlgtcG5tcThxbm5IaTlwaHNMQWZYeHgyZDBwd1hNV0JFWFhvbjN5VHV0WVZVNjhic1RLZ2xMclAzQkhvdkdFOWZpRE9tZXlPWldNaHhNdzA4OWozVFBZMEJDa3FmcDhIR0tPMGNTV2I0OEVFLUUwM1g4dGRnUjRqWkh1SkJGWjMyejNoYWlmSHN0T091X0I3TVZTZkRBbExOOFViQmw3NlVBQw?oc=5"
       },
       {
        "source": "Linuxiac",
@@ -3743,9 +3747,9 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOc2E4LVFFZndaRG9MODFXWGg4em5uUlpuMXR5VENCaUJ5aHkyWWxQLXJWZzZsYVd5ZVpta0gxNWx5R0E5c3NIWHJZSlZFaHYtLTZTQm5CVGc1dmx2cXRFazBpdi00RllNcDNlYU03c0VUMXpOZ3F4TGdJYnc3NnZxV0JpRTlaZy0yRVBBellza0tqN1FvNHhJTkU4SDE0ZU1yd3VqbE1ZTTg4WG1IaGFpQ3QzWUtpYWphdHZKbVhwenh3UVViYzBYQ1lUMTdTRkhyTm9aOGE5dklFUnNZaVQ3UFE4MTBlTDk0Mkp3aEw2NzFicjAyaFRuUXdLdmZRV3ppelJJWExPbHpDdi1tVF9TRE1HdWtJcjlDM2hrZDMxQ05JcGVjdWxPNWluLU1lSFU4eVNOR29QY2Fuc2VYNHF3S3RZNkVscTVz?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPREVyRDh6VE5ZT1B4RDlIbGJBV202a1JGZ3ZxeklpZ1JBWUxlWlV3ODg0VzFIdnlOSWdYa2JabXBkX0N4eWpOSV9HSEljS0JVREs2T3l3MlAxWXdldl9PNW11cDFMN3pKSFFEUDhoRWgyT2QyRzRpUEVfdDdhTHdlZDUwdERZUU1yaTN4Tkh2d2MzR1AyV0tHcmg4cXYwUnp1aDcxZkYwSnZQT0VLWG83N1Z4MVFxUGJkV2ZZWmd5V2NjSGNWY285X0plRjJVZWpvYVJkanhGLUhXMVJYdHBCeHlUVVdabnU3T2RlZkl0ekpLV08tN0Z5b2JoQnRwSWVyMExybUdQQndOancwYWZ1NTNvdEFrU2djQkpnVzdwTjBvR050Y0dYaFpXUjJFdw?oc=5",
      "date": "2026-12-19T03:10:03Z",
-     "source": "Daily Gate City",
+     "source": "Finger Lakes Times",
      "summary": "",
      "lang": "en",
      "new": false
