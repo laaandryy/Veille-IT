@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:37:11Z",
+ "generated_at": "2026-12-25T00:07:34Z",
  "threats": {
   "posts": [
    {
@@ -420,15 +420,6 @@
   ],
   "news": [
    {
-    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 40: T3MP3ST – AI War Room for Pentest",
-    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-40-t3mp3st-ai-war-room-for-pentest/",
-    "date": "2026-12-24T17:09:02Z",
-    "source": "Hackers-Arise",
-    "summary": "Building an AI war room for penetration testing with T3MP3ST. The post Artificial Intelligence (AI) in Cybersecurity, Part 40: T3MP3ST – AI War Room for Pentest first appeared on Hackers Arise .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "MaQuestionMedicale : une fuite de données revendiquée",
     "url": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
     "date": "2026-12-24T16:33:58Z",
@@ -551,6 +542,15 @@
     "date": "2026-12-24T00:00:00Z",
     "source": "CERT-FR",
     "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Cyberattaque chez Eudonet : les annuaires des grandes écoles ciblés",
+    "url": "https://www.cyberattaque.org/cyberattaque-chez-eudonet-les-annuaires-des-grandes-ecoles-cibles/",
+    "date": "2026-12-23T22:28:12Z",
+    "source": "Cyberattaque.org",
+    "summary": "Eudonet, éditeur français de logiciels de gestion de la relation client (CRM) spécialisé dans l’enseignement supérieur, les associations,... L’article Cyberattaque chez Eudonet : les annuaires des grandes écoles ciblés…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -807,7 +807,7 @@
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGhtdW5LTk5vT216NzFvYmRWQ3FoZkp2WTdQdXc5NUtxN2t4bE9HNHlZRDExNUhmZ3phMTBORXJLaG1WTklVc2cxXzJ4WDhqWTVlMk5Cb25TeDUtQmpGVGVZOVRkV094QXdiWjF6QmpDdklQVm9YQWswNlI3LUh3RzdmRQ?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Réparer Discord qui ne se lance pas ou ne détecte pas le micro",
@@ -863,7 +863,7 @@
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1079,14 +1079,14 @@
      "tag": "v1.7.0",
      "date": "2026-12-24T19:57:08Z",
      "url": "https://github.com/Regncreative/PulseDiagnostics/releases/tag/v1.7.0",
-     "new": true
+     "new": false
     },
     {
      "version": "Pulse Diagnostics v1.6.3",
      "tag": "v1.6.3",
      "date": "2026-12-24T06:26:39Z",
      "url": "https://github.com/Regncreative/PulseDiagnostics/releases/tag/v1.6.3",
-     "new": true
+     "new": false
     },
     {
      "version": "Pulse Diagnostics v1.6.2",
@@ -1104,7 +1104,7 @@
      "url": "https://github.com/Regncreative/PulseDiagnostics"
     }
    ],
-   "new_count": 2,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1254,8 +1254,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191295,
-    "pushed": "2026-12-24T23:36:09Z",
+    "stars": 191296,
+    "pushed": "2026-12-25T00:07:19Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1265,7 +1265,7 @@
      "tag": "v0.40.26",
      "date": "2026-12-24T04:43:37Z",
      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
-     "new": true
+     "new": false
     },
     {
      "version": "v0.40.25",
@@ -1343,7 +1343,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1361,7 +1361,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157476,
+    "stars": 157477,
     "pushed": "2026-12-24T21:20:31Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1504,7 +1504,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72479,
+    "stars": 72480,
     "pushed": "2026-12-24T13:13:19Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1715,7 +1715,7 @@
      "source": "9to5Linux",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
@@ -1774,7 +1774,7 @@
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "FritzOS 8.55 fixes critical Linux kernel vulnerability",
@@ -1853,7 +1853,7 @@
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 2,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -2106,7 +2106,7 @@
        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaTM3SU5YeGxFLU5kV0VnaU9NN0tuLUpMV2E4OVRTU3F6d05IXy1mUG5xTnMxYTVySWJ5cWp4TzFsMTJwNmJ4ancxV0FtRUxtT2ZwdUNfTmduV0ZLTGg3b0JOS0xwVVpWSENYSF81ZTBKX0RaMjFOY196elZFMC1HazZNdllYUW11WFYwM2dtajRjZw?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Ubuntu for robotics demo part 2: how to manage robot fleets and updates on Ubuntu",
@@ -2178,7 +2178,7 @@
      "url": "https://ubuntu.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2303,7 +2303,7 @@
        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Arch Linux AUR Will Reopen \"When It's Ready\"",
@@ -2364,7 +2364,7 @@
      "url": "https://archlinux.org/news/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2405,7 +2405,7 @@
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaF9hOG9qVEQ1V1N0eW8wU2pJdDhiWVJOcUxqZ2dZRkp5RTZvdXZhZ2VEb3RZOTZSZ1p3MHZiR24wY2w2U2kybE9BZ3RfWEpIMjhsQ0huUjVvNTFCRmoyVFZDQmNzeFNqT1ZTZjl5YkRVOWc1QmJOZnJIWUlmSmJSUllZc01qRWQ0OTY2U0kyQ0NjbkoxNXc?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Kali Linux 2021.1 released with initial support for ARM Macs, several new tools",
@@ -2442,7 +2442,7 @@
      "url": "https://www.kali.org/blog/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2572,7 +2572,7 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
-     "new": true
+     "new": false
     },
     {
      "title": "Proxmox VE corrige cinq importantes failles de sécurité",
@@ -2678,7 +2678,7 @@
      "url": "https://www.proxmox.com/en/about/company-details/press-releases"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3132,7 +3132,7 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
-     "new": true
+     "new": false
     },
     {
      "title": "Bield - Pour gérer au même endroit vos machines Tailscale ou Headscale",
@@ -3157,7 +3157,7 @@
      "url": "https://github.com/juanfont/headscale"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3364,10 +3364,6 @@
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNWhVb2pYamcyMUZYZW5KSEdUbGtZOC1rSFFpN3hYSk9yajRpVF9XU2pVelg0MlVSOWNUOXg0dXU0WmNZWk5fcnM5bW5udzhpM1puVjN6VjIxQlVsSEdfQzBVb2pTQzh6dlpORElOSWJTRUpGMHdxWF96Tm9wSzAxTHk3NXpkb2M?oc=5"
       },
       {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenpHdlRSZEt5d3BWQnotelhTVlgtcG5tcThxbm5IaTlwaHNMQWZYeHgyZDBwd1hNV0JFWFhvbjN5VHV0WVZVNjhic1RLZ2xMclAzQkhvdkdFOWZpRE9tZXlPWldNaHhNdzA4OWozVFBZMEJDa3FmcDhIR0tPMGNTV2I0OEVFLUUwM1g4dGRnUjRqWkh1SkJGWjMyejNoYWlmSHN0T091X0I3TVZTZkRBbExOOFViQmw3NlVBQw?oc=5"
-      },
-      {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBScnU0Yk5MT3NXdFdDem9FVlVMM0pyeHFmWnFHMWNaZjZWcHMwNnZIa192WkRFNk1aRTRxcVNuMm9MNDhBRkFnTjNzYTlXSEdjRkJzTzEtYmx5MW9kNEFtY1B1QWluZw?oc=5"
       },
@@ -3484,7 +3480,7 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24592,
-    "pushed": "2026-12-24T16:04:01Z",
+    "pushed": "2026-12-25T00:04:03Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3749,12 +3745,12 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOc2E4LVFFZndaRG9MODFXWGg4em5uUlpuMXR5VENCaUJ5aHkyWWxQLXJWZzZsYVd5ZVpta0gxNWx5R0E5c3NIWHJZSlZFaHYtLTZTQm5CVGc1dmx2cXRFazBpdi00RllNcDNlYU03c0VUMXpOZ3F4TGdJYnc3NnZxV0JpRTlaZy0yRVBBellza0tqN1FvNHhJTkU4SDE0ZU1yd3VqbE1ZTTg4WG1IaGFpQ3QzWUtpYWphdHZKbVhwenh3UVViYzBYQ1lUMTdTRkhyTm9aOGE5dklFUnNZaVQ3UFE4MTBlTDk0Mkp3aEw2NzFicjAyaFRuUXdLdmZRV3ppelJJWExPbHpDdi1tVF9TRE1HdWtJcjlDM2hrZDMxQ05JcGVjdWxPNWluLU1lSFU4eVNOR29QY2Fuc2VYNHF3S3RZNkVscTVz?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPREVyRDh6VE5ZT1B4RDlIbGJBV202a1JGZ3ZxeklpZ1JBWUxlWlV3ODg0VzFIdnlOSWdYa2JabXBkX0N4eWpOSV9HSEljS0JVREs2T3l3MlAxWXdldl9PNW11cDFMN3pKSFFEUDhoRWgyT2QyRzRpUEVfdDdhTHdlZDUwdERZUU1yaTN4Tkh2d2MzR1AyV0tHcmg4cXYwUnp1aDcxZkYwSnZQT0VLWG83N1Z4MVFxUGJkV2ZZWmd5V2NjSGNWY285X0plRjJVZWpvYVJkanhGLUhXMVJYdHBCeHlUVVdabnU3T2RlZkl0ekpLV08tN0Z5b2JoQnRwSWVyMExybUdQQndOancwYWZ1NTNvdEFrU2djQkpnVzdwTjBvR050Y0dYaFpXUjJFdw?oc=5",
      "date": "2026-12-19T03:10:03Z",
-     "source": "Daily Gate City",
+     "source": "Finger Lakes Times",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     }
    ],
    "news_count": 1,
@@ -3764,7 +3760,7 @@
      "url": "https://github.com/donutbrowser/donutbrowser"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3907,7 +3903,7 @@
    "category": "Réseau & sécurité",
    "repo": "apache/guacamole-server",
    "repo_meta": {
-    "stars": 4093,
+    "stars": 4092,
     "pushed": "2026-12-15T17:31:54Z",
     "url": "https://github.com/apache/guacamole-server",
     "description": "The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support."
@@ -3965,7 +3961,7 @@
   "exploited": 2,
   "cves_critical": 24,
   "news": 97,
-  "new": 12,
+  "new": 0,
   "releases_week": 7
  },
  "history": {
