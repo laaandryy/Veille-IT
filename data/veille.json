@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-25T16:37:14Z",
+ "generated_at": "2026-12-25T17:07:16Z",
  "threats": {
   "posts": [
+   {
+    "title": "YONGLI Belting",
+    "group": "the gentlemen",
+    "date": "2026-12-25T17:49:10Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/the%20gentlemen",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Blue Stone",
+    "group": "the gentlemen",
+    "date": "2026-12-25T17:49:09Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/the%20gentlemen",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Groupe Isautier",
     "group": "the gentlemen",
@@ -287,37 +307,12 @@
     "url": "https://www.ransomlook.io/group/redwire",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "UniNet",
-    "group": "vexy",
-    "date": "2026-12-25T00:20:16Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/vexy",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "UniNet",
-    "group": "Vexy Ransomware",
-    "date": "2026-12-24T23:29:25Z",
-    "country": "ID",
-    "sector": "Education",
-    "domain": "tus.net.id",
-    "url": "https://www.ransomware.live/id/VW5pTmV0QFZleHkgUmFuc29td2FyZQ==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 150,
   "week_capped": false,
   "sample": 150,
   "groups": [
-   {
-    "name": "n0n",
-    "count": 18
-   },
    {
     "name": "redwire",
     "count": 17
@@ -327,12 +322,16 @@
     "count": 16
    },
    {
-    "name": "qilin",
-    "count": 12
+    "name": "n0n",
+    "count": 16
    },
    {
     "name": "the gentlemen",
-    "count": 11
+    "count": 13
+   },
+   {
+    "name": "qilin",
+    "count": 12
    },
    {
     "name": "rhysida",
@@ -474,6 +473,15 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 40: T3MP3ST – AI War Room for Pentest",
+    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-40-t3mp3st-ai-war-room-for-pentest/",
+    "date": "2026-12-24T17:09:02Z",
+    "source": "Hackers-Arise",
+    "summary": "Building an AI war room for penetration testing with T3MP3ST. The post Artificial Intelligence (AI) in Cybersecurity, Part 40: T3MP3ST – AI War Room for Pentest first appeared on Hackers Arise .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "MaQuestionMedicale : une fuite de données revendiquée",
     "url": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
     "date": "2026-12-24T16:33:58Z",
@@ -524,15 +532,6 @@
     "date": "2026-12-24T14:25:00Z",
     "source": "Cyberattaque.org",
     "summary": "Le site officiel de paiement des amendes de l’État français, amendes.gouv.fr, est visé par une revendication de cyberattaque... L’article ANTAI : 2,7 millions de contraventions diffusées sur le darkweb est apparu en…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque : le ministère de l’Intérieur coupe l’accès mobile aux emails de ses agents",
-    "url": "https://www.cyberattaque.org/cyberattaque-le-ministere-de-linterieur-coupe-lacces-mobile-aux-emails-de-ses-agents/",
-    "date": "2026-12-24T11:58:01Z",
-    "source": "Cyberattaque.org",
-    "summary": "À la veille de Noël, le ministère de l’Intérieur français fait face à un nouvel incident de cybersécurité.... L’article Cyberattaque : le ministère de l’Intérieur coupe l’accès mobile aux emails de ses agents est…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -892,7 +891,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24333,
+    "stars": 24334,
     "pushed": "2026-12-25T16:21:18Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1236,8 +1235,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191371,
-    "pushed": "2026-12-25T16:29:05Z",
+    "stars": 191374,
+    "pushed": "2026-12-25T17:03:54Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1337,8 +1336,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157492,
-    "pushed": "2026-12-25T04:10:28Z",
+    "stars": 157493,
+    "pushed": "2026-12-25T16:47:17Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1480,7 +1479,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72492,
+    "stars": 72493,
     "pushed": "2026-12-25T14:23:31Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -2999,7 +2998,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11881,
+    "stars": 11882,
     "pushed": "2026-12-20T15:51:39Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3161,8 +3160,8 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41652,
-    "pushed": "2026-12-23T01:04:22Z",
+    "stars": 41655,
+    "pushed": "2026-12-25T16:58:42Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3465,7 +3464,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24597,
+    "stars": 24598,
     "pushed": "2026-12-25T16:03:54Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
