@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-25T18:07:15Z",
+ "generated_at": "2026-12-25T18:37:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "Krypton Chemists",
+    "group": "rhysida",
+    "date": "2026-12-25T19:19:24Z",
+    "country": null,
+    "sector": null,
+    "url": "archive.php?company=359",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Big Star Transportation",
+    "group": "pear",
+    "date": "2026-12-25T19:19:21Z",
+    "country": null,
+    "sector": null,
+    "url": "Companies/bigstartrucking",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Publicis Groupe",
+    "group": "n0n",
+    "date": "2026-12-25T19:19:18Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/n0n",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "V&A Inc.",
+    "group": "inc ransom",
+    "date": "2026-12-25T19:19:00Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/?id=fedde39c-5f6d-42a2-91e6-969c99eaa887",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "NORDSTROM",
     "group": "x corp",
@@ -261,55 +301,15 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Greenfield Industries, Inc.",
-    "group": "inc ransom",
-    "date": "2026-12-25T16:19:43Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/post/?id=2e6fe092-06ac-48c7-ac0d-7f81700ac315",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Ventec Life Systems",
-    "group": "rhysida",
-    "date": "2026-12-25T15:19:46Z",
-    "country": null,
-    "sector": null,
-    "url": "archive.php?company=358",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Bayside Auto Group",
-    "group": "qilin",
-    "date": "2026-12-25T15:19:43Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=4a765f6c-a893-4c17-a2f7-5a1abb4c07b6",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Centrum Usług Logistycznych",
-    "group": "qilin",
-    "date": "2026-12-25T15:19:42Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=4b0d95e3-2aec-49b1-b735-9360251ebb21",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 152,
+  "week_total": 158,
   "week_capped": false,
-  "sample": 152,
+  "sample": 158,
   "groups": [
    {
-    "name": "redwire",
-    "count": 17
+    "name": "thegentlemen",
+    "count": 16
    },
    {
     "name": "everest",
@@ -324,19 +324,19 @@
     "count": 12
    },
    {
+    "name": "redwire",
+    "count": 12
+   },
+   {
+    "name": "rhysida",
+    "count": 6
+   },
+   {
     "name": "x corp",
     "count": 6
    },
    {
     "name": "memory hole",
-    "count": 5
-   },
-   {
-    "name": "rhysida",
-    "count": 5
-   },
-   {
-    "name": "eclipse",
     "count": 5
    }
   ],
@@ -351,41 +351,11 @@
     "url": "https://www.ransomware.live/id/UmVnYXJkIENhbcOpcmFAVmV4eSBSYW5zb213YXJl",
     "france": true,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Unknown - France",
-    "group": "Vexy Ransomware",
-    "date": "2026-12-23T19:21:41Z",
-    "country": "FR",
-    "sector": "Not Found",
-    "domain": "None",
-    "url": "https://www.ransomware.live/id/VW5rbm93biAtIEZyYW5jZUBWZXh5IFJhbnNvbXdhcmU=",
-    "france": true,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "isoskele.fr",
-    "group": "BrainCipher",
-    "date": "2026-12-22T21:22:37Z",
-    "country": "FR",
-    "sector": "Technology",
-    "domain": "isoskele.fr",
-    "url": "https://www.ransomware.live/id/aXNvc2tlbGUuZnJAQnJhaW5DaXBoZXI=",
-    "france": true,
-    "source": "ransomware.live"
    }
   ],
   "france_sectors": [
    [
     "Other",
-    1
-   ],
-   [
-    "Not Found",
-    1
-   ],
-   [
-    "Technology",
     1
    ]
   ],
@@ -394,6 +364,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Nexity : les données des acheteurs de logements dérobées lors d’une cyberattaque",
+    "url": "https://www.cyberattaque.org/nexity-les-donnees-des-acheteurs-de-logements-derobees-lors-dune-cyberattaque/",
+    "date": "2026-12-25T18:31:09Z",
+    "source": "Cyberattaque.org",
+    "summary": "Nexity, l’un des principaux groupes immobiliers français, informe ses clients ce vendredi 25 décembre 2026 d’une violation de... L’article Nexity : les données des acheteurs de logements dérobées lors d’une…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "L’aéroport de Nice confirme une fuite de données après une cyberattaque",
     "url": "https://www.cyberattaque.org/laeroport-de-nice-confirme-une-fuite-de-donnees-apres-une-cyberattaque/",
@@ -517,15 +496,6 @@
     "date": "2026-12-24T14:45:32Z",
     "source": "Cyberattaque.org",
     "summary": "Spendesk, la licorne française spécialisée dans la gestion des dépenses professionnelles, a été victime d’une cyberattaque ayant exposé... L’article Spendesk victime d’une cyberattaque : les données financières des…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "ANTAI : 2,7 millions de contraventions diffusées sur le darkweb",
-    "url": "https://www.cyberattaque.org/cyberattaque-antai-2-7-millions-de-contraventions-diffusees-sur-le-darkweb/",
-    "date": "2026-12-24T14:25:00Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le site officiel de paiement des amendes de l’État français, amendes.gouv.fr, est visé par une revendication de cyberattaque... L’article ANTAI : 2,7 millions de contraventions diffusées sur le darkweb est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -886,7 +856,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24334,
-    "pushed": "2026-12-25T17:21:13Z",
+    "pushed": "2026-12-25T18:23:01Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1229,8 +1199,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191376,
-    "pushed": "2026-12-25T17:15:30Z",
+    "stars": 191380,
+    "pushed": "2026-12-25T18:30:27Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1340,7 +1310,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157496,
-    "pushed": "2026-12-25T18:04:31Z",
+    "pushed": "2026-12-25T18:30:39Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1573,16 +1543,10 @@
      "source": "docker.com",
      "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
      "official": true,
-     "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNXJVTHpGSkdFcmp2WnAzWnBDbkJ3OUpnQjRCXy1DSUg1RkFlRG9BVVRsWURvNjhuN2Y2TW1QWXBUaUdkLURyYVBPUmN0bGc3a1FrT1MxYWRzZjdZRHVlUFhBRzFjRS0yZ0xjcDJVZXdDZlBUZVpWSTdBQzgxbGF2N0hXTnRuMzBHcjZZelllMA?oc=5"
-      }
-     ],
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
