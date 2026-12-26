@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-26T21:37:23Z",
+ "generated_at": "2026-12-26T22:07:17Z",
  "threats": {
   "posts": [
+   {
+    "title": "LyondellBasell",
+    "group": "whitearmor",
+    "date": "2026-12-26T22:56:56Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/lyondellbasell",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Afirme seguros MX",
     "group": "exodus",
@@ -291,16 +301,6 @@
     "url": "https://www.ransomlook.io/group/redwire",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Blue KC",
-    "group": "redwire",
-    "date": "2026-12-26T21:19:35Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/redwire",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 187,
@@ -364,6 +364,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Sowell : des clients ciblés par des escrocs après une cyberattaque",
+    "url": "https://www.cyberattaque.org/sowell-des-clients-cibles-par-des-escrocs-apres-une-cyberattaque/",
+    "date": "2026-12-26T22:06:09Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les conséquences de la cyberattaque ayant touché le prestataire de réservation hôtelière D-EDGE continuent de se faire sentir.... L’article Sowell : des clients ciblés par des escrocs après une cyberattaque est apparu…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Campanile : les données de réservation de ses clients compromises lors d’une cyberattaque",
     "url": "https://www.cyberattaque.org/campanile-les-donnees-de-reservation-de-ses-clients-compromises-lors-dune-cyberattaque/",
@@ -487,15 +496,6 @@
     "date": "2026-12-25T07:01:41Z",
     "source": "Cyberattaque.org",
     "summary": "La liste des stations de ski touchées par la cyberattaque contre e-Liberty continue de s’allonger. En pleines vacances... L’article Les Contamines-Montjoie : les données des skieurs menacées par une cyberattaque est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Dijon : DiviaMobilités confirme le vol de données personnelles des automobilistes",
-    "url": "https://www.cyberattaque.org/dijon-diviamobilites-confirme-le-vol-de-donnees-personnelles-des-automobilistes/",
-    "date": "2026-12-25T00:46:21Z",
-    "source": "Cyberattaque.org",
-    "summary": "La liste des collectivités touchées par la récente cyberattaque contre les services de gestion du stationnement semble s’allonger.... L’article Dijon : DiviaMobilités confirme le vol de données personnelles des…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -727,15 +727,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Comparer Slack à Microsoft Teams, Discord, Mattermost et Google Chat",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUnBqUG1LY2tTT3ZQNm9ScUNZaWx2bk9UenZKdXY5cmpfMUpWRzlZUm4xTzVKWUdVN3A0bFpUSVVxRUhDbzRmY1laRE5VLV9RbHN6MVZuemRsQnBQcjJFM0RkOUlsLVc2X0RqSkNqeHRqbkVWWkUyWUh6RU9YWk15RUVKNGhIbFgtMWRRY2NIMERXcXFfemNj?oc=5",
-     "date": "2026-12-22T10:36:03Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Utiliser les spoilers, timestamps et serveurs Discord sur PC",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5",
      "date": "2026-12-20T10:29:09Z",
@@ -785,16 +776,25 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Sondage Discord : comment en faire un sur PC et mobile",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3V0MwLU1xa2R3c09VRE1YLXBud1lMVEw0ZEw2aC1aRGpaTVNGakJQVU9JaHZFejkwelRCLVVZQ3ZyRW1iMHBzOGU2ek9qQkktUERVYmpvTmZZMHc3UWlGLXM0Tk1kN3pXZ2RieVMzODJUQVdtNG9pSFR6clo?oc=5",
+     "date": "2026-12-06T08:00:00Z",
+     "source": "LEPTIDIGITAL",
+     "summary": "",
+     "lang": "fr",
+     "new": true
     }
    ],
-   "news_count": 10,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -1185,8 +1185,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191513,
-    "pushed": "2026-12-26T21:18:33Z",
+    "stars": 191516,
+    "pushed": "2026-12-26T21:44:45Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1316,7 +1316,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157532,
+    "stars": 157533,
     "pushed": "2026-12-26T18:10:07Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1712,15 +1712,6 @@
      "new": true
     },
     {
-     "title": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaF9hOG9qVEQ1V1N0eW8wU2pJdDhiWVJOcUxqZ2dZRkp5RTZvdXZhZ2VEb3RZOTZSZ1p3MHZiR24wY2w2U2kybE9BZ3RfWEpIMjhsQ0huUjVvNTFCRmoyVFZDQmNzeFNqT1ZTZjl5YkRVOWc1QmJOZnJIWUlmSmJSUllZc01qRWQ0OTY2U0kyQ0NjbkoxNXc?oc=5",
-     "date": "2026-12-24T19:12:11Z",
-     "source": "9to5Linux",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
      "url": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
      "date": "2026-12-23T18:20:00Z",
@@ -1766,6 +1757,15 @@
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
       }
      ],
+     "new": false
+    },
+    {
+     "title": "FritzOS 8.55 fixes critical Linux kernel vulnerability",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5",
+     "date": "2026-12-18T03:22:40Z",
+     "source": "KarloBag.eu",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -1825,7 +1825,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2304,6 +2304,10 @@
      "summary": "Just in before we break up for the holidays, Kali 2026.4 is here to close out the year. It’s mostly package updates this time, but there are still a few new things to unwrap! The summary of the changelog since the…",
      "official": true,
      "also": [
+      {
+       "source": "IT-Connect",
+       "url": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/"
+      },
       {
        "source": "IT-Connect",
        "url": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/"
@@ -3019,7 +3023,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47395,
+    "stars": 47396,
     "pushed": "2026-12-26T04:34:58Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3263,12 +3267,12 @@
      "ref_kind": "it",
      "also": [
       {
-       "source": "dukagjini.com",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
-      },
-      {
        "source": "BigGo Finance",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11SjczWWVjaGpRd0k1RFNXN0lrU21HWGhFSS1XNDI1anZYcUtUa29sM1F0aXhYUnl2cUE0U3FDY3BMbURha3J5OEJiVU5RYTgyWlh0NVZCcHBfUHZRMGYtWVZ2clg4RU1QQ0FoMHFoN2xNaVFPcVE?oc=5"
+      },
+      {
+       "source": "dukagjini.com",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
       },
       {
        "source": "NewsBreak: Local News & Alerts",
@@ -3402,7 +3406,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24617,
+    "stars": 24618,
     "pushed": "2026-12-25T16:03:54Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3436,27 +3440,21 @@
      "new": false
     },
     {
-     "title": "Brave Now Gives You 20 Free Email Aliases to Stop Sites Linking Your Accounts Together",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01WWxBZG5nRGRqT3ZsV0RrVUVMR21JVXdIUm9YbFhUdkJPSlJ4X0lneUVKSXpseXZqUDI4T1BGSzNHbEFnN1ZYcTJpQUw3dEFuVVV5X3VGMkpFbnA0SjFpc2x6V0Fic01pcU5aQUkwZVp0bUdxM3Bvdzkwbw?oc=5",
-     "date": "2026-12-07T08:00:00Z",
-     "source": "Reclaim The Net",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Brave",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Navigateur Brave : avis, fonctions, prix et limites",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUk4wM1pYRUwtUk1mazNNaTMxeVlpejdQMUJHNnRhcTljWWdsX2xOMnR1UzVqOVlvU3hFdllpYUVOS2Q3NHg4enhtY3ZiVDhBUWwyQVAzdm4zNUhUMzVOVTBvSzgzc3lsTUdTWEV0bGQ?oc=5",
      "date": "2026-12-03T08:00:00Z",
      "source": "LEPTIDIGITAL",
      "summary": "",
      "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Brave now gives you 20 free email aliases",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "Brave",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -3910,7 +3908,7 @@
   "exploited": 2,
   "cves_critical": 23,
   "news": 93,
-  "new": 7,
+  "new": 8,
   "releases_week": 7
  },
  "history": {
