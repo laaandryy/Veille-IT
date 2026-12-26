@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-26T08:07:11Z",
+ "generated_at": "2026-12-26T08:37:12Z",
  "threats": {
   "posts": [
+   {
+    "title": "akgun.com.tr",
+    "group": "lockbit5",
+    "date": "2026-12-26T09:19:32Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/038cc845b1595700344210393effa723",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "edkmonline.com",
+    "group": "lockbit5",
+    "date": "2026-12-26T09:19:30Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/8828616bd2b860de0be92e340d92c6fa",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "partexstargroup.com",
+    "group": "lockbit5",
+    "date": "2026-12-26T09:19:29Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/f8144ac3f9c1ad5e3dd8e4c412077f8f",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "ctrg.co.mz",
+    "group": "lockbit5",
+    "date": "2026-12-26T09:19:28Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/54c01b1be761a645bd68b9081b17c847",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "amparomercadogourmet.com",
+    "group": "lockbit5",
+    "date": "2026-12-26T09:19:27Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/ac4ea58b4c6152376cbbc7beec9942ed",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "durq.com.tw",
+    "group": "lockbit5",
+    "date": "2026-12-26T09:19:26Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/bd1f7d564ced3d544f3df5d82436c587",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "southhills.edu",
+    "group": "lockbit5",
+    "date": "2026-12-26T09:19:25Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/856609832954e87cbfe9690f604122f5",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "ROLAND BERGER",
     "group": "sanguis",
@@ -234,82 +304,11 @@
     "url": "https://www.ransomlook.io/group/memory%20hole",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "V&A Inc.",
-    "group": "incransom",
-    "date": "2026-12-25T18:28:32Z",
-    "country": "US",
-    "sector": "Professional Services",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/ViZBIEluYy5AaW5jcmFuc29t",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "YONGLI Belting",
-    "group": "the gentlemen",
-    "date": "2026-12-25T17:49:10Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Blue Stone",
-    "group": "the gentlemen",
-    "date": "2026-12-25T17:49:09Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Groupe Isautier",
-    "group": "the gentlemen",
-    "date": "2026-12-25T17:37:10Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "RD Logic",
-    "group": "the gentlemen",
-    "date": "2026-12-25T17:25:07Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Medizinisches Versorgungszentrum Laim",
-    "group": "the gentlemen",
-    "date": "2026-12-25T17:25:05Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Lueder Larkin Hunter",
-    "group": "the gentlemen",
-    "date": "2026-12-25T17:00:28Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 157,
+  "week_total": 164,
   "week_capped": false,
-  "sample": 157,
+  "sample": 164,
   "groups": [
    {
     "name": "everest",
@@ -332,16 +331,16 @@
     "count": 10
    },
    {
+    "name": "lockbit5",
+    "count": 8
+   },
+   {
     "name": "rhysida",
     "count": 6
    },
    {
     "name": "x corp",
     "count": 6
-   },
-   {
-    "name": "memory hole",
-    "count": 5
    }
   ],
   "france": [
@@ -846,7 +845,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24345,
-    "pushed": "2026-12-26T07:20:57Z",
+    "pushed": "2026-12-26T08:21:48Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1189,7 +1188,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191440,
+    "stars": 191441,
     "pushed": "2026-12-26T07:36:48Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1270,16 +1269,16 @@
      "new": false
     },
     {
-     "title": "Ollama : cinq scripts Python pour automatiser les tâches locales",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWlzc0IyenY4OV9IdWRaLWxGaTRFd0FUNFhDYVFKQzNsTjF6a3BrRlVxeWxGTVFIVmFEckNuUl9jakwxazBTUkl4eE9fQTlMX0ktVXJmVDF4RVEyRWVraldIVGtxM1BxNTdSZkcySlJJbXBHbXFrNU5xdGtBTndYTUlpU2xTcUtKTTNJOVJPQ3BOZVBHYjIzMA?oc=5",
-     "date": "2026-12-05T10:07:09Z",
-     "source": "Brief IA",
+     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "explainx.ai",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1308,7 +1307,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157509,
+    "stars": 157510,
     "pushed": "2026-12-26T00:22:14Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1451,7 +1450,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72501,
+    "stars": 72503,
     "pushed": "2026-12-25T22:03:05Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1501,6 +1500,10 @@
       {
        "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQllSSXhEMXdnTDBxVVptUzUxZ2FmMkxrTGJRSjQySHNpX254RXVLT1ozekxlMmpyWHBlaFBfNGczeEpqSEhmZFVTeVZsR3M2ZnlPZTBKSzVlME91UFBuWGw2Z2xDeXRqZndrWnAwb0Zya0VHUmpObmRKdTU2S0l3QVJRVHNUaEYy?oc=5"
+      },
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnp6d3dXOThIQTAzaF9TX0lUX1huWndDM0syV0RBcFQ3NHRiajFZRVNOSFB2SVY5ekp4cmh1cmdsNkdIOTFVSVJXc1d3cTVpdGlIV1E4U3pYclAzYkxrWUZIcVVROUhkS055b2ZjanNTMjVid1gxUl8zY19idnZ4akxBbEtKamc?oc=5"
       },
       {
        "source": "Linformatique.org",
@@ -1804,7 +1807,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -1950,7 +1953,7 @@
     {
      "title": "Debian-Based BunsenLabs Carbon 2 Released with Out-of-the-Box Wayland Support",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdEx2UE16aEFaWVVwbURQZ1l2UF9ZUDRLeTgxWldCMTdIRHA5Rmh3b081dmR3dVVuRWNXVjRDNnd6OFg2ek5pbVdrT3ZQWEIxemlvelV0VnBjY3F5SXllSVc2U0NheWlVWThnY21hTHVmQXJibk5pTjVmdkpCRlYwOEN4bkJyRlE5Wl9rblI4d0s2bUdYeThSY2YteTFDcVZt?oc=5",
-     "date": "2026-12-17T11:48:43Z",
+     "date": "2026-12-17T08:00:00Z",
      "source": "9to5Linux",
      "summary": "",
      "lang": "en",
@@ -2022,13 +2025,17 @@
    ],
    "news": [
     {
-     "title": "Is Ubuntu affected by the anacron backdoor? Only 26.10, not the LTS releases",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanM2OXc4VVY3QjktdmZ1UWZ4aExUOW9HTm1SQmVwbDd3cWJlcTZ0ZEIzdVplQ1RMcmlKOWNrQndxTWJDZG41QXllWENXMHYxUmZaNHRwMDBtQTk3ay1VRzlGdkZLYVFlNFlhbWVQYVFYQzcydnN6eXE0UVNWa2xBNldvQ3FvYjl1V2xZTjBCb3Z6OHBQSlRxenZFcnU0c0lPMUFhXzRpclpUVy1jQ3NjeWRHXzg?oc=5",
-     "date": "2026-12-25T22:27:33Z",
-     "source": "Nacionale",
+     "title": "Anacron Backdoor Hid in Debian for a Year and Shipped With Ubuntu 26.10, and the Fix Looks Like a Bad Version",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3hGSlZfUGFSMDBkSXNnZWZiUk5mczk4MGRiUUlTNTR3Q0szclZqai1DZzZJamhfOGFJUGNHSFBHOFo1Z3lhMXJZYnV4VFlMMGhvTkViN0ttbTkwYTR2YkttaS1IZG9jY2lMLWNNN0RYa3VuaHZXTFhuUDQwUDROQWV0N0p6RzBGWGdaeERKNDQ0Y283MEZZaTFNUGpXazctb3JqUGFYZk1hanJoUnd4S0NaOGlmMy1yeUtQMHRqY0FRbmVodE9jMGhpWTBsMkVRX2c?oc=5",
+     "date": "2026-12-26T07:08:23Z",
+     "source": "Hardware Busters",
      "summary": "",
      "lang": "en",
      "also": [
+      {
+       "source": "Nacionale",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanM2OXc4VVY3QjktdmZ1UWZ4aExUOW9HTm1SQmVwbDd3cWJlcTZ0ZEIzdVplQ1RMcmlKOWNrQndxTWJDZG41QXllWENXMHYxUmZaNHRwMDBtQTk3ay1VRzlGdkZLYVFlNFlhbWVQYVFYQzcydnN6eXE0UVNWa2xBNldvQ3FvYjl1V2xZTjBCb3Z6OHBQSlRxenZFcnU0c0lPMUFhXzRpclpUVy1jQ3NjeWRHXzg?oc=5"
+      },
       {
        "source": "Martin Cid Magazine",
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVDR4WVFTQmUxTndqTnhfQXRqZ3FJdy1qaVk3TGt0aWNFeThJZzhjODVWTEw2Zzl2d2VaWUNLQ0JRZWtMUFMxRXV0aGNXM1psSndaemV2OTBnbGhwR1JuOW9qeXVicUFiVTBieHRVTVJXTE9BQmg2V1NaUlE0aDVhaG9rQmw0dUd1TGN5RlY2ai1mbnd6amd5cVZ5Tkg4ZGQyb1VWejhn?oc=5"
@@ -2160,9 +2167,13 @@
       {
        "source": "Observatorio Blockchain",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHptbmRsY3ZXd01FQjAydXV6MjBmMWhkcVlQZnZDYjk1ZHZScm5kSWplVTZURVhkbWY5a3ExNzRSc1lSdnA3dHE5VzlzRDhrUlNleHo0aE1LYnQwTU54YVNTbUFBNEg3SXNPb3A0NFVIV1dxSkp1UEdOdmFpemVIS184bGlEcFQxMWZzeE5CemNmZ1U?oc=5"
+      },
+      {
+       "source": "pro-gamer.fr",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTkZ6YXBPYVg4Q3NSRGw0NVdpNXdUVDRibjVnbzhpTG56dHQ3S2J2ZGJOZnluZEpxaV9wWHZpZ19IS2FmejJTZHdDNFJ1eTlDRFZ3UEh4RlcySG1PeW1nTzJJUmQwMXQ2bXpsLVZyY3pXUGVRN0tQVVF3WHhUOHlpdTZLN0tub0Qzd1hjQ3JxTQ?oc=5"
       }
      ],
-     "new": false
+     "new": true
     },
     {
      "title": "Ubuntu for robotics demo part 2: how to manage robot fleets and updates on Ubuntu",
@@ -2234,7 +2245,7 @@
      "url": "https://ubuntu.com/blog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3151,7 +3162,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47370,
+    "stars": 47371,
     "pushed": "2026-12-26T04:34:58Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3324,7 +3335,7 @@
      "new": false
     }
    ],
-   "news_count": 21,
+   "news_count": 20,
    "links": [
     {
      "label": "Site officiel",
@@ -3368,15 +3379,6 @@
    ],
    "news": [
     {
-     "title": "Oracle VirtualBox Faces Uncertainty as IT Teams Weigh Options",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTBuRjlfekh4dEtpcW5sdzloS0NjclI1RHoxZVo5MF9hM1BJM3dmSFB0NENvS0RfTlVqY0t2UGdrWkwyUFctcTllZzdnUnBjOGlFWkxpT0pIcUFYLU1ETko5SU9RS21YcnZwNUtJZW1xRWpjY093dk80akFRcWFYcHM4VWZTX0NncTR5STBYeUZHeTY4NmIzVjIzcEJlWGRuU1VHbjZVeWtWSEg1T0p5eDBBaEFwdUN1eG1USThTcm1aZw?oc=5",
-     "date": "2026-12-21T17:38:38Z",
-     "source": "NewsBreak: Local News & Alerts",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "VirtualBox has a new release, but does it have a future?",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRdUtweXdlWXBQMjZraDUxYkgyVGFTRFgzWXUxZVJNMG45SklDdjI0Y09oTHR4RVpvbFlheWZWQkY5RjJzZEhEZFhkekpBWGhadk13RG0zUVRIS0pkVEIybHJYSW85MVV1NmVKSEU2bzg2WHg2cktqX9IBfkFVX3lxTE9TUFc2V1V5dkFtNy1IM3VZYzNBYzJHN295ZkV0ZFllSWd6NmRJNUdXd2wtN3BxbXFtcW04LTBjTV9nLWg1ODZaS0EtbFZqbzNWbVRsdGZpeUtBQVZrYVFWYVNtczBhUzJ1WmtudDdVZTJSdlZwb21ZWC1HWU52Zw?oc=5",
      "date": "2026-12-20T08:00:00Z",
@@ -3412,8 +3414,16 @@
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
       },
       {
+       "source": "NewsBreak: Local News & Alerts",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTBuRjlfekh4dEtpcW5sdzloS0NjclI1RHoxZVo5MF9hM1BJM3dmSFB0NENvS0RfTlVqY0t2UGdrWkwyUFctcTllZzdnUnBjOGlFWkxpT0pIcUFYLU1ETko5SU9RS21YcnZwNUtJZW1xRWpjY093dk80akFRcWFYcHM4VWZTX0NncTR5STBYeUZHeTY4NmIzVjIzcEJlWGRuU1VHbjZVeWtWSEg1T0p5eDBBaEFwdUN1eG1USThTcm1aZw?oc=5"
+      },
+      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xc0E4elNBc3QzZVpUakxGcktPRmlZNlpXeHhqZXQ2WTZHM1BnUUQ4TjVXUWh0NlRwU18tRzNBbG1vUm1NbnNFcGFOenoyTzUyVjRaNkdVRHlLNEV0cmtFN2NR?oc=5"
+      },
+      {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxblh5ODBaQ1NLanFNTWkwald5ODk2dnA2aWVZbllaOWV1MGZCM29NWjlncEpYMjZnNW10cU5LMmZja3U1Nkh6WGRwS0plbFI1aVU2VDIzQnNaMzRwbGl5akhCRVM0Z0hUQUx2bVI5SldIOXVOVlE?oc=5"
       },
       {
        "source": "Cyber Kendra",
@@ -3453,7 +3463,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3906,14 +3916,46 @@
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTlhZSXVFM0pfSWNWbDlCZHlNNzVHSlJ5eDJ1YUEzQ3JGMTNEMDk5bDVUVUJrUmp5S0FjMmxrY1NrdEhkVHh1a0c5cnFIZ1BJOC01eEdVLVVjV2I1aTFWQUdrM3pPZ09pQ0NYVU0zWTlMUWczTmllbmVwTXlLZlRRdVZEVFJnTWlkSDkxU0ZHMng?oc=5"
       },
       {
+       "source": "big-n.fr",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYUpoRHdYR2tZaGktZHlUZGc3Q1g5WnNFSnh2LTVlcDlwdWE2Z3pPSVAzVmlhaWtCZXFfYVhGc01hZ0czYi13TThnWkJnbk5LS3g0Vm80aU9tVVhxV0pDZEszeDhnUTBmZm9QRWROaG5MaldJNDlLaEt4eTBCQ2dEUVFnTEQtSjg?oc=5"
+      },
+      {
+       "source": "mobidevices.com",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
+      },
+      {
+       "source": "Always For Keyboard",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEE4ZXhvcmpCZFVHeF9XcUl5R0hLSHhOd3lCaFdkRmk2VW1vZFNkSmJLeERlbkhaaHpKczN6QVBuWEFTT0FRbmpUeE85TXd5dndOcjE5Q0lYVEVsX2d3RHEwM3FBa0cxRU1YUjVtM19KSjhxTkJLUWRPMFRaNU84R0dhMUhMRkk?oc=5"
+      },
+      {
+       "source": "big-n.fr",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTVydml0UUFfVkYyVnk1Sk9raFZmZVZ1MkdXNlFXOFl2UFB2aHVvaVJXWFFPVi1YMml6UnZIdmZpbHFDVWVqZUlUY2hEc0p2YUVRaHhEWDRzT3dwblVaLWZFSU5UbF93X0V4NGxvUVlpUFFGWGIxbWRyNGVGUmpNWWRR?oc=5"
+      },
+      {
+       "source": "Martin Cid Magazine",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0JCNmpIS2dmWFVYMjVtaFhWdGMtcldfWm1JYjgySl9hWmlpeTU0NVRUYXVSZDN3U0w1cmpOcl9PZ2NwRjVSWUNxNV9Ib3dlb29NbzNMbktIYVBqdlZkN21Kdi1hNmlDOGZBRUM2dkJKVlZ4M3pYRUV2azYyYUFHWFNlQXNtcmYtNktWc25YeFQtUFJHdFpmajFmeDV5NDlyVlpqZ1laM1JYdzZLaTNUQWxR?oc=5"
+      },
+      {
+       "source": "GameLuster",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CdVZDdEJoaWtBUDdsXzI0ZXRyTGJqNHF0eUdmb1kwNlZuYXJxRE1hX3ZkaUV0QnFveEwzNzhQanF6ZV92dHQ2SkJNWEIwWUpVdzdNYU9xU1FCQUdnYV9DWTVvZG9uQ1cyLWx2TDBtTUJZZEVhSjdTZFBB?oc=5"
+      },
+      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlLekNBb0ZGMmFwSlYyUy1yRElZM1NPQ2U0UFVmQ3FUaFR2b3hGMHZabHpQaXJ1cXIzYmRJZUJlRkh4RzFuTE5FQktEcjFvZjhKOExfbUQ3eHc2d1NLbENLZFgwa3o3TVhNQ05Fa01NTW9CUl9jV3FjMG1JZlhjQUYzcw?oc=5"
+      },
+      {
+       "source": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNUhOX0ZCNTdhSzF4clpxMFVkRWo5Ul9yenZpN1hCei1udk9LWlJfOG9OLXZyOFZmclE4TWJZQ0V5T3hoWVM3S3ZuaVJteEg5QVJqc0tpc0NodWFodnpMVm02MVRSbEJac1hOellvaGNkdG1aUlgzcWhfYXNPSWNzWDN2Nm9jTTJaZ3M3YTNScHRjVWd0YkRlLW9UT21fZTIzUkxrVzIwaU9sVVlEWld3VWpmc2NhelNtTXk1MVo1QUJFR19uYVVfUXFfN0V3ZE9rQVVEbGliNnp0YlZ0UnBnVWhEVFNIZ0tNSUZTenVwc1N5Rklndml4bjZKS09xOG8?oc=5"
+      },
+      {
+       "source": "jeu.video",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NeENXN3NCZ2lTcTVqUEVGRzFpMkl1MUV1S25LeGY0Wnc0T3pwN0pPRDljcDQ0UFZwNmR6OUxEYWJCdm9EMk1Rc0kzVVg0TE1OYTBxejBaMUZUSVpPbWtIRkdRSQ?oc=5"
       }
      ],
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 12,
    "links": [
     {
      "label": "Site officiel",
@@ -4010,8 +4052,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 98,
-  "new": 3,
+  "news": 97,
+  "new": 4,
   "releases_week": 7
  },
  "history": {
@@ -5159,6 +5201,7 @@
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanM2OXc4VVY3QjktdmZ1UWZ4aExUOW9HTm1SQmVwbDd3cWJlcTZ0ZEIzdVplQ1RMcmlKOWNrQndxTWJDZG41QXllWENXMHYxUmZaNHRwMDBtQTk3ay1VRzlGdkZLYVFlNFlhbWVQYVFYQzcydnN6eXE0UVNWa2xBNldvQ3FvYjl1V2xZTjBCb3Z6OHBQSlRxenZFcnU0c0lPMUFhXzRpclpUVy1jQ3NjeWRHXzg?oc=5": "2026-12-25",
   "https://www.kali.org/blog/kali-linux-2026.4-release/": "2026-12-26",
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcS16U1h4enRDaFdUOURrczlvMWVqaXd6SnRmZG93UFY3RnFIU1BKSTZTT2lZYnZhYVNIQXl3ajJQU1l5SWRsUC1VeGREQXdJUW1iU05PVmtKS3pJV3RPLV8ybXBIY2NqZG4xVS1yOXF3M09BZUV2dlYyd2xSWWpBVzM0MXRfV3pZUjBkag?oc=5": "2026-12-26",
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa1pQNmJxNEtsUm5QYy1uM0d0SzhXREpDdWtNWXlmbGVSeHd6Y2VhUlZPaVBWd01TZjBFSkIwc1h0aVlpcVg5RXR3QS1VYldLaDFDNFBGLW1Ta0pMOENLRjBIa3FVUmZiVWRfRTludnBDU1VQTGIwM2pnTm54NHhjWHJiTUVnQQ?oc=5": "2026-12-26"
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa1pQNmJxNEtsUm5QYy1uM0d0SzhXREpDdWtNWXlmbGVSeHd6Y2VhUlZPaVBWd01TZjBFSkIwc1h0aVlpcVg5RXR3QS1VYldLaDFDNFBGLW1Ta0pMOENLRjBIa3FVUmZiVWRfRTludnBDU1VQTGIwM2pnTm54NHhjWHJiTUVnQQ?oc=5": "2026-12-26",
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3hGSlZfUGFSMDBkSXNnZWZiUk5mczk4MGRiUUlTNTR3Q0szclZqai1DZzZJamhfOGFJUGNHSFBHOFo1Z3lhMXJZYnV4VFlMMGhvTkViN0ttbTkwYTR2YkttaS1IZG9jY2lMLWNNN0RYa3VuaHZXTFhuUDQwUDROQWV0N0p6RzBGWGdaeERKNDQ0Y283MEZZaTFNUGpXazctb3JqUGFYZk1hanJoUnd4S0NaOGlmMy1yeUtQMHRqY0FRbmVodE9jMGhpWTBsMkVRX2c?oc=5": "2026-12-26"
  }
 }
