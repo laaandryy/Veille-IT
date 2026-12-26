@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-26T17:07:17Z",
+ "generated_at": "2026-12-26T17:37:15Z",
  "threats": {
   "posts": [
+   {
+    "title": "The Standard Club",
+    "group": "qilin",
+    "date": "2026-12-26T18:19:03Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=f7472040-9927-479b-957c-a29ead931a2a",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "mantiscan",
+    "group": "qilin",
+    "date": "2026-12-26T18:19:01Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=9ed99217-8eab-41c1-8beb-ec6a5fce0bfa",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "SECO Architectural Systems",
     "group": "qilin",
@@ -281,26 +301,6 @@
     "url": "https://www.ransomlook.io/blog/post/bp-sinopeccomsg/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "firstmethodistplano",
-    "group": "qilin",
-    "date": "2026-12-26T14:19:10Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=5ba4d049-66f6-407f-95fc-7d4c820dc4b5",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Urologic Specialists",
-    "group": "nitrogen",
-    "date": "2026-12-26T14:19:08Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/posts/6aeca308a35b7368f28ce5b0",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 178,
@@ -308,12 +308,12 @@
   "sample": 178,
   "groups": [
    {
-    "name": "safepay",
+    "name": "qilin",
     "count": 19
    },
    {
-    "name": "qilin",
-    "count": 17
+    "name": "safepay",
+    "count": 19
    },
    {
     "name": "everest",
@@ -841,8 +841,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24356,
-    "pushed": "2026-12-26T16:21:09Z",
+    "stars": 24357,
+    "pushed": "2026-12-26T17:20:37Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1185,7 +1185,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191495,
+    "stars": 191499,
     "pushed": "2026-12-26T07:36:48Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1287,7 +1287,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1317,7 +1317,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157526,
-    "pushed": "2026-12-26T16:23:47Z",
+    "pushed": "2026-12-26T17:11:47Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1459,7 +1459,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72505,
+    "stars": 72506,
     "pushed": "2026-12-26T16:48:19Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1712,6 +1712,15 @@
      "new": true
     },
     {
+     "title": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaF9hOG9qVEQ1V1N0eW8wU2pJdDhiWVJOcUxqZ2dZRkp5RTZvdXZhZ2VEb3RZOTZSZ1p3MHZiR24wY2w2U2kybE9BZ3RfWEpIMjhsQ0huUjVvNTFCRmoyVFZDQmNzeFNqT1ZTZjl5YkRVOWc1QmJOZnJIWUlmSmJSUllZc01qRWQ0OTY2U0kyQ0NjbkoxNXc?oc=5",
+     "date": "2026-12-24T19:12:11Z",
+     "source": "9to5Linux",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
      "url": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
      "date": "2026-12-23T18:20:00Z",
@@ -1757,15 +1766,6 @@
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
       }
      ],
-     "new": false
-    },
-    {
-     "title": "FritzOS 8.55 fixes critical Linux kernel vulnerability",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5",
-     "date": "2026-12-18T03:22:40Z",
-     "source": "KarloBag.eu",
-     "summary": "",
-     "lang": "en",
      "new": false
     },
     {
@@ -1825,7 +1825,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -1978,10 +1978,86 @@
      "new": true
     },
     {
+     "title": "Anacron Backdoor CVE-2026-159651 Hits Ubuntu 26.10, Debian",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sTGxQeUdXM0hEM2VUQjdPMEllRWRjWjRMS01aeWZJVWhlS3hYS096YllOWV9SeVM3YjdONW1jcGtMbkg2ZG1hd2lKVVhYZ0l0bkFVZlczMHZKOEJaSUFyemptY0lkMGhBQ1dfUlMzeGZtXzZLalhJUFpSRzIyUQ?oc=5",
+     "date": "2026-12-25T03:17:11Z",
+     "source": "Cyber Kendra",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "gHacks",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xZndDcnI1NDIyUHZ4eldrRzdzc1NJdjFqaFV3M0tVVkNfQi1yZW1XNjJTNF9ERnN4enN2TVBVc2dBMm5yUUdwQXNVYlYzRUJNQjM5b1pJYnM3TWhpcERXM2l0UUp0M0VpWnZLcWEzOFcxazR0bTJYT1lTOTk?oc=5"
+      },
+      {
+       "source": "NewsBytes",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQmVwNm4td2VSdVBYbzFEOXVRQndqVWQwbUUxSzRhMGJBakRWLVBTX3dxaF9XYWNqa2lfSHNlZ2dKQXZteVRQdk1oNGR1RExQUGcwWTBmZ2Itcmx6S3pEQ1hnZnpKZEVHaUNoZ1plaXgyREcyY2tPMHV6T0lKbThma21qaVhtcTZySVliMGtOM3o3bHR5LTFDejJQM1pudjFESkhuUjJlX3VkVENQ?oc=5"
+      },
+      {
+       "source": "LinkedIn",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjdmekw5XzBxMi1pdnZ0MnIteF9Bd0lQcHRNbWdQQXlCUER2WjRCeFBuVmU0TUFrdWZKZzV5TjlwYmRXMnFNNXc0bFJ0d043bk9LM1Q4RDJHTVRDX05aNGxmWFdidE5UbjB0X3l3VzdFcHFqSUxoMk5OTVpxdEdKSXRWZzM3QUh5dHJrdUln?oc=5"
+      },
+      {
+       "source": "UrduPoint",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVhiOGNua3ZUelVDOGE0RmtjN0s5OXdvTlhtQ3hCMDI0aXN0RzYteVdyUXNjZ1QwV3dWeGZQakgta2xnbHgzSk5sQTRVd3hPVzdieEFLM3BGXzNFNTMzRlRrZ0N0eEN5ZENrNWhaeUlRVmVMb2hFUnNVT2NqeS1vTHlhdlpJOXRQTkFNYnd1c253d3gwWndLV1pucUI1SGdvT3d4Q2h3cnFHd0FMWGFlYzEwMF9hTVV5REJIU0tpdElXRHZhVmtV?oc=5"
+      },
+      {
+       "source": "ShiftDelete.Net",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT0wyNzJTZnVLdzBHVmJRZmZSTW1LbDIycFlIRURXQkJGTzhOYndfVGg2UXhqNnRaajZyeHdKSWt5UjQzaE81SkZpUTNLMnpqOWFBRmN4dUVHenZFX0VObGRkd1ltWVREeHAyTFhYQUdmak9GMXg1cFhHVHJwSkVGUkJIZTRsQQ?oc=5"
+      },
+      {
+       "source": "Business Upturn",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY1dNT3d3NDc1NTJGbmE5NlVqMDBabzdpVDdHenJRZ05XRHp4T2NwUXc4QlJiRE1hWEttN3JDdmEwZFVfYkp5cWwyV05aaXItY243a0w1LW9iRklQQVFPeEZVbklaSVp2cUNnaEU3bngtTGYyR0NSNldmOXNQLVhtZ0VqcEdUWlotLVFTNmxfME55eVIzT01zV0RzNzI1VUNjNHJ3?oc=5"
+      },
+      {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9INGF6SlFxVlNrQ2wzUXFKYjV0MzFkaUhDV3htVTRaSTZHaGJRU0ozRVRNSW9TYV9kTlg3MVhFSTVwZ2JpRGRDc0R3ZlRqVmMwbXQtdVczX2MzN1FMRERrYkNhOHYxeEk2WE1qVHRucWxHQS1Eb3c?oc=5"
+      },
+      {
+       "source": "www.suaralandak.co.id",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vZTRWNEo0TzY5WjNnZzNOamlrMU5OdEhOdmlocFRsLTh6RnBNV2llVWM4RmVQSS1PQmFjRURocEJJalJHem1PQm9Jc2ljQTlFQVNLWXBITzNMc21rb2pRbHluLThDMDNKNm41TGRVVQ?oc=5"
+      },
+      {
+       "source": "Arageek",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU2RxYVJ5TWtXWG5BamVJZDI1M3YtWkx3ZE5GU3FzMjN1OGE0Zi0xOGNFMFdZOEhfcUE2eFdQSG4zQzhjdmN1ZkVXblliUWlrUjNWaFNkNlhONHRvcEhfcEZoLXY0ZUM3alBvTi1KbXZ0QlNfZlJld2llRlR6Q1preW13ZmF6OW5QMlItQkdPa2Nzdlg4YTZNLURHd01DYURDVTBOTlo1U1FNRE5VNV9N?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdE5CUmZBcW1haTZBNHNCMXFjczBaakNPQzZMVy03MmR0cGVMZlU4NExkZUFrSEkzS3hFSzliSlVzcWtrckpTa0RNLXEzZlBYckVpLWF3ZUVOMlRSMEdSLS1jWjkwQWpoWG9UaEJRMjl1Zl9EdVRrMzA3dFRPbncyUy0xNDczeFJHa1dTNjFxUHh2SUZNZzZzSFZUaw?oc=5"
+      },
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjJNMXVFazVza0pPS1hIWGhtRlctck9meWVUV3JyUWx1b0w0N3Z3Q013dkJYSHRzNGpNVmtkblJjcHc5RjkzOGFfM2hvRURzYV9Sd2w4YUVXS3liTU1Na0d0VlYyOFR3UWxSenMyODNaQ3RMYllSb2NHQlQ1Z1lvaHZKSkExLVpIeVdIWTZ0VzAwQUc1ZW90aEsyVQ?oc=5"
+      },
+      {
+       "source": "The Hacker News",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa1l2QjZxeE1zeGNCWkZfcUxhSVFkakVOZVRDYVRGQWViWVExSy1sNlJqRHRKRlEtOXNzRFhjNzNGTlJfYm43c29wcWJpU0p1eFlWS3NZWDVTZnhoWHo5NW96RkROSjgxcnFtMWd0dllLNk93Zzlld3lIM0owY3BUUWN3?oc=5"
+      },
+      {
+       "source": "The 420.in",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yTFROU3dndndsY2I5SkNmUkkzYW9nZkIya2Z3bzdWOXlORE9HdVZlUjVoVjRkcldnRkVsMjhhcC04VDY2cngzRHkyQXpWdHZEYkhwc0I0TXNIUkFYZkxsM1Q4MGRkNmp0ek9OcVBmZw?oc=5"
+      },
+      {
+       "source": "LinkedIn",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Debian-Based BunsenLabs Carbon 2 Released with Out-of-the-Box Wayland Support",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdEx2UE16aEFaWVVwbURQZ1l2UF9ZUDRLeTgxWldCMTdIRHA5Rmh3b081dmR3dVVuRWNXVjRDNnd6OFg2ek5pbVdrT3ZQWEIxemlvelV0VnBjY3F5SXllSVc2U0NheWlVWThnY21hTHVmQXJibk5pTjVmdkpCRlYwOEN4bkJyRlE5Wl9rblI4d0s2bUdYeThSY2YteTFDcVZt?oc=5",
      "date": "2026-12-17T08:00:00Z",
      "source": "9to5Linux",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Debian 13 with GNOME runs on iPad Pro 2020 (A12Z) via tethered boot exploit",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5",
+     "date": "2026-12-13T08:00:00Z",
+     "source": "news.lavx.hu",
      "summary": "",
      "lang": "en",
      "new": false
@@ -2003,7 +2079,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -3184,7 +3260,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47386,
+    "stars": 47389,
     "pushed": "2026-12-26T04:34:58Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3567,7 +3643,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24612,
+    "stars": 24613,
     "pushed": "2026-12-25T16:03:54Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3663,7 +3739,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7973,
+    "stars": 7974,
     "pushed": "2026-12-26T15:50:22Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3792,7 +3868,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5134,
+    "stars": 5135,
     "pushed": "2026-12-26T13:10:01Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -4062,7 +4138,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 94,
+  "news": 96,
   "new": 8,
   "releases_week": 7
  },
