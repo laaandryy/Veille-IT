@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:37:16Z",
+ "generated_at": "2026-12-26T08:07:11Z",
  "threats": {
   "posts": [
    {
@@ -369,6 +369,15 @@
   ],
   "news": [
    {
+    "title": "Vol de cartes bancaires : des centaines de sites piégés par des hackers",
+    "url": "https://www.cyberattaque.org/vol-de-cartes-bancaires-des-centaines-de-sites-pieges-par-des-hackers/",
+    "date": "2026-12-26T07:40:53Z",
+    "source": "Cyberattaque.org",
+    "summary": "Des boutiques en ligne aux plateformes de règlement des amendes, en passant par les services de paiement des... L’article Vol de cartes bancaires : des centaines de sites piégés par des hackers est apparu en premier…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Cyberattaque à La Ciotat : des cartes d’identité et les données des habitants exposées",
     "url": "https://www.cyberattaque.org/cyberattaque-a-la-ciotat-des-cartes-didentite-et-les-donnees-des-habitants-exposees/",
     "date": "2026-12-26T07:23:55Z",
@@ -491,15 +500,6 @@
     "date": "2026-12-24T16:12:01Z",
     "source": "Zataz",
     "summary": "Un pirate revendique la vente de près de deux millions de fiches personnelles attribuées au bijoutier Maty. Cet article Maty : près de deux millions de personnes ciblées par une fuite présumée est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ?",
-    "url": "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/",
-    "date": "2026-12-24T15:46:14Z",
-    "source": "Zataz",
-    "summary": "Angel_Batista revendique la fuite de 2,7 millions d’amendes françaises et la divulgation d’informations bancaires. Cet article Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ? est apparu en premier sur…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -845,7 +845,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24344,
+    "stars": 24345,
     "pushed": "2026-12-26T07:20:57Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1067,7 +1067,7 @@
     {
      "title": "LM Studio Launches 'Bionic' for iOS, Letting Users Control Home-PC AI Agents Remotely from iPhone and iPad",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MazlPVnJlbVV0TGZsMWJQc2JRSjNQcG96VGVucHgwQjk2aUw0cWh4U3pvbmxBQU5MSDBrY2ttb1RUenI5amZyYUw2ei1rTUNSVnNSNWhjX1NlUE5rQkxTVE1Kc0RmS01iTWF2dFg1QXBRSTVMcHc?oc=5",
-     "date": "2026-12-23T00:38:16Z",
+     "date": "2026-12-23T00:35:00Z",
      "source": "BigGo Finance",
      "summary": "",
      "lang": "en",
@@ -1189,7 +1189,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191439,
+    "stars": 191440,
     "pushed": "2026-12-26T07:36:48Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1268,9 +1268,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Ollama : cinq scripts Python pour automatiser les tâches locales",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWlzc0IyenY4OV9IdWRaLWxGaTRFd0FUNFhDYVFKQzNsTjF6a3BrRlVxeWxGTVFIVmFEckNuUl9jakwxazBTUkl4eE9fQTlMX0ktVXJmVDF4RVEyRWVraldIVGtxM1BxNTdSZkcySlJJbXBHbXFrNU5xdGtBTndYTUlpU2xTcUtKTTNJOVJPQ3BOZVBHYjIzMA?oc=5",
+     "date": "2026-12-05T10:07:09Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1299,7 +1308,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157508,
+    "stars": 157509,
     "pushed": "2026-12-26T00:22:14Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1442,7 +1451,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72500,
+    "stars": 72501,
     "pushed": "2026-12-25T22:03:05Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1508,6 +1517,10 @@
       {
        "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSTRlM3p0a3N0RkEyOG9PSkdLNHVNejl2ZnZKYlhqT3E2SWx1bldYRHB0VGFxbDRSckhFMzZndkNIYXJMbU1IUGtPRXd4ejVtQl9CM1hHYnpxSmlDRXFGOWt5RGZ6NHNvWkdPQXFvRVVMckhTdHItZTZIcXhSTm5iSDlTWjBjM0JybU9nU0pPZEZCQjQ?oc=5"
+      },
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZnoydzIzRDZkeWM2cW0za0VlOGZLRVZLZEdwVTJScnN0bWdlU3dXX0liTUcya0xtUFQtNXAxdm9USWFjeUR4T3ZCWHd5RzhyYzNCeEdzSVRWZzhUSXVxZDhYY0ZfV0xET1BJTFY5R2M5OUhRMEkyYmdOMUtXY2ZUUlh6Yw?oc=5"
       }
      ],
      "new": false
@@ -1540,7 +1553,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -2097,12 +2110,12 @@
        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOS3JCdjdFZUlqbXJ2WjA1TzlocnBrYUtTTGNGZzJzUXp1WW9KY2UxaFRjS3JSWV9USktoYWRtOFQ2YnFGWG05VVlIYWdJOTk2MEVWYWlEbUlPMkZPY1BxUWJGWHdCVGJTYzJDeTl0SEVDRnZTai1BYjJxdDNJNk1uQUNtbndBdEc2SUVYMHh2SkJGRG9fNllMcEdsbWdka1J6eFNGU3FfZVBVS0luN0dfWENLcVB5ZlVyUkpPRkdYbXpzV1hFamI3a19tNV9RZnk3Y1FUa3hINFpDZw?oc=5"
       },
       {
-       "source": "LinkedIn",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
-      },
-      {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkl4SzBDczVtRjgyZG9qSEZmeGZwVVhTU2tkdExNcVQxaHlScmdSX01RVlVOYmMyWFVyLTl4X2stYmFLYnhDX2hIMTNWZEcwT0xTdTFPQU5xejNtLWd2aFZaZll5X1hqcG5SSmR6X1N0b01sTkZHOUhTR0lQd1dCallqMDFDcWY5STZtSw?oc=5"
+      },
+      {
+       "source": "LinkedIn",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
       },
       {
        "source": "Linuxiac",
@@ -2184,6 +2197,10 @@
      "official": true,
      "also": [
       {
+       "source": "OMG! Ubuntu",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTZ5WTVienpFN0xKLVRXOFhzc3Z1MTBudE13a1pya2RxOGNlVnozY1pLaGdrcGRLc29FU0pULW1SQlFyZ1pxMkFIRmozbDhVMHdOOU1Sb0JOdVlsdUkzak1Pd01ESVY0TkcwWGxtTk9CZUM2SmZGRkMxVzd1aHB6RWJwWGNtM2PSAYwBQVVfeXFMTm5lX0Q4QjRjVWUyTjg1ZFJsRzg3RThidnRyMVFxNHh5Q3ZZVVg4TVBwU2tXTm04d2JtZXZ6WDR5aWpGMF8ySlNlY19fYXRyVTNUTDVhLUdLOXI4SWJ5ckVDdjA4Nko5b2w5cWFRODQ5RmdlZ0xCQmh3aWg3cmYzY1RVdTM0dEQySm1sX3A?oc=5"
+      },
+      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fcEhRZDhCdlVUeGZZUFBiRVBoR19hZXJ2VHdVY2JQVl9SOXlOSlVPdmlMTU0xQy1Md3BOQzV2QlRlUDNiWTJtTkJKNGJVN3JLa2F4ekEyZ2w5eGswTGxSbHZ5T3VpX28x?oc=5"
       }
@@ -2210,7 +2227,7 @@
      "new": false
     }
    ],
-   "news_count": 30,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
@@ -2384,7 +2401,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -2700,7 +2717,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -2988,7 +3005,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27842,
+    "stars": 27843,
     "pushed": "2026-12-23T14:09:19Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3072,6 +3089,15 @@
    ],
    "news": [
     {
+     "title": "Comparer AdGuard Home à Pi-hole v6, NextDNS et Unbound local",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa1pQNmJxNEtsUm5QYy1uM0d0SzhXREpDdWtNWXlmbGVSeHd6Y2VhUlZPaVBWd01TZjBFSkIwc1h0aVlpcVg5RXR3QS1VYldLaDFDNFBGLW1Ta0pMOENLRjBIa3FVUmZiVWRfRTludnBDU1VQTGIwM2pnTm54NHhjWHJiTUVnQQ?oc=5",
+     "date": "2026-12-26T07:43:19Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "Your Pi-hole might be ignoring all the IPv6 devices on your network, so do a quick sanity check now",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbzBMUXZOaDJuSURFNVk0RGdiamFOSU9kNVo5b1JoUFFtVF9TOU1pVWk4ZWxVYWgzQkNEUDg3VWF0ZG9NcWFSZXVQdkQ0N3pScmVIcTRlWlFtUk53RHJueFRuelAyMnVpelNORmNUc2lBMXhCVEJ6Y2hrNGhFRm1oMDYwMWl0TG9lSndUMm1HcGdsN0FuMUhkb3VSWURqaGRidXhsRXJmVk5zWXlCTUlkYVB1MHpYQllVdFhQOGwyaw?oc=5",
      "date": "2026-11-27T08:00:00Z",
@@ -3081,7 +3107,7 @@
      "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3092,7 +3118,7 @@
      "url": "https://github.com/pi-hole/docker-pi-hole"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3204,7 +3230,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41689,
+    "stars": 41691,
     "pushed": "2026-12-26T02:32:20Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3427,7 +3453,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -3509,7 +3535,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24607,
+    "stars": 24606,
     "pushed": "2026-12-25T16:03:54Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3606,7 +3632,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7973,
-    "pushed": "2026-12-26T06:15:37Z",
+    "pushed": "2026-12-26T07:51:21Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3876,6 +3902,10 @@
        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tYzlhZ0ZWSUxtVHNTSlBDNEd6UXloQ24wbURobXBzVTFGZDN3Rk9oRGhEd1FlWnBFbGkzSjFMSjFvbWwwa25Rd1FxbWNBM0hxcGJXQjlndmRjM1pZUm10UjhOMHNNUXktQ1UxWFB5R1pJTHU2NHFFb0FsSlM?oc=5"
       },
       {
+       "source": "big-n.fr",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTlhZSXVFM0pfSWNWbDlCZHlNNzVHSlJ5eDJ1YUEzQ3JGMTNEMDk5bDVUVUJrUmp5S0FjMmxrY1NrdEhkVHh1a0c5cnFIZ1BJOC01eEdVLVVjV2I1aTFWQUdrM3pPZ09pQ0NYVU0zWTlMUWczTmllbmVwTXlLZlRRdVZEVFJnTWlkSDkxU0ZHMng?oc=5"
+      },
+      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlLekNBb0ZGMmFwSlYyUy1yRElZM1NPQ2U0UFVmQ3FUaFR2b3hGMHZabHpQaXJ1cXIzYmRJZUJlRkh4RzFuTE5FQktEcjFvZjhKOExfbUQ3eHc2d1NLbENLZFgwa3o3TVhNQ05Fa01NTW9CUl9jV3FjMG1JZlhjQUYzcw?oc=5"
       }
@@ -3883,7 +3913,7 @@
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -3980,8 +4010,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 96,
-  "new": 2,
+  "news": 98,
+  "new": 3,
   "releases_week": 7
  },
  "history": {
@@ -5128,6 +5158,7 @@
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTBuRjlfekh4dEtpcW5sdzloS0NjclI1RHoxZVo5MF9hM1BJM3dmSFB0NENvS0RfTlVqY0t2UGdrWkwyUFctcTllZzdnUnBjOGlFWkxpT0pIcUFYLU1ETko5SU9RS21YcnZwNUtJZW1xRWpjY093dk80akFRcWFYcHM4VWZTX0NncTR5STBYeUZHeTY4NmIzVjIzcEJlWGRuU1VHbjZVeWtWSEg1T0p5eDBBaEFwdUN1eG1USThTcm1aZw?oc=5": "2026-12-25",
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanM2OXc4VVY3QjktdmZ1UWZ4aExUOW9HTm1SQmVwbDd3cWJlcTZ0ZEIzdVplQ1RMcmlKOWNrQndxTWJDZG41QXllWENXMHYxUmZaNHRwMDBtQTk3ay1VRzlGdkZLYVFlNFlhbWVQYVFYQzcydnN6eXE0UVNWa2xBNldvQ3FvYjl1V2xZTjBCb3Z6OHBQSlRxenZFcnU0c0lPMUFhXzRpclpUVy1jQ3NjeWRHXzg?oc=5": "2026-12-25",
   "https://www.kali.org/blog/kali-linux-2026.4-release/": "2026-12-26",
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcS16U1h4enRDaFdUOURrczlvMWVqaXd6SnRmZG93UFY3RnFIU1BKSTZTT2lZYnZhYVNIQXl3ajJQU1l5SWRsUC1VeGREQXdJUW1iU05PVmtKS3pJV3RPLV8ybXBIY2NqZG4xVS1yOXF3M09BZUV2dlYyd2xSWWpBVzM0MXRfV3pZUjBkag?oc=5": "2026-12-26"
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcS16U1h4enRDaFdUOURrczlvMWVqaXd6SnRmZG93UFY3RnFIU1BKSTZTT2lZYnZhYVNIQXl3ajJQU1l5SWRsUC1VeGREQXdJUW1iU05PVmtKS3pJV3RPLV8ybXBIY2NqZG4xVS1yOXF3M09BZUV2dlYyd2xSWWpBVzM0MXRfV3pZUjBkag?oc=5": "2026-12-26",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa1pQNmJxNEtsUm5QYy1uM0d0SzhXREpDdWtNWXlmbGVSeHd6Y2VhUlZPaVBWd01TZjBFSkIwc1h0aVlpcVg5RXR3QS1VYldLaDFDNFBGLW1Ta0pMOENLRjBIa3FVUmZiVWRfRTludnBDU1VQTGIwM2pnTm54NHhjWHJiTUVnQQ?oc=5": "2026-12-26"
  }
 }
