@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:37:15Z",
+ "generated_at": "2026-12-26T18:07:13Z",
  "threats": {
   "posts": [
    {
@@ -308,12 +308,12 @@
   "sample": 178,
   "groups": [
    {
-    "name": "qilin",
+    "name": "safepay",
     "count": 19
    },
    {
-    "name": "safepay",
-    "count": 19
+    "name": "qilin",
+    "count": 17
    },
    {
     "name": "everest",
@@ -727,15 +727,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Comparer Slack à Microsoft Teams, Discord, Mattermost et Google Chat",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUnBqUG1LY2tTT3ZQNm9ScUNZaWx2bk9UenZKdXY5cmpfMUpWRzlZUm4xTzVKWUdVN3A0bFpUSVVxRUhDbzRmY1laRE5VLV9RbHN6MVZuemRsQnBQcjJFM0RkOUlsLVc2X0RqSkNqeHRqbkVWWkUyWUh6RU9YWk15RUVKNGhIbFgtMWRRY2NIMERXcXFfemNj?oc=5",
-     "date": "2026-12-22T10:36:03Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Utiliser les spoilers, timestamps et serveurs Discord sur PC",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5",
      "date": "2026-12-20T10:29:09Z",
@@ -785,16 +776,25 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Sondage Discord : comment en faire un sur PC et mobile",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3V0MwLU1xa2R3c09VRE1YLXBud1lMVEw0ZEw2aC1aRGpaTVNGakJQVU9JaHZFejkwelRCLVVZQ3ZyRW1iMHBzOGU2ek9qQkktUERVYmpvTmZZMHc3UWlGLXM0Tk1kN3pXZ2RieVMzODJUQVdtNG9pSFR6clo?oc=5",
+     "date": "2026-12-06T08:00:00Z",
+     "source": "LEPTIDIGITAL",
+     "summary": "",
+     "lang": "fr",
+     "new": true
     }
    ],
-   "news_count": 10,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -1186,7 +1186,7 @@
    "repo": "ollama/ollama",
    "repo_meta": {
     "stars": 191499,
-    "pushed": "2026-12-26T07:36:48Z",
+    "pushed": "2026-12-26T18:05:28Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1316,8 +1316,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157526,
-    "pushed": "2026-12-26T17:11:47Z",
+    "stars": 157527,
+    "pushed": "2026-12-26T17:41:22Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1459,7 +1459,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72506,
+    "stars": 72509,
     "pushed": "2026-12-26T16:48:19Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1695,7 +1695,7 @@
     {
      "title": "GeForce GPU Sharing Driver Gets a ‘Final’ No From the Linux Kernel, but a User-Space Version Already Boots Windows",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjRXc3pHLWdacVhtSG5nWl9zOVYwQ2RzcmVxaVBGZUdkcm1xV0RXNjJRVTVmVWhwakg0YzB5UjBPLUF3UTJkRldQbWxiUFJ5U1BGNnNnM3NLVlpybTNncU5YWloyTW9aajhka19PNFliRUpCdUI1dGg0amcyVWZWdzdvZnhoUDhkSUtfVWJEX1VnbXA3aG5ZUEJWMWROWmRqeVQ3SjJKa0JFNDBLTXBJLW5HNmRfTUp0WjNndzRXRTJLU3o3UngwYmxQbTJrYVpKU25xWUNR?oc=5",
-     "date": "2026-12-26T10:08:07Z",
+     "date": "2026-12-26T13:08:36Z",
      "source": "Hardware Busters",
      "summary": "",
      "lang": "en",
@@ -1710,15 +1710,6 @@
       }
      ],
      "new": true
-    },
-    {
-     "title": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaF9hOG9qVEQ1V1N0eW8wU2pJdDhiWVJOcUxqZ2dZRkp5RTZvdXZhZ2VEb3RZOTZSZ1p3MHZiR24wY2w2U2kybE9BZ3RfWEpIMjhsQ0huUjVvNTFCRmoyVFZDQmNzeFNqT1ZTZjl5YkRVOWc1QmJOZnJIWUlmSmJSUllZc01qRWQ0OTY2U0kyQ0NjbkoxNXc?oc=5",
-     "date": "2026-12-24T19:12:11Z",
-     "source": "9to5Linux",
-     "summary": "",
-     "lang": "en",
-     "new": false
     },
     {
      "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
@@ -1750,6 +1741,10 @@
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUcxZXJuVkFreTZ4TzhOV0ZWTVI0VmVaSzlaUXNUeUVHY2dEaFc0Ny1pdGNueTU5bkNabFUyc210dXZqNTM1N3FRZ3J3ZUtuMkUyY1RjMlItQ2hSZ3ZZTkdxT0hKbFVnQXI1R0ZCVXVKNm1JTEc4bkJVTUc0Yl94R3V3TnhpWlV3bjRKVUxnbWV1aUJWNUwzVFQtbG53UQ?oc=5"
       },
       {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmVmVnZDWkJ0RGQyR3dKQV82dTB6V0Z2d2xyQVdnMnBVMkhvMHJIXzBlb1I2UUtjbUZSYlZHaFFFeHA2MnNydWtpVXB4NWJpMkQyLVdURG9JYlZHb3doeldMaC1lWHRCVlhScWFFYUtQeGFhZ3IzR1JyR1FkaFo3MDA3MmE2aXNFTnhLaVVZSjBadkIzQi1Xbl9uY2psTXB3MVlvbU5rekJxeV85YTBtVW9LaVU3cHYtcXZJYTZPTQ?oc=5"
+      },
+      {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbzVxQXlNcDAtSUtFaVd2TWk4ellMYjVVNlRIUkd1YUdDa2RSNlJubTBuOW5Od0ZETG5OU0JmT1VET3hzSEpzT3ZTQzRiUUR0aGZTRDYyWHVnWTZFYVNubldGakJBSHp4eHB2RXJ4dmtFRnNtc0I5amdxYThOTnNMc1VyWmVPMWtycGZmQ2ZBZmlhT1py?oc=5"
       },
@@ -1766,6 +1761,15 @@
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
       }
      ],
+     "new": false
+    },
+    {
+     "title": "FritzOS 8.55 fixes critical Linux kernel vulnerability",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5",
+     "date": "2026-12-18T03:22:40Z",
+     "source": "KarloBag.eu",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -1825,7 +1829,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -1978,86 +1982,10 @@
      "new": true
     },
     {
-     "title": "Anacron Backdoor CVE-2026-159651 Hits Ubuntu 26.10, Debian",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sTGxQeUdXM0hEM2VUQjdPMEllRWRjWjRMS01aeWZJVWhlS3hYS096YllOWV9SeVM3YjdONW1jcGtMbkg2ZG1hd2lKVVhYZ0l0bkFVZlczMHZKOEJaSUFyemptY0lkMGhBQ1dfUlMzeGZtXzZLalhJUFpSRzIyUQ?oc=5",
-     "date": "2026-12-25T03:17:11Z",
-     "source": "Cyber Kendra",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "gHacks",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xZndDcnI1NDIyUHZ4eldrRzdzc1NJdjFqaFV3M0tVVkNfQi1yZW1XNjJTNF9ERnN4enN2TVBVc2dBMm5yUUdwQXNVYlYzRUJNQjM5b1pJYnM3TWhpcERXM2l0UUp0M0VpWnZLcWEzOFcxazR0bTJYT1lTOTk?oc=5"
-      },
-      {
-       "source": "NewsBytes",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQmVwNm4td2VSdVBYbzFEOXVRQndqVWQwbUUxSzRhMGJBakRWLVBTX3dxaF9XYWNqa2lfSHNlZ2dKQXZteVRQdk1oNGR1RExQUGcwWTBmZ2Itcmx6S3pEQ1hnZnpKZEVHaUNoZ1plaXgyREcyY2tPMHV6T0lKbThma21qaVhtcTZySVliMGtOM3o3bHR5LTFDejJQM1pudjFESkhuUjJlX3VkVENQ?oc=5"
-      },
-      {
-       "source": "LinkedIn",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjdmekw5XzBxMi1pdnZ0MnIteF9Bd0lQcHRNbWdQQXlCUER2WjRCeFBuVmU0TUFrdWZKZzV5TjlwYmRXMnFNNXc0bFJ0d043bk9LM1Q4RDJHTVRDX05aNGxmWFdidE5UbjB0X3l3VzdFcHFqSUxoMk5OTVpxdEdKSXRWZzM3QUh5dHJrdUln?oc=5"
-      },
-      {
-       "source": "UrduPoint",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVhiOGNua3ZUelVDOGE0RmtjN0s5OXdvTlhtQ3hCMDI0aXN0RzYteVdyUXNjZ1QwV3dWeGZQakgta2xnbHgzSk5sQTRVd3hPVzdieEFLM3BGXzNFNTMzRlRrZ0N0eEN5ZENrNWhaeUlRVmVMb2hFUnNVT2NqeS1vTHlhdlpJOXRQTkFNYnd1c253d3gwWndLV1pucUI1SGdvT3d4Q2h3cnFHd0FMWGFlYzEwMF9hTVV5REJIU0tpdElXRHZhVmtV?oc=5"
-      },
-      {
-       "source": "ShiftDelete.Net",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT0wyNzJTZnVLdzBHVmJRZmZSTW1LbDIycFlIRURXQkJGTzhOYndfVGg2UXhqNnRaajZyeHdKSWt5UjQzaE81SkZpUTNLMnpqOWFBRmN4dUVHenZFX0VObGRkd1ltWVREeHAyTFhYQUdmak9GMXg1cFhHVHJwSkVGUkJIZTRsQQ?oc=5"
-      },
-      {
-       "source": "Business Upturn",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY1dNT3d3NDc1NTJGbmE5NlVqMDBabzdpVDdHenJRZ05XRHp4T2NwUXc4QlJiRE1hWEttN3JDdmEwZFVfYkp5cWwyV05aaXItY243a0w1LW9iRklQQVFPeEZVbklaSVp2cUNnaEU3bngtTGYyR0NSNldmOXNQLVhtZ0VqcEdUWlotLVFTNmxfME55eVIzT01zV0RzNzI1VUNjNHJ3?oc=5"
-      },
-      {
-       "source": "BigGo Finance",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9INGF6SlFxVlNrQ2wzUXFKYjV0MzFkaUhDV3htVTRaSTZHaGJRU0ozRVRNSW9TYV9kTlg3MVhFSTVwZ2JpRGRDc0R3ZlRqVmMwbXQtdVczX2MzN1FMRERrYkNhOHYxeEk2WE1qVHRucWxHQS1Eb3c?oc=5"
-      },
-      {
-       "source": "www.suaralandak.co.id",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vZTRWNEo0TzY5WjNnZzNOamlrMU5OdEhOdmlocFRsLTh6RnBNV2llVWM4RmVQSS1PQmFjRURocEJJalJHem1PQm9Jc2ljQTlFQVNLWXBITzNMc21rb2pRbHluLThDMDNKNm41TGRVVQ?oc=5"
-      },
-      {
-       "source": "Arageek",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU2RxYVJ5TWtXWG5BamVJZDI1M3YtWkx3ZE5GU3FzMjN1OGE0Zi0xOGNFMFdZOEhfcUE2eFdQSG4zQzhjdmN1ZkVXblliUWlrUjNWaFNkNlhONHRvcEhfcEZoLXY0ZUM3alBvTi1KbXZ0QlNfZlJld2llRlR6Q1preW13ZmF6OW5QMlItQkdPa2Nzdlg4YTZNLURHd01DYURDVTBOTlo1U1FNRE5VNV9N?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdE5CUmZBcW1haTZBNHNCMXFjczBaakNPQzZMVy03MmR0cGVMZlU4NExkZUFrSEkzS3hFSzliSlVzcWtrckpTa0RNLXEzZlBYckVpLWF3ZUVOMlRSMEdSLS1jWjkwQWpoWG9UaEJRMjl1Zl9EdVRrMzA3dFRPbncyUy0xNDczeFJHa1dTNjFxUHh2SUZNZzZzSFZUaw?oc=5"
-      },
-      {
-       "source": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjJNMXVFazVza0pPS1hIWGhtRlctck9meWVUV3JyUWx1b0w0N3Z3Q013dkJYSHRzNGpNVmtkblJjcHc5RjkzOGFfM2hvRURzYV9Sd2w4YUVXS3liTU1Na0d0VlYyOFR3UWxSenMyODNaQ3RMYllSb2NHQlQ1Z1lvaHZKSkExLVpIeVdIWTZ0VzAwQUc1ZW90aEsyVQ?oc=5"
-      },
-      {
-       "source": "The Hacker News",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa1l2QjZxeE1zeGNCWkZfcUxhSVFkakVOZVRDYVRGQWViWVExSy1sNlJqRHRKRlEtOXNzRFhjNzNGTlJfYm43c29wcWJpU0p1eFlWS3NZWDVTZnhoWHo5NW96RkROSjgxcnFtMWd0dllLNk93Zzlld3lIM0owY3BUUWN3?oc=5"
-      },
-      {
-       "source": "The 420.in",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yTFROU3dndndsY2I5SkNmUkkzYW9nZkIya2Z3bzdWOXlORE9HdVZlUjVoVjRkcldnRkVsMjhhcC04VDY2cngzRHkyQXpWdHZEYkhwc0I0TXNIUkFYZkxsM1Q4MGRkNmp0ek9OcVBmZw?oc=5"
-      },
-      {
-       "source": "LinkedIn",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGhudnN1ZHdZSG95Wl9CSHByT2E3MWN3RTNneUp1VUhhWDcwMXRRekN2YTg4dFJZbnAza2JaRm1XYXF3SjlGZzVXU04zYUVwOENaTk1tRVY2SDE0TEVYUlI2d0wwTkFLbmJuN3k3NVZGaGdzbWhHbk42by1xM2tXaUZZYnQzUXRfWFRXcjFR?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Debian-Based BunsenLabs Carbon 2 Released with Out-of-the-Box Wayland Support",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdEx2UE16aEFaWVVwbURQZ1l2UF9ZUDRLeTgxWldCMTdIRHA5Rmh3b081dmR3dVVuRWNXVjRDNnd6OFg2ek5pbVdrT3ZQWEIxemlvelV0VnBjY3F5SXllSVc2U0NheWlVWThnY21hTHVmQXJibk5pTjVmdkpCRlYwOEN4bkJyRlE5Wl9rblI4d0s2bUdYeThSY2YteTFDcVZt?oc=5",
      "date": "2026-12-17T08:00:00Z",
      "source": "9to5Linux",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Debian 13 with GNOME runs on iPad Pro 2020 (A12Z) via tethered boot exploit",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5",
-     "date": "2026-12-13T08:00:00Z",
-     "source": "news.lavx.hu",
      "summary": "",
      "lang": "en",
      "new": false
@@ -2079,7 +2007,7 @@
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -2269,10 +2197,6 @@
       {
        "source": "Observatorio Blockchain",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHptbmRsY3ZXd01FQjAydXV6MjBmMWhkcVlQZnZDYjk1ZHZScm5kSWplVTZURVhkbWY5a3ExNzRSc1lSdnA3dHE5VzlzRDhrUlNleHo0aE1LYnQwTU54YVNTbUFBNEg3SXNPb3A0NFVIV1dxSkp1UEdOdmFpemVIS184bGlEcFQxMWZzeE5CemNmZ1U?oc=5"
-      },
-      {
-       "source": "pro-gamer.fr",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTkZ6YXBPYVg4Q3NSRGw0NVdpNXdUVDRibjVnbzhpTG56dHQ3S2J2ZGJOZnluZEpxaV9wWHZpZ19IS2FmejJTZHdDNFJ1eTlDRFZ3UEh4RlcySG1PeW1nTzJJUmQwMXQ2bXpsLVZyY3pXUGVRN0tQVVF3WHhUOHlpdTZLN0tub0Qzd1hjQ3JxTQ?oc=5"
       }
      ],
      "new": true
@@ -3339,7 +3263,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41721,
+    "stars": 41722,
     "pushed": "2026-12-26T02:32:20Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3643,7 +3567,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24613,
+    "stars": 24614,
     "pushed": "2026-12-25T16:03:54Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -4138,8 +4062,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 96,
-  "new": 8,
+  "news": 94,
+  "new": 9,
   "releases_week": 7
  },
  "history": {
