@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T03:37:26Z",
+ "generated_at": "2026-12-26T04:07:16Z",
  "threats": {
   "posts": [
    {
@@ -449,6 +449,15 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 40: T3MP3ST – AI War Room for Pentest",
+    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-40-t3mp3st-ai-war-room-for-pentest/",
+    "date": "2026-12-24T17:09:02Z",
+    "source": "Hackers-Arise",
+    "summary": "Building an AI war room for penetration testing with T3MP3ST. The post Artificial Intelligence (AI) in Cybersecurity, Part 40: T3MP3ST – AI War Room for Pentest first appeared on Hackers Arise .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "MaQuestionMedicale : une fuite de données revendiquée",
     "url": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
     "date": "2026-12-24T16:33:58Z",
@@ -490,15 +499,6 @@
     "date": "2026-12-24T14:45:32Z",
     "source": "Cyberattaque.org",
     "summary": "Spendesk, la licorne française spécialisée dans la gestion des dépenses professionnelles, a été victime d’une cyberattaque ayant exposé... L’article Spendesk victime d’une cyberattaque : les données financières des…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "ANTAI : 2,7 millions de contraventions diffusées sur le darkweb",
-    "url": "https://www.cyberattaque.org/cyberattaque-antai-2-7-millions-de-contraventions-diffusees-sur-le-darkweb/",
-    "date": "2026-12-24T14:25:00Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le site officiel de paiement des amendes de l’État français, amendes.gouv.fr, est visé par une revendication de cyberattaque... L’article ANTAI : 2,7 millions de contraventions diffusées sur le darkweb est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1202,8 +1202,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191417,
-    "pushed": "2026-12-26T03:06:20Z",
+    "stars": 191419,
+    "pushed": "2026-12-26T04:00:50Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1256,6 +1256,12 @@
      "source": "KDnuggets",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlNIMG9RekZCUEhBdTRCWnd3c0RFVzRhWlMtbGl6ZTZIc0lUWVR2TUxndnRUOFA0UE85SGY1V0x4emVIQUphd2RZak1JRmYybC1xZkNiZy1HdzVNbndCdkU2Znk1RXVhOThrR3hSYzR4QWk5eTlnX0ZiV1Zya1hMVG9NbDcwelE2R1N4MTU2djMtZllyd3RSV0I5bjA1eFBJbDhKcnpxaDZkaDM5TVJ5RXJYblFWVDlBNUJSR1VfWQ?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2523,7 +2529,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9595,
+    "stars": 9596,
     "pushed": "2026-12-25T06:30:10Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -2645,10 +2651,6 @@
       {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZUQ1b2FrU3VITXVubTExZmJZV25BX3hLX2xqbG1HREpsVDA3bGRudVItMmlmOUNQdHV3ZVRMbzhIa0FlS0hmelFIWENUZGhkOGVMNzgyLW1VSmJza3ZudWp6aWpOR05YOFZ1OUNqcXZXNkhtZ28wbWE2QklOTF9WNlpleEh6WkF2bm1Qbzd1a0JYTkt3M2c?oc=5"
-      },
-      {
-       "source": "Buttondown",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbEk1eTNnV1VyZmdIVDZXeTZzTnFveGt5Z3J1S1k1cVUyMEdma25Wb3ROYUxTR3dWUlgtNERzS3EtOUJFREJFOFV1RjBkYW5DLVdWeko2bFVJQW9oMEFZRy1WRnRNV2Z4RzJuWWVRS0h4TXVqWmdIb3V1anlldUJFVkp0Z1cxdE9WZHFFUTd2UU9mS1NuSHdVLTNyc3Q?oc=5"
       },
       {
        "source": "Pasquale Pillitteri",
@@ -3728,7 +3730,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5119,
+    "stars": 5120,
     "pushed": "2026-12-23T04:25:14Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
