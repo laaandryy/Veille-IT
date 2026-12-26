@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-26T11:07:15Z",
+ "generated_at": "2026-12-26T11:37:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "Cognex Corporation",
+    "group": "takahashi",
+    "date": "2026-12-26T12:19:30Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/v/cognex",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Rheem Manufacturing Company",
+    "group": "takahashi",
+    "date": "2026-12-26T12:19:28Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/v/rheem",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "arkade.in",
+    "group": "blackout",
+    "date": "2026-12-26T12:19:00Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/49a3ce53-d81d-4844-92eb-0367f1c698d8/",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "akgun.com.tr",
     "group": "lockbit5",
@@ -275,41 +305,11 @@
     "url": "https://www.ransomlook.io/group/memory%20hole",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "agerit.cz",
-    "group": "memory hole",
-    "date": "2026-12-25T18:32:18Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/memory%20hole",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "biodiffusione.net",
-    "group": "memory hole",
-    "date": "2026-12-25T18:32:17Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/memory%20hole",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "tangramint.com",
-    "group": "memory hole",
-    "date": "2026-12-25T18:32:16Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/memory%20hole",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 163,
+  "week_total": 166,
   "week_capped": false,
-  "sample": 163,
+  "sample": 166,
   "groups": [
    {
     "name": "everest",
@@ -368,6 +368,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Agirc-Arrco : le site inaccessible depuis plusieurs jours",
+    "url": "https://www.cyberattaque.org/agirc-arrco-site-inaccessible-cyberattaque/",
+    "date": "2026-12-26T11:22:05Z",
+    "source": "Cyberattaque.org",
+    "summary": "Depuis plusieurs jours, les services numériques de l’Agirc-Arrco connaissent d’importantes perturbations. Ce samedi 26 décembre 2026, de nombreux... L’article Agirc-Arrco : le site inaccessible depuis plusieurs jours…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Vol de cartes bancaires : des centaines de sites piégés par des hackers",
     "url": "https://www.cyberattaque.org/vol-de-cartes-bancaires-des-centaines-de-sites-pieges-par-des-hackers/",
@@ -477,29 +486,20 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 40: T3MP3ST – AI War Room for Pentest",
+    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-40-t3mp3st-ai-war-room-for-pentest/",
+    "date": "2026-12-24T17:09:02Z",
+    "source": "Hackers-Arise",
+    "summary": "Building an AI war room for penetration testing with T3MP3ST. The post Artificial Intelligence (AI) in Cybersecurity, Part 40: T3MP3ST – AI War Room for Pentest first appeared on Hackers Arise .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "MaQuestionMedicale : une fuite de données revendiquée",
     "url": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
     "date": "2026-12-24T16:33:58Z",
     "source": "Zataz",
     "summary": "MaQuestionMedicale : un pirate revendique une fuite concernant 158 463 personnes et des pharmacies. Cet article MaQuestionMedicale : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Maty : près de deux millions de personnes ciblées par une fuite présumée",
-    "url": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
-    "date": "2026-12-24T16:12:01Z",
-    "source": "Zataz",
-    "summary": "Un pirate revendique la vente de près de deux millions de fiches personnelles attribuées au bijoutier Maty. Cet article Maty : près de deux millions de personnes ciblées par une fuite présumée est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ?",
-    "url": "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/",
-    "date": "2026-12-24T15:46:14Z",
-    "source": "Zataz",
-    "summary": "Angel_Batista revendique la fuite de 2,7 millions d’amendes françaises et la divulgation d’informations bancaires. Cet article Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ? est apparu en premier sur…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -740,6 +740,15 @@
      "new": false
     },
     {
+     "title": "Comparer Slack à Microsoft Teams, Discord, Mattermost et Google Chat",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUnBqUG1LY2tTT3ZQNm9ScUNZaWx2bk9UenZKdXY5cmpfMUpWRzlZUm4xTzVKWUdVN3A0bFpUSVVxRUhDbzRmY1laRE5VLV9RbHN6MVZuemRsQnBQcjJFM0RkOUlsLVc2X0RqSkNqeHRqbkVWWkUyWUh6RU9YWk15RUVKNGhIbFgtMWRRY2NIMERXcXFfemNj?oc=5",
+     "date": "2026-12-22T10:36:03Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Utiliser les spoilers, timestamps et serveurs Discord sur PC",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5",
      "date": "2026-12-20T10:29:09Z",
@@ -780,18 +789,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "War Thunder ferme son forum officiel et bascule sur Discord",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYkw1Z2FaNzhlOVRMMG5vNFN0WDFKNTJIeEJXMUVsWkE5Ui1CSTJFV1lWM3JEaU8tRG9wM1ZFcHRydkVCSnFEeERCLUZET1ZWSDZONm95RW5rSV9MamJPSEk3eUpiSHY3UVNfTFNfaktiS3dQSHlXNlRB?oc=5",
-     "date": "2026-12-08T08:00:00Z",
-     "source": "Always For Keyboard",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 10,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
@@ -846,7 +846,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24348,
-    "pushed": "2026-12-26T10:20:53Z",
+    "pushed": "2026-12-26T11:20:45Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1189,7 +1189,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191453,
+    "stars": 191455,
     "pushed": "2026-12-26T07:36:48Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1276,16 +1276,16 @@
      "new": false
     },
     {
-     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "explainx.ai",
+     "title": "Ollama : cinq scripts Python pour automatiser les tâches locales",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWlzc0IyenY4OV9IdWRaLWxGaTRFd0FUNFhDYVFKQzNsTjF6a3BrRlVxeWxGTVFIVmFEckNuUl9jakwxazBTUkl4eE9fQTlMX0ktVXJmVDF4RVEyRWVraldIVGtxM1BxNTdSZkcySlJJbXBHbXFrNU5xdGtBTndYTUlpU2xTcUtKTTNJOVJPQ3BOZVBHYjIzMA?oc=5",
+     "date": "2026-12-05T10:07:09Z",
+     "source": "Brief IA",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1554,7 +1554,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2025,7 +2025,7 @@
     {
      "title": "Anacron Backdoor Hid in Debian for a Year and Shipped With Ubuntu 26.10, and the Fix Looks Like a Bad Version",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3hGSlZfUGFSMDBkSXNnZWZiUk5mczk4MGRiUUlTNTR3Q0szclZqai1DZzZJamhfOGFJUGNHSFBHOFo1Z3lhMXJZYnV4VFlMMGhvTkViN0ttbTkwYTR2YkttaS1IZG9jY2lMLWNNN0RYa3VuaHZXTFhuUDQwUDROQWV0N0p6RzBGWGdaeERKNDQ0Y283MEZZaTFNUGpXazctb3JqUGFYZk1hanJoUnd4S0NaOGlmMy1yeUtQMHRqY0FRbmVodE9jMGhpWTBsMkVRX2c?oc=5",
-     "date": "2026-12-26T07:08:23Z",
+     "date": "2026-12-26T10:08:07Z",
      "source": "Hardware Busters",
      "summary": "",
      "lang": "en",
@@ -2169,10 +2169,6 @@
       {
        "source": "Observatorio Blockchain",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHptbmRsY3ZXd01FQjAydXV6MjBmMWhkcVlQZnZDYjk1ZHZScm5kSWplVTZURVhkbWY5a3ExNzRSc1lSdnA3dHE5VzlzRDhrUlNleHo0aE1LYnQwTU54YVNTbUFBNEg3SXNPb3A0NFVIV1dxSkp1UEdOdmFpemVIS184bGlEcFQxMWZzeE5CemNmZ1U?oc=5"
-      },
-      {
-       "source": "pro-gamer.fr",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTkZ6YXBPYVg4Q3NSRGw0NVdpNXdUVDRibjVnbzhpTG56dHQ3S2J2ZGJOZnluZEpxaV9wWHZpZ19IS2FmejJTZHdDNFJ1eTlDRFZ3UEh4RlcySG1PeW1nTzJJUmQwMXQ2bXpsLVZyY3pXUGVRN0tQVVF3WHhUOHlpdTZLN0tub0Qzd1hjQ3JxTQ?oc=5"
       }
      ],
      "new": true
@@ -2715,33 +2711,23 @@
      "new": false
     },
     {
-     "title": "Proxmox Datacenter Manager 1.2 Released with Integrated Guest Consoles",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNelEyc3phUm9ZM2g4MFMzb3BFMEpCT2M4Q1dibHVRdzFqVklKZG9YUEhYLUxuYjYtQWo4bF9sNzlxS0lpTzFBcC1oN1pwNVJ0a2pJNXNGV0NUdEtlRkU5VzlhUzVWY1VFRnJ6TlRFQS1reG9VVVdnVDFTanE0M2ZqT2JsblZIRlUtOWFzTV9pU01FZDVhbjJn?oc=5",
+     "title": "Proxmox Datacenter Manager 1.2 Adds Guest Consoles, Bulk Guest Actions, and Ceph OSD Controls Across Clusters",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5",
      "date": "2026-12-02T08:00:00Z",
-     "source": "Linuxiac",
+     "source": "StorageReview.com",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "StorageReview.com",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
-      }
-     ],
-     "new": false
+     "new": true
     }
    ],
-   "news_count": 7,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.proxmox.com/en/about/company-details/press-releases"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3022,7 +3008,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27843,
+    "stars": 27842,
     "pushed": "2026-12-23T14:09:19Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3247,7 +3233,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41701,
+    "stars": 41702,
     "pushed": "2026-12-26T02:32:20Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3776,8 +3762,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5129,
-    "pushed": "2026-12-23T04:25:14Z",
+    "stars": 5130,
+    "pushed": "2026-12-26T11:17:47Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
@@ -4055,7 +4041,7 @@
   "exploited": 2,
   "cves_critical": 23,
   "news": 96,
-  "new": 5,
+  "new": 6,
   "releases_week": 7
  },
  "history": {
@@ -5206,6 +5192,7 @@
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa1pQNmJxNEtsUm5QYy1uM0d0SzhXREpDdWtNWXlmbGVSeHd6Y2VhUlZPaVBWd01TZjBFSkIwc1h0aVlpcVg5RXR3QS1VYldLaDFDNFBGLW1Ta0pMOENLRjBIa3FVUmZiVWRfRTludnBDU1VQTGIwM2pnTm54NHhjWHJiTUVnQQ?oc=5": "2026-12-26",
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3hGSlZfUGFSMDBkSXNnZWZiUk5mczk4MGRiUUlTNTR3Q0szclZqai1DZzZJamhfOGFJUGNHSFBHOFo1Z3lhMXJZYnV4VFlMMGhvTkViN0ttbTkwYTR2YkttaS1IZG9jY2lMLWNNN0RYa3VuaHZXTFhuUDQwUDROQWV0N0p6RzBGWGdaeERKNDQ0Y283MEZZaTFNUGpXazctb3JqUGFYZk1hanJoUnd4S0NaOGlmMy1yeUtQMHRqY0FRbmVodE9jMGhpWTBsMkVRX2c?oc=5": "2026-12-26",
   "https://korben.info/distrobox-linux-dans-terminal-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-26",
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjdmekw5XzBxMi1pdnZ0MnIteF9Bd0lQcHRNbWdQQXlCUER2WjRCeFBuVmU0TUFrdWZKZzV5TjlwYmRXMnFNNXc0bFJ0d043bk9LM1Q4RDJHTVRDX05aNGxmWFdidE5UbjB0X3l3VzdFcHFqSUxoMk5OTVpxdEdKSXRWZzM3QUh5dHJrdUln?oc=5": "2026-12-26"
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjdmekw5XzBxMi1pdnZ0MnIteF9Bd0lQcHRNbWdQQXlCUER2WjRCeFBuVmU0TUFrdWZKZzV5TjlwYmRXMnFNNXc0bFJ0d043bk9LM1Q4RDJHTVRDX05aNGxmWFdidE5UbjB0X3l3VzdFcHFqSUxoMk5OTVpxdEdKSXRWZzM3QUh5dHJrdUln?oc=5": "2026-12-26",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5": "2026-12-26"
  }
 }
