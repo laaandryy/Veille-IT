@@ -1,16 +1,17 @@
 {
- "generated_at": "2026-12-26T05:37:14Z",
+ "generated_at": "2026-12-26T06:07:15Z",
  "threats": {
   "posts": [
    {
     "title": "Hamilton Insurance Group",
     "group": "everest",
-    "date": "2026-12-26T02:20:35Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/news/hamilton-insurance-group",
+    "date": "2026-12-26T01:34:28Z",
+    "country": "US",
+    "sector": "Financial Services",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/SGFtaWx0b24gSW5zdXJhbmNlIEdyb3VwQGV2ZXJlc3Q=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Walconsultant",
@@ -306,9 +307,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 157,
+  "week_total": 156,
   "week_capped": false,
-  "sample": 157,
+  "sample": 156,
   "groups": [
    {
     "name": "everest",
@@ -328,7 +329,7 @@
    },
    {
     "name": "thegentlemen",
-    "count": 11
+    "count": 10
    },
    {
     "name": "rhysida",
@@ -776,21 +777,31 @@
      "new": false
     },
     {
+     "title": "Une fuite de données chez Discord expose les identifiants utilisateurs, les informations de facturation et les pièces d’identité en photo",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUVZ2aVd2cEI0OFNPb1FPdlRueEdxWVk2U1dtbW5TYVZRSlJDeHYtbGo1M01EYnZ2d2wwcmk3TzYwTjN0Ml90cU1fVGtUS1QwOEVLVzZ1MEhEYWdiVVdwRVJhbHIzalFsUFRBRm5PUERUZXp4SmliQXRUS3FaRG5iY2IydXNYTHVFaVRza0M2TnhjSEFhT04yaG9rbXR6bEZ0dHI0TUZFRnViVzJHZ0NBZnJORW1SV0NpZktKbTA2V2R4OVZlUjRXcldSNHhJUDNWdXdVU2V2dHNxOWVVUHRWZTQ1ekFPYmx6QVVGR19Jb2lZUzA?oc=5",
+     "date": "2026-12-18T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
      "date": "2026-12-14T08:00:00Z",
      "source": "Next.ink",
      "summary": "",
      "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Discord Minecraft",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
-     "date": "2026-12-14T08:00:00Z",
-     "source": "Minecraft-France",
-     "summary": "",
-     "lang": "fr",
+     "also": [
+      {
+       "source": "fr.qz.com",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRE9iNXRiRzlaby1fT1RJZWFtUmc1ZE16VjdSNmxRQ1pmV2pfRHNvbEVwSjkxVTNuR29menZXNEtWaVRTbVUyWlh0YVJqT2NaNTlPeGFQbE5LcVY1azZrZ1ZQU0dGTXlBVW9XbHRIU0hBYU53Ukl1Y2hobmZHVWRWT2pkOENFQ3VjWGlpaUhlZWpkQVo3by1IN3l5NnVUY0QwT3FoYXFGSzdpRXhDOHQ4RWl1N0xXamNLSmVEdEF2dw?oc=5"
+      }
+     ],
      "new": false
     }
    ],
@@ -848,7 +859,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24341,
+    "stars": 24343,
     "pushed": "2026-12-26T05:21:19Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1192,8 +1203,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191428,
-    "pushed": "2026-12-26T05:32:06Z",
+    "stars": 191429,
+    "pushed": "2026-12-26T06:01:09Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1302,7 +1313,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157506,
+    "stars": 157508,
     "pushed": "2026-12-26T00:22:14Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1445,7 +1456,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72499,
+    "stars": 72500,
     "pushed": "2026-12-25T22:03:05Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1493,6 +1504,10 @@
      "ref_kind": "it",
      "also": [
       {
+       "source": "www.linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQllSSXhEMXdnTDBxVVptUzUxZ2FmMkxrTGJRSjQySHNpX254RXVLT1ozekxlMmpyWHBlaFBfNGczeEpqSEhmZFVTeVZsR3M2ZnlPZTBKSzVlME91UFBuWGw2Z2xDeXRqZndrWnAwb0Zya0VHUmpObmRKdTU2S0l3QVJRVHNUaEYy?oc=5"
+      },
+      {
        "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObm5idDk4SmtJaExFdlNzRGpmTzVkcUtUT0RHcnBjUmt2N0VZWFhTU3VkbXZScXZnVnRmTUlXMENHZXVoYTVENnc1Y09uTFRGT19FSHhJeDNBeDNnWkFIWmppRTRWVEd6Um5uTDNfRV9FMjlqVXktXzc4V2hYcVhoc1gxWkQ3UkdNb2hWYVdITFdBQQ?oc=5"
       },
@@ -1539,7 +1554,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -1790,7 +1805,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -2209,7 +2224,7 @@
      "new": false
     }
    ],
-   "news_count": 30,
+   "news_count": 31,
    "links": [
     {
      "label": "Site officiel",
@@ -3111,7 +3126,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47367,
+    "stars": 47368,
     "pushed": "2026-12-26T04:34:58Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3190,7 +3205,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41684,
+    "stars": 41685,
     "pushed": "2026-12-26T02:32:20Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3495,7 +3510,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24608,
+    "stars": 24607,
     "pushed": "2026-12-25T16:03:54Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
