@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T15:07:16Z",
+ "generated_at": "2026-12-26T15:37:14Z",
  "threats": {
   "posts": [
    {
@@ -303,21 +303,21 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 174,
+  "week_total": 172,
   "week_capped": true,
-  "sample": 174,
+  "sample": 172,
   "groups": [
    {
     "name": "everest",
     "count": 17
    },
    {
-    "name": "qilin",
-    "count": 13
-   },
-   {
     "name": "the gentlemen",
     "count": 12
+   },
+   {
+    "name": "qilin",
+    "count": 11
    },
    {
     "name": "gunra",
@@ -727,15 +727,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Comparer Slack à Microsoft Teams, Discord, Mattermost et Google Chat",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUnBqUG1LY2tTT3ZQNm9ScUNZaWx2bk9UenZKdXY5cmpfMUpWRzlZUm4xTzVKWUdVN3A0bFpUSVVxRUhDbzRmY1laRE5VLV9RbHN6MVZuemRsQnBQcjJFM0RkOUlsLVc2X0RqSkNqeHRqbkVWWkUyWUh6RU9YWk15RUVKNGhIbFgtMWRRY2NIMERXcXFfemNj?oc=5",
-     "date": "2026-12-22T10:36:03Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Utiliser les spoilers, timestamps et serveurs Discord sur PC",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5",
      "date": "2026-12-20T10:29:09Z",
@@ -785,16 +776,25 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Sondage Discord : comment en faire un sur PC et mobile",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3V0MwLU1xa2R3c09VRE1YLXBud1lMVEw0ZEw2aC1aRGpaTVNGakJQVU9JaHZFejkwelRCLVVZQ3ZyRW1iMHBzOGU2ek9qQkktUERVYmpvTmZZMHc3UWlGLXM0Tk1kN3pXZ2RieVMzODJUQVdtNG9pSFR6clo?oc=5",
+     "date": "2026-12-06T08:00:00Z",
+     "source": "LEPTIDIGITAL",
+     "summary": "",
+     "lang": "fr",
+     "new": true
     }
    ],
-   "news_count": 10,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -842,7 +842,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24355,
-    "pushed": "2026-12-26T14:20:59Z",
+    "pushed": "2026-12-26T15:20:43Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1185,7 +1185,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191480,
+    "stars": 191484,
     "pushed": "2026-12-26T07:36:48Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1287,7 +1287,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1316,7 +1316,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157523,
+    "stars": 157524,
     "pushed": "2026-12-26T08:41:38Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1560,7 +1560,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -1821,7 +1821,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -2739,33 +2739,23 @@
      "new": false
     },
     {
-     "title": "Proxmox Datacenter Manager 1.2 Released with Integrated Guest Consoles",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNelEyc3phUm9ZM2g4MFMzb3BFMEpCT2M4Q1dibHVRdzFqVklKZG9YUEhYLUxuYjYtQWo4bF9sNzlxS0lpTzFBcC1oN1pwNVJ0a2pJNXNGV0NUdEtlRkU5VzlhUzVWY1VFRnJ6TlRFQS1reG9VVVdnVDFTanE0M2ZqT2JsblZIRlUtOWFzTV9pU01FZDVhbjJn?oc=5",
+     "title": "Proxmox Datacenter Manager 1.2 Adds Guest Consoles, Bulk Guest Actions, and Ceph OSD Controls Across Clusters",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5",
      "date": "2026-12-02T08:00:00Z",
-     "source": "Linuxiac",
+     "source": "StorageReview.com",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "StorageReview.com",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
-      }
-     ],
-     "new": false
+     "new": true
     }
    ],
-   "news_count": 7,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.proxmox.com/en/about/company-details/press-releases"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3271,7 +3261,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41711,
+    "stars": 41713,
     "pushed": "2026-12-26T02:32:20Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3800,7 +3790,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5132,
+    "stars": 5133,
     "pushed": "2026-12-26T13:10:01Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3888,16 +3878,16 @@
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGlwb0hJN2lVWVZjX3c0OVFfaWJhZDNTN0hITkRxSGs4ZWtBVHpXaDJ6bjVUdTJTb3pTeERZNHZaRHBtczBaZEdhYThmZHduTjZZVHRtX0gxckQwOHFrN0dtYUNZRnpib2pGVjVudVhUNWdDZHNONlFHdVE4RWlZejNnWnVoR1JtbFBvQUZNX0JyczF3bkFxaV83ajdBRFFwRTFRdnRJd1BOdkJrV0ozX3FKanN2YURxMzdpcW0xNA?oc=5"
       },
       {
-       "source": "pro-gamer.fr",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rQTAtSUVoSDdLbWN6ay13dHltS1NKXzhmcGhrUm9CTE9hN3hNbVZZbFVpWk5aV29wNEl4bU1UWHJ3b1RkSHlLcXZpLURIc2dGS1dsY0V6X2ZldUxZbDBnOVNaM1ZLOTls?oc=5"
-      },
-      {
        "source": "Notebookcheck.fr",
        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3kybUNtX2tCMTVOM0RsX29GQTFmZ18zRHN2OWdTVTNHaG0xNjNfR2k2c2hFYmJUVDJZV2RoQ3BMRVltTXFZekllcjBNTTFWRTFvZnJmcS1OdzhHTi1oa3VXR1g4dHlaazFoSGFYUjhtZGRkcUpzVHE0MG16a0xiNjE3TmYxQy1XQnB4UWFFVDJfdlpIeUdFX2UtRXZNMjIwZ1BWSkcxTUpjcmE5eEF2RFhLaEhqMm9x?oc=5"
       },
       {
        "source": "Menow",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oY1JsdEcyaGFtb1IteVgyeEhxYjE3bUtKWldBU3hnYnUyMnV3azFhbXpSZm84M2pPbVpvejlnUFY1dVVTNENRdkFNaWd2ODBaWUtGUU13aWxZcWs2bVBFYW5lTVBqc1RjUzdYUFRwaG5jMkZhbUE?oc=5"
+      },
+      {
+       "source": "pro-gamer.fr",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rQTAtSUVoSDdLbWN6ay13dHltS1NKXzhmcGhrUm9CTE9hN3hNbVZZbFVpWk5aV29wNEl4bU1UWHJ3b1RkSHlLcXZpLURIc2dGS1dsY0V6X2ZldUxZbDBnOVNaM1ZLOTls?oc=5"
       }
      ],
      "new": false
@@ -3962,30 +3952,18 @@
        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTVydml0UUFfVkYyVnk1Sk9raFZmZVZ1MkdXNlFXOFl2UFB2aHVvaVJXWFFPVi1YMml6UnZIdmZpbHFDVWVqZUlUY2hEc0p2YUVRaHhEWDRzT3dwblVaLWZFSU5UbF93X0V4NGxvUVlpUFFGWGIxbWRyNGVGUmpNWWRR?oc=5"
       },
       {
-       "source": "Martin Cid Magazine",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0JCNmpIS2dmWFVYMjVtaFhWdGMtcldfWm1JYjgySl9hWmlpeTU0NVRUYXVSZDN3U0w1cmpOcl9PZ2NwRjVSWUNxNV9Ib3dlb29NbzNMbktIYVBqdlZkN21Kdi1hNmlDOGZBRUM2dkJKVlZ4M3pYRUV2azYyYUFHWFNlQXNtcmYtNktWc25YeFQtUFJHdFpmajFmeDV5NDlyVlpqZ1laM1JYdzZLaTNUQWxR?oc=5"
-      },
-      {
-       "source": "GameLuster",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CdVZDdEJoaWtBUDdsXzI0ZXRyTGJqNHF0eUdmb1kwNlZuYXJxRE1hX3ZkaUV0QnFveEwzNzhQanF6ZV92dHQ2SkJNWEIwWUpVdzdNYU9xU1FCQUdnYV9DWTVvZG9uQ1cyLWx2TDBtTUJZZEVhSjdTZFBB?oc=5"
-      },
-      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlLekNBb0ZGMmFwSlYyUy1yRElZM1NPQ2U0UFVmQ3FUaFR2b3hGMHZabHpQaXJ1cXIzYmRJZUJlRkh4RzFuTE5FQktEcjFvZjhKOExfbUQ3eHc2d1NLbENLZFgwa3o3TVhNQ05Fa01NTW9CUl9jV3FjMG1JZlhjQUYzcw?oc=5"
       },
       {
        "source": "Notebookcheck.fr",
        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNUhOX0ZCNTdhSzF4clpxMFVkRWo5Ul9yenZpN1hCei1udk9LWlJfOG9OLXZyOFZmclE4TWJZQ0V5T3hoWVM3S3ZuaVJteEg5QVJqc0tpc0NodWFodnpMVm02MVRSbEJac1hOellvaGNkdG1aUlgzcWhfYXNPSWNzWDN2Nm9jTTJaZ3M3YTNScHRjVWd0YkRlLW9UT21fZTIzUkxrVzIwaU9sVVlEWld3VWpmc2NhelNtTXk1MVo1QUJFR19uYVVfUXFfN0V3ZE9rQVVEbGliNnp0YlZ0UnBnVWhEVFNIZ0tNSUZTenVwc1N5Rklndml4bjZKS09xOG8?oc=5"
-      },
-      {
-       "source": "jeu.video",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NeENXN3NCZ2lTcTVqUEVGRzFpMkl1MUV1S25LeGY0Wnc0T3pwN0pPRDljcDQ0UFZwNmR6OUxEYWJCdm9EMk1Rc0kzVVg0TE1OYTBxejBaMUZUSVpPbWtIRkdRSQ?oc=5"
       }
      ],
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -4083,7 +4061,7 @@
   "exploited": 2,
   "cves_critical": 23,
   "news": 96,
-  "new": 7,
+  "new": 9,
   "releases_week": 7
  },
  "history": {
@@ -5240,6 +5218,7 @@
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wOWxxd2J4cG1ncmU0VWVCREtXSFJTTWo5clEtbVp0SmpNTzdHSUtETTFYNVNSWUd1MHlpNDBnaTY2TDc5YjQ0bXoycEV5dlhFb2ppUEQ4T1lYQTVUM016U3JBU3lRZmlqcjMwLTZEOHZfSFh1RFNYbFBMOWc?oc=5": "2026-12-26",
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPclRJVVQ3R2o1bFhZUTkyTkk2OGJPc2tfWXY1ZGxMcUZURHZQeFRpYzRuQ2NrSU1rWGQzZXlOVm1WV1I0cm1taXhqaFVGSWdNUWpfMzZqSUFlUUhoa2h1RnE2NlhBTGVxQkpkc3JNMzhhNmxKQy1UNkpwd2ttaklCczRXX1o1Y2hzSk01d1RFT1ZGYmNjSWVXSlp4VnZOUUphR0tELVFKTVkzNHhRQ2ZKOUpveURwbm5LMS1rY3poYw?oc=5": "2026-12-26",
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbFk0T05hbzl1TjJYSm9wLWMxUEJacGV6T1ZuWWNNeVpXOEdlNjlybzZ6d2hpbzhUS2JXcGtVa1NzXzNySWVTang5R2VhUTJnby1hQk5HQlhvZG1XMjFfV1A2Z0x0aWhvQXB2MnFKMXRYZm13N0h1bkJXMWVyWWRld1l5bUZBSy1sdjlqOEN4YTEtZEp0U01mWHZ5bENKblBNanQyT1VMNTlkdVMyZnRJVk5vbkZsQQ?oc=5": "2026-12-26",
-  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjRXc3pHLWdacVhtSG5nWl9zOVYwQ2RzcmVxaVBGZUdkcm1xV0RXNjJRVTVmVWhwakg0YzB5UjBPLUF3UTJkRldQbWxiUFJ5U1BGNnNnM3NLVlpybTNncU5YWloyTW9aajhka19PNFliRUpCdUI1dGg0amcyVWZWdzdvZnhoUDhkSUtfVWJEX1VnbXA3aG5ZUEJWMWROWmRqeVQ3SjJKa0JFNDBLTXBJLW5HNmRfTUp0WjNndzRXRTJLU3o3UngwYmxQbTJrYVpKU25xWUNR?oc=5": "2026-12-26"
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjRXc3pHLWdacVhtSG5nWl9zOVYwQ2RzcmVxaVBGZUdkcm1xV0RXNjJRVTVmVWhwakg0YzB5UjBPLUF3UTJkRldQbWxiUFJ5U1BGNnNnM3NLVlpybTNncU5YWloyTW9aajhka19PNFliRUpCdUI1dGg0amcyVWZWdzdvZnhoUDhkSUtfVWJEX1VnbXA3aG5ZUEJWMWROWmRqeVQ3SjJKa0JFNDBLTXBJLW5HNmRfTUp0WjNndzRXRTJLU3o3UngwYmxQbTJrYVpKU25xWUNR?oc=5": "2026-12-26",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3V0MwLU1xa2R3c09VRE1YLXBud1lMVEw0ZEw2aC1aRGpaTVNGakJQVU9JaHZFejkwelRCLVVZQ3ZyRW1iMHBzOGU2ek9qQkktUERVYmpvTmZZMHc3UWlGLXM0Tk1kN3pXZ2RieVMzODJUQVdtNG9pSFR6clo?oc=5": "2026-12-26"
  }
 }
