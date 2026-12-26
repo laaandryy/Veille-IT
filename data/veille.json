@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-26T07:07:17Z",
+ "generated_at": "2026-12-26T07:37:16Z",
  "threats": {
   "posts": [
+   {
+    "title": "ROLAND BERGER",
+    "group": "sanguis",
+    "date": "2026-12-26T08:19:27Z",
+    "country": null,
+    "sector": null,
+    "url": "rolandberger/",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Hamilton Insurance Group",
     "group": "everest",
@@ -295,21 +305,11 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Citrus Grande Hotel Pattaya",
-    "group": "the gentlemen",
-    "date": "2026-12-25T17:00:27Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 156,
+  "week_total": 157,
   "week_capped": false,
-  "sample": 156,
+  "sample": 157,
   "groups": [
    {
     "name": "everest",
@@ -368,6 +368,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Cyberattaque à La Ciotat : des cartes d’identité et les données des habitants exposées",
+    "url": "https://www.cyberattaque.org/cyberattaque-a-la-ciotat-des-cartes-didentite-et-les-donnees-des-habitants-exposees/",
+    "date": "2026-12-26T07:23:55Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le site officiel de la Ville de La Ciotat, laciotat.com, fait l’objet d’une revendication de cyberattaque publiée le... L’article Cyberattaque à La Ciotat : des cartes d’identité et les données des habitants exposées…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "jedeviensenseignant.fr : une cyberattaque expose les pièces d’identité des futurs enseignants",
     "url": "https://www.cyberattaque.org/jedeviensenseignant-fr-une-cyberattaque-expose-les-pieces-didentite-des-futurs-enseignants/",
@@ -491,15 +500,6 @@
     "date": "2026-12-24T15:46:14Z",
     "source": "Zataz",
     "summary": "Angel_Batista revendique la fuite de 2,7 millions d’amendes françaises et la divulgation d’informations bancaires. Cet article Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ? est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "MATY : près de 2 millions de clients du bijoutier français en fuite",
-    "url": "https://www.cyberattaque.org/maty-pres-de-2-millions-de-clients-du-bijoutier-francais-en-fuite/",
-    "date": "2026-12-24T15:22:28Z",
-    "source": "Cyberattaque.org",
-    "summary": "MATY, célèbre enseigne française spécialisée dans la bijouterie et l’horlogerie, est visée par une revendication de cyberattaque ce... L’article MATY : près de 2 millions de clients du bijoutier français en fuite est…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -749,31 +749,18 @@
      "new": false
     },
     {
-     "title": "Meccha Chameleon a été le nouveau jeu le plus joué par les utilisateurs Discord en 2026",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMzF2Si1ZYno5SmpvbXkyV3BzZ0xaSEFBMm1nMHo5ZmZMN2ZTSF9ObDE5RHpVSFNmRGVNQUxFNWh5Snk5aldZeEcyUTNpWjh2blhiWTN5dTRlVWRmaFo1QnI0NWpJcEI4NVFTcTlIOGFrMWNPYXJGRFo0bTlsWTU5V0xiX2tRNkpZYmRWaW5FOTIxTk1sSHdLVHRkTkM4X0p6UzZvYTlPOEZPYzV5Mi03TUl6Y2V5ZnYxekc4ZGtUVE9jRTR2XzRNd2wtVy1PLURwNEVR?oc=5",
-     "date": "2026-12-22T00:10:00Z",
-     "source": "Instant Gaming News",
+     "title": "Utiliser les spoilers, timestamps et serveurs Discord sur PC",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5",
+     "date": "2026-12-20T10:29:09Z",
+     "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
      "also": [
       {
        "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGhtdW5LTk5vT216NzFvYmRWQ3FoZkp2WTdQdXc5NUtxN2t4bE9HNHlZRDExNUhmZ3phMTBORXJLaG1WTklVc2cxXzJ4WDhqWTVlMk5Cb25TeDUtQmpGVGVZOVRkV094QXdiWjF6QmpDdklQVm9YQWswNlI3LUh3RzdmRQ?oc=5"
       }
      ],
-     "new": false
-    },
-    {
-     "title": "Réparer Discord qui ne se lance pas ou ne détecte pas le micro",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CVllsLUNqOVhHYmZ5UWpoa0hFVmhjNzNZWlVEcmt0ZHVabUJiOTFfbnhNR212N3ItaEplLWdYckFCenlscXY4WnZLLVZPa1lFOWxVUnRxMnFSdVJZYzNfa0ZicUxtV2c1eWVWU0hxNnFtWjdxTUloYlpISQ?oc=5",
-     "date": "2026-12-20T09:49:09Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
      "new": false
     },
     {
@@ -790,6 +777,15 @@
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
      "date": "2026-12-14T08:00:00Z",
      "source": "Minecraft-France",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "L'application de bureau de Discord obtient Phoenix après des plaintes concernant l'utilisation de la RAM",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5",
+     "date": "2026-12-11T22:38:49Z",
+     "source": "fr.qz.com",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -850,7 +846,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24344,
-    "pushed": "2026-12-26T06:27:49Z",
+    "pushed": "2026-12-26T07:20:57Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1193,8 +1189,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191436,
-    "pushed": "2026-12-26T06:45:28Z",
+    "stars": 191439,
+    "pushed": "2026-12-26T07:36:48Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1222,6 +1218,15 @@
     }
    ],
    "news": [
+    {
+     "title": "Configurer les extensions Linkwarden, import Chrome et Ollama",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcS16U1h4enRDaFdUOURrczlvMWVqaXd6SnRmZG93UFY3RnFIU1BKSTZTT2lZYnZhYVNIQXl3ajJQU1l5SWRsUC1VeGREQXdJUW1iU05PVmtKS3pJV3RPLV8ybXBIY2NqZG4xVS1yOXF3M09BZUV2dlYyd2xSWWpBVzM0MXRfV3pZUjBkag?oc=5",
+     "date": "2026-12-26T01:17:02Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
     {
      "title": "WriterAgent Adds Local AI to LibreOffice: LM Studio and Ollama Setup, Features and Limits",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR1ptT0czbDhoZ3hqMmZReU9pd1lwaThoUWJ1b09mQnhTMWczSThSV0dmNkVYMGxJTElQbVlQT0c0b09pdnFralMxSjdhQUo5eUlHVUhHS0o5OWJFNHJvQWhZOXR6TktuRnQ4RnQ3Y3ZDd2RnVEx6dHNNTGhRQU4wNkp5cmxsYk9qdVNzc3hxcWw4SmJXd0JqRTlKTHNQVjZIdlN2U3BQQ1JmSFRjTThQODdyZjFEZUE0TVZrUXRmNkdxX0FfenpDa1lidw?oc=5",
@@ -1263,15 +1268,6 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Ollama : cinq scripts Python pour automatiser les tâches locales",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWlzc0IyenY4OV9IdWRaLWxGaTRFd0FUNFhDYVFKQzNsTjF6a3BrRlVxeWxGTVFIVmFEckNuUl9jakwxazBTUkl4eE9fQTlMX0ktVXJmVDF4RVEyRWVraldIVGtxM1BxNTdSZkcySlJJbXBHbXFrNU5xdGtBTndYTUlpU2xTcUtKTTNJOVJPQ3BOZVBHYjIzMA?oc=5",
-     "date": "2026-12-05T10:07:09Z",
-     "source": "Brief IA",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
    "news_count": 5,
@@ -1285,7 +1281,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2748,6 +2744,15 @@
      "new": false
     },
     {
+     "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5",
+     "date": "2026-12-15T08:00:00Z",
+     "source": "The Register",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbXJ1XzNhbjhJV2kzWlN5U05kS0F6RHJsRFZaS184d2E3WE1BLWtYY0JzbHdjbHI2UTNTZVJDZEw1NzlIbG02X0ljSHhrd3daa3NMYUZNVUdNVE5uLXU4TE1VYnp1by01R1l4REVFYTU1S01HNHRWanhzOWxJWnc5YlJmRUJvYTV5anI0N29uMllhejFQZEhIS2ZwTVllY2lmMWtWNGo0SndURGdyVHV3d2EzRU05NWdSMV9RWGpiUmZBMUszMlZ5V0RfQUhxY0M0NmsxeTA4VEpIY2tfdWpXZ0VvNUpOblk?oc=5",
      "date": "2026-12-09T08:00:00Z",
@@ -2757,7 +2762,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3120,7 +3125,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47369,
+    "stars": 47370,
     "pushed": "2026-12-26T04:34:58Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3729,7 +3734,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5125,
+    "stars": 5127,
     "pushed": "2026-12-23T04:25:14Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3760,9 +3765,9 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPX1owenlGMy1OM2doc3pBNGJ4d3E0MWtsU19LUlJpc0lCZ3dpelBpWnlKMEtsQzFTQ3g4dmFSZmgwQkt5Tjk4aGNZaDRtbVEzRDZKOW5BeDZCcmJfakJ4QmZrX0hEYS1Tc09zeWREalQyQ0hNbnVQblo2ZFZpNkFJSU41a0UyOTdwYWxxbHpyVUJTM1NTdEFNNWk2Y0l4amNUUjR0T1BIUEEtZjZwQzllZkRmNVpmTTRhNG9EcUZMSFJyVTZWTTlMYkFPV0NFaTRkOUZpVjJMamNsdnBlem9MQkNiN1ZoN1dPczd0cTNMV1ktNGxfV1VEMVBqWTJwNklVRVRmNnh3NFVjRk05eVg2X1h5Y3V6N2p4SGRzUFZWT2V3aWFfa0xfRnBVNDB1LUs3YThTb1NVZktkQQ?oc=5",
-     "date": "2026-12-19T03:10:03Z",
-     "source": "Cache Valley Daily",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTlVLR0J0eVpXbHpVT0NsZFJOLUdQQ19HdFA3NmVYZ2NBY210c2taZkNFYWlOX3hTMkNSTUE3LVNYdTJfQkNGZVpiTklOZmc2OGZac1J4VWtIMjQ3bHVLU09wVVFxSGpGc0NYS2lkZDgyQ1ZwVzZJWENwR19jWGhCRkRjdlJhZGQtREhYQTVzQVFObjBXSkY2b1JMc1Z4aXBvbGU3UmRNM05hWmJXTUhRcDRVcEFSVmUzeU1aS3NFaWJzZWN3dHBGRVNhaWFCUVB2QVljRThtQ2Vzai1rT3Vnek1IaTRIVGVrZmpRZk9MUnctaVJtajVPSUVuUDF2cU5LRWhJOFlR?oc=5",
+     "date": "2026-12-19T03:44:03Z",
+     "source": "USA Today",
      "summary": "",
      "lang": "en",
      "new": false
@@ -3975,8 +3980,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 95,
-  "new": 1,
+  "news": 96,
+  "new": 2,
   "releases_week": 7
  },
  "history": {
@@ -5122,6 +5127,7 @@
   "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR1ptT0czbDhoZ3hqMmZReU9pd1lwaThoUWJ1b09mQnhTMWczSThSV0dmNkVYMGxJTElQbVlQT0c0b09pdnFralMxSjdhQUo5eUlHVUhHS0o5OWJFNHJvQWhZOXR6TktuRnQ4RnQ3Y3ZDd2RnVEx6dHNNTGhRQU4wNkp5cmxsYk9qdVNzc3hxcWw4SmJXd0JqRTlKTHNQVjZIdlN2U3BQQ1JmSFRjTThQODdyZjFEZUE0TVZrUXRmNkdxX0FfenpDa1lidw?oc=5": "2026-12-25",
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTBuRjlfekh4dEtpcW5sdzloS0NjclI1RHoxZVo5MF9hM1BJM3dmSFB0NENvS0RfTlVqY0t2UGdrWkwyUFctcTllZzdnUnBjOGlFWkxpT0pIcUFYLU1ETko5SU9RS21YcnZwNUtJZW1xRWpjY093dk80akFRcWFYcHM4VWZTX0NncTR5STBYeUZHeTY4NmIzVjIzcEJlWGRuU1VHbjZVeWtWSEg1T0p5eDBBaEFwdUN1eG1USThTcm1aZw?oc=5": "2026-12-25",
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanM2OXc4VVY3QjktdmZ1UWZ4aExUOW9HTm1SQmVwbDd3cWJlcTZ0ZEIzdVplQ1RMcmlKOWNrQndxTWJDZG41QXllWENXMHYxUmZaNHRwMDBtQTk3ay1VRzlGdkZLYVFlNFlhbWVQYVFYQzcydnN6eXE0UVNWa2xBNldvQ3FvYjl1V2xZTjBCb3Z6OHBQSlRxenZFcnU0c0lPMUFhXzRpclpUVy1jQ3NjeWRHXzg?oc=5": "2026-12-25",
-  "https://www.kali.org/blog/kali-linux-2026.4-release/": "2026-12-26"
+  "https://www.kali.org/blog/kali-linux-2026.4-release/": "2026-12-26",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcS16U1h4enRDaFdUOURrczlvMWVqaXd6SnRmZG93UFY3RnFIU1BKSTZTT2lZYnZhYVNIQXl3ajJQU1l5SWRsUC1VeGREQXdJUW1iU05PVmtKS3pJV3RPLV8ybXBIY2NqZG4xVS1yOXF3M09BZUV2dlYyd2xSWWpBVzM0MXRfV3pZUjBkag?oc=5": "2026-12-26"
  }
 }
