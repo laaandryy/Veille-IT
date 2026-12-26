@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T19:07:12Z",
+ "generated_at": "2026-12-26T19:37:14Z",
  "threats": {
   "posts": [
    {
@@ -727,6 +727,15 @@
    "releases": [],
    "news": [
     {
+     "title": "Comparer Slack à Microsoft Teams, Discord, Mattermost et Google Chat",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUnBqUG1LY2tTT3ZQNm9ScUNZaWx2bk9UenZKdXY5cmpfMUpWRzlZUm4xTzVKWUdVN3A0bFpUSVVxRUhDbzRmY1laRE5VLV9RbHN6MVZuemRsQnBQcjJFM0RkOUlsLVc2X0RqSkNqeHRqbkVWWkUyWUh6RU9YWk15RUVKNGhIbFgtMWRRY2NIMERXcXFfemNj?oc=5",
+     "date": "2026-12-22T10:36:03Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Utiliser les spoilers, timestamps et serveurs Discord sur PC",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5",
      "date": "2026-12-20T10:29:09Z",
@@ -776,25 +785,16 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Sondage Discord : comment en faire un sur PC et mobile",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3V0MwLU1xa2R3c09VRE1YLXBud1lMVEw0ZEw2aC1aRGpaTVNGakJQVU9JaHZFejkwelRCLVVZQ3ZyRW1iMHBzOGU2ek9qQkktUERVYmpvTmZZMHc3UWlGLXM0Tk1kN3pXZ2RieVMzODJUQVdtNG9pSFR6clo?oc=5",
-     "date": "2026-12-06T08:00:00Z",
-     "source": "LEPTIDIGITAL",
-     "summary": "",
-     "lang": "fr",
-     "new": true
     }
    ],
-   "news_count": 9,
+   "news_count": 10,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -841,7 +841,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24360,
+    "stars": 24361,
     "pushed": "2026-12-26T18:21:20Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1185,7 +1185,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191504,
+    "stars": 191505,
     "pushed": "2026-12-26T18:13:51Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1459,7 +1459,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72512,
+    "stars": 72515,
     "pushed": "2026-12-26T16:48:19Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1712,6 +1712,15 @@
      "new": true
     },
     {
+     "title": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaF9hOG9qVEQ1V1N0eW8wU2pJdDhiWVJOcUxqZ2dZRkp5RTZvdXZhZ2VEb3RZOTZSZ1p3MHZiR24wY2w2U2kybE9BZ3RfWEpIMjhsQ0huUjVvNTFCRmoyVFZDQmNzeFNqT1ZTZjl5YkRVOWc1QmJOZnJIWUlmSmJSUllZc01qRWQ0OTY2U0kyQ0NjbkoxNXc?oc=5",
+     "date": "2026-12-24T19:12:11Z",
+     "source": "9to5Linux",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
      "url": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
      "date": "2026-12-23T18:20:00Z",
@@ -1757,15 +1766,6 @@
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
       }
      ],
-     "new": false
-    },
-    {
-     "title": "FritzOS 8.55 fixes critical Linux kernel vulnerability",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5",
-     "date": "2026-12-18T03:22:40Z",
-     "source": "KarloBag.eu",
-     "summary": "",
-     "lang": "en",
      "new": false
     },
     {
@@ -1825,7 +1825,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -2087,12 +2087,12 @@
        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaTM3SU5YeGxFLU5kV0VnaU9NN0tuLUpMV2E4OVRTU3F6d05IXy1mUG5xTnMxYTVySWJ5cWp4TzFsMTJwNmJ4ancxV0FtRUxtT2ZwdUNfTmduV0ZLTGg3b0JOS0xwVVpWSENYSF81ZTBKX0RaMjFOY196elZFMC1HazZNdllYUW11WFYwM2dtajRjZw?oc=5"
       },
       {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5"
-      },
-      {
        "source": "Next.ink",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXRGMHNDcmduclFvcjl0MGZtWnZpZndzb3BjYlFlZElZVDJDSFZsZlBUYldsRGNmd2dXdWpmRU1SUW1PdEVhR1BfODROaXhwMUdNaE5yMEhxVXNENUE2bm4ydC1qNmFnc2JNd1BUTjE5cU9oXzMtTW1wU0p2cVVocVNJbFcyVDNYRGhOUTJCZnVtMWc3ZV9YNWFIMA?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xek5DZTZWMFQyU1dvVjRuaDdKZjQ2Y1NWX1FpcERIa3lXVDVFd3VqbkFLYkVicVFuNGlwcURINzlHVVVNYXgyZnBXbHRXQURCU2NoLU54bWtwUHpsWGdfM1Vn?oc=5"
       },
       {
        "source": "gHacks",
@@ -3263,7 +3263,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41726,
+    "stars": 41731,
     "pushed": "2026-12-26T02:32:20Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3485,7 +3485,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3663,8 +3663,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7975,
-    "pushed": "2026-12-26T15:50:22Z",
+    "stars": 7974,
+    "pushed": "2026-12-26T19:11:20Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3938,10 +3938,6 @@
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTlhZSXVFM0pfSWNWbDlCZHlNNzVHSlJ5eDJ1YUEzQ3JGMTNEMDk5bDVUVUJrUmp5S0FjMmxrY1NrdEhkVHh1a0c5cnFIZ1BJOC01eEdVLVVjV2I1aTFWQUdrM3pPZ09pQ0NYVU0zWTlMUWczTmllbmVwTXlLZlRRdVZEVFJnTWlkSDkxU0ZHMng?oc=5"
       },
       {
-       "source": "big-n.fr",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYUpoRHdYR2tZaGktZHlUZGc3Q1g5WnNFSnh2LTVlcDlwdWE2Z3pPSVAzVmlhaWtCZXFfYVhGc01hZ0czYi13TThnWkJnbk5LS3g0Vm80aU9tVVhxV0pDZEszeDhnUTBmZm9QRWROaG5MaldJNDlLaEt4eTBCQ2dEUVFnTEQtSjg?oc=5"
-      },
-      {
        "source": "mobidevices.com",
        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtR3JYTy1JRndrNnplcXpjV1R4TldjQ1dYNUM5WjV6WTUxR21SQ0hlSzdCcWpOX1B2NDJRVW9YMG9WV0ZtbFRSeS13UFV5N05TTUE?oc=5"
       },
@@ -4075,7 +4071,7 @@
   "exploited": 2,
   "cves_critical": 23,
   "news": 94,
-  "new": 9,
+  "new": 8,
   "releases_week": 7
  },
  "history": {
