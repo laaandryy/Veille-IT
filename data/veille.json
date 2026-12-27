@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:37:15Z",
+ "generated_at": "2026-12-27T14:07:24Z",
  "threats": {
   "posts": [
    {
@@ -131,6 +131,28 @@
     "url": "https://www.ransomlook.io/organizations/steptoe-johnson",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Conrad, Burnett, Norris, & Gordon, LLC",
+    "group": "anubis",
+    "date": "2026-12-27T09:40:06Z",
+    "country": "US",
+    "sector": "Professional Services",
+    "domain": "cbngllc.com",
+    "url": "https://www.ransomware.live/id/Q29ucmFkLCBCdXJuZXR0LCBOb3JyaXMsICYgR29yZG9uLCBMTENAYW51Ymlz",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Darrois Villey Maillot Brochier",
+    "group": "anubis",
+    "date": "2026-12-27T09:39:18Z",
+    "country": "FR",
+    "sector": "Professional Services",
+    "domain": "darrois.com",
+    "url": "https://www.ransomware.live/id/RGFycm9pcyBWaWxsZXkgTWFpbGxvdCBCcm9jaGllckBhbnViaXM=",
+    "france": true,
+    "source": "ransomware.live"
    },
    {
     "title": "T** G****",
@@ -288,26 +310,6 @@
     "url": "https://www.ransomlook.io/group/exodus",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "WEBSHELL CONSULTADEUDA LANUS GOB ARG",
-    "group": "exodus",
-    "date": "2026-12-26T22:33:35Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/exodus",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "WEBSHELL CONCURSOS UFMT BR",
-    "group": "exodus",
-    "date": "2026-12-26T22:33:34Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/exodus",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 175,
@@ -349,6 +351,17 @@
   ],
   "france": [
    {
+    "title": "Darrois Villey Maillot Brochier",
+    "group": "anubis",
+    "date": "2026-12-27T09:39:18Z",
+    "country": "FR",
+    "sector": "Professional Services",
+    "domain": "darrois.com",
+    "url": "https://www.ransomware.live/id/RGFycm9pcyBWaWxsZXkgTWFpbGxvdCBCcm9jaGllckBhbnViaXM=",
+    "france": true,
+    "source": "ransomware.live"
+   },
+   {
     "title": "Regard Caméra",
     "group": "Vexy Ransomware",
     "date": "2026-12-24T18:32:02Z",
@@ -361,6 +374,10 @@
    }
   ],
   "france_sectors": [
+   [
+    "Professional Services",
+    1
+   ],
    [
     "Other",
     1
@@ -848,7 +865,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24373,
+    "stars": 24374,
     "pushed": "2026-12-27T13:21:40Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1201,7 +1218,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191584,
+    "stars": 191587,
     "pushed": "2026-12-27T07:53:05Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1475,7 +1492,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72523,
+    "stars": 72525,
     "pushed": "2026-12-27T00:29:22Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -2239,15 +2256,6 @@
    "releases": [],
    "news": [
     {
-     "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
-     "url": "https://archlinux.org/news/gcc-libs-to-be-replaced-by-libgcc-libstdc-etc-by-next-gcc-release/",
-     "date": "2026-12-24T19:10:55Z",
-     "source": "archlinux.org",
-     "summary": "Check your pacman -Qi gcc-libs \"Required By\" section. If there are still AUR packages depending on them please point their maintainer to this news item. gcc-libs has been replaced by: libasan libatomic libgfortran…",
-     "official": true,
-     "new": false
-    },
-    {
      "title": "Arch Linux AUR Will Reopen \"When It's Ready\"",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oYzQ3WmR3OXcwNmRxVUFpNlZUYjFvY1R3Q2MyMUhqeF9VaWt4ODQtS2NlQlRBRktRLXNGMjV0ZFRyeTRveVZLak9BWnJfYldVNUxZblQ5dEZwSUNpM3BSbVZwT1A2UQ?oc=5",
      "date": "2026-12-22T12:36:00Z",
@@ -2263,15 +2271,6 @@
      "source": "9to5Linux",
      "summary": "",
      "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Delays in onboarding",
-     "url": "https://archlinux.org/news/delays-in-onboarding/",
-     "date": "2026-12-08T15:42:33Z",
-     "source": "archlinux.org",
-     "summary": "Onboarding of new users to our GitLab has been slow over the past months, with many new accounts still stuck in the process. We are currently working on resolving this matter. The underlying problems are a tricky…",
-     "official": true,
      "new": false
     },
     {
@@ -2291,9 +2290,18 @@
      "summary": "",
      "lang": "en",
      "new": false
+    },
+    {
+     "title": "Installer Arch Linux avec archinstall et le maintenir à jour",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkRQaGdmdXlkTk55X1pLM3JnbXdiQ2k2WGFjZ01nM2htMmc5Zjdzd19ZRTZrd0MzZGl3bWtjOVlpellTTzFUajMweTdEX0J0bEtQTjdDX19HVVJjRk1nQ0tQWWdiMzJFYnVweDEtalp0Rk5hMklaWExvRGcyUWh3RTRnaDlaR2JPeHExcElqbHJfdFU?oc=5",
+     "date": "2026-12-01T08:00:00Z",
+     "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3142,7 +3150,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41772,
+    "stars": 41774,
     "pushed": "2026-12-26T21:15:34Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3944,7 +3952,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 94,
+  "news": 93,
   "new": 3,
   "releases_week": 7
  },
