@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T17:07:15Z",
+ "generated_at": "2026-12-27T17:37:14Z",
  "threats": {
   "posts": [
    {
@@ -35,32 +35,35 @@
    {
     "title": "Carlisle High School",
     "group": "rhysida",
-    "date": "2026-12-27T14:15:19Z",
-    "country": null,
-    "sector": null,
-    "url": "archive.php?company=363",
+    "date": "2026-12-27T13:19:47Z",
+    "country": "US",
+    "sector": "Education",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Q2FybGlzbGUgSGlnaCBTY2hvb2xAcmh5c2lkYQ==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Onefield",
     "group": "qilin",
-    "date": "2026-12-27T14:15:16Z",
+    "date": "2026-12-27T13:18:56Z",
     "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=38e11839-3ffb-4fff-a284-a319befa87ff",
+    "sector": "Technology",
+    "domain": "www.onefield.io",
+    "url": "https://www.ransomware.live/id/T25lZmllbGRAcWlsaW4=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Premier Stoneworks",
     "group": "qilin",
-    "date": "2026-12-27T14:15:15Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=c166f362-98f9-4643-88e7-369f5ee4a375",
+    "date": "2026-12-27T13:17:34Z",
+    "country": "US",
+    "sector": "Manufacturing",
+    "domain": "www.premier-stoneworks.com",
+    "url": "https://www.ransomware.live/id/UHJlbWllciBTdG9uZXdvcmtzQHFpbGlu",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "aliribio.com",
@@ -319,9 +322,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 172,
+  "week_total": 170,
   "week_capped": true,
-  "sample": 172,
+  "sample": 170,
   "groups": [
    {
     "name": "safepay",
@@ -873,7 +876,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24374,
-    "pushed": "2026-12-27T15:20:43Z",
+    "pushed": "2026-12-27T17:20:37Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1225,8 +1228,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191596,
-    "pushed": "2026-12-27T07:53:05Z",
+    "stars": 191597,
+    "pushed": "2026-12-27T17:32:55Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1739,6 +1742,16 @@
    ],
    "news": [
     {
+     "title": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
+     "url": "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/",
+     "date": "2026-12-27T17:16:50Z",
+     "source": "IT-Connect",
+     "summary": "Les Mac M5 arrivent dans le noyau Linux 7.5 grâce à Asahi Linux, et les Mac M3 profitent des VM accélérées. Voici l'essentiel à savoir sur ces nouveautés. Le post Mac M5 : Asahi Linux démarre, mais ne dites pas encore…",
+     "reference": true,
+     "ref_kind": "it",
+     "new": true
+    },
+    {
      "title": "GeForce GPU Sharing Driver Gets a ‘Final’ No From the Linux Kernel, but a User-Space Version Already Boots Windows",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjRXc3pHLWdacVhtSG5nWl9zOVYwQ2RzcmVxaVBGZUdkcm1xV0RXNjJRVTVmVWhwakg0YzB5UjBPLUF3UTJkRldQbWxiUFJ5U1BGNnNnM3NLVlpybTNncU5YWloyTW9aajhka19PNFliRUpCdUI1dGg0amcyVWZWdzdvZnhoUDhkSUtfVWJEX1VnbXA3aG5ZUEJWMWROWmRqeVQ3SjJKa0JFNDBLTXBJLW5HNmRfTUp0WjNndzRXRTJLU3o3UngwYmxQbTJrYVpKU25xWUNR?oc=5",
      "date": "2026-12-26T13:08:36Z",
@@ -1773,38 +1786,6 @@
       {
        "source": "Security Boulevard",
        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV1g0SzJQVjgxVWQ5ZWc2NmgwZkVZRXdmS0JrUTN1MHJqTmxwcWVscnAzOFNFWVY1NU41ZUQwRjVITjk1LTBoc0ZpdDlDSjYxQU01VG5Ud0ZkU0ZyRVFReUU4ZHBDS2hxQlAzbExHNTUwNG5RdmVITVA1Y2VqQWh5eGVGb3B6Z1ZBNV9oT0JFX0U2ekFUOTJQLXR0aVc4Sm1UVW5RYXhIMUVOSmJscW1XSFAwMlR1N0N3YjlqeU5iQUFJQkZwTTNZ?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !",
-     "url": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/",
-     "date": "2026-12-21T21:19:00Z",
-     "source": "IT-Connect",
-     "summary": "Linux 7.4 est disponible : le pilote Binder d'Android passe entièrement à Rust, ext4 accélère et Hyper-V 2012 est abandonné. Voici l'essentiel. Le post Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012……",
-     "reference": true,
-     "ref_kind": "it",
-     "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUcxZXJuVkFreTZ4TzhOV0ZWTVI0VmVaSzlaUXNUeUVHY2dEaFc0Ny1pdGNueTU5bkNabFUyc210dXZqNTM1N3FRZ3J3ZUtuMkUyY1RjMlItQ2hSZ3ZZTkdxT0hKbFVnQXI1R0ZCVXVKNm1JTEc4bkJVTUc0Yl94R3V3TnhpWlV3bjRKVUxnbWV1aUJWNUwzVFQtbG53UQ?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbzVxQXlNcDAtSUtFaVd2TWk4ellMYjVVNlRIUkd1YUdDa2RSNlJubTBuOW5Od0ZETG5OU0JmT1VET3hzSEpzT3ZTQzRiUUR0aGZTRDYyWHVnWTZFYVNubldGakJBSHp4eHB2RXJ4dmtFRnNtc0I5amdxYThOTnNMc1VyWmVPMWtycGZmQ2ZBZmlhT1py?oc=5"
-      },
-      {
-       "source": "Dosya Haber",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHNIcVE5UDMxNVBib1dSUjA0VS1nbDcwVUwzdWRFakVVZV9KWktEck1RMWgzY3lGVmNPcjg0c05sOTZMQ2c2MDJXSGFfc1I3dWFCaEZURnUwblg3R2d2RjJuVzZqVEViMUY0RElsV1E0bVhKUnA5dEREOU9JZEp6TFpFTDBWNkdvNVJuQnoxU0JVRnVrNWk2UGQ2NmRadHNOWHZZ?oc=5"
-      },
-      {
-       "source": "Adafruit",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaVRmRUpUSlFkb3k2TXhTVDlIaWNOTFh5WjkzQ2JHRVNLaGc5dWJFSHBLZl9ZWFdpMk93WmM2OGFXSEFUWnNSNUJCYUhkSmU4MW1hbTFSczFMWXBIalE1Y2RERGtPa0tfaWFiaXB5MndONVpSN29hME5jN1VlWXN1c0lYVXpjS0gta3JJNUFCa1pxRnhjN1NDVVZ0Y05LWmVBc1BzdWRFV28xaU9WOEZ6Q3ZlcEhuN3VRS0pvQ2pjTnh3VzRFdDZMRQ?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
       }
      ],
      "new": false
@@ -1889,14 +1870,14 @@
      "new": false
     }
    ],
-   "news_count": 24,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -2039,6 +2020,25 @@
      "source": "Linuxiac",
      "summary": "",
      "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzdJdW9zaVJLVGZ3YmFDOHJBZ2xORk5WX19iWTJjUWtNbU1USGxKRXpaclRIWTBkV05CenlGcm9jazhCOWZaZjd1eHVraWxiNVBYdHFEMVd1R0xiWTlBbU1hcEdacmdQVHlrRFpNYUt1SXNSVEVTUXJuZFVocVNYdnZMZnJEUGI0SVhrYl9rZTVCUFdvZXlIV3NFZjdrY0k?oc=5",
+     "date": "2026-12-22T18:59:54Z",
+     "source": "9to5Linux",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUcxZXJuVkFreTZ4TzhOV0ZWTVI0VmVaSzlaUXNUeUVHY2dEaFc0Ny1pdGNueTU5bkNabFUyc210dXZqNTM1N3FRZ3J3ZUtuMkUyY1RjMlItQ2hSZ3ZZTkdxT0hKbFVnQXI1R0ZCVXVKNm1JTEc4bkJVTUc0Yl94R3V3TnhpWlV3bjRKVUxnbWV1aUJWNUwzVFQtbG53UQ?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -3189,7 +3189,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41783,
+    "stars": 41784,
     "pushed": "2026-12-27T16:41:39Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3743,12 +3743,12 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MTGNwc0JFVjJGVjh2dVh1VHI5REJNM042b1RnTXhFbnZDNnVHTmUtM2JVMlZkUWFYZXRsVnJNVExHdnRJTldzWWp0VU5uU3d0clhlV0wyYy1MemZtNGNYeEw4Z0g?oc=5",
-     "date": "2026-12-27T14:43:11Z",
-     "source": "TMCnet",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTlVLR0J0eVpXbHpVT0NsZFJOLUdQQ19HdFA3NmVYZ2NBY210c2taZkNFYWlOX3hTMkNSTUE3LVNYdTJfQkNGZVpiTklOZmc2OGZac1J4VWtIMjQ3bHVLU09wVVFxSGpGc0NYS2lkZDgyQ1ZwVzZJWENwR19jWGhCRkRjdlJhZGQtREhYQTVzQVFObjBXSkY2b1JMc1Z4aXBvbGU3UmRNM05hWmJXTUhRcDRVcEFSVmUzeU1aS3NFaWJzZWN3dHBGRVNhaWFCUVB2QVljRThtQ2Vzai1rT3Vnek1IaTRIVGVrZmpRZk9MUnctaVJtajVPSUVuUDF2cU5LRWhJOFlR?oc=5",
+     "date": "2026-12-19T03:44:03Z",
+     "source": "USA Today",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     }
    ],
    "news_count": 1,
@@ -3758,7 +3758,7 @@
      "url": "https://github.com/donutbrowser/donutbrowser"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3991,7 +3991,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 96,
+  "news": 97,
   "new": 4,
   "releases_week": 6
  },
@@ -5160,6 +5160,7 @@
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnlGbHoyQ2FiaXRaanVYWl9MT084X3E4bkZyV19YNm02YnVYSzViV1NYY2U3cVhNXy13X216elpnOF9NS05XQldNelRLamdTZXF5Y1dKYnhlQkt3RlVmNEw5blh6ZG01UzlIVkxSd21EUWgtcnFCa1VwTDFMT3liekZlVjVYN2RHeXhKLU8wdVFiZw?oc=5": "2026-12-27",
   "https://korben.info/steamgrator-switch-2-steam.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-27",
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DUl9wVy05N3RnMjdFOWRlYnd5UmROODVyVWd1amV1VnYxSUxzREdHbFVrcVJWZEl6Y3NvNEd1VjllUWFFaVJuUmc2dGtqeFd5b1lkbVVvLTFPRlAyTnRWeg?oc=5": "2026-12-27",
-  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MTGNwc0JFVjJGVjh2dVh1VHI5REJNM042b1RnTXhFbnZDNnVHTmUtM2JVMlZkUWFYZXRsVnJNVExHdnRJTldzWWp0VU5uU3d0clhlV0wyYy1MemZtNGNYeEw4Z0g?oc=5": "2026-12-27"
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MTGNwc0JFVjJGVjh2dVh1VHI5REJNM042b1RnTXhFbnZDNnVHTmUtM2JVMlZkUWFYZXRsVnJNVExHdnRJTldzWWp0VU5uU3d0clhlV0wyYy1MemZtNGNYeEw4Z0g?oc=5": "2026-12-27",
+  "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/": "2026-12-27"
  }
 }
