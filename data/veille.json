@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T00:07:12Z",
+ "generated_at": "2026-12-27T00:37:15Z",
  "threats": {
   "posts": [
    {
@@ -284,28 +284,30 @@
    },
    {
     "title": "Blue Cross Blue Shield of North Dakota",
-    "group": "redwire",
-    "date": "2026-12-26T21:19:38Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/redwire",
+    "group": "Redwire",
+    "date": "2026-12-26T20:29:19Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "bcbsnd.com",
+    "url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Eating Recovery Center",
-    "group": "redwire",
-    "date": "2026-12-26T21:19:37Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/redwire",
+    "group": "Redwire",
+    "date": "2026-12-26T20:28:43Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "eatingrecovery.com",
+    "url": "https://www.ransomware.live/id/RWF0aW5nIFJlY292ZXJ5IENlbnRlckBSZWR3aXJl",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    }
   ],
-  "week_total": 184,
+  "week_total": 182,
   "week_capped": true,
-  "sample": 184,
+  "sample": 182,
   "groups": [
    {
     "name": "safepay",
@@ -325,7 +327,7 @@
    },
    {
     "name": "thegentlemen",
-    "count": 13
+    "count": 12
    },
    {
     "name": "gunra",
@@ -841,8 +843,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24363,
-    "pushed": "2026-12-26T23:20:54Z",
+    "stars": 24364,
+    "pushed": "2026-12-27T00:14:11Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1200,7 +1202,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191522,
+    "stars": 191524,
     "pushed": "2026-12-26T23:37:52Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1332,7 +1334,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157535,
-    "pushed": "2026-12-26T22:18:33Z",
+    "pushed": "2026-12-27T00:23:53Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1475,7 +1477,7 @@
    "repo": "moby/moby",
    "repo_meta": {
     "stars": 72520,
-    "pushed": "2026-12-26T22:41:48Z",
+    "pushed": "2026-12-27T00:29:22Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
    },
@@ -1727,15 +1729,6 @@
      "new": false
     },
     {
-     "title": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaF9hOG9qVEQ1V1N0eW8wU2pJdDhiWVJOcUxqZ2dZRkp5RTZvdXZhZ2VEb3RZOTZSZ1p3MHZiR24wY2w2U2kybE9BZ3RfWEpIMjhsQ0huUjVvNTFCRmoyVFZDQmNzeFNqT1ZTZjl5YkRVOWc1QmJOZnJIWUlmSmJSUllZc01qRWQ0OTY2U0kyQ0NjbkoxNXc?oc=5",
-     "date": "2026-12-24T19:12:11Z",
-     "source": "9to5Linux",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
      "url": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
      "date": "2026-12-23T18:20:00Z",
@@ -1779,6 +1772,29 @@
       {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
+     "title": "Google Finds New Way to Trigger Critical Linux Kernel Vulnerability",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xU3RXdnRtRGtoaWxDV0lES2JvOUZCQ0tFM3FlUXJadVpBd3g2b2Z4TEFWeF96aU5Mb2ZkcFZ2QXN6eGxvWFNTR1JPd3Y5bVNFRjBlN191N1RrV1FpVmZfUWgwSE1CRlRtWkFTdEt3ZGVKUG8?oc=5",
+     "date": "2026-12-19T14:22:50Z",
+     "source": "The 420.in",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZjJJd3Y3dzhKYmRrTExjSll6YlVwMXNYdmZaM2ZPSUh0cEtxYnJwOW9leVVuVW5LbHd2cWw3LVdkVGZWSTJpVi01VGRSX3VHbWtUYU5wbWtLQWpnbzlyVTRwcUdlSERxS3BfaVRBUEhDcDZGYXk2U1U2MF9Ub0s3Ull6REJZU0JSTG9WQW8yMzZybG5HNmlmelVDTF9Va0VoN3pXRDFvc2diZGRkYUVLYWtpeTJ4cWVBZkszWXBTUQ?oc=5"
+      },
+      {
+       "source": "Crypto Briefing",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCalFtT2dVWFVZTG9NM19hYzhRM1F3RDdkOXVzTXpCMjZVelV1VktmTDNtRy1zQjVVZzRZdXRIZS1aYlNQR2dEMjdxNy1ZemYzQmRubm4wS3RhbVlwZ3JGX2dFSTQxcnNNU1lNUWhIOUVlMVF3NHUtdA?oc=5"
+      },
+      {
+       "source": "The Hacker News",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TbTQ3NEpVVjMzQ19VTHBiYXp6U19kZ0pQNWdJRm5hMTdocmdoY0xvUHF1VF90SWptRS03N3c1SVdfenVEQkMydkRSRHZOaXJUN3BMUjctcS00ZUczSTZiQ0JZUVU2YlF5RXpsX29maWMtcW5tdk5jTTNR?oc=5"
       }
      ],
      "new": false
@@ -1840,7 +1856,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2058,16 +2074,6 @@
    ],
    "news": [
     {
-     "title": "Une seule appli pour virer toutes vos applis sous Ubuntu / ZorinOS",
-     "url": "https://korben.info/desinstalleur-linux-ubuntu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-     "date": "2026-12-23T14:53:42Z",
-     "source": "Korben",
-     "summary": "Florian, un lecteur, a développé un désinstalleur en français pour Ubuntu qui réunit APT, Snap, Flatpak, AppImage et Pipx. Attention à ce que chaque mode efface.",
-     "reference": true,
-     "ref_kind": "it",
-     "new": false
-    },
-    {
      "title": "Ubuntu for robotics demo part 2: how to manage robot fleets and updates on Ubuntu",
      "url": "https://ubuntu.com//blog/ubuntu-for-robotics-demo-part-2-how-to-manage-robot-fleets-and-updates-on-ubuntu",
      "date": "2026-12-17T07:57:26Z",
@@ -2109,9 +2115,18 @@
      "summary": "Zero-trust security is essential for big data environments to safeguard sensitive datasets from unauthorized access and prevent lateral movement across distributed nodes. Applying zero-trust security to big data…",
      "official": true,
      "new": false
+    },
+    {
+     "title": "Anbox Cloud now supports multiple displays",
+     "url": "https://ubuntu.com//blog/anbox-cloud-now-supports-multiple-displays",
+     "date": "2026-12-08T12:36:01Z",
+     "source": "ubuntu.com",
+     "summary": "One Android instance, many displays Android operating systems (OSs) are capable of handling multiple screens and dispatching apps on each of them. Automotive infotainment systems and industrial applications running on…",
+     "official": true,
+     "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
@@ -2893,7 +2908,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27848,
+    "stars": 27849,
     "pushed": "2026-12-23T14:09:19Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3118,7 +3133,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41732,
+    "stars": 41731,
     "pushed": "2026-12-26T21:15:34Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3456,27 +3471,21 @@
      "new": false
     },
     {
-     "title": "Brave Now Gives You 20 Free Email Aliases to Stop Sites Linking Your Accounts Together",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01WWxBZG5nRGRqT3ZsV0RrVUVMR21JVXdIUm9YbFhUdkJPSlJ4X0lneUVKSXpseXZqUDI4T1BGSzNHbEFnN1ZYcTJpQUw3dEFuVVV5X3VGMkpFbnA0SjFpc2x6V0Fic01pcU5aQUkwZVp0bUdxM3Bvdzkwbw?oc=5",
-     "date": "2026-12-07T08:00:00Z",
-     "source": "Reclaim The Net",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Brave",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Navigateur Brave : avis, fonctions, prix et limites",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUk4wM1pYRUwtUk1mazNNaTMxeVlpejdQMUJHNnRhcTljWWdsX2xOMnR1UzVqOVlvU3hFdllpYUVOS2Q3NHg4enhtY3ZiVDhBUWwyQVAzdm4zNUhUMzVOVTBvSzgzc3lsTUdTWEV0bGQ?oc=5",
      "date": "2026-12-03T08:00:00Z",
      "source": "LEPTIDIGITAL",
      "summary": "",
      "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Brave now gives you 20 free email aliases",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "Brave",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -3809,18 +3818,30 @@
        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTVydml0UUFfVkYyVnk1Sk9raFZmZVZ1MkdXNlFXOFl2UFB2aHVvaVJXWFFPVi1YMml6UnZIdmZpbHFDVWVqZUlUY2hEc0p2YUVRaHhEWDRzT3dwblVaLWZFSU5UbF93X0V4NGxvUVlpUFFGWGIxbWRyNGVGUmpNWWRR?oc=5"
       },
       {
+       "source": "Martin Cid Magazine",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0JCNmpIS2dmWFVYMjVtaFhWdGMtcldfWm1JYjgySl9hWmlpeTU0NVRUYXVSZDN3U0w1cmpOcl9PZ2NwRjVSWUNxNV9Ib3dlb29NbzNMbktIYVBqdlZkN21Kdi1hNmlDOGZBRUM2dkJKVlZ4M3pYRUV2azYyYUFHWFNlQXNtcmYtNktWc25YeFQtUFJHdFpmajFmeDV5NDlyVlpqZ1laM1JYdzZLaTNUQWxR?oc=5"
+      },
+      {
+       "source": "GameLuster",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CdVZDdEJoaWtBUDdsXzI0ZXRyTGJqNHF0eUdmb1kwNlZuYXJxRE1hX3ZkaUV0QnFveEwzNzhQanF6ZV92dHQ2SkJNWEIwWUpVdzdNYU9xU1FCQUdnYV9DWTVvZG9uQ1cyLWx2TDBtTUJZZEVhSjdTZFBB?oc=5"
+      },
+      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlLekNBb0ZGMmFwSlYyUy1yRElZM1NPQ2U0UFVmQ3FUaFR2b3hGMHZabHpQaXJ1cXIzYmRJZUJlRkh4RzFuTE5FQktEcjFvZjhKOExfbUQ3eHc2d1NLbENLZFgwa3o3TVhNQ05Fa01NTW9CUl9jV3FjMG1JZlhjQUYzcw?oc=5"
       },
       {
        "source": "Notebookcheck.fr",
        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNUhOX0ZCNTdhSzF4clpxMFVkRWo5Ul9yenZpN1hCei1udk9LWlJfOG9OLXZyOFZmclE4TWJZQ0V5T3hoWVM3S3ZuaVJteEg5QVJqc0tpc0NodWFodnpMVm02MVRSbEJac1hOellvaGNkdG1aUlgzcWhfYXNPSWNzWDN2Nm9jTTJaZ3M3YTNScHRjVWd0YkRlLW9UT21fZTIzUkxrVzIwaU9sVVlEWld3VWpmc2NhelNtTXk1MVo1QUJFR19uYVVfUXFfN0V3ZE9rQVVEbGliNnp0YlZ0UnBnVWhEVFNIZ0tNSUZTenVwc1N5Rklndml4bjZKS09xOG8?oc=5"
+      },
+      {
+       "source": "jeu.video",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NeENXN3NCZ2lTcTVqUEVGRzFpMkl1MUV1S25LeGY0Wnc0T3pwN0pPRDljcDQ0UFZwNmR6OUxEYWJCdm9EMk1Rc0kzVVg0TE1OYTBxejBaMUZUSVpPbWtIRkdRSQ?oc=5"
       }
      ],
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 12,
    "links": [
     {
      "label": "Site officiel",
