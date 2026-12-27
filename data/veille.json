@@ -1,16 +1,17 @@
 {
- "generated_at": "2026-12-27T22:37:11Z",
+ "generated_at": "2026-12-27T23:07:14Z",
  "threats": {
   "posts": [
    {
-    "title": "All K Dental Group of Menifee 🇺🇸",
+    "title": "All K Dental Group of Menifee",
     "group": "bravox",
-    "date": "2026-12-27T19:14:59Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/blog/1acf9cd7-91ef-4f6c-b519-b15ba3141a2d",
+    "date": "2026-12-27T18:45:00Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "www.allkidsdentalgroup.com",
+    "url": "https://www.ransomware.live/id/QWxsIEsgRGVudGFsIEdyb3VwIG9mIE1lbmlmZWVAYnJhdm94",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Bedford Swan Hotel and Thermal Spa",
@@ -324,9 +325,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 168,
+  "week_total": 167,
   "week_capped": true,
-  "sample": 168,
+  "sample": 167,
   "groups": [
    {
     "name": "safepay",
@@ -848,7 +849,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24381,
+    "stars": 24382,
     "pushed": "2026-12-27T22:20:50Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1054,7 +1055,7 @@
    "category": "IA locale",
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
-    "stars": 5529,
+    "stars": 5530,
     "pushed": "2026-12-23T15:01:58Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
@@ -1201,7 +1202,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191617,
+    "stars": 191619,
     "pushed": "2026-12-27T22:34:28Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1475,7 +1476,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72528,
+    "stars": 72527,
     "pushed": "2026-12-27T00:29:22Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1504,6 +1505,16 @@
     }
    ],
    "news": [
+    {
+     "title": "Distrobox - Toutes les distros Linux dans votre terminal",
+     "url": "https://korben.info/distrobox-linux-dans-terminal-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+     "date": "2026-12-26T08:25:18Z",
+     "source": "Korben",
+     "summary": "Distrobox 2.0, réécrit en Go, lance Fedora, Alpine, openSUSE ou Rocky Linux dans un conteneur Podman ou Docker, directement depuis votre terminal Linux.",
+     "reference": true,
+     "ref_kind": "it",
+     "new": false
+    },
     {
      "title": "Adminer, faille critique dès la page de connexion et Docker reste en 6.3.2",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5",
@@ -1580,7 +1591,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -2162,6 +2173,15 @@
    ],
    "news": [
     {
+     "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
+     "date": "2026-12-24T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Alpine 3.25.1 released",
      "url": "https://alpinelinux.org/posts/alpine-3.25.1-released/",
      "date": "2026-12-15T00:00:00Z",
@@ -2208,7 +2228,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2852,7 +2872,7 @@
     {
      "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
-     "date": "2026-12-15T14:03:14Z",
+     "date": "2026-12-15T08:00:00Z",
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
@@ -3098,12 +3118,18 @@
    ],
    "news": [
     {
-     "title": "Headscale replaced Tailscale's cloud in my homelab, and I'm not going back",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaktCTG9GMnUtZXJ0dHIxMU5BMDFRbFhScWM4YTVWRWtMYk1fRk9oUmtDOHgxZ3BOQzdNR0gxalhraU9jbzdIbHJSRVNOQUc3NnBpYXBhejcwTUdFbTJjOE4ydElRR09pTjAxbmd0VWRUNEQwdTc5SWRITVJqUzVzcU5nMjBFcVlLYWowajBoR00xYWoyRTBBUmZneDFEOEE?oc=5",
-     "date": "2026-12-27T20:30:15Z",
-     "source": "How-To Geek",
+     "title": "Headscale for Windows: Self-Hosting Tailscale Coordination and Its Tradeoffs",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSUd4ZmZEQS1LMTFWaktOTVJWRk5pNnhySVlTRGc3bEZqbUZCOVA0SXlpMlBybW50RnV0SGtxdGdwbUVYeGZ3NC1MR1VuaHFtQ1d1dGZpc1UyMHVHOEViZG43UDNKdDF5MU1hMEJLc3lLemxhaWVtSnZyRXlxSlJYQ3I4RHRYRU5rb29Gd3VRSzBzYmhoYTZRZTV2eklfT0tnRWFucms4Z0paNkIycWQxYjZDQXBJbGJiSFIw?oc=5",
+     "date": "2026-12-27T20:43:24Z",
+     "source": "Windows Forum",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "How-To Geek",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaktCTG9GMnUtZXJ0dHIxMU5BMDFRbFhScWM4YTVWRWtMYk1fRk9oUmtDOHgxZ3BOQzdNR0gxalhraU9jbzdIbHJSRVNOQUc3NnBpYXBhejcwTUdFbTJjOE4ydElRR09pTjAxbmd0VWRUNEQwdTc5SWRITVJqUzVzcU5nMjBFcVlLYWowajBoR00xYWoyRTBBUmZneDFEOEE?oc=5"
+      }
+     ],
      "new": true
     },
     {
@@ -3446,7 +3472,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24627,
+    "stars": 24628,
     "pushed": "2026-12-25T16:03:54Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3461,6 +3487,15 @@
     }
    ],
    "news": [
+    {
+     "title": "Brave launches its own search engine; Google will no longer be the default search engine",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQT09oSzFkSUxrRF9DT25QSkoydTZkbHFYVWZpaW5GVlRJVVZQUlBscG9fUm1GSUE2bWhaeXBoYTNPWlRDaHlKQU9mT1ZNYVZFYmhxZDgxSjcwN2NSQno1dV91eDRNSWktdzZpQV9BOVgyUDljdWFxTk56eU5WaG4yR0RNdjIxbWdNTV9vQXhpQUV3OFVqN09aa3JSTi1xbTVHNW1iSF96ejl1NHgtckZxSVpKNldueXMxMjBOTFpOZ0c3V1hFdDY1Tzg2UUdCVGJLQWZERFVsd1ZpeDJNcGNZUGlUenhIalFvTks5aGVmMkxsbVF0UmNoWHo2cXVvMjBoWm52SmFvWWE3V0dpX3dKbXo1REd5TXVkWHNSZ0lOb3o4b0RtdDlwUFdPbi1CQ2c5SmlYeUxIX1BZM0pacnc?oc=5",
+     "date": "2026-12-22T19:17:04Z",
+     "source": "TechPana",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
     {
      "title": "YouTube video not playing in the background? Adjust this setting in the Brave browser",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0JveXVJNjlNUVo2YVBrOENpT1RPcGRnVHU3RUFuVnJpejA4aUN5WVJZY3JhOGZFaHhiLVJYVG1jQlM3MG1Db29id2pKTXMyblJOTmk0VWNqVFJYeWFLT0pGZ0JUUW9JRUZEX0lzTHVMQ1puMHBkSHJ2RU1UVUVMbkc1OEdJYjR6V01BamJRTGJ4TlVzVlAwYXgyZkd2d3BPT2NZQnZB?oc=5",
@@ -3507,7 +3542,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3518,7 +3553,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3666,7 +3701,7 @@
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
     "stars": 5142,
-    "pushed": "2026-12-27T22:36:56Z",
+    "pushed": "2026-12-27T23:05:47Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
@@ -3768,6 +3803,10 @@
      "lang": "fr",
      "also": [
       {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGlwb0hJN2lVWVZjX3c0OVFfaWJhZDNTN0hITkRxSGs4ZWtBVHpXaDJ6bjVUdTJTb3pTeERZNHZaRHBtczBaZEdhYThmZHduTjZZVHRtX0gxckQwOHFrN0dtYUNZRnpib2pGVjVudVhUNWdDZHNONlFHdVE4RWlZejNnWnVoR1JtbFBvQUZNX0JyczF3bkFxaV83ajdBRFFwRTFRdnRJd1BOdkJrV0ozX3FKanN2YURxMzdpcW0xNA?oc=5"
+      },
+      {
        "source": "pro-gamer.fr",
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rQTAtSUVoSDdLbWN6ay13dHltS1NKXzhmcGhrUm9CTE9hN3hNbVZZbFVpWk5aV29wNEl4bU1UWHJ3b1RkSHlLcXZpLURIc2dGS1dsY0V6X2ZldUxZbDBnOVNaM1ZLOTls?oc=5"
       },
@@ -3801,7 +3840,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -3898,8 +3937,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 95,
-  "new": 8,
+  "news": 98,
+  "new": 9,
   "releases_week": 6
  },
  "history": {
@@ -5072,6 +5111,8 @@
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbmRydVFSb3c3SlRZcjcweHo2WUs0djlXZ19sVzhBeXZZLTZKczlNRDhTa1d1TTRDb01FTU9EaGRiaEg1U1RTa3YzbHRka3dkV3J3ZTFWZFEwekJvYjNUdUJKWWM1WFQyc3ZyX0RNS0lZWjRGMl9tcHJHUGQ1VnR0bzIwY1BjRnVyek9KcWZkN2RZcF92MEpKN3NXcTQzMF9YNHFwX214alFidTRTNS0yNzl3RFpwMEZyTGRtM01MVQ?oc=5": "2026-12-27",
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE11SjczWWVjaGpRd0k1RFNXN0lrU21HWGhFSS1XNDI1anZYcUtUa29sM1F0aXhYUnl2cUE0U3FDY3BMbURha3J5OEJiVU5RYTgyWlh0NVZCcHBfUHZRMGYtWVZ2clg4RU1QQ0FoMHFoN2xNaVFPcVE?oc=5": "2026-12-27",
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaktCTG9GMnUtZXJ0dHIxMU5BMDFRbFhScWM4YTVWRWtMYk1fRk9oUmtDOHgxZ3BOQzdNR0gxalhraU9jbzdIbHJSRVNOQUc3NnBpYXBhejcwTUdFbTJjOE4ydElRR09pTjAxbmd0VWRUNEQwdTc5SWRITVJqUzVzcU5nMjBFcVlLYWowajBoR00xYWoyRTBBUmZneDFEOEE?oc=5": "2026-12-27",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxPbmNKU1hNRFVZYk9PVHo5S2tGVXRxTXEwbmM1cGxvemIxeWh3LURHR0ZKWFllcTVPbjZCREx1bl9LTklnd2VqN2VQcTRKMUhqY0NJSlBlTVJHV05MRDl6WFhPWjFrMWE2X0F1SWVIc2NBQXFrN3gtUGQ4QkJ0cHJZS0NfSWJCcHpFUUNheW9rLXNSUzlPdklaVy0xMTV1dw?oc=5": "2026-12-27"
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxPbmNKU1hNRFVZYk9PVHo5S2tGVXRxTXEwbmM1cGxvemIxeWh3LURHR0ZKWFllcTVPbjZCREx1bl9LTklnd2VqN2VQcTRKMUhqY0NJSlBlTVJHV05MRDl6WFhPWjFrMWE2X0F1SWVIc2NBQXFrN3gtUGQ4QkJ0cHJZS0NfSWJCcHpFUUNheW9rLXNSUzlPdklaVy0xMTV1dw?oc=5": "2026-12-27",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSUd4ZmZEQS1LMTFWaktOTVJWRk5pNnhySVlTRGc3bEZqbUZCOVA0SXlpMlBybW50RnV0SGtxdGdwbUVYeGZ3NC1MR1VuaHFtQ1d1dGZpc1UyMHVHOEViZG43UDNKdDF5MU1hMEJLc3lLemxhaWVtSnZyRXlxSlJYQ3I4RHRYRU5rb29Gd3VRSzBzYmhoYTZRZTV2eklfT0tnRWFucms4Z0paNkIycWQxYjZDQXBJbGJiSFIw?oc=5": "2026-12-27",
+  "https://news.google.com/rss/articles/CBMivgJBVV95cUxQT09oSzFkSUxrRF9DT25QSkoydTZkbHFYVWZpaW5GVlRJVVZQUlBscG9fUm1GSUE2bWhaeXBoYTNPWlRDaHlKQU9mT1ZNYVZFYmhxZDgxSjcwN2NSQno1dV91eDRNSWktdzZpQV9BOVgyUDljdWFxTk56eU5WaG4yR0RNdjIxbWdNTV9vQXhpQUV3OFVqN09aa3JSTi1xbTVHNW1iSF96ejl1NHgtckZxSVpKNldueXMxMjBOTFpOZ0c3V1hFdDY1Tzg2UUdCVGJLQWZERFVsd1ZpeDJNcGNZUGlUenhIalFvTks5aGVmMkxsbVF0UmNoWHo2cXVvMjBoWm52SmFvWWE3V0dpX3dKbXo1REd5TXVkWHNSZ0lOb3o4b0RtdDlwUFdPbi1CQ2c5SmlYeUxIX1BZM0pacnc?oc=5": "2026-12-27"
  }
 }
