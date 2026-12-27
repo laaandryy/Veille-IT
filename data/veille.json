@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T02:07:17Z",
+ "generated_at": "2026-12-27T02:37:29Z",
  "threats": {
   "posts": [
    {
@@ -844,7 +844,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24364,
-    "pushed": "2026-12-27T01:21:12Z",
+    "pushed": "2026-12-27T02:24:05Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1055,7 +1055,7 @@
    "category": "IA locale",
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
-    "stars": 5526,
+    "stars": 5527,
     "pushed": "2026-12-23T15:01:58Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
@@ -1271,6 +1271,12 @@
      "source": "Pasquale Pillitteri",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDdwb3Z5bmJFX25RZjc1bEpiLWVfT250RGl3Y0x2Q1VJX2pzYUxIR0JjbDZfbzVORkVxQm1qODlfc0tpQmJtNGNONll6WWhIbndzVzlQdFZHSU9DTEpvWmxNQXFyT0RzeEtra3Q2SEx4bE90Q3BfRjNuYTNjeEdWNDBVUDNLY2c?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -1476,7 +1482,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72519,
+    "stars": 72520,
     "pushed": "2026-12-27T00:29:22Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1729,6 +1735,15 @@
      "new": false
     },
     {
+     "title": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaF9hOG9qVEQ1V1N0eW8wU2pJdDhiWVJOcUxqZ2dZRkp5RTZvdXZhZ2VEb3RZOTZSZ1p3MHZiR24wY2w2U2kybE9BZ3RfWEpIMjhsQ0huUjVvNTFCRmoyVFZDQmNzeFNqT1ZTZjl5YkRVOWc1QmJOZnJIWUlmSmJSUllZc01qRWQ0OTY2U0kyQ0NjbkoxNXc?oc=5",
+     "date": "2026-12-24T19:12:11Z",
+     "source": "9to5Linux",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
      "url": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
      "date": "2026-12-23T18:20:00Z",
@@ -1774,15 +1789,6 @@
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
       }
      ],
-     "new": false
-    },
-    {
-     "title": "FritzOS 8.55 fixes critical Linux kernel vulnerability",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5",
-     "date": "2026-12-18T03:22:40Z",
-     "source": "KarloBag.eu",
-     "summary": "",
-     "lang": "en",
      "new": false
     },
     {
@@ -1842,7 +1848,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -3423,7 +3429,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24619,
+    "stars": 24621,
     "pushed": "2026-12-25T16:03:54Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3648,7 +3654,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5135,
+    "stars": 5136,
     "pushed": "2026-12-27T01:25:39Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3745,16 +3751,16 @@
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGlwb0hJN2lVWVZjX3c0OVFfaWJhZDNTN0hITkRxSGs4ZWtBVHpXaDJ6bjVUdTJTb3pTeERZNHZaRHBtczBaZEdhYThmZHduTjZZVHRtX0gxckQwOHFrN0dtYUNZRnpib2pGVjVudVhUNWdDZHNONlFHdVE4RWlZejNnWnVoR1JtbFBvQUZNX0JyczF3bkFxaV83ajdBRFFwRTFRdnRJd1BOdkJrV0ozX3FKanN2YURxMzdpcW0xNA?oc=5"
       },
       {
-       "source": "pro-gamer.fr",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rQTAtSUVoSDdLbWN6ay13dHltS1NKXzhmcGhrUm9CTE9hN3hNbVZZbFVpWk5aV29wNEl4bU1UWHJ3b1RkSHlLcXZpLURIc2dGS1dsY0V6X2ZldUxZbDBnOVNaM1ZLOTls?oc=5"
-      },
-      {
        "source": "Notebookcheck.fr",
        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3kybUNtX2tCMTVOM0RsX29GQTFmZ18zRHN2OWdTVTNHaG0xNjNfR2k2c2hFYmJUVDJZV2RoQ3BMRVltTXFZekllcjBNTTFWRTFvZnJmcS1OdzhHTi1oa3VXR1g4dHlaazFoSGFYUjhtZGRkcUpzVHE0MG16a0xiNjE3TmYxQy1XQnB4UWFFVDJfdlpIeUdFX2UtRXZNMjIwZ1BWSkcxTUpjcmE5eEF2RFhLaEhqMm9x?oc=5"
       },
       {
        "source": "Menow",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oY1JsdEcyaGFtb1IteVgyeEhxYjE3bUtKWldBU3hnYnUyMnV3azFhbXpSZm84M2pPbVpvejlnUFY1dVVTNENRdkFNaWd2ODBaWUtGUU13aWxZcWs2bVBFYW5lTVBqc1RjUzdYUFRwaG5jMkZhbUE?oc=5"
+      },
+      {
+       "source": "pro-gamer.fr",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rQTAtSUVoSDdLbWN6ay13dHltS1NKXzhmcGhrUm9CTE9hN3hNbVZZbFVpWk5aV29wNEl4bU1UWHJ3b1RkSHlLcXZpLURIc2dGS1dsY0V6X2ZldUxZbDBnOVNaM1ZLOTls?oc=5"
       }
      ],
      "new": false
