@@ -1,37 +1,7 @@
 {
- "generated_at": "2026-12-27T01:07:14Z",
+ "generated_at": "2026-12-27T01:37:24Z",
  "threats": {
   "posts": [
-   {
-    "title": "FIBONA GmbH",
-    "group": "payload",
-    "date": "2026-12-26T23:23:08Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/posts/d995f5aa-a86b-4c13-8868-af0b36691c98",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "RKM-Arens Anlagenbau GmbH + Uhlig Wel-Cor GmbH",
-    "group": "payload",
-    "date": "2026-12-26T23:23:07Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/posts/569bcae5-c371-4879-8538-651f1c30b4bf",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Lahntechnik GmbH",
-    "group": "payload",
-    "date": "2026-12-26T23:23:06Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/posts/37e69aca-3799-40a0-a4a3-70ca16037db8",
-    "france": false,
-    "source": "RansomLook"
-   },
    {
     "title": "LyondellBasell",
     "group": "whitearmor",
@@ -146,16 +116,6 @@
     "title": "MIA AGS",
     "group": "exodus",
     "date": "2026-12-26T22:33:32Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/exodus",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Poder Judicial de baja california",
-    "group": "exodus",
-    "date": "2026-12-26T22:33:31Z",
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/group/exodus",
@@ -301,49 +261,109 @@
     "url": "https://www.ransomlook.io/post/6ad7151e8443847ba64edeec/",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "ASCO",
+    "group": "vantacore",
+    "date": "2026-12-26T22:33:13Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/6aeb1d1d8443847ba64ee557/",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Dosher Memorial Hospital",
+    "group": "osiris2026",
+    "date": "2026-12-26T22:21:16Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/osiris2026",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Dosher Memorial Hospital",
+    "group": "osiris",
+    "date": "2026-12-26T21:17:12Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/RG9zaGVyIE1lbW9yaWFsIEhvc3BpdGFsQG9zaXJpcw==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Blue Cross Blue Shield of North Dakota",
+    "group": "Redwire",
+    "date": "2026-12-26T20:29:19Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "bcbsnd.com",
+    "url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ==",
+    "france": false,
+    "source": "ransomware.live"
    }
   ],
-  "week_total": 98,
-  "week_capped": false,
-  "sample": 98,
+  "week_total": 182,
+  "week_capped": true,
+  "sample": 182,
   "groups": [
    {
     "name": "safepay",
     "count": 19
    },
    {
+    "name": "qilin",
+    "count": 17
+   },
+   {
+    "name": "everest",
+    "count": 17
+   },
+   {
     "name": "exodus",
     "count": 13
    },
    {
-    "name": "qilin",
-    "count": 10
+    "name": "thegentlemen",
+    "count": 12
    },
    {
     "name": "gunra",
     "count": 10
    },
    {
+    "name": "lockbit5",
+    "count": 8
+   },
+   {
     "name": "vantacore",
     "count": 7
-   },
-   {
-    "name": "silentvault",
-    "count": 7
-   },
-   {
-    "name": "redwire",
-    "count": 5
-   },
-   {
-    "name": "team13",
-    "count": 4
    }
   ],
-  "france": [],
-  "france_sectors": [],
+  "france": [
+   {
+    "title": "Regard Caméra",
+    "group": "Vexy Ransomware",
+    "date": "2026-12-24T18:32:02Z",
+    "country": "FR",
+    "sector": "Other",
+    "domain": "fiffh.com",
+    "url": "https://www.ransomware.live/id/UmVnYXJkIENhbcOpcmFAVmV4eSBSYW5zb213YXJl",
+    "france": true,
+    "source": "ransomware.live"
+   }
+  ],
+  "france_sectors": [
+   [
+    "Other",
+    1
+   ]
+  ],
   "sources": [
-   "RansomLook"
+   "RansomLook",
+   "ransomware.live"
   ],
   "news": [
    {
@@ -824,7 +844,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24364,
-    "pushed": "2026-12-27T00:39:48Z",
+    "pushed": "2026-12-27T01:21:12Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1035,7 +1055,7 @@
    "category": "IA locale",
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
-    "stars": 5525,
+    "stars": 5526,
     "pushed": "2026-12-23T15:01:58Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
@@ -1182,7 +1202,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191526,
+    "stars": 191527,
     "pushed": "2026-12-26T23:37:52Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1709,6 +1729,15 @@
      "new": false
     },
     {
+     "title": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaF9hOG9qVEQ1V1N0eW8wU2pJdDhiWVJOcUxqZ2dZRkp5RTZvdXZhZ2VEb3RZOTZSZ1p3MHZiR24wY2w2U2kybE9BZ3RfWEpIMjhsQ0huUjVvNTFCRmoyVFZDQmNzeFNqT1ZTZjl5YkRVOWc1QmJOZnJIWUlmSmJSUllZc01qRWQ0OTY2U0kyQ0NjbkoxNXc?oc=5",
+     "date": "2026-12-24T19:12:11Z",
+     "source": "9to5Linux",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
      "url": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
      "date": "2026-12-23T18:20:00Z",
@@ -1752,29 +1781,6 @@
       {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "Google Finds New Way to Trigger Critical Linux Kernel Vulnerability",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xU3RXdnRtRGtoaWxDV0lES2JvOUZCQ0tFM3FlUXJadVpBd3g2b2Z4TEFWeF96aU5Mb2ZkcFZ2QXN6eGxvWFNTR1JPd3Y5bVNFRjBlN191N1RrV1FpVmZfUWgwSE1CRlRtWkFTdEt3ZGVKUG8?oc=5",
-     "date": "2026-12-19T14:22:50Z",
-     "source": "The 420.in",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZjJJd3Y3dzhKYmRrTExjSll6YlVwMXNYdmZaM2ZPSUh0cEtxYnJwOW9leVVuVW5LbHd2cWw3LVdkVGZWSTJpVi01VGRSX3VHbWtUYU5wbWtLQWpnbzlyVTRwcUdlSERxS3BfaVRBUEhDcDZGYXk2U1U2MF9Ub0s3Ull6REJZU0JSTG9WQW8yMzZybG5HNmlmelVDTF9Va0VoN3pXRDFvc2diZGRkYUVLYWtpeTJ4cWVBZkszWXBTUQ?oc=5"
-      },
-      {
-       "source": "Crypto Briefing",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCalFtT2dVWFVZTG9NM19hYzhRM1F3RDdkOXVzTXpCMjZVelV1VktmTDNtRy1zQjVVZzRZdXRIZS1aYlNQR2dEMjdxNy1ZemYzQmRubm4wS3RhbVlwZ3JGX2dFSTQxcnNNU1lNUWhIOUVlMVF3NHUtdA?oc=5"
-      },
-      {
-       "source": "The Hacker News",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TbTQ3NEpVVjMzQ19VTHBiYXp6U19kZ0pQNWdJRm5hMTdocmdoY0xvUHF1VF90SWptRS03N3c1SVdfenVEQkMydkRSRHZOaXJUN3BMUjctcS00ZUczSTZiQ0JZUVU2YlF5RXpsX29maWMtcW5tdk5jTTNR?oc=5"
       }
      ],
      "new": false
@@ -1836,7 +1842,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -3113,7 +3119,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41732,
+    "stars": 41736,
     "pushed": "2026-12-26T21:15:34Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3417,7 +3423,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24618,
+    "stars": 24619,
     "pushed": "2026-12-25T16:03:54Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3451,21 +3457,27 @@
      "new": false
     },
     {
+     "title": "Brave Now Gives You 20 Free Email Aliases to Stop Sites Linking Your Accounts Together",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01WWxBZG5nRGRqT3ZsV0RrVUVMR21JVXdIUm9YbFhUdkJPSlJ4X0lneUVKSXpseXZqUDI4T1BGSzNHbEFnN1ZYcTJpQUw3dEFuVVV5X3VGMkpFbnA0SjFpc2x6V0Fic01pcU5aQUkwZVp0bUdxM3Bvdzkwbw?oc=5",
+     "date": "2026-12-07T08:00:00Z",
+     "source": "Reclaim The Net",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Brave",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Navigateur Brave : avis, fonctions, prix et limites",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUk4wM1pYRUwtUk1mazNNaTMxeVlpejdQMUJHNnRhcTljWWdsX2xOMnR1UzVqOVlvU3hFdllpYUVOS2Q3NHg4enhtY3ZiVDhBUWwyQVAzdm4zNUhUMzVOVTBvSzgzc3lsTUdTWEV0bGQ?oc=5",
      "date": "2026-12-03T08:00:00Z",
      "source": "LEPTIDIGITAL",
      "summary": "",
      "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Brave now gives you 20 free email aliases",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "Brave",
-     "summary": "",
-     "lang": "en",
      "new": false
     },
     {
@@ -3508,7 +3520,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7974,
-    "pushed": "2026-12-26T23:48:47Z",
+    "pushed": "2026-12-27T01:14:45Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3637,7 +3649,7 @@
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
     "stars": 5135,
-    "pushed": "2026-12-27T00:42:24Z",
+    "pushed": "2026-12-27T01:25:39Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
