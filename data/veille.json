@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-27T00:37:15Z",
+ "generated_at": "2026-12-27T01:07:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "FIBONA GmbH",
+    "group": "payload",
+    "date": "2026-12-26T23:23:08Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/posts/d995f5aa-a86b-4c13-8868-af0b36691c98",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "RKM-Arens Anlagenbau GmbH + Uhlig Wel-Cor GmbH",
+    "group": "payload",
+    "date": "2026-12-26T23:23:07Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/posts/569bcae5-c371-4879-8538-651f1c30b4bf",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Lahntechnik GmbH",
+    "group": "payload",
+    "date": "2026-12-26T23:23:06Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/posts/37e69aca-3799-40a0-a4a3-70ca16037db8",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "LyondellBasell",
     "group": "whitearmor",
@@ -116,6 +146,16 @@
     "title": "MIA AGS",
     "group": "exodus",
     "date": "2026-12-26T22:33:32Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/exodus",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Poder Judicial de baja california",
+    "group": "exodus",
+    "date": "2026-12-26T22:33:31Z",
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/group/exodus",
@@ -261,109 +301,49 @@
     "url": "https://www.ransomlook.io/post/6ad7151e8443847ba64edeec/",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "ASCO",
-    "group": "vantacore",
-    "date": "2026-12-26T22:33:13Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/post/6aeb1d1d8443847ba64ee557/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Dosher Memorial Hospital",
-    "group": "osiris2026",
-    "date": "2026-12-26T22:21:16Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/osiris2026",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Blue Cross Blue Shield of North Dakota",
-    "group": "Redwire",
-    "date": "2026-12-26T20:29:19Z",
-    "country": "US",
-    "sector": "Healthcare",
-    "domain": "bcbsnd.com",
-    "url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Eating Recovery Center",
-    "group": "Redwire",
-    "date": "2026-12-26T20:28:43Z",
-    "country": "US",
-    "sector": "Healthcare",
-    "domain": "eatingrecovery.com",
-    "url": "https://www.ransomware.live/id/RWF0aW5nIFJlY292ZXJ5IENlbnRlckBSZWR3aXJl",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 182,
-  "week_capped": true,
-  "sample": 182,
+  "week_total": 98,
+  "week_capped": false,
+  "sample": 98,
   "groups": [
    {
     "name": "safepay",
     "count": 19
    },
    {
-    "name": "qilin",
-    "count": 17
-   },
-   {
-    "name": "everest",
-    "count": 17
-   },
-   {
     "name": "exodus",
     "count": 13
    },
    {
-    "name": "thegentlemen",
-    "count": 12
+    "name": "qilin",
+    "count": 10
    },
    {
     "name": "gunra",
     "count": 10
    },
    {
-    "name": "lockbit5",
-    "count": 8
-   },
-   {
     "name": "vantacore",
     "count": 7
-   }
-  ],
-  "france": [
+   },
    {
-    "title": "Regard Caméra",
-    "group": "Vexy Ransomware",
-    "date": "2026-12-24T18:32:02Z",
-    "country": "FR",
-    "sector": "Other",
-    "domain": "fiffh.com",
-    "url": "https://www.ransomware.live/id/UmVnYXJkIENhbcOpcmFAVmV4eSBSYW5zb213YXJl",
-    "france": true,
-    "source": "ransomware.live"
+    "name": "silentvault",
+    "count": 7
+   },
+   {
+    "name": "redwire",
+    "count": 5
+   },
+   {
+    "name": "team13",
+    "count": 4
    }
   ],
-  "france_sectors": [
-   [
-    "Other",
-    1
-   ]
-  ],
+  "france": [],
+  "france_sectors": [],
   "sources": [
-   "RansomLook",
-   "ransomware.live"
+   "RansomLook"
   ],
   "news": [
    {
@@ -844,7 +824,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24364,
-    "pushed": "2026-12-27T00:14:11Z",
+    "pushed": "2026-12-27T00:39:48Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1202,7 +1182,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191524,
+    "stars": 191526,
     "pushed": "2026-12-26T23:37:52Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1333,7 +1313,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157535,
+    "stars": 157536,
     "pushed": "2026-12-27T00:23:53Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1476,7 +1456,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72520,
+    "stars": 72519,
     "pushed": "2026-12-27T00:29:22Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -3054,7 +3034,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47400,
+    "stars": 47401,
     "pushed": "2026-12-26T04:34:58Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3133,7 +3113,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41731,
+    "stars": 41732,
     "pushed": "2026-12-26T21:15:34Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3657,7 +3637,7 @@
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
     "stars": 5135,
-    "pushed": "2026-12-26T13:10:01Z",
+    "pushed": "2026-12-27T00:42:24Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
