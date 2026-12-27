@@ -1,7 +1,29 @@
 {
- "generated_at": "2026-12-27T05:37:16Z",
+ "generated_at": "2026-12-27T06:07:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "Dentons Sirote",
+    "group": "RX00RX",
+    "date": "2026-12-27T01:50:13Z",
+    "country": "US",
+    "sector": "Professional Services",
+    "domain": "www.sirote.com",
+    "url": "https://www.ransomware.live/id/RGVudG9ucyBTaXJvdGVAUlgwMFJY",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "굿닥",
+    "group": "EXFS",
+    "date": "2026-12-27T01:40:46Z",
+    "country": "KR",
+    "sector": "Healthcare",
+    "domain": "www.goodoc.co.kr",
+    "url": "https://www.ransomware.live/id/6rW/64ulQEVYRlM=",
+    "france": false,
+    "source": "ransomware.live"
+   },
    {
     "title": "ORIX Asia Capital Limited",
     "group": "Team13",
@@ -187,16 +209,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "DENTONS/SIROTE",
-    "group": "rx00rx",
-    "date": "2026-12-26T22:33:23Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/rx00rx",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "굿닥",
     "group": "exfs team",
     "date": "2026-12-26T22:33:22Z",
@@ -296,22 +308,11 @@
     "url": "https://www.ransomware.live/id/RG9zaGVyIE1lbW9yaWFsIEhvc3BpdGFsQG9zaXJpcw==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Blue Cross Blue Shield of North Dakota",
-    "group": "Redwire",
-    "date": "2026-12-26T20:29:19Z",
-    "country": "US",
-    "sector": "Healthcare",
-    "domain": "bcbsnd.com",
-    "url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 178,
+  "week_total": 175,
   "week_capped": true,
-  "sample": 178,
+  "sample": 175,
   "groups": [
    {
     "name": "safepay",
@@ -323,7 +324,7 @@
    },
    {
     "name": "everest",
-    "count": 17
+    "count": 14
    },
    {
     "name": "exodus",
@@ -733,31 +734,18 @@
    "releases": [],
    "news": [
     {
-     "title": "Meccha Chameleon a été le nouveau jeu le plus joué par les utilisateurs Discord en 2026",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMzF2Si1ZYno5SmpvbXkyV3BzZ0xaSEFBMm1nMHo5ZmZMN2ZTSF9ObDE5RHpVSFNmRGVNQUxFNWh5Snk5aldZeEcyUTNpWjh2blhiWTN5dTRlVWRmaFo1QnI0NWpJcEI4NVFTcTlIOGFrMWNPYXJGRFo0bTlsWTU5V0xiX2tRNkpZYmRWaW5FOTIxTk1sSHdLVHRkTkM4X0p6UzZvYTlPOEZPYzV5Mi03TUl6Y2V5ZnYxekc4ZGtUVE9jRTR2XzRNd2wtVy1PLURwNEVR?oc=5",
-     "date": "2026-12-22T00:10:00Z",
-     "source": "Instant Gaming News",
+     "title": "Utiliser les spoilers, timestamps et serveurs Discord sur PC",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5",
+     "date": "2026-12-20T10:29:09Z",
+     "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
      "also": [
       {
        "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGhtdW5LTk5vT216NzFvYmRWQ3FoZkp2WTdQdXc5NUtxN2t4bE9HNHlZRDExNUhmZ3phMTBORXJLaG1WTklVc2cxXzJ4WDhqWTVlMk5Cb25TeDUtQmpGVGVZOVRkV094QXdiWjF6QmpDdklQVm9YQWswNlI3LUh3RzdmRQ?oc=5"
       }
      ],
-     "new": false
-    },
-    {
-     "title": "Réparer Discord qui ne se lance pas ou ne détecte pas le micro",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CVllsLUNqOVhHYmZ5UWpoa0hFVmhjNzNZWlVEcmt0ZHVabUJiOTFfbnhNR212N3ItaEplLWdYckFCenlscXY4WnZLLVZPa1lFOWxVUnRxMnFSdVJZYzNfa0ZicUxtV2c1eWVWU0hxNnFtWjdxTUloYlpISQ?oc=5",
-     "date": "2026-12-20T09:49:09Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
      "new": false
     },
     {
@@ -792,6 +780,15 @@
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYkw1Z2FaNzhlOVRMMG5vNFN0WDFKNTJIeEJXMUVsWkE5Ui1CSTJFV1lWM3JEaU8tRG9wM1ZFcHRydkVCSnFEeERCLUZET1ZWSDZONm95RW5rSV9MamJPSEk3eUpiSHY3UVNfTFNfaktiS3dQSHlXNlRB?oc=5",
      "date": "2026-12-08T08:00:00Z",
      "source": "Always For Keyboard",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Sondage Discord : comment en faire un sur PC et mobile",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3V0MwLU1xa2R3c09VRE1YLXBud1lMVEw0ZEw2aC1aRGpaTVNGakJQVU9JaHZFejkwelRCLVVZQ3ZyRW1iMHBzOGU2ek9qQkktUERVYmpvTmZZMHc3UWlGLXM0Tk1kN3pXZ2RieVMzODJUQVdtNG9pSFR6clo?oc=5",
+     "date": "2026-12-06T08:00:00Z",
+     "source": "LEPTIDIGITAL",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -1210,8 +1207,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191546,
-    "pushed": "2026-12-27T05:26:46Z",
+    "stars": 191548,
+    "pushed": "2026-12-27T06:06:44Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1737,15 +1734,6 @@
      "new": false
     },
     {
-     "title": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaF9hOG9qVEQ1V1N0eW8wU2pJdDhiWVJOcUxqZ2dZRkp5RTZvdXZhZ2VEb3RZOTZSZ1p3MHZiR24wY2w2U2kybE9BZ3RfWEpIMjhsQ0huUjVvNTFCRmoyVFZDQmNzeFNqT1ZTZjl5YkRVOWc1QmJOZnJIWUlmSmJSUllZc01qRWQ0OTY2U0kyQ0NjbkoxNXc?oc=5",
-     "date": "2026-12-24T19:12:11Z",
-     "source": "9to5Linux",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
      "url": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
      "date": "2026-12-23T18:20:00Z",
@@ -1791,6 +1779,15 @@
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
       }
      ],
+     "new": false
+    },
+    {
+     "title": "FritzOS 8.55 fixes critical Linux kernel vulnerability",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5",
+     "date": "2026-12-18T03:22:40Z",
+     "source": "KarloBag.eu",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -1850,7 +1847,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -3148,7 +3145,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41743,
+    "stars": 41744,
     "pushed": "2026-12-26T21:15:34Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3242,7 +3239,7 @@
      "new": false
     }
    ],
-   "news_count": 20,
+   "news_count": 19,
    "links": [
     {
      "label": "Site officiel",
@@ -3452,7 +3449,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24624,
+    "stars": 24625,
     "pushed": "2026-12-25T16:03:54Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3467,6 +3464,15 @@
     }
    ],
    "news": [
+    {
+     "title": "YouTube video not playing in the background? Adjust this setting in the Brave browser",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0JveXVJNjlNUVo2YVBrOENpT1RPcGRnVHU3RUFuVnJpejA4aUN5WVJZY3JhOGZFaHhiLVJYVG1jQlM3MG1Db29id2pKTXMyblJOTmk0VWNqVFJYeWFLT0pGZ0JUUW9JRUZEX0lzTHVMQ1puMHBkSHJ2RU1UVUVMbkc1OEdJYjR6V01BamJRTGJ4TlVzVlAwYXgyZkd2d3BPT2NZQnZB?oc=5",
+     "date": "2026-12-20T00:20:21Z",
+     "source": "TechPana",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
     {
      "title": "From chat to plan: Introducing Boards in Ask Brave",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wc2MxSGd1MWVNV2xYbnBtTnR0ZllOeVRzNjVnNllFV25RX1ZTcVgwdnVhTndVTmdsaFIxU2hScG5OS3c4MXVEblJFRVk4ay1VLWc?oc=5",
@@ -3513,7 +3519,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3524,7 +3530,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3953,8 +3959,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 95,
-  "new": 0,
+  "news": 96,
+  "new": 1,
   "releases_week": 7
  },
  "history": {
@@ -5117,6 +5123,7 @@
   "https://korben.info/tailscale-windows-98-hack-week.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-26",
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQblRnX0hUaWNzS09OUWZZbUlUNGxCSjJfSWZ5TVJYc1RacTl6YVFLeENGcHNjVjhGV1VaRktya2VZZlVZei04VzNmVG9GUEdneDYxYW53a053SE1BMHVaTHB5bmwtYUQtVU1HOW5wV005TjVhdGJHbnlHdE5aelV6RDRmTEpsWkhad3k2TkJEckUwcDBCWlIw?oc=5": "2026-12-26",
   "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/": "2026-12-26",
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbURhdmtjckwyM0hzVHhHOVpkWEJndWV1bmRtZnNfOHk3dXlKME9HQmpueG9JdDliejZsc0ZzS1B1dEN0eWp4eVl5VGZRNG0xTklqOHU0TU0yYVZ2dW5abERLVXBHeDNiZnVQTzVuTUs1Z05NNEdzelh1aXN1MHlFcEkzQ3lIWmFTTGl5bFVaaURGeUlmWUdTTG5kYVNzeDdvTHB2ZmtmeTJyczZucE10ckZLUnB6RE5Y?oc=5": "2026-12-26"
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbURhdmtjckwyM0hzVHhHOVpkWEJndWV1bmRtZnNfOHk3dXlKME9HQmpueG9JdDliejZsc0ZzS1B1dEN0eWp4eVl5VGZRNG0xTklqOHU0TU0yYVZ2dW5abERLVXBHeDNiZnVQTzVuTUs1Z05NNEdzelh1aXN1MHlFcEkzQ3lIWmFTTGl5bFVaaURGeUlmWUdTTG5kYVNzeDdvTHB2ZmtmeTJyczZucE10ckZLUnB6RE5Y?oc=5": "2026-12-26",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0JveXVJNjlNUVo2YVBrOENpT1RPcGRnVHU3RUFuVnJpejA4aUN5WVJZY3JhOGZFaHhiLVJYVG1jQlM3MG1Db29id2pKTXMyblJOTmk0VWNqVFJYeWFLT0pGZ0JUUW9JRUZEX0lzTHVMQ1puMHBkSHJ2RU1UVUVMbkc1OEdJYjR6V01BamJRTGJ4TlVzVlAwYXgyZkd2d3BPT2NZQnZB?oc=5": "2026-12-27"
  }
 }
