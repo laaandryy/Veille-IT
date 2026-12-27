@@ -1,7 +1,18 @@
 {
- "generated_at": "2026-12-27T09:07:13Z",
+ "generated_at": "2026-12-27T09:37:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "T** G****",
+    "group": "Paradox",
+    "date": "2026-12-27T04:56:32Z",
+    "country": null,
+    "sector": "Not Found",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/VCoqIEcqKioqQFBhcmFkb3g=",
+    "france": false,
+    "source": "ransomware.live"
+   },
    {
     "title": "Dentons Sirote",
     "group": "RX00RX",
@@ -297,17 +308,6 @@
     "url": "https://www.ransomlook.io/group/osiris2026",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Dosher Memorial Hospital",
-    "group": "osiris",
-    "date": "2026-12-26T21:17:12Z",
-    "country": "US",
-    "sector": "Healthcare",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/RG9zaGVyIE1lbW9yaWFsIEhvc3BpdGFsQG9zaXJpcw==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 175,
@@ -323,11 +323,11 @@
     "count": 17
    },
    {
-    "name": "everest",
-    "count": 14
+    "name": "exodus",
+    "count": 13
    },
    {
-    "name": "exodus",
+    "name": "everest",
     "count": 13
    },
    {
@@ -848,8 +848,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24366,
-    "pushed": "2026-12-27T08:22:18Z",
+    "stars": 24365,
+    "pushed": "2026-12-27T09:21:02Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1192,7 +1192,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191561,
+    "stars": 191564,
     "pushed": "2026-12-27T07:53:05Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1323,7 +1323,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157539,
+    "stars": 157540,
     "pushed": "2026-12-27T00:23:53Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1466,7 +1466,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72520,
+    "stars": 72521,
     "pushed": "2026-12-27T00:29:22Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1850,7 +1850,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 24,
    "links": [
     {
      "label": "Site officiel",
@@ -3143,7 +3143,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41751,
+    "stars": 41752,
     "pushed": "2026-12-26T21:15:34Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
