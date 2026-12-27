@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:37:14Z",
+ "generated_at": "2026-12-27T17:07:15Z",
  "threats": {
   "posts": [
    {
@@ -1529,6 +1529,16 @@
    ],
    "news": [
     {
+     "title": "Distrobox - Toutes les distros Linux dans votre terminal",
+     "url": "https://korben.info/distrobox-linux-dans-terminal-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+     "date": "2026-12-26T08:25:18Z",
+     "source": "Korben",
+     "summary": "Distrobox 2.0, réécrit en Go, lance Fedora, Alpine, openSUSE ou Rocky Linux dans un conteneur Podman ou Docker, directement depuis votre terminal Linux.",
+     "reference": true,
+     "ref_kind": "it",
+     "new": false
+    },
+    {
      "title": "Adminer, faille critique dès la page de connexion et Docker reste en 6.3.2",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5",
      "date": "2026-12-25T19:04:42Z",
@@ -2189,6 +2199,15 @@
    ],
    "news": [
     {
+     "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
+     "date": "2026-12-24T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Alpine 3.25.1 released",
      "url": "https://alpinelinux.org/posts/alpine-3.25.1-released/",
      "date": "2026-12-15T00:00:00Z",
@@ -2235,7 +2254,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2875,7 +2894,7 @@
     {
      "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
-     "date": "2026-12-15T08:00:00Z",
+     "date": "2026-12-15T14:03:14Z",
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
@@ -3091,7 +3110,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47420,
+    "stars": 47422,
     "pushed": "2026-12-27T04:29:38Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3171,7 +3190,7 @@
    "repo": "tailscale/tailscale",
    "repo_meta": {
     "stars": 41783,
-    "pushed": "2026-12-26T21:15:34Z",
+    "pushed": "2026-12-27T16:41:39Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
    },
@@ -3474,7 +3493,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24626,
+    "stars": 24625,
     "pushed": "2026-12-25T16:03:54Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3533,18 +3552,9 @@
      "summary": "",
      "lang": "en",
      "new": false
-    },
-    {
-     "title": "Brave’s debit card waitlist tops 320,000 sign-ups",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMFJ1emRaeDVudXZHMzM4LWRIb0pTeDVCRGtXdVBrS0NJRE5pNllpRk1lZXVqWEpES1l1Z0dtc2k5S0JDODRmSk9jYUtvVmJSVzFjWkVVYWdhZw?oc=5",
-     "date": "2026-12-02T08:00:00Z",
-     "source": "Cryptonews.net",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3796,6 +3806,10 @@
      "lang": "fr",
      "also": [
       {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGlwb0hJN2lVWVZjX3c0OVFfaWJhZDNTN0hITkRxSGs4ZWtBVHpXaDJ6bjVUdTJTb3pTeERZNHZaRHBtczBaZEdhYThmZHduTjZZVHRtX0gxckQwOHFrN0dtYUNZRnpib2pGVjVudVhUNWdDZHNONlFHdVE4RWlZejNnWnVoR1JtbFBvQUZNX0JyczF3bkFxaV83ajdBRFFwRTFRdnRJd1BOdkJrV0ozX3FKanN2YURxMzdpcW0xNA?oc=5"
+      },
+      {
        "source": "pro-gamer.fr",
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rQTAtSUVoSDdLbWN6ay13dHltS1NKXzhmcGhrUm9CTE9hN3hNbVZZbFVpWk5aV29wNEl4bU1UWHJ3b1RkSHlLcXZpLURIc2dGS1dsY0V6X2ZldUxZbDBnOVNaM1ZLOTls?oc=5"
       },
@@ -3977,7 +3991,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 95,
+  "news": 96,
   "new": 4,
   "releases_week": 6
  },
