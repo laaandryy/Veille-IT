@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T06:07:14Z",
+ "generated_at": "2026-12-27T06:37:11Z",
  "threats": {
   "posts": [
    {
@@ -372,6 +372,15 @@
   ],
   "news": [
    {
+    "title": "La Poste Mobile : les données de ses clients compromises après une cyberattaque",
+    "url": "https://www.cyberattaque.org/la-poste-mobile-les-donnees-de-ses-clients-compromises-apres-une-cyberattaque/",
+    "date": "2026-12-27T06:28:20Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les conséquences de la cyberattaque visant l’éditeur français de logiciels logistiques Infflux continuent de se préciser. Après Linvosges,... L’article La Poste Mobile : les données de ses clients compromises après une…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Sowell : des clients ciblés par des escrocs après une cyberattaque",
     "url": "https://www.cyberattaque.org/sowell-des-clients-cibles-par-des-escrocs-apres-une-cyberattaque/",
     "date": "2026-12-26T22:06:09Z",
@@ -494,15 +503,6 @@
     "date": "2026-12-25T07:12:49Z",
     "source": "Cyberattaque.org",
     "summary": "Suez, géant français de la gestion de l’eau, de l’assainissement et des déchets, confirme avoir été victime d’une... L’article Cyberattaque de Suez : les services en ligne paralysés dans de nombreuses villes est apparu…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Les Contamines-Montjoie : les données des skieurs menacées par une cyberattaque",
-    "url": "https://www.cyberattaque.org/les-contamines-montjoie-les-donnees-des-skieurs-menacees-par-une-cyberattaque/",
-    "date": "2026-12-25T07:01:41Z",
-    "source": "Cyberattaque.org",
-    "summary": "La liste des stations de ski touchées par la cyberattaque contre e-Liberty continue de s’allonger. En pleines vacances... L’article Les Contamines-Montjoie : les données des skieurs menacées par une cyberattaque est…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -849,7 +849,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24364,
-    "pushed": "2026-12-27T05:21:20Z",
+    "pushed": "2026-12-27T06:27:36Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1208,7 +1208,7 @@
    "repo": "ollama/ollama",
    "repo_meta": {
     "stars": 191548,
-    "pushed": "2026-12-27T06:06:44Z",
+    "pushed": "2026-12-27T06:33:28Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1723,6 +1723,10 @@
      "lang": "en",
      "also": [
       {
+       "source": "igor´sLAB",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUGxUODRPc056TVdIc2twcjF4SVhJVFk3MkZmUjlTVjZsT056d2FtdzlwM1Nfa0tqbFdKX3VWd25EWEsyUFA2OThyZ01WRDZSUllqNFlKRm16ZmdKa21sdEp4UmVXUmpTdFlzSFpqdHp2Z29zZVAtUmVMdFp4cmdoYVJpVTlncEhwYVhocXpnOEVRbVlUdUwtUTNaVksyN1VpUEJ3X3Q4V3lXeEU5?oc=5"
+      },
+      {
        "source": "news.lavx.hu",
        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNblNRRGRONTRzbFVqQTZXWWRSTnlDdUM5dUpPcmdVVUNQaDZrcldwX1pQTkhJN3hWazZWYzk3cENRalgwRmlEVGxCS2o4QWV2MFdLQVdveDBDbk1DbkhKWHNLemJXdkFIY3lEWjdXeXZ2a3Y4aWYwcWtod1FCejBNakRpS19KekRQbnM0REZVSncxbXZJYTQwSTg4M3FIWmxPbXBhMHAyblZDZjRDekg2RGZCSm5vQkd0WGJla3BsdnE2a1N3eUxvRDNZc3F5czAzMXNWdjFUN2poei1jeVlRTWxJVTdPRVJzenhSU0hEV0ZJZw?oc=5"
       },
@@ -1782,12 +1786,26 @@
      "new": false
     },
     {
-     "title": "FritzOS 8.55 fixes critical Linux kernel vulnerability",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazA0WDA2M2QybkliOGc0VjB4ekh2bWdJbUI5OGpVdkpiSHhRZWF0amhFUWJqQnJlbjRpc1JqUm8tRGJ3Mm5kbjFMOE5GVmdpalA0aXJBcF9hZlR2MVRmSWpiY1hxQWtTZWN6YmVnYm5WV0dBRDZNWWdLUC14SE1ualVLZGVISUstSkF6dVVKMHUtX1ZDUUluaE9FYVVCWkNFd2pfYzJNRFR6dWdkZjJWODl2bUhUV3E4ZTY5Umdn?oc=5",
-     "date": "2026-12-18T03:22:40Z",
-     "source": "KarloBag.eu",
+     "title": "Google Finds New Way to Trigger Critical Linux Kernel Vulnerability",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xU3RXdnRtRGtoaWxDV0lES2JvOUZCQ0tFM3FlUXJadVpBd3g2b2Z4TEFWeF96aU5Mb2ZkcFZ2QXN6eGxvWFNTR1JPd3Y5bVNFRjBlN191N1RrV1FpVmZfUWgwSE1CRlRtWkFTdEt3ZGVKUG8?oc=5",
+     "date": "2026-12-19T14:22:50Z",
+     "source": "The 420.in",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZjJJd3Y3dzhKYmRrTExjSll6YlVwMXNYdmZaM2ZPSUh0cEtxYnJwOW9leVVuVW5LbHd2cWw3LVdkVGZWSTJpVi01VGRSX3VHbWtUYU5wbWtLQWpnbzlyVTRwcUdlSERxS3BfaVRBUEhDcDZGYXk2U1U2MF9Ub0s3Ull6REJZU0JSTG9WQW8yMzZybG5HNmlmelVDTF9Va0VoN3pXRDFvc2diZGRkYUVLYWtpeTJ4cWVBZkszWXBTUQ?oc=5"
+      },
+      {
+       "source": "Crypto Briefing",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCalFtT2dVWFVZTG9NM19hYzhRM1F3RDdkOXVzTXpCMjZVelV1VktmTDNtRy1zQjVVZzRZdXRIZS1aYlNQR2dEMjdxNy1ZemYzQmRubm4wS3RhbVlwZ3JGX2dFSTQxcnNNU1lNUWhIOUVlMVF3NHUtdA?oc=5"
+      },
+      {
+       "source": "The Hacker News",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TbTQ3NEpVVjMzQ19VTHBiYXp6U19kZ0pQNWdJRm5hMTdocmdoY0xvUHF1VF90SWptRS03N3c1SVdfenVEQkMydkRSRHZOaXJUN3BMUjctcS00ZUczSTZiQ0JZUVU2YlF5RXpsX29maWMtcW5tdk5jTTNR?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -3145,7 +3163,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41744,
+    "stars": 41747,
     "pushed": "2026-12-26T21:15:34Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3508,18 +3526,9 @@
      "summary": "",
      "lang": "en",
      "new": false
-    },
-    {
-     "title": "Brave’s debit card waitlist tops 320,000 sign-ups",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMFJ1emRaeDVudXZHMzM4LWRIb0pTeDVCRGtXdVBrS0NJRE5pNllpRk1lZXVqWEpES1l1Z0dtc2k5S0JDODRmSk9jYUtvVmJSVzFjWkVVYWdhZw?oc=5",
-     "date": "2026-12-02T08:00:00Z",
-     "source": "Cryptonews.net",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3839,30 +3848,18 @@
        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTVydml0UUFfVkYyVnk1Sk9raFZmZVZ1MkdXNlFXOFl2UFB2aHVvaVJXWFFPVi1YMml6UnZIdmZpbHFDVWVqZUlUY2hEc0p2YUVRaHhEWDRzT3dwblVaLWZFSU5UbF93X0V4NGxvUVlpUFFGWGIxbWRyNGVGUmpNWWRR?oc=5"
       },
       {
-       "source": "Martin Cid Magazine",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0JCNmpIS2dmWFVYMjVtaFhWdGMtcldfWm1JYjgySl9hWmlpeTU0NVRUYXVSZDN3U0w1cmpOcl9PZ2NwRjVSWUNxNV9Ib3dlb29NbzNMbktIYVBqdlZkN21Kdi1hNmlDOGZBRUM2dkJKVlZ4M3pYRUV2azYyYUFHWFNlQXNtcmYtNktWc25YeFQtUFJHdFpmajFmeDV5NDlyVlpqZ1laM1JYdzZLaTNUQWxR?oc=5"
-      },
-      {
-       "source": "GameLuster",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CdVZDdEJoaWtBUDdsXzI0ZXRyTGJqNHF0eUdmb1kwNlZuYXJxRE1hX3ZkaUV0QnFveEwzNzhQanF6ZV92dHQ2SkJNWEIwWUpVdzdNYU9xU1FCQUdnYV9DWTVvZG9uQ1cyLWx2TDBtTUJZZEVhSjdTZFBB?oc=5"
-      },
-      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlLekNBb0ZGMmFwSlYyUy1yRElZM1NPQ2U0UFVmQ3FUaFR2b3hGMHZabHpQaXJ1cXIzYmRJZUJlRkh4RzFuTE5FQktEcjFvZjhKOExfbUQ3eHc2d1NLbENLZFgwa3o3TVhNQ05Fa01NTW9CUl9jV3FjMG1JZlhjQUYzcw?oc=5"
       },
       {
        "source": "Notebookcheck.fr",
        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNUhOX0ZCNTdhSzF4clpxMFVkRWo5Ul9yenZpN1hCei1udk9LWlJfOG9OLXZyOFZmclE4TWJZQ0V5T3hoWVM3S3ZuaVJteEg5QVJqc0tpc0NodWFodnpMVm02MVRSbEJac1hOellvaGNkdG1aUlgzcWhfYXNPSWNzWDN2Nm9jTTJaZ3M3YTNScHRjVWd0YkRlLW9UT21fZTIzUkxrVzIwaU9sVVlEWld3VWpmc2NhelNtTXk1MVo1QUJFR19uYVVfUXFfN0V3ZE9rQVVEbGliNnp0YlZ0UnBnVWhEVFNIZ0tNSUZTenVwc1N5Rklndml4bjZKS09xOG8?oc=5"
-      },
-      {
-       "source": "jeu.video",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NeENXN3NCZ2lTcTVqUEVGRzFpMkl1MUV1S25LeGY0Wnc0T3pwN0pPRDljcDQ0UFZwNmR6OUxEYWJCdm9EMk1Rc0kzVVg0TE1OYTBxejBaMUZUSVpPbWtIRkdRSQ?oc=5"
       }
      ],
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -3959,7 +3956,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 23,
-  "news": 96,
+  "news": 95,
   "new": 1,
   "releases_week": 7
  },
