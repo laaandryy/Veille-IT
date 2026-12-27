@@ -1,7 +1,51 @@
 {
- "generated_at": "2026-12-27T05:07:20Z",
+ "generated_at": "2026-12-27T05:37:16Z",
  "threats": {
   "posts": [
+   {
+    "title": "ORIX Asia Capital Limited",
+    "group": "Team13",
+    "date": "2026-12-27T01:14:53Z",
+    "country": "HK",
+    "sector": "Financial Services",
+    "domain": "orixasiacapital.com.hk",
+    "url": "https://www.ransomware.live/id/T1JJWCBBc2lhIENhcGl0YWwgTGltaXRlZEBUZWFtMTM=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Shanghai EZI Information System",
+    "group": "Team13",
+    "date": "2026-12-27T01:14:16Z",
+    "country": "CN",
+    "sector": "Technology",
+    "domain": "ezisys.com",
+    "url": "https://www.ransomware.live/id/U2hhbmdoYWkgRVpJIEluZm9ybWF0aW9uIFN5c3RlbUBUZWFtMTM=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "HBN",
+    "group": "Team13",
+    "date": "2026-12-27T01:13:38Z",
+    "country": "CN",
+    "sector": "Retail & E-Commerce",
+    "domain": "hbn.cn",
+    "url": "https://www.ransomware.live/id/SEJOQFRlYW0xMw==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "ChemPartner",
+    "group": "Team13",
+    "date": "2026-12-27T01:13:03Z",
+    "country": "CN",
+    "sector": "Healthcare",
+    "domain": "www.chempartner.com",
+    "url": "https://www.ransomware.live/id/Q2hlbVBhcnRuZXJAVGVhbTEz",
+    "france": false,
+    "source": "ransomware.live"
+   },
    {
     "title": "LyondellBasell",
     "group": "whitearmor",
@@ -129,46 +173,6 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/group/exodus",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "ORIX Asia Capital Limited",
-    "group": "team13",
-    "date": "2026-12-26T22:33:28Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/leak/4d2b8b17-0ca0-4984-8432-5df92e35d0c8",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Shanghai EZI Information System",
-    "group": "team13",
-    "date": "2026-12-26T22:33:27Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/leak/a72a7846-5505-49fb-8ae5-bcb072a56f1f",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "HBN",
-    "group": "team13",
-    "date": "2026-12-26T22:33:26Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/leak/c672e3c7-56be-4578-8424-8e6e81cb27f5",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "ChemPartner",
-    "group": "team13",
-    "date": "2026-12-26T22:33:25Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/leak/604ba778-5ec1-4390-8b58-d3386427ca38",
     "france": false,
     "source": "RansomLook"
    },
@@ -305,9 +309,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 182,
+  "week_total": 178,
   "week_capped": true,
-  "sample": 182,
+  "sample": 178,
   "groups": [
    {
     "name": "safepay",
@@ -729,18 +733,31 @@
    "releases": [],
    "news": [
     {
-     "title": "Utiliser les spoilers, timestamps et serveurs Discord sur PC",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5",
-     "date": "2026-12-20T10:29:09Z",
-     "source": "Linformatique.org",
+     "title": "Meccha Chameleon a été le nouveau jeu le plus joué par les utilisateurs Discord en 2026",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMzF2Si1ZYno5SmpvbXkyV3BzZ0xaSEFBMm1nMHo5ZmZMN2ZTSF9ObDE5RHpVSFNmRGVNQUxFNWh5Snk5aldZeEcyUTNpWjh2blhiWTN5dTRlVWRmaFo1QnI0NWpJcEI4NVFTcTlIOGFrMWNPYXJGRFo0bTlsWTU5V0xiX2tRNkpZYmRWaW5FOTIxTk1sSHdLVHRkTkM4X0p6UzZvYTlPOEZPYzV5Mi03TUl6Y2V5ZnYxekc4ZGtUVE9jRTR2XzRNd2wtVy1PLURwNEVR?oc=5",
+     "date": "2026-12-22T00:10:00Z",
+     "source": "Instant Gaming News",
      "summary": "",
      "lang": "fr",
      "also": [
       {
        "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5"
+      },
+      {
+       "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGhtdW5LTk5vT216NzFvYmRWQ3FoZkp2WTdQdXc5NUtxN2t4bE9HNHlZRDExNUhmZ3phMTBORXJLaG1WTklVc2cxXzJ4WDhqWTVlMk5Cb25TeDUtQmpGVGVZOVRkV094QXdiWjF6QmpDdklQVm9YQWswNlI3LUh3RzdmRQ?oc=5"
       }
      ],
+     "new": false
+    },
+    {
+     "title": "Réparer Discord qui ne se lance pas ou ne détecte pas le micro",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CVllsLUNqOVhHYmZ5UWpoa0hFVmhjNzNZWlVEcmt0ZHVabUJiOTFfbnhNR212N3ItaEplLWdYckFCenlscXY4WnZLLVZPa1lFOWxVUnRxMnFSdVJZYzNfa0ZicUxtV2c1eWVWU0hxNnFtWjdxTUloYlpISQ?oc=5",
+     "date": "2026-12-20T09:49:09Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
      "new": false
     },
     {
@@ -775,15 +792,6 @@
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYkw1Z2FaNzhlOVRMMG5vNFN0WDFKNTJIeEJXMUVsWkE5Ui1CSTJFV1lWM3JEaU8tRG9wM1ZFcHRydkVCSnFEeERCLUZET1ZWSDZONm95RW5rSV9MamJPSEk3eUpiSHY3UVNfTFNfaktiS3dQSHlXNlRB?oc=5",
      "date": "2026-12-08T08:00:00Z",
      "source": "Always For Keyboard",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Sondage Discord : comment en faire un sur PC et mobile",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3V0MwLU1xa2R3c09VRE1YLXBud1lMVEw0ZEw2aC1aRGpaTVNGakJQVU9JaHZFejkwelRCLVVZQ3ZyRW1iMHBzOGU2ek9qQkktUERVYmpvTmZZMHc3UWlGLXM0Tk1kN3pXZ2RieVMzODJUQVdtNG9pSFR6clo?oc=5",
-     "date": "2026-12-06T08:00:00Z",
-     "source": "LEPTIDIGITAL",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -843,8 +851,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24363,
-    "pushed": "2026-12-27T04:22:22Z",
+    "stars": 24364,
+    "pushed": "2026-12-27T05:21:20Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1202,8 +1210,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191540,
-    "pushed": "2026-12-27T05:04:28Z",
+    "stars": 191546,
+    "pushed": "2026-12-27T05:26:46Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1333,7 +1341,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157536,
+    "stars": 157537,
     "pushed": "2026-12-27T00:23:53Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1729,6 +1737,15 @@
      "new": false
     },
     {
+     "title": "Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaF9hOG9qVEQ1V1N0eW8wU2pJdDhiWVJOcUxqZ2dZRkp5RTZvdXZhZ2VEb3RZOTZSZ1p3MHZiR24wY2w2U2kybE9BZ3RfWEpIMjhsQ0huUjVvNTFCRmoyVFZDQmNzeFNqT1ZTZjl5YkRVOWc1QmJOZnJIWUlmSmJSUllZc01qRWQ0OTY2U0kyQ0NjbkoxNXc?oc=5",
+     "date": "2026-12-24T19:12:11Z",
+     "source": "9to5Linux",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
      "url": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
      "date": "2026-12-23T18:20:00Z",
@@ -1772,29 +1789,6 @@
       {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "Google Finds New Way to Trigger Critical Linux Kernel Vulnerability",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xU3RXdnRtRGtoaWxDV0lES2JvOUZCQ0tFM3FlUXJadVpBd3g2b2Z4TEFWeF96aU5Mb2ZkcFZ2QXN6eGxvWFNTR1JPd3Y5bVNFRjBlN191N1RrV1FpVmZfUWgwSE1CRlRtWkFTdEt3ZGVKUG8?oc=5",
-     "date": "2026-12-19T14:22:50Z",
-     "source": "The 420.in",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZjJJd3Y3dzhKYmRrTExjSll6YlVwMXNYdmZaM2ZPSUh0cEtxYnJwOW9leVVuVW5LbHd2cWw3LVdkVGZWSTJpVi01VGRSX3VHbWtUYU5wbWtLQWpnbzlyVTRwcUdlSERxS3BfaVRBUEhDcDZGYXk2U1U2MF9Ub0s3Ull6REJZU0JSTG9WQW8yMzZybG5HNmlmelVDTF9Va0VoN3pXRDFvc2diZGRkYUVLYWtpeTJ4cWVBZkszWXBTUQ?oc=5"
-      },
-      {
-       "source": "Crypto Briefing",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCalFtT2dVWFVZTG9NM19hYzhRM1F3RDdkOXVzTXpCMjZVelV1VktmTDNtRy1zQjVVZzRZdXRIZS1aYlNQR2dEMjdxNy1ZemYzQmRubm4wS3RhbVlwZ3JGX2dFSTQxcnNNU1lNUWhIOUVlMVF3NHUtdA?oc=5"
-      },
-      {
-       "source": "The Hacker News",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TbTQ3NEpVVjMzQ19VTHBiYXp6U19kZ0pQNWdJRm5hMTdocmdoY0xvUHF1VF90SWptRS03N3c1SVdfenVEQkMydkRSRHZOaXJUN3BMUjctcS00ZUczSTZiQ0JZUVU2YlF5RXpsX29maWMtcW5tdk5jTTNR?oc=5"
       }
      ],
      "new": false
@@ -1856,7 +1850,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -2358,6 +2352,10 @@
       {
        "source": "KarloBag.eu",
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeThPSXhDREJwZzM4Nl9XamRSZFRDWmNRSHl1VmxNUlRMWHhMRktBS2ZCamRlV0NKUV9EYVpyNjdZYktTM3F2TTJaS1dnOXRORmRkT0w0c1BDUmtQRzNvck5NV1hVMHAyX0hRazVwUkVkeURpSXFWbENGa2pkblk3YTd6MmhUUkY5TmtXSTdZek9kQ1FiaVQtZHhLX29IQ0EtSW5rek9oSEtySU8zd0xpWnI5ajhyOHpuSUJFSHpOWQ?oc=5"
+      },
+      {
+       "source": "IT Social",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDMtN1o1OHZQQktuTGVyMU8ycEg0S0pBQjJJVlZwdEpJMU1yYWtGZW03ZXdyRmNucVgwcEtoTWZxTmlwVklWNVF5c0RvWkJVV3ktT0JxLWNkckQ4eWNjZlZwN3RhQXN0bzVzQURTUEJUaWpzLTJkUmNFT3VhSmFHclRBdVJIQ0FxdTdVVVpMUFhtZ3V6Y2hnWENYMmQ4cV94YnFj?oc=5"
       },
       {
        "source": "NewsBytes",
@@ -3150,7 +3148,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41742,
+    "stars": 41743,
     "pushed": "2026-12-26T21:15:34Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3244,7 +3242,7 @@
      "new": false
     }
    ],
-   "news_count": 19,
+   "news_count": 20,
    "links": [
     {
      "label": "Site officiel",
@@ -3544,7 +3542,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7975,
+    "stars": 7976,
     "pushed": "2026-12-27T04:29:37Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
