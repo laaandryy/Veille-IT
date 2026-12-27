@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-27T18:07:13Z",
+ "generated_at": "2026-12-27T18:37:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "All K Dental Group of Menifee 🇺🇸",
+    "group": "bravox",
+    "date": "2026-12-27T19:14:59Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/blog/1acf9cd7-91ef-4f6c-b519-b15ba3141a2d",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Bedford Swan Hotel and Thermal Spa",
     "group": "rhysida",
@@ -9,16 +19,6 @@
     "country": null,
     "sector": null,
     "url": "archive.php?company=364",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "aeonsemi.com",
-    "group": "m3rx",
-    "date": "2026-12-27T15:14:43Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/m3rx",
     "france": false,
     "source": "RansomLook"
    },
@@ -31,6 +31,17 @@
     "url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/dbesl/",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "aeonsemi.com",
+    "group": "m3rx",
+    "date": "2026-12-27T14:08:10Z",
+    "country": "US",
+    "sector": "Technology",
+    "domain": "aeonsemi.com",
+    "url": "https://www.ransomware.live/id/YWVvbnNlbWkuY29tQG0zcng=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Carlisle High School",
@@ -308,17 +319,6 @@
     "domain": "cbngllc.com",
     "url": "https://www.ransomware.live/id/Q29ucmFkLCBCdXJuZXR0LCBOb3JyaXMsICYgR29yZG9uLCBMTENAYW51Ymlz",
     "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Darrois Villey Maillot Brochier",
-    "group": "anubis",
-    "date": "2026-12-27T09:39:18Z",
-    "country": "FR",
-    "sector": "Professional Services",
-    "domain": "darrois.com",
-    "url": "https://www.ransomware.live/id/RGFycm9pcyBWaWxsZXkgTWFpbGxvdCBCcm9jaGllckBhbnViaXM=",
-    "france": true,
     "source": "ransomware.live"
    }
   ],
@@ -761,6 +761,15 @@
    "releases": [],
    "news": [
     {
+     "title": "La PlayStation 4 gagne le 120 Hz et Discord via homebrew",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbmRydVFSb3c3SlRZcjcweHo2WUs0djlXZ19sVzhBeXZZLTZKczlNRDhTa1d1TTRDb01FTU9EaGRiaEg1U1RTa3YzbHRka3dkV3J3ZTFWZFEwekJvYjNUdUJKWWM1WFQyc3ZyX0RNS0lZWjRGMl9tcHJHUGQ1VnR0bzIwY1BjRnVyek9KcWZkN2RZcF92MEpKN3NXcTQzMF9YNHFwX214alFidTRTNS0yNzl3RFpwMEZyTGRtM01MVQ?oc=5",
+     "date": "2026-12-27T18:11:23Z",
+     "source": "KarloBag.eu",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "Utiliser les spoilers, timestamps et serveurs Discord sur PC",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5",
      "date": "2026-12-20T10:29:09Z",
@@ -810,25 +819,16 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "War Thunder ferme son forum officiel et bascule sur Discord",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYkw1Z2FaNzhlOVRMMG5vNFN0WDFKNTJIeEJXMUVsWkE5Ui1CSTJFV1lWM3JEaU8tRG9wM1ZFcHRydkVCSnFEeERCLUZET1ZWSDZONm95RW5rSV9MamJPSEk3eUpiSHY3UVNfTFNfaktiS3dQSHlXNlRB?oc=5",
-     "date": "2026-12-08T08:00:00Z",
-     "source": "Always For Keyboard",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 10,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -876,7 +876,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24374,
-    "pushed": "2026-12-27T17:20:37Z",
+    "pushed": "2026-12-27T18:21:45Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1228,8 +1228,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191599,
-    "pushed": "2026-12-27T18:07:13Z",
+    "stars": 191601,
+    "pushed": "2026-12-27T18:28:24Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1550,6 +1550,10 @@
      "ref_kind": "it",
      "also": [
       {
+       "source": "www.linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTHRKdGdwUkVQbVJ1RVRsd3FEYXlTa3lzcXlNSWh5TElyZmdoYVk4THhXZFkxMEFHckpwdFRwdEhCQjVUTkRDUXgtZ3RoWVd6UlA0bVFseVRvdnBIbUxqMS16TURwTDZfVkswdUxqNjdvSTdYQkFVUHdiN1BBejltcW5JVHY?oc=5"
+      },
+      {
        "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY1R3VzQwd1ZCTGEtajlJYk5zd3VtYllYcWtXal93Y0RJN09FMGZYZFJaMGNLSXVyTEVGV2NtYy1oUDAzNkpJV3RIN1AzMThOQXhwQmhIbzlpVWQzZXBKYXNHbmlLdGRmTGJ6RjFMNGREZldHVjRfUmFoQm1fZjAtVzFaWnBqTUxaSTYxbg?oc=5"
       },
@@ -1603,7 +1607,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2954,7 +2958,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27854,
+    "stars": 27856,
     "pushed": "2026-12-23T14:09:19Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3474,7 +3478,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24625,
+    "stars": 24626,
     "pushed": "2026-12-25T16:03:54Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3724,12 +3728,12 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MTGNwc0JFVjJGVjh2dVh1VHI5REJNM042b1RnTXhFbnZDNnVHTmUtM2JVMlZkUWFYZXRsVnJNVExHdnRJTldzWWp0VU5uU3d0clhlV0wyYy1MemZtNGNYeEw4Z0g?oc=5",
-     "date": "2026-12-27T14:43:11Z",
-     "source": "TMCnet",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTlVLR0J0eVpXbHpVT0NsZFJOLUdQQ19HdFA3NmVYZ2NBY210c2taZkNFYWlOX3hTMkNSTUE3LVNYdTJfQkNGZVpiTklOZmc2OGZac1J4VWtIMjQ3bHVLU09wVVFxSGpGc0NYS2lkZDgyQ1ZwVzZJWENwR19jWGhCRkRjdlJhZGQtREhYQTVzQVFObjBXSkY2b1JMc1Z4aXBvbGU3UmRNM05hWmJXTUhRcDRVcEFSVmUzeU1aS3NFaWJzZWN3dHBGRVNhaWFCUVB2QVljRThtQ2Vzai1rT3Vnek1IaTRIVGVrZmpRZk9MUnctaVJtajVPSUVuUDF2cU5LRWhJOFlR?oc=5",
+     "date": "2026-12-19T03:44:03Z",
+     "source": "USA Today",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     }
    ],
    "news_count": 1,
@@ -3739,7 +3743,7 @@
      "url": "https://github.com/donutbrowser/donutbrowser"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3786,10 +3790,6 @@
      "summary": "",
      "lang": "fr",
      "also": [
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGlwb0hJN2lVWVZjX3c0OVFfaWJhZDNTN0hITkRxSGs4ZWtBVHpXaDJ6bjVUdTJTb3pTeERZNHZaRHBtczBaZEdhYThmZHduTjZZVHRtX0gxckQwOHFrN0dtYUNZRnpib2pGVjVudVhUNWdDZHNONlFHdVE4RWlZejNnWnVoR1JtbFBvQUZNX0JyczF3bkFxaV83ajdBRFFwRTFRdnRJd1BOdkJrV0ozX3FKanN2YURxMzdpcW0xNA?oc=5"
-      },
       {
        "source": "pro-gamer.fr",
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rQTAtSUVoSDdLbWN6ay13dHltS1NKXzhmcGhrUm9CTE9hN3hNbVZZbFVpWk5aV29wNEl4bU1UWHJ3b1RkSHlLcXZpLURIc2dGS1dsY0V6X2ZldUxZbDBnOVNaM1ZLOTls?oc=5"
@@ -5142,6 +5142,7 @@
   "https://korben.info/steamgrator-switch-2-steam.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-27",
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DUl9wVy05N3RnMjdFOWRlYnd5UmROODVyVWd1amV1VnYxSUxzREdHbFVrcVJWZEl6Y3NvNEd1VjllUWFFaVJuUmc2dGtqeFd5b1lkbVVvLTFPRlAyTnRWeg?oc=5": "2026-12-27",
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MTGNwc0JFVjJGVjh2dVh1VHI5REJNM042b1RnTXhFbnZDNnVHTmUtM2JVMlZkUWFYZXRsVnJNVExHdnRJTldzWWp0VU5uU3d0clhlV0wyYy1MemZtNGNYeEw4Z0g?oc=5": "2026-12-27",
-  "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/": "2026-12-27"
+  "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/": "2026-12-27",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbmRydVFSb3c3SlRZcjcweHo2WUs0djlXZ19sVzhBeXZZLTZKczlNRDhTa1d1TTRDb01FTU9EaGRiaEg1U1RTa3YzbHRka3dkV3J3ZTFWZFEwekJvYjNUdUJKWWM1WFQyc3ZyX0RNS0lZWjRGMl9tcHJHUGQ1VnR0bzIwY1BjRnVyek9KcWZkN2RZcF92MEpKN3NXcTQzMF9YNHFwX214alFidTRTNS0yNzl3RFpwMEZyTGRtM01MVQ?oc=5": "2026-12-27"
  }
 }
