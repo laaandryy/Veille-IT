@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-28T12:07:16Z",
+ "generated_at": "2026-12-28T12:37:18Z",
  "threats": {
   "posts": [
+   {
+    "title": "BMB Gesellschaft für Materialprüfung mbH",
+    "group": "payload",
+    "date": "2026-12-28T13:15:41Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/posts/b3f093ca-b54a-4b7d-a586-87b69971d265",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "NIPAL",
+    "group": "payload",
+    "date": "2026-12-28T13:15:40Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/posts/86adfc38-5d5d-42f4-9c2a-b77ea9d61230",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Silbersiepe Immobilien",
+    "group": "payload",
+    "date": "2026-12-28T13:15:39Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/posts/49af0f7d-26a0-4a99-b584-1d23ef1ad843",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "REMASA",
+    "group": "payload",
+    "date": "2026-12-28T13:15:38Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/posts/2a5deb73-237e-42a0-aa8f-9e59e09ebea7",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "CommonSpirit Health",
     "group": "redwire",
@@ -264,50 +304,6 @@
     "url": "https://www.ransomware.live/id/U3BlY3RydW0gSW5zdXJhbmNlIEdyb3VwQFdhc3A=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Care New England Health System",
-    "group": "Wasp",
-    "date": "2026-12-27T21:11:06Z",
-    "country": "US",
-    "sector": "Healthcare",
-    "domain": "www.carenewengland.org",
-    "url": "https://www.ransomware.live/id/Q2FyZSBOZXcgRW5nbGFuZCBIZWFsdGggU3lzdGVtQFdhc3A=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Franklin County Municipal Court Clerk",
-    "group": "Wasp",
-    "date": "2026-12-27T21:10:43Z",
-    "country": "US",
-    "sector": "Government & Defense",
-    "domain": "www.fcmcclerk.com",
-    "url": "https://www.ransomware.live/id/RnJhbmtsaW4gQ291bnR5IE11bmljaXBhbCBDb3VydCBDbGVya0BXYXNw",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "City of Waterloo",
-    "group": "Wasp",
-    "date": "2026-12-27T21:10:21Z",
-    "country": "CA",
-    "sector": "Government & Defense",
-    "domain": "www.waterloo.ca",
-    "url": "https://www.ransomware.live/id/Q2l0eSBvZiBXYXRlcmxvb0BXYXNw",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Washoe County",
-    "group": "Wasp",
-    "date": "2026-12-27T21:09:58Z",
-    "country": "US",
-    "sector": "Government & Defense",
-    "domain": "www.washoecounty.gov",
-    "url": "https://www.ransomware.live/id/V2FzaG9lIENvdW50eUBXYXNw",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 173,
@@ -335,8 +331,8 @@
     "count": 12
    },
    {
-    "name": "safepay",
-    "count": 10
+    "name": "payload",
+    "count": 8
    },
    {
     "name": "mimori",
@@ -383,6 +379,15 @@
   ],
   "news": [
    {
+    "title": "Le quotidien suisse Le Temps confirme une cyberattaque",
+    "url": "https://www.cyberattaque.org/le-quotidien-suisse-le-temps-confirme-une-cyberattaque/",
+    "date": "2026-12-28T12:07:35Z",
+    "source": "Cyberattaque.org",
+    "summary": "Info cyberattaque.org. Le Temps, l’un des principaux quotidiens de Suisse romande, a été victime d’une cyberattaque visant son... L’article Le quotidien suisse Le Temps confirme une cyberattaque est apparu en premier…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Halo2Shell : une faille critique contraint Halo à couper sa plateforme",
     "url": "https://www.cyberattaque.org/halo2shell-une-faille-critique-contraint-halo-a-couper-sa-plateforme/",
     "date": "2026-12-28T08:51:08Z",
@@ -396,7 +401,7 @@
     "url": "https://www.cyberattaque.org/suisse-la-ville-de-lausanne-visee-par-une-revendication-de-cyberattaque/",
     "date": "2026-12-28T07:10:01Z",
     "source": "Cyberattaque.org",
-    "summary": "Capitale du canton de Vaud et quatrième plus grande ville de Suisse, Lausanne figure désormais parmi les cibles... L’article Suisse : la ville de Lausanne visée par une revendication de cyberattaque est apparu en…",
+    "summary": "Capitale du canton de Vaud et quatrième plus grande ville de Suisse, Lausanne est confrontée à d’importantes perturbations... L’article Suisse : la ville de Lausanne visée par une revendication de cyberattaque est…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -505,15 +510,6 @@
     "date": "2026-12-26T11:22:05Z",
     "source": "Cyberattaque.org",
     "summary": "Depuis plusieurs jours, les services numériques de l’Agirc-Arrco connaissent d’importantes perturbations. De nombreux assurés ne parviennent plus à... L’article Agirc-Arrco : le site inaccessible depuis plusieurs jours…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vol de cartes bancaires : des centaines de sites piégés par des hackers",
-    "url": "https://www.cyberattaque.org/vol-de-cartes-bancaires-des-centaines-de-sites-pieges-par-des-hackers/",
-    "date": "2026-12-26T07:40:53Z",
-    "source": "Cyberattaque.org",
-    "summary": "Des boutiques en ligne aux plateformes de règlement des amendes, en passant par les services de paiement des... L’article Vol de cartes bancaires : des centaines de sites piégés par des hackers est apparu en premier…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -845,8 +841,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24403,
-    "pushed": "2026-12-28T11:21:01Z",
+    "stars": 24404,
+    "pushed": "2026-12-28T12:26:42Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1051,18 +1047,9 @@
      "summary": "",
      "lang": "en",
      "new": false
-    },
-    {
-     "title": "LM Studio relie Bionic 1.2.4 aux services Google",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHhyWXVsRzhLVXh2aFF4Q0ZLUE5uQnFOc3l4ajEyWVFlVUZHWDhlM3pJZVZJdE9yWFRMR3MwRHl5QUdnbXpkamdRVVdJS0ZrTVI5cUR1WGZxWUdoZEVtazNWck1UekZLdTFZNEttVlB4OVh4clN4Vm9ndEY5QlZIbTBJWU1XUQ?oc=5",
-     "date": "2026-12-03T23:04:54Z",
-     "source": "Brief IA",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1162,7 +1149,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191688,
+    "stars": 191692,
     "pushed": "2026-12-28T08:47:12Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1726,6 +1713,10 @@
      "lang": "en",
      "also": [
       {
+       "source": "Crypto Briefing",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCalFtT2dVWFVZTG9NM19hYzhRM1F3RDdkOXVzTXpCMjZVelV1VktmTDNtRy1zQjVVZzRZdXRIZS1aYlNQR2dEMjdxNy1ZemYzQmRubm4wS3RhbVlwZ3JGX2dFSTQxcnNNU1lNUWhIOUVlMVF3NHUtdA?oc=5"
+      },
+      {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TbTQ3NEpVVjMzQ19VTHBiYXp6U19kZ0pQNWdJRm5hMTdocmdoY0xvUHF1VF90SWptRS03N3c1SVdfenVEQkMydkRSRHZOaXJUN3BMUjctcS00ZUczSTZiQ0JZUVU2YlF5RXpsX29maWMtcW5tdk5jTTNR?oc=5"
       }
@@ -1969,6 +1960,15 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdEx2UE16aEFaWVVwbURQZ1l2UF9ZUDRLeTgxWldCMTdIRHA5Rmh3b081dmR3dVVuRWNXVjRDNnd6OFg2ek5pbVdrT3ZQWEIxemlvelV0VnBjY3F5SXllSVc2U0NheWlVWThnY21hTHVmQXJibk5pTjVmdkpCRlYwOEN4bkJyRlE5Wl9rblI4d0s2bUdYeThSY2YteTFDcVZt?oc=5",
      "date": "2026-12-17T08:00:00Z",
      "source": "9to5Linux",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Debian 13 with GNOME runs on iPad Pro 2020 (A12Z) via tethered boot exploit",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5",
+     "date": "2026-12-13T08:00:00Z",
+     "source": "news.lavx.hu",
      "summary": "",
      "lang": "en",
      "new": false
@@ -2323,10 +2323,6 @@
       {
        "source": "KarloBag.eu",
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeThPSXhDREJwZzM4Nl9XamRSZFRDWmNRSHl1VmxNUlRMWHhMRktBS2ZCamRlV0NKUV9EYVpyNjdZYktTM3F2TTJaS1dnOXRORmRkT0w0c1BDUmtQRzNvck5NV1hVMHAyX0hRazVwUkVkeURpSXFWbENGa2pkblk3YTd6MmhUUkY5TmtXSTdZek9kQ1FiaVQtZHhLX29IQ0EtSW5rek9oSEtySU8zd0xpWnI5ajhyOHpuSUJFSHpOWQ?oc=5"
-      },
-      {
-       "source": "IT Social",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDMtN1o1OHZQQktuTGVyMU8ycEg0S0pBQjJJVlZwdEpJMU1yYWtGZW03ZXdyRmNucVgwcEtoTWZxTmlwVklWNVF5c0RvWkJVV3ktT0JxLWNkckQ4eWNjZlZwN3RhQXN0bzVzQURTUEJUaWpzLTJkUmNFT3VhSmFHclRBdVJIQ0FxdTdVVVpMUFhtZ3V6Y2hnWENYMmQ4cV94YnFj?oc=5"
       },
       {
        "source": "NewsBytes",
@@ -3050,7 +3046,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47469,
+    "stars": 47471,
     "pushed": "2026-12-28T04:17:24Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3144,7 +3140,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41858,
+    "stars": 41860,
     "pushed": "2026-12-28T05:25:41Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3438,8 +3434,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24631,
-    "pushed": "2026-12-28T12:04:15Z",
+    "stars": 24630,
+    "pushed": "2026-12-28T12:33:53Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3567,17 +3563,13 @@
    ],
    "news": [
     {
-     "title": "Un rapport d'audit de sécurité des services de paiement et de compte de Mullvad révèle cinq problèmes liés à la sécurité",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PYjItM3p6OUlrTEZrWnJ0ODBQZUZLQXNIWHdiemNUb19OdGxLOVA1empQS1VYWWJKVW9GTmdlbGRZMWNYSldyQ05ISmdmOUEzcmFGYzVDWE1yXzQ0cGVLVm02YUJmMTBTM0E?oc=5",
-     "date": "2026-12-17T11:49:19Z",
+     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
+     "date": "2026-12-17T08:00:00Z",
      "source": "TechRitual",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "also": [
-      {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5"
-      },
       {
        "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
@@ -3662,7 +3654,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5148,
+    "stars": 5147,
     "pushed": "2026-12-28T12:07:21Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3693,12 +3685,12 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MTGNwc0JFVjJGVjh2dVh1VHI5REJNM042b1RnTXhFbnZDNnVHTmUtM2JVMlZkUWFYZXRsVnJNVExHdnRJTldzWWp0VU5uU3d0clhlV0wyYy1MemZtNGNYeEw4Z0g?oc=5",
-     "date": "2026-12-27T14:43:11Z",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlFveE52UzRleEpBLVFPRWRoXzFhWHRWdUpXQTdxVjFJNHFHRklVaW9ZSWRDampzS1A1ZFhuMVh5dWFCZWF4M1pzVEhfZy03ejZ5U1pXM3VSSkRwNUhtalV3T0VZOFhNVXdUdm5sOVFOckJPWXdRNEYwa04tWjBUY0ZpR2w2QkN4dlV3S041TDFuZ0VXY0RsOXdBb0tkRHVadngyNlYzVmh3WXphUlE?oc=5",
+     "date": "2026-12-27T14:56:39Z",
      "source": "TMCnet",
      "summary": "",
      "lang": "en",
-     "new": false
+     "new": true
     }
    ],
    "news_count": 1,
@@ -3708,7 +3700,7 @@
      "url": "https://github.com/donutbrowser/donutbrowser"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3896,7 +3888,7 @@
   "exploited": 2,
   "cves_critical": 22,
   "news": 96,
-  "new": 3,
+  "new": 4,
   "releases_week": 6
  },
  "history": {
