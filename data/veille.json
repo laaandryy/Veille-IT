@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:07:14Z",
+ "generated_at": "2026-12-28T09:37:17Z",
  "threats": {
   "posts": [
    {
@@ -854,8 +854,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24398,
-    "pushed": "2026-12-28T08:26:18Z",
+    "stars": 24400,
+    "pushed": "2026-12-28T09:24:57Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1171,7 +1171,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191674,
+    "stars": 191676,
     "pushed": "2026-12-28T08:47:12Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1296,7 +1296,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157561,
+    "stars": 157562,
     "pushed": "2026-12-28T00:24:03Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1439,7 +1439,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72529,
+    "stars": 72530,
     "pushed": "2026-12-27T00:29:22Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1469,12 +1469,13 @@
    ],
    "news": [
     {
-     "title": "Adminer, faille critique dès la page de connexion et Docker reste en 6.3.2",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5",
-     "date": "2026-12-25T19:04:42Z",
-     "source": "Pasquale Pillitteri",
-     "summary": "",
-     "lang": "fr",
+     "title": "Distrobox - Toutes les distros Linux dans votre terminal",
+     "url": "https://korben.info/distrobox-linux-dans-terminal-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+     "date": "2026-12-26T08:25:18Z",
+     "source": "Korben",
+     "summary": "Distrobox 2.0, réécrit en Go, lance Fedora, Alpine, openSUSE ou Rocky Linux dans un conteneur Podman ou Docker, directement depuis votre terminal Linux.",
+     "reference": true,
+     "ref_kind": "it",
      "new": false
     },
     {
@@ -1542,9 +1543,18 @@
      "summary": "Developers can now directly access leading open-weight models with no API keys to configure and no external inference accounts to manage.",
      "official": true,
      "new": false
+    },
+    {
+     "title": "Ito.ai is Joining Docker",
+     "url": "https://www.docker.com/blog/ito-ai-is-joining-docker/",
+     "date": "2026-12-09T15:00:00Z",
+     "source": "docker.com",
+     "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams…",
+     "official": true,
+     "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -1723,10 +1733,6 @@
      "summary": "",
      "lang": "en",
      "also": [
-      {
-       "source": "Crypto Briefing",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCalFtT2dVWFVZTG9NM19hYzhRM1F3RDdkOXVzTXpCMjZVelV1VktmTDNtRy1zQjVVZzRZdXRIZS1aYlNQR2dEMjdxNy1ZemYzQmRubm4wS3RhbVlwZ3JGX2dFSTQxcnNNU1lNUWhIOUVlMVF3NHUtdA?oc=5"
-      },
       {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TbTQ3NEpVVjMzQ19VTHBiYXp6U19kZ0pQNWdJRm5hMTdocmdoY0xvUHF1VF90SWptRS03N3c1SVdfenVEQkMydkRSRHZOaXJUN3BMUjctcS00ZUczSTZiQ0JZUVU2YlF5RXpsX29maWMtcW5tdk5jTTNR?oc=5"
@@ -2084,7 +2090,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
@@ -2123,6 +2129,15 @@
     }
    ],
    "news": [
+    {
+     "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
+     "date": "2026-12-24T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
     {
      "title": "Alpine 3.25.1 released",
      "url": "https://alpinelinux.org/posts/alpine-3.25.1-released/",
@@ -2170,7 +2185,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3447,6 +3462,15 @@
    ],
    "news": [
     {
+     "title": "Brave launches its own search engine; Google will no longer be the default search engine",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQT09oSzFkSUxrRF9DT25QSkoydTZkbHFYVWZpaW5GVlRJVVZQUlBscG9fUm1GSUE2bWhaeXBoYTNPWlRDaHlKQU9mT1ZNYVZFYmhxZDgxSjcwN2NSQno1dV91eDRNSWktdzZpQV9BOVgyUDljdWFxTk56eU5WaG4yR0RNdjIxbWdNTV9vQXhpQUV3OFVqN09aa3JSTi1xbTVHNW1iSF96ejl1NHgtckZxSVpKNldueXMxMjBOTFpOZ0c3V1hFdDY1Tzg2UUdCVGJLQWZERFVsd1ZpeDJNcGNZUGlUenhIalFvTks5aGVmMkxsbVF0UmNoWHo2cXVvMjBoWm52SmFvWWE3V0dpX3dKbXo1REd5TXVkWHNSZ0lOb3o4b0RtdDlwUFdPbi1CQ2c5SmlYeUxIX1BZM0pacnc?oc=5",
+     "date": "2026-12-22T19:17:04Z",
+     "source": "TechPana",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "YouTube video not playing in the background? Adjust this setting in the Brave browser",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0JveXVJNjlNUVo2YVBrOENpT1RPcGRnVHU3RUFuVnJpejA4aUN5WVJZY3JhOGZFaHhiLVJYVG1jQlM3MG1Db29id2pKTXMyblJOTmk0VWNqVFJYeWFLT0pGZ0JUUW9JRUZEX0lzTHVMQ1puMHBkSHJ2RU1UVUVMbkc1OEdJYjR6V01BamJRTGJ4TlVzVlAwYXgyZkd2d3BPT2NZQnZB?oc=5",
      "date": "2026-12-20T00:20:21Z",
@@ -3490,15 +3514,6 @@
      "summary": "",
      "lang": "en",
      "new": false
-    },
-    {
-     "title": "Brave’s debit card waitlist tops 320,000 sign-ups",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMFJ1emRaeDVudXZHMzM4LWRIb0pTeDVCRGtXdVBrS0NJRE5pNllpRk1lZXVqWEpES1l1Z0dtc2k5S0JDODRmSk9jYUtvVmJSVzFjWkVVYWdhZw?oc=5",
-     "date": "2026-12-02T08:00:00Z",
-     "source": "Cryptonews.net",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
    "news_count": 6,
@@ -3531,7 +3546,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7984,
-    "pushed": "2026-12-28T08:55:58Z",
+    "pushed": "2026-12-28T09:12:25Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3560,17 +3575,13 @@
    ],
    "news": [
     {
-     "title": "Un rapport d'audit de sécurité des services de paiement et de compte de Mullvad révèle cinq problèmes liés à la sécurité",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PYjItM3p6OUlrTEZrWnJ0ODBQZUZLQXNIWHdiemNUb19OdGxLOVA1empQS1VYWWJKVW9GTmdlbGRZMWNYSldyQ05ISmdmOUEzcmFGYzVDWE1yXzQ0cGVLVm02YUJmMTBTM0E?oc=5",
-     "date": "2026-12-17T11:49:19Z",
+     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
+     "date": "2026-12-17T08:00:00Z",
      "source": "TechRitual",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "also": [
-      {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5"
-      },
       {
        "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
@@ -3888,7 +3899,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 94,
+  "news": 96,
   "new": 2,
   "releases_week": 6
  },
