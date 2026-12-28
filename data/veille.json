@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-28T15:37:13Z",
+ "generated_at": "2026-12-28T16:07:12Z",
  "threats": {
   "posts": [
+   {
+    "title": "Mercer County Sheriff's Office",
+    "group": "wasp",
+    "date": "2026-12-28T17:04:48Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/listing/14348ec39f1f97dd",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Armac Locação, Logística e Serviços S.A.",
+    "group": "wasp",
+    "date": "2026-12-28T17:04:45Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/listing/f3ee6b3cc5649882",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Fronius",
+    "group": "wasp",
+    "date": "2026-12-28T17:03:59Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/listing/72fab29e639a90ca",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "The Rosewood Coroporation",
     "group": "qilin",
@@ -9,6 +39,16 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/site/blog?uuid=164fc5df-0e3a-4edc-8b93-42e7eb3496ea",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "AAR Corp",
+    "group": "falcon",
+    "date": "2026-12-28T16:18:23Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/falcon",
     "france": false,
     "source": "RansomLook"
    },
@@ -29,36 +69,6 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/group/osiris2026",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "BMB Gesellschaft für Materialprüfung mbH",
-    "group": "payload",
-    "date": "2026-12-28T13:15:41Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/posts/b3f093ca-b54a-4b7d-a586-87b69971d265",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "NIPAL",
-    "group": "payload",
-    "date": "2026-12-28T13:15:40Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/posts/86adfc38-5d5d-42f4-9c2a-b77ea9d61230",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Silbersiepe Immobilien",
-    "group": "payload",
-    "date": "2026-12-28T13:15:39Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/posts/49af0f7d-26a0-4a99-b584-1d23ef1ad843",
     "france": false,
     "source": "RansomLook"
    },
@@ -85,12 +95,57 @@
    {
     "title": "QS Informatica",
     "group": "payload",
-    "date": "2026-12-28T12:15:23Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/posts/fb9ed103-0bbc-4159-948c-b8d35bde6314",
+    "date": "2026-12-28T11:49:24Z",
+    "country": "IT",
+    "sector": "Technology",
+    "domain": "qsinformatica.it",
+    "url": "https://www.ransomware.live/id/UVMgSW5mb3JtYXRpY2FAcGF5bG9hZA==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
+   },
+   {
+    "title": "BMB Gesellschaft für Materialprüfung mbH",
+    "group": "payload",
+    "date": "2026-12-28T11:48:03Z",
+    "country": "DE",
+    "sector": "Manufacturing",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Qk1CIEdlc2VsbHNjaGFmdCBmw7xyIE1hdGVyaWFscHLDvGZ1bmcgbWJIQHBheWxvYWQ=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "NIPAL",
+    "group": "payload",
+    "date": "2026-12-28T11:46:40Z",
+    "country": "IT",
+    "sector": "Retail & E-Commerce",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/TklQQUxAcGF5bG9hZA==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Silbersiepe Immobilien",
+    "group": "payload",
+    "date": "2026-12-28T11:45:18Z",
+    "country": "DE",
+    "sector": "Other",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/U2lsYmVyc2llcGUgSW1tb2JpbGllbkBwYXlsb2Fk",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Burns & Bynum",
+    "group": "osiris",
+    "date": "2026-12-28T11:43:37Z",
+    "country": "US",
+    "sector": "Professional Services",
+    "domain": "burnsbynum.com",
+    "url": "https://www.ransomware.live/id/QnVybnMgJiBCeW51bUBvc2lyaXM=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "C******* C***********",
@@ -252,74 +307,19 @@
     "url": "https://www.ransomlook.io/group/n0n",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "GC Biopharma",
-    "group": "inc ransom",
-    "date": "2026-12-28T02:15:27Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/post/?id=3af48c5f-7562-441c-914e-e5b2ea8b1db0",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "GC Biopharma",
-    "group": "incransom",
-    "date": "2026-12-28T02:06:37Z",
-    "country": "KR",
-    "sector": "Healthcare",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/R0MgQmlvcGhhcm1hQGluY3JhbnNvbQ==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Teadit North America",
-    "group": "the gentlemen",
-    "date": "2026-12-28T00:36:31Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Sagrada Família",
-    "group": "the gentlemen",
-    "date": "2026-12-28T00:36:30Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Abaco Systems",
-    "group": "the gentlemen",
-    "date": "2026-12-28T00:25:28Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 171,
+  "week_total": 159,
   "week_capped": true,
-  "sample": 171,
+  "sample": 159,
   "groups": [
    {
-    "name": "qilin",
-    "count": 18
+    "name": "wasp",
+    "count": 17
    },
    {
     "name": "n0n",
     "count": 15
-   },
-   {
-    "name": "wasp",
-    "count": 14
    },
    {
     "name": "exodus",
@@ -327,7 +327,11 @@
    },
    {
     "name": "thegentlemen",
-    "count": 12
+    "count": 11
+   },
+   {
+    "name": "qilin",
+    "count": 10
    },
    {
     "name": "payload",
@@ -378,6 +382,15 @@
   ],
   "news": [
    {
+    "title": "Coinbase piraté, 45 millions de données à vendre",
+    "url": "https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/",
+    "date": "2026-12-28T15:58:04Z",
+    "source": "Zataz",
+    "summary": "Coinbase piraté à Noël. ZATAZ découvre la vente de 109 millions de données revendiquées de Coinbase et Binance. Cet article Coinbase piraté, 45 millions de données à vendre est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Cyberattaque : les aéroports de la Côte d’Azur touchés",
     "url": "https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/",
     "date": "2026-12-28T15:28:00Z",
@@ -387,7 +400,7 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 41: Automating Cyber Defence with Tracecat",
+    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 41: Automating Cyber Defense with Tracecat",
     "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-41-automating-cyber-defence-with-tracecat/",
     "date": "2026-12-28T15:11:51Z",
     "source": "Hackers-Arise",
@@ -468,47 +481,38 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+    "date": "2026-12-28T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
+    "date": "2026-12-28T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+    "date": "2026-12-28T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "De multiples vulnérabilités ont été découvertes dans easypanel. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Cyberattaque : Mistral AI confirme une intrusion dans Vibe",
     "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
     "date": "2026-12-27T11:42:45Z",
     "source": "Cyberattaque.org",
     "summary": "Info exclusive Cyberattaque.org. Mistral AI, le fleuron français de l’intelligence artificielle, a commencé à informer certains de ses... L’article Cyberattaque : Mistral AI confirme une intrusion dans Vibe est apparu…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "HelloFresh confirme une cyberattaque : 12 millions de données revendiquées",
-    "url": "https://www.cyberattaque.org/hellofresh-confirme-une-cyberattaque-12-millions-de-donnees-revendiquee/",
-    "date": "2026-12-27T07:21:55Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le géant de la livraison de box repas HelloFresh a confirmé, le 24 décembre 2026, avoir été victime... L’article HelloFresh confirme une cyberattaque : 12 millions de données revendiquées est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Yachts de luxe : les hackers s’attaquent aux secrets des grandes fortunes",
-    "url": "https://www.cyberattaque.org/yachts-de-luxe-cyberattaque-monaco-cote-azure/",
-    "date": "2026-12-27T07:02:07Z",
-    "source": "Cyberattaque.org",
-    "summary": "Longtemps considérés comme des refuges à l’abri des regards, les yachts de luxe deviennent des cibles privilégiées pour... L’article Yachts de luxe : les hackers s’attaquent aux secrets des grandes fortunes est apparu…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "La Poste Mobile : les données de ses clients compromises après une cyberattaque",
-    "url": "https://www.cyberattaque.org/la-poste-mobile-les-donnees-de-ses-clients-compromises-apres-une-cyberattaque/",
-    "date": "2026-12-27T06:28:20Z",
-    "source": "Cyberattaque.org",
-    "summary": "Les conséquences de la cyberattaque visant l’éditeur français de logiciels logistiques Infflux continuent de se préciser. Après Linvosges,... L’article La Poste Mobile : les données de ses clients compromises après une…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Sowell : des clients ciblés par des escrocs après une cyberattaque",
-    "url": "https://www.cyberattaque.org/sowell-des-clients-cibles-par-des-escrocs-apres-une-cyberattaque/",
-    "date": "2026-12-26T22:06:09Z",
-    "source": "Cyberattaque.org",
-    "summary": "Les conséquences de la cyberattaque ayant touché le prestataire de réservation hôtelière D-EDGE continuent de se faire sentir.... L’article Sowell : des clients ciblés par des escrocs après une cyberattaque est apparu…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -840,7 +844,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24409,
+    "stars": 24408,
     "pushed": "2026-12-28T15:21:24Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1041,7 +1045,7 @@
     {
      "title": "LM Studio Launches 'Bionic' for iOS, Letting Users Control Home-PC AI Agents Remotely from iPhone and iPad",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MazlPVnJlbVV0TGZsMWJQc2JRSjNQcG96VGVucHgwQjk2aUw0cWh4U3pvbmxBQU5MSDBrY2ttb1RUenI5amZyYUw2ei1rTUNSVnNSNWhjX1NlUE5rQkxTVE1Kc0RmS01iTWF2dFg1QXBRSTVMcHc?oc=5",
-     "date": "2026-12-23T00:35:00Z",
+     "date": "2026-12-23T00:38:16Z",
      "source": "BigGo Finance",
      "summary": "",
      "lang": "en",
@@ -1157,7 +1161,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191707,
+    "stars": 191714,
     "pushed": "2026-12-28T08:47:12Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1283,7 +1287,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157567,
-    "pushed": "2026-12-28T15:30:19Z",
+    "pushed": "2026-12-28T16:01:55Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1462,12 +1466,6 @@
      "summary": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du code depuis…",
      "reference": true,
      "ref_kind": "it",
-     "also": [
-      {
-       "source": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5"
-      }
-     ],
      "new": true
     },
     {
@@ -1517,7 +1515,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -1687,6 +1685,10 @@
      "lang": "en",
      "also": [
       {
+       "source": "Crypto Briefing",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCalFtT2dVWFVZTG9NM19hYzhRM1F3RDdkOXVzTXpCMjZVelV1VktmTDNtRy1zQjVVZzRZdXRIZS1aYlNQR2dEMjdxNy1ZemYzQmRubm4wS3RhbVlwZ3JGX2dFSTQxcnNNU1lNUWhIOUVlMVF3NHUtdA?oc=5"
+      },
+      {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TbTQ3NEpVVjMzQ19VTHBiYXp6U19kZ0pQNWdJRm5hMTdocmdoY0xvUHF1VF90SWptRS03N3c1SVdfenVEQkMydkRSRHZOaXJUN3BMUjctcS00ZUczSTZiQ0JZUVU2YlF5RXpsX29maWMtcW5tdk5jTTNR?oc=5"
       }
@@ -1704,19 +1706,11 @@
      "also": [
       {
        "source": "CERT-FR",
-       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/"
-      },
-      {
-       "source": "CERT-FR",
        "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/"
       },
       {
        "source": "CERT-FR",
        "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/"
-      },
-      {
-       "source": "CERT-FR",
-       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/"
       },
       {
        "source": "CERT-FR",
@@ -1739,10 +1733,6 @@
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmRZTU1fYTBIdXYxbE1XWnFYV24yYWtPeWt0clotd3FoYVEyVzlPYzlsLVVjYUl1Q0VObFk3UGt4ZmdIMTA4Rms0M1E3T1NOdDRyVVFyWC1JNkkzd19IOFVSeUxjc21ZLVJiN2tNenVYS01ROU9TVU04Q2xMQXJWTlM5OEZISGMxdXhjbmpla3dwQ185cXdj?oc=5"
       },
       {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHUxU0pvYUhzYW1tOEhiUW01SkxGS3lPLVh3T1dEcXUxTTFsdElfUk5zbUdzNW5pWTU2TFR1dXFMQkY1eHJMOWhMektmQnVGX3dfU1VlcVljR2tvYWVLQllyZlVDNG1zanAzNktQZXRVLWVMTzZybDhaUGExY2phX3hxcUp4ZGF3S3ptWUp6QWtHaXhsSHpXSFBTMjhRWDg2ejJCMUpn?oc=5"
-      },
-      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1NjMmJ2SU51cEVrbWtIS0J2U2ZtV21CZ0FYX1BBQi1DUTQ0UUo0UWIyTk1sWDNoU3QyMlNURXNSb0pKWExwdThHQmNfSnVjRDNUSGJlemF1VjA5ZUFVcHNyYkgtc2tibXVQLVQzODF2WUJ5Wkt1aENqbjJINi0zakpzRS1OOVBZN1NrV2pMaDI?oc=5"
       }
@@ -1750,7 +1740,7 @@
      "new": false
     }
    ],
-   "news_count": 24,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -1942,25 +1932,9 @@
      "summary": "",
      "lang": "en",
      "new": false
-    },
-    {
-     "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
-     "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
-     "date": "2026-12-11T00:00:00Z",
-     "source": "CERT-FR",
-     "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de…",
-     "reference": true,
-     "ref_kind": "cyber",
-     "also": [
-      {
-       "source": "CERT-FR",
-       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/"
-      }
-     ],
-     "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -2589,7 +2563,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
@@ -2804,7 +2778,7 @@
     {
      "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
-     "date": "2026-12-15T14:03:14Z",
+     "date": "2026-12-15T08:00:00Z",
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
@@ -2937,7 +2911,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11891,
+    "stars": 11892,
     "pushed": "2026-12-26T10:57:02Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3114,7 +3088,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41880,
+    "stars": 41883,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3282,10 +3256,6 @@
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
       },
       {
-       "source": "NewsBreak: Local News & Alerts",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTBuRjlfekh4dEtpcW5sdzloS0NjclI1RHoxZVo5MF9hM1BJM3dmSFB0NENvS0RfTlVqY0t2UGdrWkwyUFctcTllZzdnUnBjOGlFWkxpT0pIcUFYLU1ETko5SU9RS21YcnZwNUtJZW1xRWpjY093dk80akFRcWFYcHM4VWZTX0NncTR5STBYeUZHeTY4NmIzVjIzcEJlWGRuU1VHbjZVeWtWSEg1T0p5eDBBaEFwdUN1eG1USThTcm1aZw?oc=5"
-      },
-      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xc0E4elNBc3QzZVpUakxGcktPRmlZNlpXeHhqZXQ2WTZHM1BnUUQ4TjVXUWh0NlRwU18tRzNBbG1vUm1NbnNFcGFOenoyTzUyVjRaNkdVRHlLNEV0cmtFN2NR?oc=5"
       },
@@ -3409,7 +3379,7 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24631,
-    "pushed": "2026-12-28T12:33:53Z",
+    "pushed": "2026-12-28T16:03:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3431,6 +3401,15 @@
      "summary": "",
      "lang": "en",
      "new": true
+    },
+    {
+     "title": "Brave launches its own search engine; Google will no longer be the default search engine",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQT09oSzFkSUxrRF9DT25QSkoydTZkbHFYVWZpaW5GVlRJVVZQUlBscG9fUm1GSUE2bWhaeXBoYTNPWlRDaHlKQU9mT1ZNYVZFYmhxZDgxSjcwN2NSQno1dV91eDRNSWktdzZpQV9BOVgyUDljdWFxTk56eU5WaG4yR0RNdjIxbWdNTV9vQXhpQUV3OFVqN09aa3JSTi1xbTVHNW1iSF96ejl1NHgtckZxSVpKNldueXMxMjBOTFpOZ0c3V1hFdDY1Tzg2UUdCVGJLQWZERFVsd1ZpeDJNcGNZUGlUenhIalFvTks5aGVmMkxsbVF0UmNoWHo2cXVvMjBoWm52SmFvWWE3V0dpX3dKbXo1REd5TXVkWHNSZ0lOb3o4b0RtdDlwUFdPbi1CQ2c5SmlYeUxIX1BZM0pacnc?oc=5",
+     "date": "2026-12-22T19:17:04Z",
+     "source": "TechPana",
+     "summary": "",
+     "lang": "en",
+     "new": false
     },
     {
      "title": "YouTube video not playing in the background? Adjust this setting in the Brave browser",
@@ -3467,18 +3446,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Brave now gives you 20 free email aliases",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "Brave",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -3628,7 +3598,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5150,
+    "stars": 5151,
     "pushed": "2026-12-28T15:20:26Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3861,7 +3831,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 97,
+  "news": 96,
   "new": 6,
   "releases_week": 6
  },
