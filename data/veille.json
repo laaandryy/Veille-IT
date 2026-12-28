@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-28T13:07:14Z",
+ "generated_at": "2026-12-28T13:37:14Z",
  "threats": {
   "posts": [
+   {
+    "title": "Klinikk Hausken",
+    "group": "whitearmor",
+    "date": "2026-12-28T14:19:28Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/klinikk-hausken",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Burns & Bynum",
+    "group": "osiris2026",
+    "date": "2026-12-28T14:19:22Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/osiris2026",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "BMB Gesellschaft für Materialprüfung mbH",
     "group": "payload",
@@ -282,28 +302,6 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Craig Hospital",
-    "group": "Wasp",
-    "date": "2026-12-27T21:11:52Z",
-    "country": "US",
-    "sector": "Healthcare",
-    "domain": "www.craighospital.org",
-    "url": "https://www.ransomware.live/id/Q3JhaWcgSG9zcGl0YWxAV2FzcA==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Spectrum Insurance Group",
-    "group": "Wasp",
-    "date": "2026-12-27T21:11:29Z",
-    "country": "US",
-    "sector": "Financial Services",
-    "domain": "spectruminsgroup.com",
-    "url": "https://www.ransomware.live/id/U3BlY3RydW0gSW5zdXJhbmNlIEdyb3VwQFdhc3A=",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 173,
@@ -841,8 +839,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24405,
-    "pushed": "2026-12-28T12:26:42Z",
+    "stars": 24404,
+    "pushed": "2026-12-28T13:22:43Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1158,7 +1156,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191695,
+    "stars": 191697,
     "pushed": "2026-12-28T08:47:12Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1212,13 +1210,19 @@
      "new": false
     },
     {
-     "title": "MolmoWeb 2 débarque sur Ollama, l'agent de navigation ouvert en quatre tailles",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
-     "date": "2026-12-18T07:47:14Z",
+     "title": "MolmoWeb 2 lands on Ollama, an open browser agent in four sizes",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDdwb3Z5bmJFX25RZjc1bEpiLWVfT250RGl3Y0x2Q1VJX2pzYUxIR0JjbDZfbzVORkVxQm1qODlfc0tpQmJtNGNONll6WWhIbndzVzlQdFZHSU9DTEpvWmxNQXFyT0RzeEtra3Q2SEx4bE90Q3BfRjNuYTNjeEdWNDBVUDNLY2c?oc=5",
+     "date": "2026-12-18T08:00:00Z",
      "source": "Pasquale Pillitteri",
      "summary": "",
-     "lang": "fr",
-     "new": false
+     "lang": "en",
+     "also": [
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5"
+      }
+     ],
+     "new": true
     },
     {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
@@ -1265,7 +1269,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1283,7 +1287,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157565,
+    "stars": 157566,
     "pushed": "2026-12-28T13:06:53Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1463,7 +1467,23 @@
      "summary": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du code depuis…",
      "reference": true,
      "ref_kind": "it",
+     "also": [
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5"
+      }
+     ],
      "new": true
+    },
+    {
+     "title": "Distrobox - Toutes les distros Linux dans votre terminal",
+     "url": "https://korben.info/distrobox-linux-dans-terminal-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+     "date": "2026-12-26T08:25:18Z",
+     "source": "Korben",
+     "summary": "Distrobox 2.0, réécrit en Go, lance Fedora, Alpine, openSUSE ou Rocky Linux dans un conteneur Podman ou Docker, directement depuis votre terminal Linux.",
+     "reference": true,
+     "ref_kind": "it",
+     "new": false
     },
     {
      "title": "NAS Synology : comment le connecter à un réseau NetBird avec Docker ?",
@@ -1541,7 +1561,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2086,7 +2106,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -2125,6 +2145,15 @@
     }
    ],
    "news": [
+    {
+     "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
+     "date": "2026-12-24T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
     {
      "title": "Alpine 3.25.1 released",
      "url": "https://alpinelinux.org/posts/alpine-3.25.1-released/",
@@ -2172,7 +2201,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2304,6 +2333,10 @@
        "url": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/"
       },
       {
+       "source": "SC Media",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdncwRDBITXEweDFHYXFJTjhpclVmN2tIYk5sb0xHUkFCLVIxbXR0WEFKYjlzOE41YzQ3d0FvdXpmdnJJQ2gzREgxdTdBS3JLSVhVNndQWmRZbEFQMVdvOGZET29TVHR0bm9pazFHaVNCUnJndTNoYzlSMGxUSmF0M0hKcklqUGtTaW1Xc19NU0Z4enFwLXc?oc=5"
+      },
+      {
        "source": "KarloBag.eu",
        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNWFKWDV3QnphYzRCcUhXY1hfRjRhNTBWaExpSk0tWmU0aGhfNzNBaklXZm82dFZnS0gyVGxVVWhtYnFDMnVrcDhZcVJpSnB1NlN3ZU1yWlBRakxqSG1GcnZRbVJXMnFfVjNUNDZqLWlMc04zUFM3RGF4bVBoMWwzejFFSFVMdjlYWk5XUURmOU4zdzFYRDNtalhMRVNJeEgwSzh6SkdOUFlxUklRb2RWaDBDVEROcGctRnlkaVln?oc=5"
       },
@@ -2351,6 +2384,15 @@
      "new": false
     },
     {
+     "title": "Kali Linux 2021.1 released with initial support for ARM Macs, several new tools",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa285WGp2eGNZRzFQNk1SUnR1T1hRc3NqbTcxcHhkb0NuMEpNbktaUUkwbU5qekNsV3E0ZU1ndUdEMVdkb1YzYWNSMmJnR2tpMjh5anlBYjdDN1hRc19tYWVWTllhLXlkVjFfbFFhZ0xiUFF6SF91R0pWUzBReGVjWlN5SnJKVG1HaW1NR3hxUmNMNThZaEpCT0R3cnpnR0xkNjJBV0tCdmVNREtueFRBb3QxTzdQMG1iMFpwZXZBb2o3WF9TMHR4VDdyaDkyNk4y?oc=5",
+     "date": "2026-12-20T09:27:56Z",
+     "source": "HT Tech",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Kali Linux 2026.1: BackTrack Mode & MetasploitMCP Update",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15RzZ0VDRHNUJvX0ZBMF9OTm5DYXhlakRFQkFZOWZBc1hwUVhpSEdRTkxMamhuaEZJUDExRVpRNnFNZHpIVG01aHhVdnVFOVJrT2pidDZZWkNpOUpVNEtxYWQ1ek5zbUo5N25sSHhqUnZaSFFCRUVN0gF3QVVfeXFMTXlHNnRUNEc1Qm9fRkEwX05ObkNheGVqREVCQVk5ZkFzWHBRWGlIR1FOTExqaG5oRklQMTFFWlE2cU1kekhUbTVoeFV2dUU5UmtPamJ0NllaQ2k5SlU0S3FhZDV6TnNtSjk3bmxIeGpSdlpIUUJFRU0?oc=5",
      "date": "2026-12-18T16:32:41Z",
@@ -2369,7 +2411,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3135,7 +3177,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41861,
+    "stars": 41866,
     "pushed": "2026-12-28T05:25:41Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3301,6 +3343,10 @@
       {
        "source": "dukagjini.com",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
+      },
+      {
+       "source": "NewsBreak: Local News & Alerts",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTBuRjlfekh4dEtpcW5sdzloS0NjclI1RHoxZVo5MF9hM1BJM3dmSFB0NENvS0RfTlVqY0t2UGdrWkwyUFctcTllZzdnUnBjOGlFWkxpT0pIcUFYLU1ETko5SU9RS21YcnZwNUtJZW1xRWpjY093dk80akFRcWFYcHM4VWZTX0NncTR5STBYeUZHeTY4NmIzVjIzcEJlWGRuU1VHbjZVeWtWSEg1T0p5eDBBaEFwdUN1eG1USThTcm1aZw?oc=5"
       },
       {
        "source": "Phoronix",
@@ -3525,7 +3571,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7984,
-    "pushed": "2026-12-28T12:55:09Z",
+    "pushed": "2026-12-28T13:34:44Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3554,13 +3600,17 @@
    ],
    "news": [
     {
-     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
-     "date": "2026-12-17T08:00:00Z",
+     "title": "Un rapport d'audit de sécurité des services de paiement et de compte de Mullvad révèle cinq problèmes liés à la sécurité",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PYjItM3p6OUlrTEZrWnJ0ODBQZUZLQXNIWHdiemNUb19OdGxLOVA1empQS1VYWWJKVW9GTmdlbGRZMWNYSldyQ05ISmdmOUEzcmFGYzVDWE1yXzQ0cGVLVm02YUJmMTBTM0E?oc=5",
+     "date": "2026-12-17T11:49:19Z",
      "source": "TechRitual",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "also": [
+      {
+       "source": "TechRitual",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5"
+      },
       {
        "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
@@ -3569,12 +3619,12 @@
      "new": false
     },
     {
-     "title": "Mullvad VPN App Removes the OpenVPN Tunnel Protocol",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93NERnRV83ZGd1VklKd3d2bmRlUG9sNUpFV1JNSTN4OWdXLXhGc0ZzMXVOOUtXTjcyVTVzZFJWUzB6Z0ZncHZyZjBsSmVLeGFucFVTdE81UGFMZ21Qd0NJVkpsTXpZWkw1NjRXTWIzYmNpV2Np?oc=5",
+     "title": "Mullvad répond à la polémique des dons et défend la liberté d'expression et la vie privée",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5",
      "date": "2026-12-16T08:00:00Z",
      "source": "TechRitual",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "new": false
     },
     {
@@ -3587,7 +3637,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3646,7 +3696,7 @@
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
     "stars": 5147,
-    "pushed": "2026-12-28T12:07:21Z",
+    "pushed": "2026-12-28T13:11:49Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
@@ -3676,9 +3726,9 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlFveE52UzRleEpBLVFPRWRoXzFhWHRWdUpXQTdxVjFJNHFHRklVaW9ZSWRDampzS1A1ZFhuMVh5dWFCZWF4M1pzVEhfZy03ejZ5U1pXM3VSSkRwNUhtalV3T0VZOFhNVXdUdm5sOVFOckJPWXdRNEYwa04tWjBUY0ZpR2w2QkN4dlV3S041TDFuZ0VXY0RsOXdBb0tkRHVadngyNlYzVmh3WXphUlE?oc=5",
-     "date": "2026-12-27T14:56:39Z",
-     "source": "TMCnet",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOVGkwX3lEekJEb0lvOXY3dVNNYnFJOEZPeTRIODhzX0dIZnZOUjlheG5JZ3RnbVdTZFZQdjNjb1hwdkpRaEZGOWJpSlpRUkxzdUNjSC1HRU1jZDF5UEVmWnJUSlgwLUFvZzV3Mzc3cFNpR3RFUVo3ODAwdUlBUnRFYnhndDRWclYxUW9IbnMxd1ZYN2x5amVodUVGb1B6VC1uNk8tMFFTanBRc3BBbGJYek81R3JEcW9uOENiOFlCcDhNbmRDaDdjZ3d4d01zUDA0TENZZGtYRGpONlMwTk9hRnlEWlYwd2I3aUFGbDNMUVBhamd5YzMxT1lqZ0Mzck0ydE1uT1c4eHVVOEZvTVl1NzE5dktVSEtlTVUtaWdWMFI0U03SAagCQVVfeXFMUFFVRVRiTjJneDgxVnhYWU9fS0hVVjM5RkFwYlQxNEJhanlHTXhMRmVrUEU0ci1DT0VvSThlT3lzQVBXM1ZINW0tcldUNVE1U2dfNkNjaHI3U1dIcU5qd2syMUJEd25oSkUzMjJhYWFhT2V4V2sxclNianhMV1Q5dmxoalJpbmZ5ZzJlMFRncF9ZZlBKcTdFRHpVMW9BY1lsMnZZdXgwU2dfYWpaT1Rfams3Vmt2ejkwc2tmRUFKVnMzNHNlRHdwZFE4SXE4SjdnSnlFbWM1MlBvT3BJXzIyUEg1MU9Jd3hrbnhxdDE1czczTUxmMzhGUzR2ZThVVm0xZ0tQZ0VCODFLUkpuRG53RTk0R3FXdlhldmpZcFotVE95SDFUekhySG4?oc=5",
+     "date": "2026-12-27T13:08:31Z",
+     "source": "The Manila Times",
      "summary": "",
      "lang": "en",
      "new": true
@@ -3878,8 +3928,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 96,
-  "new": 4,
+  "news": 99,
+  "new": 5,
   "releases_week": 6
  },
  "history": {
@@ -5060,6 +5110,8 @@
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxORTlfdDR4djJBaHZJOGhpbWpZTnBJd0tDN21XSVlfY0dlczBHZGYzN3J1eFRwMUtFRnZuUllkZUJSUjdWdUtTV2JFT0N2RXZNbnl4NzJDajlOQnozcEVmZmdHdm1OV05ORlhpY0FGNzNXTTNReWZUbm9laTFPNVk3NERNS2VkS2pmQ19URWxR?oc=5": "2026-12-28",
   "https://www.it-connect.fr/home-assistant-installer-application-officielle/": "2026-12-28",
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlFveE52UzRleEpBLVFPRWRoXzFhWHRWdUpXQTdxVjFJNHFHRklVaW9ZSWRDampzS1A1ZFhuMVh5dWFCZWF4M1pzVEhfZy03ejZ5U1pXM3VSSkRwNUhtalV3T0VZOFhNVXdUdm5sOVFOckJPWXdRNEYwa04tWjBUY0ZpR2w2QkN4dlV3S041TDFuZ0VXY0RsOXdBb0tkRHVadngyNlYzVmh3WXphUlE?oc=5": "2026-12-28",
-  "https://www.it-connect.fr/faille-critique-adminer-6-3-4/": "2026-12-28"
+  "https://www.it-connect.fr/faille-critique-adminer-6-3-4/": "2026-12-28",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDdwb3Z5bmJFX25RZjc1bEpiLWVfT250RGl3Y0x2Q1VJX2pzYUxIR0JjbDZfbzVORkVxQm1qODlfc0tpQmJtNGNONll6WWhIbndzVzlQdFZHSU9DTEpvWmxNQXFyT0RzeEtra3Q2SEx4bE90Q3BfRjNuYTNjeEdWNDBVUDNLY2c?oc=5": "2026-12-28",
+  "https://news.google.com/rss/articles/CBMiowJBVV95cUxOVGkwX3lEekJEb0lvOXY3dVNNYnFJOEZPeTRIODhzX0dIZnZOUjlheG5JZ3RnbVdTZFZQdjNjb1hwdkpRaEZGOWJpSlpRUkxzdUNjSC1HRU1jZDF5UEVmWnJUSlgwLUFvZzV3Mzc3cFNpR3RFUVo3ODAwdUlBUnRFYnhndDRWclYxUW9IbnMxd1ZYN2x5amVodUVGb1B6VC1uNk8tMFFTanBRc3BBbGJYek81R3JEcW9uOENiOFlCcDhNbmRDaDdjZ3d4d01zUDA0TENZZGtYRGpONlMwTk9hRnlEWlYwd2I3aUFGbDNMUVBhamd5YzMxT1lqZ0Mzck0ydE1uT1c4eHVVOEZvTVl1NzE5dktVSEtlTVUtaWdWMFI0U03SAagCQVVfeXFMUFFVRVRiTjJneDgxVnhYWU9fS0hVVjM5RkFwYlQxNEJhanlHTXhMRmVrUEU0ci1DT0VvSThlT3lzQVBXM1ZINW0tcldUNVE1U2dfNkNjaHI3U1dIcU5qd2syMUJEd25oSkUzMjJhYWFhT2V4V2sxclNianhMV1Q5dmxoalJpbmZ5ZzJlMFRncF9ZZlBKcTdFRHpVMW9BY1lsMnZZdXgwU2dfYWpaT1Rfams3Vmt2ejkwc2tmRUFKVnMzNHNlRHdwZFE4SXE4SjdnSnlFbWM1MlBvT3BJXzIyUEg1MU9Jd3hrbnhxdDE1czczTUxmMzhGUzR2ZThVVm0xZ0tQZ0VCODFLUkpuRG53RTk0R3FXdlhldmpZcFotVE95SDFUekhySG4?oc=5": "2026-12-28"
  }
 }
