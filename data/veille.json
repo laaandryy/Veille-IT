@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-28T20:37:15Z",
+ "generated_at": "2026-12-28T21:07:15Z",
  "threats": {
   "posts": [
+   {
+    "title": "Deloitte",
+    "group": "wasp",
+    "date": "2026-12-28T21:40:15Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/listing/3172d23a0c232aad",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Krka Pharma India",
+    "group": "wasp",
+    "date": "2026-12-28T21:40:12Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/listing/de92dada92d7fd71",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Franklin Street",
     "group": "atlas",
@@ -287,37 +307,15 @@
     "url": "https://www.ransomware.live/id/TklQQUxAcGF5bG9hZA==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Silbersiepe Immobilien",
-    "group": "payload",
-    "date": "2026-12-28T11:45:18Z",
-    "country": "DE",
-    "sector": "Other",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/U2lsYmVyc2llcGUgSW1tb2JpbGllbkBwYXlsb2Fk",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Burns & Bynum",
-    "group": "osiris",
-    "date": "2026-12-28T11:43:37Z",
-    "country": "US",
-    "sector": "Professional Services",
-    "domain": "burnsbynum.com",
-    "url": "https://www.ransomware.live/id/QnVybnMgJiBCeW51bUBvc2lyaXM=",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 162,
+  "week_total": 163,
   "week_capped": true,
-  "sample": 162,
+  "sample": 163,
   "groups": [
    {
     "name": "wasp",
-    "count": 17
+    "count": 19
    },
    {
     "name": "n0n",
@@ -329,7 +327,7 @@
    },
    {
     "name": "exodus",
-    "count": 13
+    "count": 12
    },
    {
     "name": "thegentlemen",
@@ -383,6 +381,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Le cadastre français de nouveau piraté : Bercy confirme un vol de données",
+    "url": "https://www.cyberattaque.org/le-cadastre-francais-de-nouveau-pirate-bercy-confirme-un-vol-de-donnees/",
+    "date": "2026-12-28T20:40:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Moins de trois semaines après la mise en demeure de la Direction générale des finances publiques (DGFiP) par... L’article Le cadastre français de nouveau piraté : Bercy confirme un vol de données est apparu en premier…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Avantages Jeunes : 1,8 million de fiches revendiquées",
     "url": "https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/",
@@ -506,15 +513,6 @@
     "date": "2026-12-28T00:00:00Z",
     "source": "CERT-FR",
     "summary": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
-    "date": "2026-12-28T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1052,9 +1050,18 @@
      "summary": "",
      "lang": "en",
      "new": false
+    },
+    {
+     "title": "LM Studio relie Bionic 1.2.4 aux services Google",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHhyWXVsRzhLVXh2aFF4Q0ZLUE5uQnFOc3l4ajEyWVFlVUZHWDhlM3pJZVZJdE9yWFRMR3MwRHl5QUdnbXpkamdRVVdJS0ZrTVI5cUR1WGZxWUdoZEVtazNWck1UekZLdTFZNEttVlB4OVh4clN4Vm9ndEY5QlZIbTBJWU1XUQ?oc=5",
+     "date": "2026-12-03T23:04:54Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -1154,8 +1161,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191738,
-    "pushed": "2026-12-28T20:28:35Z",
+    "stars": 191739,
+    "pushed": "2026-12-28T21:03:50Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1183,6 +1190,15 @@
     }
    ],
    "news": [
+    {
+     "title": "Connecter SearXNG en JSON à Open WebUI, Ollama, n8n et MCP",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTklHb2liUmhjZTZIbHpkRmZvQTZyZW8xaUN1aVpBckNZY0hldVhwd3ViTjJsc3c0MHNGbVFCNXBfM3pZZjVwUE5sVm1RWXBMZ1pCMVRlbWFmb3VJR3Z5c2YtSTd1TDl0dnF4bnJ3NmdscDlyS3VPdDZTRTJWeWlFZ0hLQUl4QQ?oc=5",
+     "date": "2026-12-28T21:03:44Z",
+     "source": "www.linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
     {
      "title": "AI tool updates, Dec 25 PM: Ollama v0.40.26",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wOWxxd2J4cG1ncmU0VWVCREtXSFJTTWo5clEtbVp0SmpNTzdHSUtETTFYNVNSWUd1MHlpNDBnaTY2TDc5YjQ0bXoycEV5dlhFb2ppUEQ4T1lYQTVUM016U3JBU3lRZmlqcjMwLTZEOHZfSFh1RFNYbFBMOWc?oc=5",
@@ -1239,18 +1255,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "explainx.ai",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1261,7 +1268,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1280,7 +1287,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157570,
-    "pushed": "2026-12-28T20:27:23Z",
+    "pushed": "2026-12-28T21:00:49Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1422,7 +1429,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72535,
+    "stars": 72534,
     "pushed": "2026-12-28T09:45:09Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1505,16 +1512,10 @@
      "source": "docker.com",
      "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
      "official": true,
-     "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNXJVTHpGSkdFcmp2WnAzWnBDbkJ3OUpnQjRCXy1DSUg1RkFlRG9BVVRsWURvNjhuN2Y2TW1QWXBUaUdkLURyYVBPUmN0bGc3a1FrT1MxYWRzZjdZRHVlUFhBRzFjRS0yZ0xjcDJVZXdDZlBUZVpWSTdBQzgxbGF2N0hXTnRuMzBHcjZZelllMA?oc=5"
-      }
-     ],
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -1894,10 +1895,6 @@
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUcxZXJuVkFreTZ4TzhOV0ZWTVI0VmVaSzlaUXNUeUVHY2dEaFc0Ny1pdGNueTU5bkNabFUyc210dXZqNTM1N3FRZ3J3ZUtuMkUyY1RjMlItQ2hSZ3ZZTkdxT0hKbFVnQXI1R0ZCVXVKNm1JTEc4bkJVTUc0Yl94R3V3TnhpWlV3bjRKVUxnbWV1aUJWNUwzVFQtbG53UQ?oc=5"
       },
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX2tLVzhJQURzZUFKZ3RNYzNYbDUxdGF6a2ZKOEZVWEI3TGNaeHhZUmpQMGNiOTVwbFJ3dDhCVFJMSEwwUHlJOF8zWFVNbm5EalZBMW1XZldIemZnOG1iTm1DSlExMElCSEpSSmp4LTlMU0pvWE5mT3REcmNqWDRmNWtacEVXYW9ob25rWQ?oc=5"
-      },
-      {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
       }
@@ -2034,7 +2031,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 30,
    "links": [
     {
      "label": "Site officiel",
@@ -2076,7 +2073,7 @@
     {
      "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
-     "date": "2026-12-26T08:00:00Z",
+     "date": "2026-12-24T08:00:00Z",
      "source": "eSecurity Planet",
      "summary": "",
      "lang": "en",
@@ -2312,15 +2309,6 @@
      "new": false
     },
     {
-     "title": "Kali Linux 2021.1 released with initial support for ARM Macs, several new tools",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa285WGp2eGNZRzFQNk1SUnR1T1hRc3NqbTcxcHhkb0NuMEpNbktaUUkwbU5qekNsV3E0ZU1ndUdEMVdkb1YzYWNSMmJnR2tpMjh5anlBYjdDN1hRc19tYWVWTllhLXlkVjFfbFFhZ0xiUFF6SF91R0pWUzBReGVjWlN5SnJKVG1HaW1NR3hxUmNMNThZaEpCT0R3cnpnR0xkNjJBV0tCdmVNREtueFRBb3QxTzdQMG1iMFpwZXZBb2o3WF9TMHR4VDdyaDkyNk4y?oc=5",
-     "date": "2026-12-20T09:27:56Z",
-     "source": "HT Tech",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Kali Linux 2026.1: BackTrack Mode & MetasploitMCP Update",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15RzZ0VDRHNUJvX0ZBMF9OTm5DYXhlakRFQkFZOWZBc1hwUVhpSEdRTkxMamhuaEZJUDExRVpRNnFNZHpIVG01aHhVdnVFOVJrT2pidDZZWkNpOUpVNEtxYWQ1ek5zbUo5N25sSHhqUnZaSFFCRUVN0gF3QVVfeXFMTXlHNnRUNEc1Qm9fRkEwX05ObkNheGVqREVCQVk5ZkFzWHBRWGlIR1FOTExqaG5oRklQMTFFWlE2cU1kekhUbTVoeFV2dUU5UmtPamJ0NllaQ2k5SlU0S3FhZDV6TnNtSjk3bmxIeGpSdlpIUUJFRU0?oc=5",
      "date": "2026-12-18T16:32:41Z",
@@ -2339,7 +2327,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -2953,18 +2941,8 @@
      "new": false
     }
    ],
-   "news": [
-    {
-     "title": "Comparer AdGuard Home à Pi-hole v6, NextDNS et Unbound local",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa1pQNmJxNEtsUm5QYy1uM0d0SzhXREpDdWtNWXlmbGVSeHd6Y2VhUlZPaVBWd01TZjBFSkIwc1h0aVlpcVg5RXR3QS1VYldLaDFDNFBGLW1Ta0pMOENLRjBIa3FVUmZiVWRfRTludnBDU1VQTGIwM2pnTm54NHhjWHJiTUVnQQ?oc=5",
-     "date": "2026-12-26T07:43:19Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    }
-   ],
-   "news_count": 1,
+   "news": [],
+   "news_count": 0,
    "links": [
     {
      "label": "Site officiel",
@@ -3102,7 +3080,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41898,
+    "stars": 41899,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3612,7 +3590,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5152,
+    "stars": 5153,
     "pushed": "2026-12-28T17:33:56Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3845,8 +3823,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 96,
-  "new": 7,
+  "news": 95,
+  "new": 8,
   "releases_week": 6
  },
  "history": {
@@ -5033,6 +5011,7 @@
   "https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/": "2026-12-28",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFBqaGxwRW9CYVBWaEJzQ1R3X1hXWkxLTmdfRHpianBVNmdIdDFYWlZ6dFpzVXV4cW1abEhPQzcycU1JZ21seE82Wko0NXY5cFB5TEdKWE1ubzdjVUxqNXhnWndmdzVJNzJKbUNpa0EwNlAySW9YVXdFZ3VpTTY0dlhmN09YRDFqZzk0T2YwVnJYbkE?oc=5": "2026-12-28",
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb2JfSllPbktyYU9IdXVNcU5qR3dZYmY5QUFhb290QklhT0hCczFPWk9Fckt2WkxrM0EtcFFidWRnX3I4Mkt1c1RxZUk5WXotaUUySFRUa3l0S2szWEJNMl9BV21HQmZsSFpTMGg0Z2hOazhSOGphYjNTdUJJNjIzbnNKTmI?oc=5": "2026-12-28",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxQWURLTDRkeWFiMGV6MmVad3FGcUJ2Qy1LUXAtN3FPN3hhcXdMcnM1QzNwZUlnRDhIcjVnY1AwZ0Yza1I1OV9la2FTZlJpNkpLc3otOVp6elhwVVZmVkIwRmtLRFpwU0ZkNjd5MF9KNEVsVElrRndweDB2dVIyX081NVVOZkQ1TU1hNHZid0l3a0puUVhFbzhNdmZ4dnFvUQ?oc=5": "2026-12-28"
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQWURLTDRkeWFiMGV6MmVad3FGcUJ2Qy1LUXAtN3FPN3hhcXdMcnM1QzNwZUlnRDhIcjVnY1AwZ0Yza1I1OV9la2FTZlJpNkpLc3otOVp6elhwVVZmVkIwRmtLRFpwU0ZkNjd5MF9KNEVsVElrRndweDB2dVIyX081NVVOZkQ1TU1hNHZid0l3a0puUVhFbzhNdmZ4dnFvUQ?oc=5": "2026-12-28",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTklHb2liUmhjZTZIbHpkRmZvQTZyZW8xaUN1aVpBckNZY0hldVhwd3ViTjJsc3c0MHNGbVFCNXBfM3pZZjVwUE5sVm1RWXBMZ1pCMVRlbWFmb3VJR3Z5c2YtSTd1TDl0dnF4bnJ3NmdscDlyS3VPdDZTRTJWeWlFZ0hLQUl4QQ?oc=5": "2026-12-28"
  }
 }
