@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:07:15Z",
+ "generated_at": "2026-12-28T23:37:13Z",
  "threats": {
   "posts": [
    {
@@ -379,6 +379,15 @@
   ],
   "news": [
    {
+    "title": "Cyberattaque : Sephora confirme une fuite de données concernant ses clients français",
+    "url": "https://www.cyberattaque.org/cyberattaque-sephora-confirme-une-fuite-de-donnees-concernant-ses-clients-francais/",
+    "date": "2026-12-28T23:22:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Sephora, le géant français de la parfumerie et des cosmétiques appartenant au groupe LVMH, informe une partie de... L’article Cyberattaque : Sephora confirme une fuite de données concernant ses clients français est…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Magnolia.fr confirme une cyberattaque : des dossiers d’assurance de prêts immobiliers compromis",
     "url": "https://www.cyberattaque.org/magnolia-fr-confirme-une-cyberattaque-des-dossiers-dassurance-de-prets-immobiliers-compromis/",
     "date": "2026-12-28T22:16:51Z",
@@ -501,15 +510,6 @@
     "date": "2026-12-28T06:24:22Z",
     "source": "Cyberattaque.org",
     "summary": "Spécialisé dans les solutions de visioconférence sécurisée, l’éditeur norvégien Pexip accompagne de nombreuses entreprises et administrations dans la... L’article Pexip : une faille critique dans un logiciel de…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Twimmo : 1,2 million de données immobilières en fuite",
-    "url": "https://www.cyberattaque.org/twimmo-12-million-de-donnees-immobilieres-en-fuite/",
-    "date": "2026-12-28T05:54:45Z",
-    "source": "Cyberattaque.org",
-    "summary": "Créée en 2008 et installée à Antibes, dans les Alpes-Maritimes, Twimmo développe des logiciels de gestion destinés aux... L’article Twimmo : 1,2 million de données immobilières en fuite est apparu en premier sur…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -842,7 +842,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24418,
-    "pushed": "2026-12-28T22:20:53Z",
+    "pushed": "2026-12-28T23:21:26Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1053,18 +1053,9 @@
       }
      ],
      "new": true
-    },
-    {
-     "title": "LM Studio relie Bionic 1.2.4 aux services Google",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHhyWXVsRzhLVXh2aFF4Q0ZLUE5uQnFOc3l4ajEyWVFlVUZHWDhlM3pJZVZJdE9yWFRMR3MwRHl5QUdnbXpkamdRVVdJS0ZrTVI5cUR1WGZxWUdoZEVtazNWck1UekZLdTFZNEttVlB4OVh4clN4Vm9ndEY5QlZIbTBJWU1XUQ?oc=5",
-     "date": "2026-12-03T23:04:54Z",
-     "source": "Brief IA",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1164,8 +1155,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191747,
-    "pushed": "2026-12-28T23:00:59Z",
+    "stars": 191749,
+    "pushed": "2026-12-28T23:33:37Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1289,8 +1280,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157570,
-    "pushed": "2026-12-28T23:07:14Z",
+    "stars": 157572,
+    "pushed": "2026-12-28T23:37:26Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1518,7 +1509,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -1877,6 +1868,16 @@
    ],
    "news": [
     {
+     "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
+     "url": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
+     "date": "2026-12-28T22:18:00Z",
+     "source": "IT-Connect",
+     "summary": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger. Le post Vim : un simple fichier texte peut exécuter des commandes à…",
+     "reference": true,
+     "ref_kind": "it",
+     "new": true
+    },
+    {
      "title": "Linux Remains the Top Choice for Self-Hosters, Debian Takes First Place",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQblRnX0hUaWNzS09OUWZZbUlUNGxCSjJfSWZ5TVJYc1RacTl6YVFLeENGcHNjVjhGV1VaRktya2VZZlVZei04VzNmVG9GUEdneDYxYW53a053SE1BMHVaTHB5bmwtYUQtVU1HOW5wV005TjVhdGJHbnlHdE5aelV6RDRmTEpsWkhad3k2TkJEckUwcDBCWlIw?oc=5",
      "date": "2026-12-26T16:22:16Z",
@@ -1918,6 +1919,25 @@
      "new": false
     },
     {
+     "title": "Debian 14 Aims To Release Sooner, Sets Initial Freeze Dates",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRYUdPWloydlMwRXIwdzZIc3U2Mm50eHpiYnpiNUhwY1BRZTJldTUyM0ZZVUJYUzFHRDRzX0dtQVpMY09rRFIzMzRFOXR1bm9TMlBxYlVwUmU5Q1pSY2hSRFd3?oc=5",
+     "date": "2026-12-15T08:00:00Z",
+     "source": "Phoronix",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "How-To Geek",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUpqZFlNZGRaSlR3N3RycFdKZ3FMVlFJcVJmQTMzdHdHcU1LR2o4X3NoQ3RkZTQ3WjFLVW04MUgwNzg0bmowamxIcWtuSkxJREJBak9GTlRBNDNiOEZTR2taUkdiVjRocGdXX1BLTEp2N24ycEQzWkJGWWtUcWg0dUtmSU5ncGc0R2xmdk1TSkI3enpfdENVaWZkY0JITzdhSmtz?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Kc2QtSGE3dVFBWWtxeVRCaHVDak9FYnFZRWpRay0tcVZRQ0pHR1dTMFJKb0NoVFZ2NkhTUExzVnhGZi0yaGNXYmlnSC1GWVZ2cjJhM2JFaUtBYVpVbS1QTGZ0eFQ?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Debian 13 with GNOME runs on iPad Pro 2020 (A12Z) via tethered boot exploit",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5",
      "date": "2026-12-13T08:00:00Z",
@@ -1927,14 +1947,14 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.debian.org/News/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2607,12 +2627,12 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
-     "date": "2026-12-09T18:03:40Z",
-     "source": "The Columbus Dispatch",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLUJFZGxuUnk1N21UdWFyRGhON1hBU0dCeWVoR2VuaG14clZfcFJIb3h5bU8wTnZXdWZjWlhROVF0OXlxdnVZMUQ5WDlxRkJBYS04MXJjam9yOFNUalZSZlNld2s3ejE4bG5LMmtkZjJtZEdMdVNPV3ZwUklCZ1hRWkEzZWdjUnRhVHdzb2tsd0pvZ0liV0IwUU5zeGs4Sk1TOGVaZ3prRkNrOTFPMGs1U29pSUszMksyMmtzY24ycTFBbFJMaVBFb3VlYXNxc2lsWF8tT2taYkVPVXU5Mzg4VnFrczY?oc=5",
+     "date": "2026-12-09T08:00:00Z",
+     "source": "Star-Gazette",
      "summary": "",
      "lang": "en",
-     "new": false
+     "new": true
     }
    ],
    "news_count": 5,
@@ -2622,7 +2642,7 @@
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "confirmed",
@@ -2831,7 +2851,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27864,
+    "stars": 27863,
     "pushed": "2026-12-28T17:40:19Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -2913,8 +2933,18 @@
      "new": false
     }
    ],
-   "news": [],
-   "news_count": 0,
+   "news": [
+    {
+     "title": "Comparer AdGuard Home à Pi-hole v6, NextDNS et Unbound local",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa1pQNmJxNEtsUm5QYy1uM0d0SzhXREpDdWtNWXlmbGVSeHd6Y2VhUlZPaVBWd01TZjBFSkIwc1h0aVlpcVg5RXR3QS1VYldLaDFDNFBGLW1Ta0pMOENLRjBIa3FVUmZiVWRfRTludnBDU1VQTGIwM2pnTm54NHhjWHJiTUVnQQ?oc=5",
+     "date": "2026-12-26T07:43:19Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    }
+   ],
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -3052,7 +3082,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41906,
+    "stars": 41908,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3092,10 +3122,6 @@
       {
        "source": "Korben",
        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wbG4zQlhQb1diNXUyLUpiaHFGNk9NWVJUMlNJem1Hb1hSWmdXNi1COGRWVVotVHhHWXlwZ3dKcHhKSmVHUmVPS2dMWDVyNFlQdkNyN3ZITTdhWWxPV1FtWW1FUVdkQQ?oc=5"
-      },
-      {
-       "source": "Korben",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01czQycVNCQ1k3c2s2UEZCRURHdzZqaGxtVGF2dDhpN09BbFRVU2tIMUU5N0dzaDBnTm1ibGtLdzFtYnhkWjJEMktSVV9UZUVEZ05kMlVVYXo0eTlkTE9FUUptdDlhVVBjODF4eEdxSjNad196eThTRDBzQQ?oc=5"
       }
      ],
      "new": false
@@ -3442,7 +3468,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7985,
-    "pushed": "2026-12-28T19:46:45Z",
+    "pushed": "2026-12-28T23:25:04Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3471,6 +3497,21 @@
    ],
    "news": [
     {
+     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
+     "date": "2026-12-17T08:00:00Z",
+     "source": "TechRitual",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "TechRitual",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Mullvad répond à la polémique des dons et défend la liberté d'expression et la vie privée",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5",
      "date": "2026-12-16T08:00:00Z",
@@ -3489,7 +3530,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3780,8 +3821,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 92,
-  "new": 8,
+  "news": 95,
+  "new": 10,
   "releases_week": 6
  },
  "history": {
