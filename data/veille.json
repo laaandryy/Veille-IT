@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:07:13Z",
+ "generated_at": "2026-12-28T10:37:15Z",
  "threats": {
   "posts": [
    {
@@ -855,7 +855,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24401,
-    "pushed": "2026-12-28T09:24:57Z",
+    "pushed": "2026-12-28T10:21:10Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1036,7 +1036,7 @@
    "category": "IA locale",
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
-    "stars": 5530,
+    "stars": 5529,
     "pushed": "2026-12-23T15:01:58Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
@@ -1171,7 +1171,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191678,
+    "stars": 191680,
     "pushed": "2026-12-28T08:47:12Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1240,12 +1240,6 @@
      "source": "KDnuggets",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlNIMG9RekZCUEhBdTRCWnd3c0RFVzRhWlMtbGl6ZTZIc0lUWVR2TUxndnRUOFA0UE85SGY1V0x4emVIQUphd2RZak1JRmYybC1xZkNiZy1HdzVNbndCdkU2Znk1RXVhOThrR3hSYzR4QWk5eTlnX0ZiV1Zya1hMVG9NbDcwelE2R1N4MTU2djMtZllyd3RSV0I5bjA1eFBJbDhKcnpxaDZkaDM5TVJ5RXJYblFWVDlBNUJSR1VfWQ?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -1256,18 +1250,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "explainx.ai",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -1476,6 +1461,12 @@
      "summary": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du code depuis…",
      "reference": true,
      "ref_kind": "it",
+     "also": [
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5"
+      }
+     ],
      "new": true
     },
     {
@@ -1523,6 +1514,10 @@
       },
       {
        "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObm5idDk4SmtJaExFdlNzRGpmTzVkcUtUT0RHcnBjUmt2N0VZWFhTU3VkbXZScXZnVnRmTUlXMENHZXVoYTVENnc1Y09uTFRGT19FSHhJeDNBeDNnWkFIWmppRTRWVEd6Um5uTDNfRV9FMjlqVXktXzc4V2hYcVhoc1gxWkQ3UkdNb2hWYVdITFdBQQ?oc=5"
+      },
+      {
+       "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVkp5TURrWmJsaGQxYmEyNEpHd1NqMnU1cGMwV1c2d3lzQkpGV2xJcnRjTWd5ZGItOFVRSnhKRVNlanI0VXhaQzk3NEdXQThIVWJFSlBEeGpabEllUVNxTHlGa3hwZmM1S1ZxRzVqMWVHMVdISnpBTU1QcG1YQ0JzOS1qamVWdTk1UV9V?oc=5"
       },
       {
@@ -1555,7 +1550,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -1734,6 +1729,10 @@
      "summary": "",
      "lang": "en",
      "also": [
+      {
+       "source": "Crypto Briefing",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCalFtT2dVWFVZTG9NM19hYzhRM1F3RDdkOXVzTXpCMjZVelV1VktmTDNtRy1zQjVVZzRZdXRIZS1aYlNQR2dEMjdxNy1ZemYzQmRubm4wS3RhbVlwZ3JGX2dFSTQxcnNNU1lNUWhIOUVlMVF3NHUtdA?oc=5"
+      },
       {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TbTQ3NEpVVjMzQ19VTHBiYXp6U19kZ0pQNWdJRm5hMTdocmdoY0xvUHF1VF90SWptRS03N3c1SVdfenVEQkMydkRSRHZOaXJUN3BMUjctcS00ZUczSTZiQ0JZUVU2YlF5RXpsX29maWMtcW5tdk5jTTNR?oc=5"
@@ -2672,12 +2671,18 @@
      "new": false
     },
     {
-     "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "The Register",
+     "title": "Red Hat élargit la migration des VM à Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
+     "date": "2026-12-15T09:37:31Z",
+     "source": "Le Monde Informatique",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "The Register",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2970,7 +2975,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11890,
+    "stars": 11891,
     "pushed": "2026-12-26T10:57:02Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3053,7 +3058,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47463,
+    "stars": 47465,
     "pushed": "2026-12-28T04:17:24Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3147,7 +3152,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41847,
+    "stars": 41850,
     "pushed": "2026-12-28T05:25:41Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3315,10 +3320,6 @@
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
       },
       {
-       "source": "NewsBreak: Local News & Alerts",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTBuRjlfekh4dEtpcW5sdzloS0NjclI1RHoxZVo5MF9hM1BJM3dmSFB0NENvS0RfTlVqY0t2UGdrWkwyUFctcTllZzdnUnBjOGlFWkxpT0pIcUFYLU1ETko5SU9RS21YcnZwNUtJZW1xRWpjY093dk80akFRcWFYcHM4VWZTX0NncTR5STBYeUZHeTY4NmIzVjIzcEJlWGRuU1VHbjZVeWtWSEg1T0p5eDBBaEFwdUN1eG1USThTcm1aZw?oc=5"
-      },
-      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xc0E4elNBc3QzZVpUakxGcktPRmlZNlpXeHhqZXQ2WTZHM1BnUUQ4TjVXUWh0NlRwU18tRzNBbG1vUm1NbnNFcGFOenoyTzUyVjRaNkdVRHlLNEV0cmtFN2NR?oc=5"
       },
@@ -3457,15 +3458,6 @@
    ],
    "news": [
     {
-     "title": "Brave launches its own search engine; Google will no longer be the default search engine",
-     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQT09oSzFkSUxrRF9DT25QSkoydTZkbHFYVWZpaW5GVlRJVVZQUlBscG9fUm1GSUE2bWhaeXBoYTNPWlRDaHlKQU9mT1ZNYVZFYmhxZDgxSjcwN2NSQno1dV91eDRNSWktdzZpQV9BOVgyUDljdWFxTk56eU5WaG4yR0RNdjIxbWdNTV9vQXhpQUV3OFVqN09aa3JSTi1xbTVHNW1iSF96ejl1NHgtckZxSVpKNldueXMxMjBOTFpOZ0c3V1hFdDY1Tzg2UUdCVGJLQWZERFVsd1ZpeDJNcGNZUGlUenhIalFvTks5aGVmMkxsbVF0UmNoWHo2cXVvMjBoWm52SmFvWWE3V0dpX3dKbXo1REd5TXVkWHNSZ0lOb3o4b0RtdDlwUFdPbi1CQ2c5SmlYeUxIX1BZM0pacnc?oc=5",
-     "date": "2026-12-22T19:17:04Z",
-     "source": "TechPana",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "YouTube video not playing in the background? Adjust this setting in the Brave browser",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0JveXVJNjlNUVo2YVBrOENpT1RPcGRnVHU3RUFuVnJpejA4aUN5WVJZY3JhOGZFaHhiLVJYVG1jQlM3MG1Db29id2pKTXMyblJOTmk0VWNqVFJYeWFLT0pGZ0JUUW9JRUZEX0lzTHVMQ1puMHBkSHJ2RU1UVUVMbkc1OEdJYjR6V01BamJRTGJ4TlVzVlAwYXgyZkd2d3BPT2NZQnZB?oc=5",
      "date": "2026-12-20T00:20:21Z",
@@ -3509,6 +3501,15 @@
      "summary": "",
      "lang": "en",
      "new": false
+    },
+    {
+     "title": "Brave’s debit card waitlist tops 320,000 sign-ups",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMFJ1emRaeDVudXZHMzM4LWRIb0pTeDVCRGtXdVBrS0NJRE5pNllpRk1lZXVqWEpES1l1Z0dtc2k5S0JDODRmSk9jYUtvVmJSVzFjWkVVYWdhZw?oc=5",
+     "date": "2026-12-02T08:00:00Z",
+     "source": "Cryptonews.net",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
    "news_count": 6,
@@ -3541,7 +3542,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7984,
-    "pushed": "2026-12-28T09:45:04Z",
+    "pushed": "2026-12-28T10:15:07Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3585,12 +3586,12 @@
      "new": false
     },
     {
-     "title": "Mullvad répond à la polémique des dons et défend la liberté d'expression et la vie privée",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5",
+     "title": "Mullvad VPN App Removes the OpenVPN Tunnel Protocol",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93NERnRV83ZGd1VklKd3d2bmRlUG9sNUpFV1JNSTN4OWdXLXhGc0ZzMXVOOUtXTjcyVTVzZFJWUzB6Z0ZncHZyZjBsSmVLeGFucFVTdE81UGFMZ21Qd0NJVkpsTXpZWkw1NjRXTWIzYmNpV2Np?oc=5",
      "date": "2026-12-16T08:00:00Z",
      "source": "TechRitual",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "new": false
     },
     {
@@ -3603,7 +3604,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3662,7 +3663,7 @@
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
     "stars": 5147,
-    "pushed": "2026-12-28T09:57:01Z",
+    "pushed": "2026-12-28T10:31:50Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
@@ -3894,7 +3895,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 96,
+  "news": 95,
   "new": 2,
   "releases_week": 6
  },
