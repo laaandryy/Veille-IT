@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T18:37:19Z",
+ "generated_at": "2026-12-28T19:07:32Z",
  "threats": {
   "posts": [
    {
@@ -419,24 +419,6 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 41: Automating Cyber Defense with Tracecat",
-    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-41-automating-cyber-defence-with-tracecat/",
-    "date": "2026-12-28T15:11:51Z",
-    "source": "Hackers-Arise",
-    "summary": "Tracecat is an open-source SOAR platform for automating security operations with AI agents. We built a phishing triage agent that analyzes suspicious emails and generates incident reports. The post Artificial…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Signals Intelligence Forensics: Tracking All Bluetooth and BLE Devices in Your Physical Environment, Part 1",
-    "url": "https://hackers-arise.com/signals-intelligence-forensics-tracking-all-bluetooth-and-ble-devices-in-your-physical-environment-part-1/",
-    "date": "2026-12-28T15:10:56Z",
-    "source": "Hackers-Arise",
-    "summary": "Welcome back, my aspiring cyberwarriors! The team at Hackers-Arise has been doing forensic investigations for a number of years and in recent years, the number of attacks against Bluetooth-enabled devices has increased…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Le quotidien suisse Le Temps confirme une cyberattaque",
     "url": "https://www.cyberattaque.org/le-quotidien-suisse-le-temps-confirme-une-cyberattaque/",
     "date": "2026-12-28T12:07:35Z",
@@ -514,6 +496,24 @@
     "date": "2026-12-28T00:00:00Z",
     "source": "CERT-FR",
     "summary": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+    "date": "2026-12-28T00:00:00Z",
+    "source": "CERT-FR",
+    "summary": "De multiples vulnérabilités ont été découvertes dans easypanel. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Cyberattaque : Mistral AI confirme une intrusion dans Vibe",
+    "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+    "date": "2026-12-27T11:42:45Z",
+    "source": "Cyberattaque.org",
+    "summary": "Info exclusive Cyberattaque.org. Mistral AI, le fleuron français de l’intelligence artificielle, a commencé à informer certains de ses... L’article Cyberattaque : Mistral AI confirme une intrusion dans Vibe est apparu…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -845,7 +845,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24411,
+    "stars": 24412,
     "pushed": "2026-12-28T18:23:22Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1153,8 +1153,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191731,
-    "pushed": "2026-12-28T08:47:12Z",
+    "stars": 191732,
+    "pushed": "2026-12-28T18:52:29Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1279,7 +1279,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157566,
-    "pushed": "2026-12-28T18:36:28Z",
+    "pushed": "2026-12-28T19:00:26Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1717,7 +1717,7 @@
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFJ2VDZ3MWhBemV6SndPMTZwTUFIZnRWN3R6a0g3Z0RJYXJsVnNaR2xURllSX2ExT2Fra1ItUWdjb1FqUmx6VHZLQVFIYVlxeHFHeEluMmczLUdNY2RYOHRWNEt2dG53Nkg0S2xLdGxkU2VJa2x2NXJkM1VKM0l4VVRzb2ZZMS16N3pkSXMyQU9IbS14TlQySE5R?oc=5"
       },
       {
-       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+       "source": "HKCERT",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmRZTU1fYTBIdXYxbE1XWnFYV24yYWtPeWt0clotd3FoYVEyVzlPYzlsLVVjYUl1Q0VObFk3UGt4ZmdIMTA4Rms0M1E3T1NOdDRyVVFyWC1JNkkzd19IOFVSeUxjc21ZLVJiN2tNenVYS01ROU9TVU04Q2xMQXJWTlM5OEZISGMxdXhjbmpla3dwQ185cXdj?oc=5"
       },
       {
@@ -1922,7 +1922,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -2146,18 +2146,12 @@
      "new": true
     },
     {
-     "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
-     "url": "https://archlinux.org/news/gcc-libs-to-be-replaced-by-libgcc-libstdc-etc-by-next-gcc-release/",
-     "date": "2026-12-24T19:10:55Z",
-     "source": "archlinux.org",
-     "summary": "Check your pacman -Qi gcc-libs \"Required By\" section. If there are still AUR packages depending on them please point their maintainer to this news item. gcc-libs has been replaced by: libasan libatomic libgfortran…",
-     "official": true,
-     "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5"
-      }
-     ],
+     "title": "Arch Linux to Drop gcc-libs With the Next GCC Release",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5",
+     "date": "2026-12-24T19:31:13Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -2179,15 +2173,6 @@
      "new": false
     },
     {
-     "title": "Delays in onboarding",
-     "url": "https://archlinux.org/news/delays-in-onboarding/",
-     "date": "2026-12-08T15:42:33Z",
-     "source": "archlinux.org",
-     "summary": "Onboarding of new users to our GitLab has been slow over the past months, with many new accounts still stuck in the process. We are currently working on resolving this matter. The underlying problems are a tricky…",
-     "official": true,
-     "new": false
-    },
-    {
      "title": "Arch Linux Releases December 2026 ISO Powered by Linux Kernel 7.3.6",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazJZOVd0QTlKbERHMmJLcjNjR2JKTUt4OUtxMkVaN1R5dE0tVlBvd0F5NnRJOXpzVFFUVjN2N1hDTzNSbVNjNklvVjFrNGxaa0UtNUlsdkNaUUR2RXlyamwwUmQ3Z2w0S2dwM0Y3VTVwZUlGMzdyQjAtQ2hicXdkaThUdXJEakk2WTVOWGtwMEVKeU0?oc=5",
      "date": "2026-12-01T08:00:00Z",
@@ -2195,9 +2180,18 @@
      "summary": "",
      "lang": "en",
      "new": false
+    },
+    {
+     "title": "Installer Arch Linux avec archinstall et le maintenir à jour",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkRQaGdmdXlkTk55X1pLM3JnbXdiQ2k2WGFjZ01nM2htMmc5Zjdzd19ZRTZrd0MzZGl3bWtjOVlpellTTzFUajMweTdEX0J0bEtQTjdDX19HVVJjRk1nQ0tQWWdiMzJFYnVweDEtalp0Rk5hMklaWExvRGcyUWh3RTRnaDlaR2JPeHExcElqbHJfdFU?oc=5",
+     "date": "2026-12-01T08:00:00Z",
+     "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -2851,7 +2845,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27863,
+    "stars": 27864,
     "pushed": "2026-12-28T17:40:19Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -2988,7 +2982,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47492,
+    "stars": 47493,
     "pushed": "2026-12-28T04:17:24Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3082,7 +3076,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41888,
+    "stars": 41889,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3376,7 +3370,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24630,
+    "stars": 24633,
     "pushed": "2026-12-28T16:03:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
