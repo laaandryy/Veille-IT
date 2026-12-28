@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-28T15:07:17Z",
+ "generated_at": "2026-12-28T15:37:13Z",
  "threats": {
   "posts": [
+   {
+    "title": "The Rosewood Coroporation",
+    "group": "qilin",
+    "date": "2026-12-28T16:18:47Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/site/blog?uuid=164fc5df-0e3a-4edc-8b93-42e7eb3496ea",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Klinikk Hausken",
     "group": "whitearmor",
@@ -293,25 +303,15 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Apunto Reformas",
-    "group": "the gentlemen",
-    "date": "2026-12-28T00:25:27Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 173,
+  "week_total": 171,
   "week_capped": true,
-  "sample": 173,
+  "sample": 171,
   "groups": [
    {
     "name": "qilin",
-    "count": 17
+    "count": 18
    },
    {
     "name": "n0n",
@@ -377,6 +377,33 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Cyberattaque : les aéroports de la Côte d’Azur touchés",
+    "url": "https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/",
+    "date": "2026-12-28T15:28:00Z",
+    "source": "Zataz",
+    "summary": "Cyberattaque contre Isoskèle : Aéroports de la Côte d’Azur confirme une violation de données personnelles de clients. Cet article Cyberattaque : les aéroports de la Côte d’Azur touchés est apparu en premier sur…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 41: Automating Cyber Defence with Tracecat",
+    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-41-automating-cyber-defence-with-tracecat/",
+    "date": "2026-12-28T15:11:51Z",
+    "source": "Hackers-Arise",
+    "summary": "Tracecat is an open-source SOAR platform for automating security operations with AI agents. We built a phishing triage agent that analyzes suspicious emails and generates incident reports. The post Artificial…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Signals Intelligence Forensics: Tracking All Bluetooth and BLE Devices in Your Physical Environment, Part 1",
+    "url": "https://hackers-arise.com/signals-intelligence-forensics-tracking-all-bluetooth-and-ble-devices-in-your-physical-environment-part-1/",
+    "date": "2026-12-28T15:10:56Z",
+    "source": "Hackers-Arise",
+    "summary": "Welcome back, my aspiring cyberwarriors! The team at Hackers-Arise has been doing forensic investigations for a number of years and in recent years, the number of attacks against Bluetooth-enabled devices has increased…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Le quotidien suisse Le Temps confirme une cyberattaque",
     "url": "https://www.cyberattaque.org/le-quotidien-suisse-le-temps-confirme-une-cyberattaque/",
@@ -482,33 +509,6 @@
     "date": "2026-12-26T22:06:09Z",
     "source": "Cyberattaque.org",
     "summary": "Les conséquences de la cyberattaque ayant touché le prestataire de réservation hôtelière D-EDGE continuent de se faire sentir.... L’article Sowell : des clients ciblés par des escrocs après une cyberattaque est apparu…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Campanile : les données de réservation de ses clients compromises lors d’une cyberattaque",
-    "url": "https://www.cyberattaque.org/campanile-les-donnees-de-reservation-de-ses-clients-compromises-lors-dune-cyberattaque/",
-    "date": "2026-12-26T12:14:13Z",
-    "source": "Cyberattaque.org",
-    "summary": "La chaîne hôtelière française Campanile est touchée par une cyberattaque affectant son service de consultation des réservations. Dans... L’article Campanile : les données de réservation de ses clients compromises lors…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Dayuse : ses données volées pour piéger les clients d’hôtel sur WhatsApp",
-    "url": "https://www.cyberattaque.org/dayuse-ses-donnees-volees-pour-pieger-les-clients-dhotel-sur-whatsapp/",
-    "date": "2026-12-26T12:07:01Z",
-    "source": "Cyberattaque.org",
-    "summary": "La plateforme française Dayuse, spécialisée dans la réservation de chambres d’hôtel en journée, est confrontée à une cyberattaque... L’article Dayuse : ses données volées pour piéger les clients d’hôtel sur WhatsApp…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Agirc-Arrco : le site inaccessible depuis plusieurs jours",
-    "url": "https://www.cyberattaque.org/agirc-arrco-site-inaccessible-cyberattaque/",
-    "date": "2026-12-26T11:22:05Z",
-    "source": "Cyberattaque.org",
-    "summary": "Depuis plusieurs jours, les services numériques de l’Agirc-Arrco connaissent d’importantes perturbations. De nombreux assurés ne parviennent plus à... L’article Agirc-Arrco : le site inaccessible depuis plusieurs jours…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -840,8 +840,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24407,
-    "pushed": "2026-12-28T14:22:05Z",
+    "stars": 24409,
+    "pushed": "2026-12-28T15:21:24Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1041,7 +1041,7 @@
     {
      "title": "LM Studio Launches 'Bionic' for iOS, Letting Users Control Home-PC AI Agents Remotely from iPhone and iPad",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MazlPVnJlbVV0TGZsMWJQc2JRSjNQcG96VGVucHgwQjk2aUw0cWh4U3pvbmxBQU5MSDBrY2ttb1RUenI5amZyYUw2ei1rTUNSVnNSNWhjX1NlUE5rQkxTVE1Kc0RmS01iTWF2dFg1QXBRSTVMcHc?oc=5",
-     "date": "2026-12-23T00:38:16Z",
+     "date": "2026-12-23T00:35:00Z",
      "source": "BigGo Finance",
      "summary": "",
      "lang": "en",
@@ -1157,7 +1157,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191702,
+    "stars": 191707,
     "pushed": "2026-12-28T08:47:12Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1282,8 +1282,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157566,
-    "pushed": "2026-12-28T13:06:53Z",
+    "stars": 157567,
+    "pushed": "2026-12-28T15:30:19Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1466,10 +1466,6 @@
       {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5"
-      },
-      {
-       "source": "The Hacker News",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UbWRYQW1oZ1J4Zy00NmNqR0VMck5rRkx3QXdoOWtLc3h5eG9idU14UExhOGVXZVJqalg5MzFVZXlzcmxpRVFQcWFucWMzcVNPQnFaZW44NUlROFVIaDlCR01lM0QtYmk3YWdHeDdiQ0xrWVJLTGxmNW04WEFBM2M?oc=5"
       }
      ],
      "new": true
@@ -1482,58 +1478,6 @@
      "summary": "Distrobox 2.0, réécrit en Go, lance Fedora, Alpine, openSUSE ou Rocky Linux dans un conteneur Podman ou Docker, directement depuis votre terminal Linux.",
      "reference": true,
      "ref_kind": "it",
-     "new": false
-    },
-    {
-     "title": "NAS Synology : comment le connecter à un réseau NetBird avec Docker ?",
-     "url": "https://www.it-connect.fr/netbird-synology-client-docker/",
-     "date": "2026-12-21T17:01:35Z",
-     "source": "IT-Connect",
-     "summary": "Installez le client NetBird sur un NAS Synology avec Docker : module TUN, setup key, accès à DSM sans port ouvert et NAS en routing peer. Le post NAS Synology : comment le connecter à un réseau NetBird avec Docker ? a…",
-     "reference": true,
-     "ref_kind": "it",
-     "also": [
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2IwaXRkWVNiQTFreHRfVWt2bEpvd2RMb2JQaWZ3OFBsWXlIbnhRRkdFb1M5cy1YQWF6T09CUXVYbVA2Y3ROTGw3SjhKXzRxNWh0SUNzaUFZOE9sZUxCTk1yb2Z3TG02M2FoSGhQTTd0UVhTNVprdklJSnVEYUNBR1ZQbVVrOEU?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWd0WmxfZV9kUGhvd25DajcwYThpRkdKTGJyVkZZWFNnUzR2Q3RXcHB1dEJaRXBQUnBZd1Mwa3p5X1g1WHF1UnhuSW5zekFYYlBxTjduZDdjMUp0ZkFkU1dzaUJPdHQ0QWdDSU0zalIzTldHeXAtMmhDdUFaN0FaLUJpRm8?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTHRKdGdwUkVQbVJ1RVRsd3FEYXlTa3lzcXlNSWh5TElyZmdoYVk4THhXZFkxMEFHckpwdFRwdEhCQjVUTkRDUXgtZ3RoWVd6UlA0bVFseVRvdnBIbUxqMS16TURwTDZfVkswdUxqNjdvSTdYQkFVUHdiN1BBejltcW5JVHY?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY1R3VzQwd1ZCTGEtajlJYk5zd3VtYllYcWtXal93Y0RJN09FMGZYZFJaMGNLSXVyTEVGV2NtYy1oUDAzNkpJV3RIN1AzMThOQXhwQmhIbzlpVWQzZXBKYXNHbmlLdGRmTGJ6RjFMNGREZldHVjRfUmFoQm1fZjAtVzFaWnBqTUxaSTYxbg?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdS1NcGJJU3RRal9MN3JjOE1uYWtUY0hVLTNDdUVxYUJmN1lsU0NhQ0EyRDJpZmlQcFVVQ1Jwdk9MdXQyRC1vYmc3MzJZTnk5N1RVMDZDY1l0OU9SSzE2WDRwRmZoNDBwTDktYTVRQWtkWkF1b2JReUJJVzJTTWkwV0NR?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQllSSXhEMXdnTDBxVVptUzUxZ2FmMkxrTGJRSjQySHNpX254RXVLT1ozekxlMmpyWHBlaFBfNGczeEpqSEhmZFVTeVZsR3M2ZnlPZTBKSzVlME91UFBuWGw2Z2xDeXRqZndrWnAwb0Zya0VHUmpObmRKdTU2S0l3QVJRVHNUaEYy?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnp6d3dXOThIQTAzaF9TX0lUX1huWndDM0syV0RBcFQ3NHRiajFZRVNOSFB2SVY5ekp4cmh1cmdsNkdIOTFVSVJXc1d3cTVpdGlIV1E4U3pYclAzYkxrWUZIcVVROUhkS055b2ZjanNTMjVid1gxUl8zY19idnZ4akxBbEtKamc?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVkp5TURrWmJsaGQxYmEyNEpHd1NqMnU1cGMwV1c2d3lzQkpGV2xJcnRjTWd5ZGItOFVRSnhKRVNlanI0VXhaQzk3NEdXQThIVWJFSlBEeGpabEllUVNxTHlGa3hwZmM1S1ZxRzVqMWVHMVdISnpBTU1QcG1YQ0JzOS1qamVWdTk1UV9V?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1FWTXBydFdrTk9KeHctUUVfQUxQQzhSUDlMeTh3V1pxdUVlaVlCSVljSGtDQ2xoTy1tb3JQYkhUZWhBUFhDZnBnRjhOR3FXSzRDV0pQYml6d25uRnd0cE0xUnBsMUJQX25KRWo0bW1remVkOGs3X0gwVEJ5dmV2SDdSbE4?oc=5"
-      },
-      {
-       "source": "How-To Geek",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQzBPWWJKTTBvTWcwUDBNWHJFQkx0VVAwNDVrQ2M1RE1iYXJITG5DVTlfZE1rajhzUXdWUHdPWDF1N01GMUs2OTRpeVFZWWRZdlhDVzhZdTBVSVJiem9kVWl6ZWRqUlQ3LWtBMm9BU0Q5R1VfYkdBM3hKeVFSZGR1YzZoTzRLaEY2d3BrUUhCM3dwMEJiVWZDZWVfbTZDQQ?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -1562,9 +1506,18 @@
      "summary": "Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams…",
      "official": true,
      "new": false
+    },
+    {
+     "title": "Docker and the move to post-quantum cryptography",
+     "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+     "date": "2026-12-04T18:07:50Z",
+     "source": "docker.com",
+     "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
+     "official": true,
+     "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -2636,7 +2589,7 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -2851,7 +2804,7 @@
     {
      "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
-     "date": "2026-12-15T08:00:00Z",
+     "date": "2026-12-15T14:03:14Z",
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
@@ -3161,7 +3114,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41877,
+    "stars": 41880,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3329,6 +3282,10 @@
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
       },
       {
+       "source": "NewsBreak: Local News & Alerts",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTBuRjlfekh4dEtpcW5sdzloS0NjclI1RHoxZVo5MF9hM1BJM3dmSFB0NENvS0RfTlVqY0t2UGdrWkwyUFctcTllZzdnUnBjOGlFWkxpT0pIcUFYLU1ETko5SU9RS21YcnZwNUtJZW1xRWpjY093dk80akFRcWFYcHM4VWZTX0NncTR5STBYeUZHeTY4NmIzVjIzcEJlWGRuU1VHbjZVeWtWSEg1T0p5eDBBaEFwdUN1eG1USThTcm1aZw?oc=5"
+      },
+      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xc0E4elNBc3QzZVpUakxGcktPRmlZNlpXeHhqZXQ2WTZHM1BnUUQ4TjVXUWh0NlRwU18tRzNBbG1vUm1NbnNFcGFOenoyTzUyVjRaNkdVRHlLNEV0cmtFN2NR?oc=5"
       },
@@ -3476,15 +3433,6 @@
      "new": true
     },
     {
-     "title": "Brave launches its own search engine; Google will no longer be the default search engine",
-     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQT09oSzFkSUxrRF9DT25QSkoydTZkbHFYVWZpaW5GVlRJVVZQUlBscG9fUm1GSUE2bWhaeXBoYTNPWlRDaHlKQU9mT1ZNYVZFYmhxZDgxSjcwN2NSQno1dV91eDRNSWktdzZpQV9BOVgyUDljdWFxTk56eU5WaG4yR0RNdjIxbWdNTV9vQXhpQUV3OFVqN09aa3JSTi1xbTVHNW1iSF96ejl1NHgtckZxSVpKNldueXMxMjBOTFpOZ0c3V1hFdDY1Tzg2UUdCVGJLQWZERFVsd1ZpeDJNcGNZUGlUenhIalFvTks5aGVmMkxsbVF0UmNoWHo2cXVvMjBoWm52SmFvWWE3V0dpX3dKbXo1REd5TXVkWHNSZ0lOb3o4b0RtdDlwUFdPbi1CQ2c5SmlYeUxIX1BZM0pacnc?oc=5",
-     "date": "2026-12-22T19:17:04Z",
-     "source": "TechPana",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "YouTube video not playing in the background? Adjust this setting in the Brave browser",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0JveXVJNjlNUVo2YVBrOENpT1RPcGRnVHU3RUFuVnJpejA4aUN5WVJZY3JhOGZFaHhiLVJYVG1jQlM3MG1Db29id2pKTXMyblJOTmk0VWNqVFJYeWFLT0pGZ0JUUW9JRUZEX0lzTHVMQ1puMHBkSHJ2RU1UVUVMbkc1OEdJYjR6V01BamJRTGJ4TlVzVlAwYXgyZkd2d3BPT2NZQnZB?oc=5",
      "date": "2026-12-20T00:20:21Z",
@@ -3519,9 +3467,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Brave now gives you 20 free email aliases",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "Brave",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3580,17 +3537,13 @@
    ],
    "news": [
     {
-     "title": "Un rapport d'audit de sécurité des services de paiement et de compte de Mullvad révèle cinq problèmes liés à la sécurité",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PYjItM3p6OUlrTEZrWnJ0ODBQZUZLQXNIWHdiemNUb19OdGxLOVA1empQS1VYWWJKVW9GTmdlbGRZMWNYSldyQ05ISmdmOUEzcmFGYzVDWE1yXzQ0cGVLVm02YUJmMTBTM0E?oc=5",
-     "date": "2026-12-17T11:49:19Z",
+     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
+     "date": "2026-12-17T08:00:00Z",
      "source": "TechRitual",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "also": [
-      {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5"
-      },
       {
        "source": "TechRitual",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
@@ -3676,7 +3629,7 @@
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
     "stars": 5150,
-    "pushed": "2026-12-28T14:48:22Z",
+    "pushed": "2026-12-28T15:20:26Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
