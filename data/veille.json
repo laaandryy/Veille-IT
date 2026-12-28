@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:37:16Z",
+ "generated_at": "2026-12-28T17:07:18Z",
  "threats": {
   "posts": [
    {
@@ -75,12 +75,13 @@
    {
     "title": "REMASA",
     "group": "payload",
-    "date": "2026-12-28T13:15:38Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/posts/2a5deb73-237e-42a0-aa8f-9e59e09ebea7",
+    "date": "2026-12-28T12:59:27Z",
+    "country": "ES",
+    "sector": "Manufacturing",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/UkVNQVNBQHBheWxvYWQ=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "CommonSpirit Health",
@@ -309,9 +310,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 159,
+  "week_total": 158,
   "week_capped": true,
-  "sample": 159,
+  "sample": 158,
   "groups": [
    {
     "name": "wasp",
@@ -331,7 +332,7 @@
    },
    {
     "name": "qilin",
-    "count": 10
+    "count": 9
    },
    {
     "name": "payload",
@@ -381,6 +382,24 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Avantages Jeunes : 1,8 million de fiches revendiquées",
+    "url": "https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/",
+    "date": "2026-12-28T17:02:42Z",
+    "source": "Zataz",
+    "summary": "Avantages Jeunes : un pirate revendique 1,8 million de fiches contenant notamment des données de mineurs. Cet article Avantages Jeunes : 1,8 million de fiches revendiquées est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Wasp : un nouveau groupe de rançonneurs entre en scène",
+    "url": "https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/",
+    "date": "2026-12-28T16:45:14Z",
+    "source": "Zataz",
+    "summary": "Wasp, nouveau groupe de rançonneurs, revendique 17 victimes, dont Lausanne, Waterloo et la société XEFI. Cet article Wasp : un nouveau groupe de rançonneurs entre en scène est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Coinbase piraté, 45 millions de données à vendre",
     "url": "https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/",
@@ -495,24 +514,6 @@
     "date": "2026-12-28T00:00:00Z",
     "source": "CERT-FR",
     "summary": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
-    "date": "2026-12-28T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "De multiples vulnérabilités ont été découvertes dans easypanel. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque : Mistral AI confirme une intrusion dans Vibe",
-    "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
-    "date": "2026-12-27T11:42:45Z",
-    "source": "Cyberattaque.org",
-    "summary": "Info exclusive Cyberattaque.org. Mistral AI, le fleuron français de l’intelligence artificielle, a commencé à informer certains de ses... L’article Cyberattaque : Mistral AI confirme une intrusion dans Vibe est apparu…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1152,7 +1153,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191718,
+    "stars": 191727,
     "pushed": "2026-12-28T08:47:12Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1278,7 +1279,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157565,
-    "pushed": "2026-12-28T16:37:20Z",
+    "pushed": "2026-12-28T16:45:00Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1727,7 +1728,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -1921,7 +1922,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2055,7 +2056,7 @@
     {
      "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
-     "date": "2026-12-24T08:00:00Z",
+     "date": "2026-12-26T08:00:00Z",
      "source": "eSecurity Planet",
      "summary": "",
      "lang": "en",
@@ -2456,6 +2457,12 @@
      "summary": "CachyOS Server Edition est disponible : images pour Proxmox VE, le cloud et les conteneurs, noyau dédié, pare-feu à activer. Voici une démo sur Proxmox VE. Le post CachyOS Server Edition est disponible : des images…",
      "reference": true,
      "ref_kind": "it",
+     "also": [
+      {
+       "source": "IT-Connect",
+       "url": "https://www.it-connect.fr/tuto-proxmox-backup-server/"
+      }
+     ],
      "new": true
     },
     {
@@ -2772,15 +2779,6 @@
      "new": false
     },
     {
-     "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "WireGuard v2 : VPN et cryptographie post-quantique",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
      "date": "2026-12-05T08:00:00Z",
@@ -2828,7 +2826,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -2907,7 +2905,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11892,
+    "stars": 11893,
     "pushed": "2026-12-26T10:57:02Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -2990,7 +2988,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47482,
+    "stars": 47483,
     "pushed": "2026-12-28T04:17:24Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3599,7 +3597,7 @@
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
     "stars": 5151,
-    "pushed": "2026-12-28T15:20:26Z",
+    "pushed": "2026-12-28T16:40:37Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
@@ -3831,7 +3829,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 96,
+  "news": 95,
   "new": 6,
   "releases_week": 6
  },
