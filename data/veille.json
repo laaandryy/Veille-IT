@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-28T20:07:14Z",
+ "generated_at": "2026-12-28T20:37:15Z",
  "threats": {
   "posts": [
+   {
+    "title": "Franklin Street",
+    "group": "atlas",
+    "date": "2026-12-28T21:20:35Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/atlas",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Alkeme Insurance Services",
+    "group": "atlas",
+    "date": "2026-12-28T21:19:57Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/atlas",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Vishay",
+    "group": "the gentlemen",
+    "date": "2026-12-28T21:13:16Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/the%20gentlemen",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "TSMC",
+    "group": "the gentlemen",
+    "date": "2026-12-28T21:13:15Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/the%20gentlemen",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Amkor Technology",
     "group": "the gentlemen",
@@ -143,26 +183,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "Fronius",
-    "group": "wasp",
-    "date": "2026-12-28T17:03:59Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/listing/72fab29e639a90ca",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "The Rosewood Coroporation",
-    "group": "qilin",
-    "date": "2026-12-28T16:18:47Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=164fc5df-0e3a-4edc-8b93-42e7eb3496ea",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "AAR Corp",
     "group": "falcon",
     "date": "2026-12-28T16:18:23Z",
@@ -171,6 +191,28 @@
     "url": "https://www.ransomlook.io/group/falcon",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "The Rosewood Coroporation",
+    "group": "qilin",
+    "date": "2026-12-28T16:16:46Z",
+    "country": null,
+    "sector": "Not Found",
+    "domain": "www.rosewd.com",
+    "url": "https://www.ransomware.live/id/VGhlIFJvc2V3b29kIENvcm9wb3JhdGlvbkBxaWxpbg==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Fronius",
+    "group": "Wasp",
+    "date": "2026-12-28T15:59:41Z",
+    "country": "AT",
+    "sector": "Energy & Utilities",
+    "domain": "www.fronius.com",
+    "url": "https://www.ransomware.live/id/RnJvbml1c0BXYXNw",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Klinikk Hausken",
@@ -267,52 +309,11 @@
     "url": "https://www.ransomware.live/id/QnVybnMgJiBCeW51bUBvc2lyaXM=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "C******* C***********",
-    "group": "Falcon",
-    "date": "2026-12-28T10:53:07Z",
-    "country": null,
-    "sector": "Not Found",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/QyoqKioqKiogQyoqKioqKioqKioqQEZhbGNvbg==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "175 Hospital",
-    "group": "n0n",
-    "date": "2026-12-28T03:16:23Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/n0n",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Hospital Adventista de Belém",
-    "group": "n0n",
-    "date": "2026-12-28T03:16:22Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/n0n",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Addington Hospital",
-    "group": "n0n",
-    "date": "2026-12-28T03:16:21Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/n0n",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 161,
+  "week_total": 162,
   "week_capped": true,
-  "sample": 161,
+  "sample": 162,
   "groups": [
    {
     "name": "wasp",
@@ -323,20 +324,16 @@
     "count": 15
    },
    {
+    "name": "the gentlemen",
+    "count": 13
+   },
+   {
     "name": "exodus",
     "count": 13
    },
    {
-    "name": "the gentlemen",
-    "count": 11
-   },
-   {
     "name": "thegentlemen",
     "count": 11
-   },
-   {
-    "name": "qilin",
-    "count": 9
    },
    {
     "name": "payload",
@@ -344,6 +341,10 @@
    },
    {
     "name": "mimori",
+    "count": 8
+   },
+   {
+    "name": "gunra",
     "count": 8
    }
   ],
@@ -846,7 +847,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24413,
-    "pushed": "2026-12-28T19:20:55Z",
+    "pushed": "2026-12-28T20:21:20Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1153,8 +1154,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191737,
-    "pushed": "2026-12-28T18:52:29Z",
+    "stars": 191738,
+    "pushed": "2026-12-28T20:28:35Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1278,8 +1279,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157569,
-    "pushed": "2026-12-28T20:05:06Z",
+    "stars": 157570,
+    "pushed": "2026-12-28T20:27:23Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1504,10 +1505,16 @@
      "source": "docker.com",
      "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
      "official": true,
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNXJVTHpGSkdFcmp2WnAzWnBDbkJ3OUpnQjRCXy1DSUg1RkFlRG9BVVRsWURvNjhuN2Y2TW1QWXBUaUdkLURyYVBPUmN0bGc3a1FrT1MxYWRzZjdZRHVlUFhBRzFjRS0yZ0xjcDJVZXdDZlBUZVpWSTdBQzgxbGF2N0hXTnRuMzBHcjZZelllMA?oc=5"
+      }
+     ],
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -2027,7 +2034,7 @@
      "new": false
     }
    ],
-   "news_count": 29,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2069,7 +2076,7 @@
     {
      "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
-     "date": "2026-12-24T08:00:00Z",
+     "date": "2026-12-26T08:00:00Z",
      "source": "eSecurity Planet",
      "summary": "",
      "lang": "en",
@@ -2623,12 +2630,18 @@
      "new": false
     },
     {
-     "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "The Register",
+     "title": "Red Hat élargit la migration des VM à Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
+     "date": "2026-12-15T09:37:31Z",
+     "source": "Le Monde Informatique",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "The Register",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2940,8 +2953,18 @@
      "new": false
     }
    ],
-   "news": [],
-   "news_count": 0,
+   "news": [
+    {
+     "title": "Comparer AdGuard Home à Pi-hole v6, NextDNS et Unbound local",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa1pQNmJxNEtsUm5QYy1uM0d0SzhXREpDdWtNWXlmbGVSeHd6Y2VhUlZPaVBWd01TZjBFSkIwc1h0aVlpcVg5RXR3QS1VYldLaDFDNFBGLW1Ta0pMOENLRjBIa3FVUmZiVWRfRTludnBDU1VQTGIwM2pnTm54NHhjWHJiTUVnQQ?oc=5",
+     "date": "2026-12-26T07:43:19Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    }
+   ],
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -3079,7 +3102,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41897,
+    "stars": 41898,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3822,7 +3845,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 95,
+  "news": 96,
   "new": 7,
   "releases_week": 6
  },
