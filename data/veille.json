@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T04:37:15Z",
+ "generated_at": "2026-12-29T05:07:15Z",
  "threats": {
   "posts": [
    {
@@ -74,13 +74,14 @@
    },
    {
     "title": "Standard Insurance",
-    "group": "wasp",
-    "date": "2026-12-29T01:40:16Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/listing/672bb2ee3d61de09",
+    "group": "Wasp",
+    "date": "2026-12-29T01:02:34Z",
+    "country": "US",
+    "sector": "Financial Services",
+    "domain": "www.standard-insurance.com",
+    "url": "https://www.ransomware.live/id/U3RhbmRhcmQgSW5zdXJhbmNlQFdhc3A=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "KKR",
@@ -313,9 +314,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 162,
+  "week_total": 161,
   "week_capped": true,
-  "sample": 162,
+  "sample": 161,
   "groups": [
    {
     "name": "n0n",
@@ -385,6 +386,24 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Au Fil d’Emma : une base de 66 000 données clients diffusée sur le darkweb",
+    "url": "https://www.cyberattaque.org/au-fil-demma-une-base-de-66-000-donnees-clients-diffusee-sur-le-darkweb/",
+    "date": "2026-12-29T05:03:55Z",
+    "source": "Cyberattaque.org",
+    "summary": "Au Fil d’Emma, une entreprise française spécialisée dans la vente de tissus, de matériel de couture et de... L’article Au Fil d’Emma : une base de 66 000 données clients diffusée sur le darkweb est apparu en premier…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Citrix confirme une cyberattaque : des données clients et des clés d’accès compromises",
+    "url": "https://www.cyberattaque.org/citrix-confirme-une-cyberattaque-des-donnees-clients-et-des-cles-dacces-compromises/",
+    "date": "2026-12-29T04:45:22Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le géant américain Citrix, spécialisé dans la virtualisation, l’accès à distance et la sécurisation des environnements informatiques professionnels,... L’article Citrix confirme une cyberattaque : des données clients…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Happy-Compta : une fuite de données menace les salariés de plusieurs comités d’entreprise",
     "url": "https://www.cyberattaque.org/happy-compta-une-fuite-de-donnees-menace-les-salaries-de-plusieurs-comites-dentreprise/",
@@ -499,24 +518,6 @@
     "date": "2026-12-28T08:51:08Z",
     "source": "Cyberattaque.org",
     "summary": "En pleine période de fêtes, l’éditeur britannique Halo Service Solutions a pris la décision radicale de mettre hors... L’article Halo2Shell : une faille critique contraint Halo à couper sa plateforme est apparu en…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Suisse : la ville de Lausanne visée par une revendication de cyberattaque",
-    "url": "https://www.cyberattaque.org/suisse-la-ville-de-lausanne-visee-par-une-revendication-de-cyberattaque/",
-    "date": "2026-12-28T07:10:01Z",
-    "source": "Cyberattaque.org",
-    "summary": "Capitale du canton de Vaud et quatrième plus grande ville de Suisse, Lausanne est confrontée à d’importantes perturbations... L’article Suisse : la ville de Lausanne visée par une revendication de cyberattaque est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Le prestataire informatique XEFI dans le viseur d’un nouveau groupe de hackers",
-    "url": "https://www.cyberattaque.org/le-prestataire-informatique-xefi-dans-le-viseur-dun-nouveau-groupe-de-hackers/",
-    "date": "2026-12-28T07:04:54Z",
-    "source": "Cyberattaque.org",
-    "summary": "Spécialisé dans l’infogérance, la cybersécurité et l’hébergement de données des entreprises, le groupe français XEFI est visé par... L’article Le prestataire informatique XEFI dans le viseur d’un nouveau groupe de…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -781,15 +782,6 @@
      "new": false
     },
     {
-     "title": "Discord Minecraft",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
-     "date": "2026-12-14T08:00:00Z",
-     "source": "Minecraft-France",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "L'application de bureau de Discord obtient Phoenix après des plaintes concernant l'utilisation de la RAM",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5",
      "date": "2026-12-11T22:38:49Z",
@@ -806,9 +798,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "War Thunder ferme son forum officiel et bascule sur Discord",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYkw1Z2FaNzhlOVRMMG5vNFN0WDFKNTJIeEJXMUVsWkE5Ui1CSTJFV1lWM3JEaU8tRG9wM1ZFcHRydkVCSnFEeERCLUZET1ZWSDZONm95RW5rSV9MamJPSEk3eUpiSHY3UVNfTFNfaktiS3dQSHlXNlRB?oc=5",
+     "date": "2026-12-08T08:00:00Z",
+     "source": "Always For Keyboard",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 11,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
@@ -848,7 +849,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24424,
+    "stars": 24425,
     "pushed": "2026-12-29T04:31:56Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1162,8 +1163,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191772,
-    "pushed": "2026-12-29T04:28:37Z",
+    "stars": 191773,
+    "pushed": "2026-12-29T05:01:58Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1234,6 +1235,15 @@
      "new": false
     },
     {
+     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
+     "date": "2026-12-10T08:00:00Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
      "date": "2026-12-10T08:00:00Z",
@@ -1255,18 +1265,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "explainx.ai",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1295,8 +1296,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157573,
-    "pushed": "2026-12-29T04:12:28Z",
+    "stars": 157574,
+    "pushed": "2026-12-29T04:45:26Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1438,7 +1439,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72538,
+    "stars": 72537,
     "pushed": "2026-12-28T09:45:09Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1475,6 +1476,12 @@
      "summary": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du code depuis…",
      "reference": true,
      "ref_kind": "it",
+     "also": [
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -1891,16 +1898,6 @@
    ],
    "news": [
     {
-     "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
-     "url": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
-     "date": "2026-12-28T22:18:00Z",
-     "source": "IT-Connect",
-     "summary": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger. Le post Vim : un simple fichier texte peut exécuter des commandes à…",
-     "reference": true,
-     "ref_kind": "it",
-     "new": false
-    },
-    {
      "title": "Linux Remains the Top Choice for Self-Hosters, Debian Takes First Place",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQblRnX0hUaWNzS09OUWZZbUlUNGxCSjJfSWZ5TVJYc1RacTl6YVFLeENGcHNjVjhGV1VaRktya2VZZlVZei04VzNmVG9GUEdneDYxYW53a053SE1BMHVaTHB5bmwtYUQtVU1HOW5wV005TjVhdGJHbnlHdE5aelV6RDRmTEpsWkhad3k2TkJEckUwcDBCWlIw?oc=5",
      "date": "2026-12-26T16:22:16Z",
@@ -1942,22 +1939,12 @@
      "new": false
     },
     {
-     "title": "Debian 14 Aims To Release Sooner, Sets Initial Freeze Dates",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRYUdPWloydlMwRXIwdzZIc3U2Mm50eHpiYnpiNUhwY1BRZTJldTUyM0ZZVUJYUzFHRDRzX0dtQVpMY09rRFIzMzRFOXR1bm9TMlBxYlVwUmU5Q1pSY2hSRFd3?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "Phoronix",
+     "title": "Debian 14 prépare son gel pour le 15 mars 2027, tandis que Debian 16 s’appellera Gabby",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd01qNEgzbTFPSlJTd2sta1Z2cW8wcmVVOE4tWmV6STlQS0lBek91REIyLVFnb0dJOG9fOU5Ed0pGbWcwU01RUHBPYnlZQkMxYkZXdVNWZ1gtenZxYmxyWjEwZk1ETjFIS25SYzNSUW16Q0hSdXBCb2ZlXzlicDUwTW5iMkxCQQ?oc=5",
+     "date": "2026-12-17T07:10:16Z",
+     "source": "GoodTechInfo",
      "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "How-To Geek",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUpqZFlNZGRaSlR3N3RycFdKZ3FMVlFJcVJmQTMzdHdHcU1LR2o4X3NoQ3RkZTQ3WjFLVW04MUgwNzg0bmowamxIcWtuSkxJREJBak9GTlRBNDNiOEZTR2taUkdiVjRocGdXX1BLTEp2N24ycEQzWkJGWWtUcWg0dUtmSU5ncGc0R2xmdk1TSkI3enpfdENVaWZkY0JITzdhSmtz?oc=5"
-      },
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Kc2QtSGE3dVFBWWtxeVRCaHVDak9FYnFZRWpRay0tcVZRQ0pHR1dTMFJKb0NoVFZ2NkhTUExzVnhGZi0yaGNXYmlnSC1GWVZ2cjJhM2JFaUtBYVpVbS1QTGZ0eFQ?oc=5"
-      }
-     ],
+     "lang": "fr",
      "new": false
     },
     {
@@ -1970,7 +1957,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -2053,7 +2040,7 @@
      "new": false
     }
    ],
-   "news_count": 30,
+   "news_count": 31,
    "links": [
     {
      "label": "Site officiel",
@@ -2095,7 +2082,7 @@
     {
      "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
-     "date": "2026-12-26T08:00:00Z",
+     "date": "2026-12-24T08:00:00Z",
      "source": "eSecurity Planet",
      "summary": "",
      "lang": "en",
@@ -2645,6 +2632,15 @@
      "new": false
     },
     {
+     "title": "Red Hat élargit la migration des VM à Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
+     "date": "2026-12-15T09:37:31Z",
+     "source": "Le Monde Informatique",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
      "date": "2026-12-09T18:03:40Z",
@@ -2654,7 +2650,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -2789,15 +2785,6 @@
      "new": false
     },
     {
-     "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "WireGuard v2 : VPN et cryptographie post-quantique",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
      "date": "2026-12-05T08:00:00Z",
@@ -2845,7 +2832,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -2998,7 +2985,7 @@
    "repo": "juanfont/headscale",
    "repo_meta": {
     "stars": 47503,
-    "pushed": "2026-12-28T04:17:24Z",
+    "pushed": "2026-12-29T04:42:39Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
    },
@@ -3091,7 +3078,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41929,
+    "stars": 41931,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3249,7 +3236,7 @@
     {
      "title": "Rumors of Development Halt and Team Layoffs Swirl Around VirtualBox; Oracle Rushes Out 7.2.24 Release",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11SjczWWVjaGpRd0k1RFNXN0lrU21HWGhFSS1XNDI1anZYcUtUa29sM1F0aXhYUnl2cUE0U3FDY3BMbURha3J5OEJiVU5RYTgyWlh0NVZCcHBfUHZRMGYtWVZ2clg4RU1QQ0FoMHFoN2xNaVFPcVE?oc=5",
-     "date": "2026-12-16T08:00:00Z",
+     "date": "2026-12-16T10:55:00Z",
      "source": "BigGo Finance",
      "summary": "",
      "lang": "en",
@@ -3549,7 +3536,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3846,7 +3833,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 94,
+  "news": 93,
   "new": 2,
   "releases_week": 5
  },
