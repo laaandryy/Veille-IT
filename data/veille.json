@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T06:37:15Z",
+ "generated_at": "2026-12-29T07:07:13Z",
  "threats": {
   "posts": [
    {
@@ -387,6 +387,15 @@
   ],
   "news": [
    {
+    "title": "Cyberattaque contre Ansible Galaxy : des milliers d’entreprises en danger",
+    "url": "https://www.cyberattaque.org/cyberattaque-contre-ansible-galaxy-une-menace-pour-les-infrastructures-informatiques-du-monde-entier/",
+    "date": "2026-12-29T06:53:22Z",
+    "source": "Cyberattaque.org",
+    "summary": "L’une des principales plateformes de distribution de logiciels destinés à l’automatisation des infrastructures informatiques a été compromise. Le... L’article Cyberattaque contre Ansible Galaxy : des milliers…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Une faille critique de mailcow permet aux hackers d’accéder à toutes les boîtes email d’un serveur",
     "url": "https://www.cyberattaque.org/une-faille-critique-de-mailcow-permet-aux-hackers-dacceder-a-toutes-les-boites-email-dun-serveur/",
     "date": "2026-12-29T06:23:21Z",
@@ -509,15 +518,6 @@
     "date": "2026-12-28T17:02:42Z",
     "source": "Zataz",
     "summary": "Avantages Jeunes : un pirate revendique 1,8 million de fiches contenant notamment des données de mineurs. Cet article Avantages Jeunes : 1,8 million de fiches revendiquées est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Wasp : un nouveau groupe de rançonneurs entre en scène",
-    "url": "https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/",
-    "date": "2026-12-28T16:45:14Z",
-    "source": "Zataz",
-    "summary": "Wasp, nouveau groupe de rançonneurs, revendique 17 victimes, dont Lausanne, Waterloo et la société XEFI. Cet article Wasp : un nouveau groupe de rançonneurs entre en scène est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -879,15 +879,6 @@
    ],
    "news": [
     {
-     "title": "Pairing Obsidian with Claude has done more to fix my notes than months of tinkering",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW1PN0FEY2NoclA2VEl6VGRmUE1ZanBib21kZHhEZFdnVXlzeE5qYVlubnlXd1phU3BJclYzS0gwenZPZ083WG1vUzNpNDhySWpPOTNUOHU0YndoaGZMOFN1cUo1LVBCTVRmLTh5SGxTTVZud1lSbkxuclZqR0lQU2NwY0QxbnZCd3ZKZUU5TTRfZnBNRkRhaE5MN2lDc1RQUE1NZXkxRU5IeTJIbDAtR3QwQU1NRHVCcWZDd3RoTThQWW5XZ3YyOU1kS2FGUFpFZXl6Tl9NTXFvLTNLUFE?oc=5",
-     "date": "2026-12-28T01:19:41Z",
-     "source": "NewsBreak: Local News & Alerts",
-     "summary": "",
-     "lang": "en",
-     "new": true
-    },
-    {
      "title": "Obsidian survey finds 41% use AI with vaults, but satisfaction trails",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnlGbHoyQ2FiaXRaanVYWl9MT084X3E4bkZyV19YNm02YnVYSzViV1NYY2U3cVhNXy13X216elpnOF9NS05XQldNelRLamdTZXF5Y1dKYnhlQkt3RlVmNEw5blh6ZG01UzlIVkxSd21EUWgtcnFCa1VwTDFMT3liekZlVjVYN2RHeXhKLU8wdVFiZw?oc=5",
      "date": "2026-12-27T09:39:56Z",
@@ -924,7 +915,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -939,7 +930,7 @@
      "url": null
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1070,9 +1061,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "LM Studio relie Bionic 1.2.4 aux services Google",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHhyWXVsRzhLVXh2aFF4Q0ZLUE5uQnFOc3l4ajEyWVFlVUZHWDhlM3pJZVZJdE9yWFRMR3MwRHl5QUdnbXpkamdRVVdJS0ZrTVI5cUR1WGZxWUdoZEVtazNWck1UekZLdTFZNEttVlB4OVh4clN4Vm9ndEY5QlZIbTBJWU1XUQ?oc=5",
+     "date": "2026-12-03T23:04:54Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -1172,8 +1172,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191779,
-    "pushed": "2026-12-29T06:26:35Z",
+    "stars": 191780,
+    "pushed": "2026-12-29T06:59:05Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1305,7 +1305,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157574,
+    "stars": 157573,
     "pushed": "2026-12-29T06:14:53Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1485,6 +1485,12 @@
      "summary": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du code depuis…",
      "reference": true,
      "ref_kind": "it",
+     "also": [
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -1974,7 +1980,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2649,16 +2655,25 @@
      "new": false
     },
     {
+     "title": "Red Hat élargit la migration des VM à Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
+     "date": "2026-12-15T09:37:31Z",
+     "source": "Le Monde Informatique",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLUJFZGxuUnk1N21UdWFyRGhON1hBU0dCeWVoR2VuaG14clZfcFJIb3h5bU8wTnZXdWZjWlhROVF0OXlxdnVZMUQ5WDlxRkJBYS04MXJjam9yOFNUalZSZlNld2s3ejE4bG5LMmtkZjJtZEdMdVNPV3ZwUklCZ1hRWkEzZWdjUnRhVHdzb2tsd0pvZ0liV0IwUU5zeGs4Sk1TOGVaZ3prRkNrOTFPMGs1U29pSUszMksyMmtzY24ycTFBbFJMaVBFb3VlYXNxc2lsWF8tT2taYkVPVXU5Mzg4VnFrczY?oc=5",
-     "date": "2026-12-09T08:00:00Z",
-     "source": "Star-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
+     "date": "2026-12-09T18:03:40Z",
+     "source": "The Columbus Dispatch",
      "summary": "",
      "lang": "en",
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -2793,15 +2808,6 @@
      "new": false
     },
     {
-     "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "WireGuard v2 : VPN et cryptographie post-quantique",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
      "date": "2026-12-05T08:00:00Z",
@@ -2849,7 +2855,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3002,7 +3008,7 @@
    "repo": "juanfont/headscale",
    "repo_meta": {
     "stars": 47507,
-    "pushed": "2026-12-29T06:21:27Z",
+    "pushed": "2026-12-29T07:06:25Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
    },
@@ -3095,7 +3101,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41941,
+    "stars": 41943,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3553,7 +3559,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3611,7 +3617,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5156,
+    "stars": 5158,
     "pushed": "2026-12-28T17:33:56Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3753,7 +3759,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -3851,7 +3857,7 @@
   "exploited": 2,
   "cves_critical": 22,
   "news": 95,
-  "new": 3,
+  "new": 2,
   "releases_week": 5
  },
  "history": {
