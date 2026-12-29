@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T03:07:13Z",
+ "generated_at": "2026-12-29T03:37:14Z",
  "threats": {
   "posts": [
    {
@@ -14,13 +14,14 @@
    },
    {
     "title": "iTalk Global Communications (iTalkBB)",
-    "group": "wasp",
-    "date": "2026-12-28T23:40:09Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/listing/7bd946f97eaa18c3",
+    "group": "Wasp",
+    "date": "2026-12-28T23:00:34Z",
+    "country": "US",
+    "sector": "Technology",
+    "domain": "www.italkbb.com",
+    "url": "https://www.ransomware.live/id/aVRhbGsgR2xvYmFsIENvbW11bmljYXRpb25zIChpVGFsa0JCKUBXYXNw",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "stoneridgeinsurance.ca",
@@ -311,9 +312,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 163,
+  "week_total": 162,
   "week_capped": true,
-  "sample": 163,
+  "sample": 162,
   "groups": [
    {
     "name": "wasp",
@@ -846,8 +847,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24420,
-    "pushed": "2026-12-29T02:36:55Z",
+    "stars": 24422,
+    "pushed": "2026-12-29T03:30:08Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1160,8 +1161,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191763,
-    "pushed": "2026-12-29T03:02:22Z",
+    "stars": 191765,
+    "pushed": "2026-12-29T03:33:43Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1223,15 +1224,6 @@
      "new": false
     },
     {
-     "title": "MolmoWeb 2 débarque sur Ollama, l'agent de navigation ouvert en quatre tailles",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
-     "date": "2026-12-18T07:47:14Z",
-     "source": "Pasquale Pillitteri",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
      "date": "2026-12-10T08:00:00Z",
@@ -1264,7 +1256,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -1293,8 +1285,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157570,
-    "pushed": "2026-12-29T02:23:47Z",
+    "stars": 157571,
+    "pushed": "2026-12-29T03:14:13Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1888,6 +1880,16 @@
     }
    ],
    "news": [
+    {
+     "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
+     "url": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
+     "date": "2026-12-28T22:18:00Z",
+     "source": "IT-Connect",
+     "summary": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger. Le post Vim : un simple fichier texte peut exécuter des commandes à…",
+     "reference": true,
+     "ref_kind": "it",
+     "new": false
+    },
     {
      "title": "Linux Remains the Top Choice for Self-Hosters, Debian Takes First Place",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQblRnX0hUaWNzS09OUWZZbUlUNGxCSjJfSWZ5TVJYc1RacTl6YVFLeENGcHNjVjhGV1VaRktya2VZZlVZei04VzNmVG9GUEdneDYxYW53a053SE1BMHVaTHB5bmwtYUQtVU1HOW5wV005TjVhdGJHbnlHdE5aelV6RDRmTEpsWkhad3k2TkJEckUwcDBCWlIw?oc=5",
@@ -2493,13 +2495,17 @@
      "new": false
     },
     {
-     "title": "Installer Audiobookshelf avec Docker sur NAS Synology et Proxmox",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVkp5TURrWmJsaGQxYmEyNEpHd1NqMnU1cGMwV1c2d3lzQkpGV2xJcnRjTWd5ZGItOFVRSnhKRVNlanI0VXhaQzk3NEdXQThIVWJFSlBEeGpabEllUVNxTHlGa3hwZmM1S1ZxRzVqMWVHMVdISnpBTU1QcG1YQ0JzOS1qamVWdTk1UV9V?oc=5",
-     "date": "2026-12-25T10:17:02Z",
+     "title": "Installer Navidrome v0.66 avec Docker sur NAS, Debian et Proxmox",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUU5QXNoR3RGSGJhQlVtYnd5V1pTSk5oTkdESVBWUWNYN2Z1UmtIakRNaDRqbDE5NS0tc0xlOUVxbXBlTG9uVHpLeGhYUWQ1VUU4LUItbVlXSHlsZ2Q1OTh4UHFpcVdOaWNuYlhLSmRYTVlFbUdBV28wQm93SkJHazV1aTFQMnVvWnc?oc=5",
+     "date": "2026-12-25T12:32:02Z",
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
      "also": [
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVkp5TURrWmJsaGQxYmEyNEpHd1NqMnU1cGMwV1c2d3lzQkpGV2xJcnRjTWd5ZGItOFVRSnhKRVNlanI0VXhaQzk3NEdXQThIVWJFSlBEeGpabEllUVNxTHlGa3hwZmM1S1ZxRzVqMWVHMVdISnpBTU1QcG1YQ0JzOS1qamVWdTk1UV9V?oc=5"
+      },
       {
        "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdU14eUptR3FOSzRDaXR3ZW9oOFlCRFpkcGhkRXRaOHhpTGo4Z0FSZDdLX0Y5NWY5OVdxT3pVT0ZQSHptWVNBNTFXaGtSZFpOTGJKeHNSdE1XREFzcmxOUEh2dXBBQmdrdTl0Nm1SMnVVcUplUTZwRjRpcl8wcnhXRVpDN1VDeTkzTk5OTw?oc=5"
@@ -2538,6 +2544,10 @@
        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSVRQUXlyS2hYOFoyZVVTWXRSMUdVV2Z3SVpBeERqd3VtQ21VR1lxdDFzTXRLdWtCNFpmWTQ5S0tidlp4ajNTQVVicktvVmtLV1gzdDBXVUNqZ3N4aUpwRFlTZ2hKeGNleXJtS0FBTk5FaXE3dFE3cGdoX1BMa0dtRzkyWDJCMF8yMTJCdzhVTnVmbG4yd0puUnNPc3BFWlpIQTg0VGFCTkR1OVFvVzJYSW5UTmtmQmE0OXhoWGxrMmVnZw?oc=5"
       },
       {
+       "source": "Korben",
+       "url": "https://korben.info/proxmox-cve-2026-157312-console-root.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
+      },
+      {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZUQ1b2FrU3VITXVubTExZmJZV25BX3hLX2xqbG1HREpsVDA3bGRudVItMmlmOUNQdHV3ZVRMbzhIa0FlS0hmelFIWENUZGhkOGVMNzgyLW1VSmJza3ZudWp6aWpOR05YOFZ1OUNqcXZXNkhtZ28wbWE2QklOTF9WNlpleEh6WkF2bm1Qbzd1a0JYTkt3M2c?oc=5"
       },
@@ -2548,10 +2558,6 @@
       {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFdwLXNvMHNHRWloWHEycnc5SmFWWDJydmt4QVFyVFVSbEI3al82OW02RUt0VFJfRXB0RHJvZWhQX09pU1owWEN6dUhLU1dMaGVhR2VTTy14aEFaY0ltOG5uSWJOaU9wdUFjTTZCeW9raXNYR1BQV0I1N3VpdDF6MG9NTkZOeVdib2lQenV4V3NoaVhhTEhyVGszRVdmNkU?oc=5"
-      },
-      {
-       "source": "Korben",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zM3BlejA1Rnp0VDhISUIwUFloZU56SUM1b1F6cE1MUTd1SGFjanNhSmwxc0sycUhROU1ZbEFDOTdLQy1iRk9Kc3J4RFREZExwYkdIaHVWSmtyV2hVQ2lOTzM1SDFCazdLczQ3UUFn?oc=5"
       },
       {
        "source": "Korben",
@@ -2639,12 +2645,6 @@
      "source": "Le Monde Informatique",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -2792,6 +2792,15 @@
      "new": false
     },
     {
+     "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
+     "date": "2026-12-15T08:00:00Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "WireGuard v2 : VPN et cryptographie post-quantique",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
      "date": "2026-12-05T08:00:00Z",
@@ -2839,7 +2848,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -2918,7 +2927,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11893,
+    "stars": 11894,
     "pushed": "2026-12-26T10:57:02Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3085,7 +3094,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41924,
+    "stars": 41925,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3375,7 +3384,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24637,
+    "stars": 24638,
     "pushed": "2026-12-29T00:03:53Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3400,19 +3409,13 @@
      "new": false
     },
     {
-     "title": "Brave Browser launches its own search engine, can it compete with Google?",
-     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQThIeDI3WUxjNHJlbzFrQk5oV1FJRGRJMXlsa1EyejZ3M0dpQlVQYlpWNEhzWmVsRWpLbWJpT0xxSmZkMk5Ha1lMaUFkeHA1UEFCNkpCS2tPYVRNQ2loU2s0cFdMbVBmU042bWVwMFVBQXpJR2RQU3JTUjZJYmI5clpjVTFfSWJWclhPVHJRSGVsd1BYMG5SX3ZJbUpCRXY2UFBjMnRmWU90cHR0d2g3emZQZGhaZkRfZU83Qmg2VnRtMXFINDVHMVRVTXBQbzZWVUR1T3E4Si1KMXFvbklaeGJLYW9Lc2Q3WTVFcWxiMG5iQUFXTjN6VHRpVlM0UmJZVmRzM2pYWGd1elhvdVZzQkZKUWJ1MkhwRnYyYTM2endkSU9lN25EMUNLM3l3cW5wdVNqZ2Qwa1BFWm5PYWc?oc=5",
-     "date": "2026-12-22T20:44:56Z",
+     "title": "Brave launches its own search engine; Google will no longer be the default search engine",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQT09oSzFkSUxrRF9DT25QSkoydTZkbHFYVWZpaW5GVlRJVVZQUlBscG9fUm1GSUE2bWhaeXBoYTNPWlRDaHlKQU9mT1ZNYVZFYmhxZDgxSjcwN2NSQno1dV91eDRNSWktdzZpQV9BOVgyUDljdWFxTk56eU5WaG4yR0RNdjIxbWdNTV9vQXhpQUV3OFVqN09aa3JSTi1xbTVHNW1iSF96ejl1NHgtckZxSVpKNldueXMxMjBOTFpOZ0c3V1hFdDY1Tzg2UUdCVGJLQWZERFVsd1ZpeDJNcGNZUGlUenhIalFvTks5aGVmMkxsbVF0UmNoWHo2cXVvMjBoWm52SmFvWWE3V0dpX3dKbXo1REd5TXVkWHNSZ0lOb3o4b0RtdDlwUFdPbi1CQ2c5SmlYeUxIX1BZM0pacnc?oc=5",
+     "date": "2026-12-22T19:17:04Z",
      "source": "TechPana",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "TechPana",
-       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQT09oSzFkSUxrRF9DT25QSkoydTZkbHFYVWZpaW5GVlRJVVZQUlBscG9fUm1GSUE2bWhaeXBoYTNPWlRDaHlKQU9mT1ZNYVZFYmhxZDgxSjcwN2NSQno1dV91eDRNSWktdzZpQV9BOVgyUDljdWFxTk56eU5WaG4yR0RNdjIxbWdNTV9vQXhpQUV3OFVqN09aa3JSTi1xbTVHNW1iSF96ejl1NHgtckZxSVpKNldueXMxMjBOTFpOZ0c3V1hFdDY1Tzg2UUdCVGJLQWZERFVsd1ZpeDJNcGNZUGlUenhIalFvTks5aGVmMkxsbVF0UmNoWHo2cXVvMjBoWm52SmFvWWE3V0dpX3dKbXo1REd5TXVkWHNSZ0lOb3o4b0RtdDlwUFdPbi1CQ2c5SmlYeUxIX1BZM0pacnc?oc=5"
-      }
-     ],
-     "new": true
+     "new": false
     },
     {
      "title": "YouTube video not playing in the background? Adjust this setting in the Brave browser",
@@ -3462,7 +3465,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3601,7 +3604,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5155,
+    "stars": 5156,
     "pushed": "2026-12-28T17:33:56Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3840,8 +3843,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 93,
-  "new": 2,
+  "news": 94,
+  "new": 1,
   "releases_week": 5
  },
  "history": {
