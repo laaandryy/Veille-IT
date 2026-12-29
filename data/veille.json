@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:37:13Z",
+ "generated_at": "2026-12-29T23:07:14Z",
  "threats": {
   "posts": [
    {
@@ -407,6 +407,15 @@
   ],
   "news": [
    {
+    "title": "Faille critique : ASUS demande de ne plus utiliser 239 modèles d’ordinateurs",
+    "url": "https://www.cyberattaque.org/asus-faille-securite-239-ordinateurs-portables-cve-2026-137719/",
+    "date": "2026-12-29T22:59:19Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le constructeur informatique taïwanais ASUS vient de prendre une décision radicale face à la découverte d’une vulnérabilité informatique... L’article Faille critique : ASUS demande de ne plus utiliser 239 modèles…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Gemini : du code de Google dérobé lors d’une cyberattaque",
     "url": "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/",
     "date": "2026-12-29T18:39:22Z",
@@ -529,15 +538,6 @@
     "date": "2026-12-29T10:57:58Z",
     "source": "Zataz",
     "summary": "Piratage du Grand Orient de France : la DGSI interpelle un suspect de 22 ans, attendu devant la justice en janvier. Cet article Grand Orient de France : le pirate présumé face aux juges est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cadastre piraté : 81 millions de lignes de données en vente",
-    "url": "https://www.zataz.com/cadastre-pirate-81-millions-de-lignes-de-donnees-en-vente/",
-    "date": "2026-12-29T10:23:17Z",
-    "source": "Zataz",
-    "summary": "Cadastre piraté : un internaute revendique la vente de 81 millions de lignes cadastrales et de 524 902 comptes. Cet article Cadastre piraté : 81 millions de lignes de données en vente est apparu en premier sur…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1214,8 +1214,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191865,
-    "pushed": "2026-12-29T22:36:10Z",
+    "stars": 191871,
+    "pushed": "2026-12-29T23:02:35Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1334,7 +1334,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157582,
-    "pushed": "2026-12-29T22:37:10Z",
+    "pushed": "2026-12-29T23:06:59Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1568,7 +1568,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -1697,6 +1697,15 @@
    ],
    "news": [
     {
+     "title": "CVE-2026-157840 ConfusedTCP permet à des attaquants distants de corrompre la mémoire du noyau Linux",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZFV6cFpKaTlyUFFIQ1Q4U3dmdWd2dUxTRzZoZTRGSWpWV0FDaEs4NDcwLXAzT2Zwdk4xbUhqdjBMXy1aQzgwZHRIUmYtWnVQNXRKd3JNSEt4QW1QZVozaVdZak5SN0lfTk9rbzEybzBmc0RoVUZVTzU5bjRuQW1YYlNsbEJZRnFBdmJGNzJmVkFqdHhBR0loaFhmeUdDVlhVSFRhQVdaOURTSFpEcUZWY1NUdnNFTEFTY3duSDMtOGlmeDNEdVV4M01tYw?oc=5",
+     "date": "2026-12-29T22:01:23Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
      "url": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
      "date": "2026-12-29T22:00:00Z",
@@ -1755,53 +1764,6 @@
      "new": false
     },
     {
-     "title": "GeForce GPU Sharing Driver Gets a ‘Final’ No From the Linux Kernel, but a User-Space Version Already Boots Windows",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjRXc3pHLWdacVhtSG5nWl9zOVYwQ2RzcmVxaVBGZUdkcm1xV0RXNjJRVTVmVWhwakg0YzB5UjBPLUF3UTJkRldQbWxiUFJ5U1BGNnNnM3NLVlpybTNncU5YWloyTW9aajhka19PNFliRUpCdUI1dGg0amcyVWZWdzdvZnhoUDhkSUtfVWJEX1VnbXA3aG5ZUEJWMWROWmRqeVQ3SjJKa0JFNDBLTXBJLW5HNmRfTUp0WjNndzRXRTJLU3o3UngwYmxQbTJrYVpKU25xWUNR?oc=5",
-     "date": "2026-12-26T13:08:36Z",
-     "source": "Hardware Busters",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Hardware Busters",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN3BRX2w3SmNIcGFTLVBQeVhta0RlOTJLRXZuUkJ1UGF0bjNDeExFYkJjd2JJTzNWTEtJVThVX1owX3AzalVYSkE2Q1RDN04xai0zaGJlbUpPV0UxdlUtOWF3aGNDa2c3WFBlaE40ck5xR0EySXJYTml0Zmp5dWh4cnFHdGdMU0s5aE02Z1JodkNRYThEUXNGUDRhYkdyLUhhTE9pM1VadUc5d3lFZXVhSzVTandvQmhWZXM0V0J2WDdtbUp1SFdHZ2xNOA?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUkVqN2g3R3FzVVhVSVJwY3VtZWJ4aHEtR1YwQUk2eEJ5SWlaZmtMendHUDF4WUtBcTRBOGlNNy1aRHRGcEZjbzNWNTJialJ2emxQOXp4WWhUYjRuS1B4djZ6UDhZdlF2VjItcDVuRzdpZ3BrbTJBNjlHRGdxMXI1OThJVHRCaUlDYWFpR1NOVmJyUFJOSEp4UlM0Q0RnZU1Jdkl0TUhUZEo0elNCSTkyQkJta3RQcC1HS1hiNXVBV2E?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNkhCWEJpOGpPMy1qdF8wMWhIWDduWHMzMU40M3Z4VlFra2dFalZDV3ZyWWVpeFNjWk1ydWMzWTFsRDJ5MUxJME5ZYVc5NHE3QktXdmV2U1dXSW1jUDZRT3N3eEhWd1ZkX0VDY0RFc1dMVVpJUHZ6S3lFZVprSzB5aWhVYXFheG5MTUJ1YW1RTTYtMmVVR0UtNUhlRUpOUDdIeU9oVGpfeDBYZw?oc=5"
-      },
-      {
-       "source": "XenoSpectrum",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zZXRxZFZBSE9LWmQ2RkRUallTUUFQTzFGVkVkZThPMnR2LTRzdjZsd1VmN3IyMHRic1dfeUIyRGNpamNNX2pRYmhBUjJwVTZkU2J5N291bDN6TUdtTUw5YkZFV1Z2WFF6eG5ubA?oc=5"
-      },
-      {
-       "source": "TechTimes Vietnam",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYVA5bFhSb0U5TzRoeWtSZXIwSnlWa2FKTWU0NS0zZDZtSGFraVUyTkdnV2U3TjNwRnVYb01MWFBZNVItNEdyTGl1cGN2R3VVdnpyU29pRDhka1diU1JlOUFvMHJkS0FwV1dMWmUzVjBkZUczdnBNUmV4M1d0SG83b2MzMnF4TGFVXzQwOFFWNUI3ZDRpSmkzVHZESTRiZmVzdmc?oc=5"
-      },
-      {
-       "source": "MLQ.ai",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZlZ0X0VzWEVzMkJPRDNBWm1sLUxxUUc1bDNHZHdadjZvLV9qTTBuSGN0NnJTX0ttRWh1dnZOZEF3Mm91TFE1cks3dDZFYnFtNHc3dE54c1Vwb2VycnB4TXI5SmhJMlNxVk5NM0xHUUVUVXZZVDlmTVFzUkdjMjA4YW83NHJUd2g5SDhGOFRLd0xyM0NnQmswSU5UNG9uS3c?oc=5"
-      },
-      {
-       "source": "igor´sLAB",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUGxUODRPc056TVdIc2twcjF4SVhJVFk3MkZmUjlTVjZsT056d2FtdzlwM1Nfa0tqbFdKX3VWd25EWEsyUFA2OThyZ01WRDZSUllqNFlKRm16ZmdKa21sdEp4UmVXUmpTdFlzSFpqdHp2Z29zZVAtUmVMdFp4cmdoYVJpVTlncEhwYVhocXpnOEVRbVlUdUwtUTNaVksyN1VpUEJ3X3Q4V3lXeEU5?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNblNRRGRONTRzbFVqQTZXWWRSTnlDdUM5dUpPcmdVVUNQaDZrcldwX1pQTkhJN3hWazZWYzk3cENRalgwRmlEVGxCS2o4QWV2MFdLQVdveDBDbk1DbkhKWHNLemJXdkFIY3lEWjdXeXZ2a3Y4aWYwcWtod1FCejBNakRpS19KekRQbnM0REZVSncxbXZJYTQwSTg4M3FIWmxPbXBhMHAyblZDZjRDekg2RGZCSm5vQkd0WGJla3BsdnE2a1N3eUxvRDNZc3F5czAzMXNWdjFUN2poei1jeVlRTWxJVTdPRVJzenhSU0hEV0ZJZw?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbFk0T05hbzl1TjJYSm9wLWMxUEJacGV6T1ZuWWNNeVpXOEdlNjlybzZ6d2hpbzhUS2JXcGtVa1NzXzNySWVTang5R2VhUTJnby1hQk5HQlhvZG1XMjFfV1A2Z0x0aWhvQXB2MnFKMXRYZm13N0h1bkJXMWVyWWRld1l5bUZBSy1sdjlqOEN4YTEtZEp0U01mWHZ5bENKblBNanQyT1VMNTlkdVMyZnRJVk5vbkZsQQ?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
      "date": "2026-12-18T00:00:00Z",
@@ -1846,14 +1808,14 @@
      "new": false
     }
    ],
-   "news_count": 29,
+   "news_count": 30,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 2,
+   "new_count": 3,
    "cves": [
     {
      "status": "cna",
@@ -2425,10 +2387,6 @@
        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU2RxYVJ5TWtXWG5BamVJZDI1M3YtWkx3ZE5GU3FzMjN1OGE0Zi0xOGNFMFdZOEhfcUE2eFdQSG4zQzhjdmN1ZkVXblliUWlrUjNWaFNkNlhONHRvcEhfcEZoLXY0ZUM3alBvTi1KbXZ0QlNfZlJld2llRlR6Q1preW13ZmF6OW5QMlItQkdPa2Nzdlg4YTZNLURHd01DYURDVTBOTlo1U1FNRE5VNV9N?oc=5"
       },
       {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTGZ1cHpEUEpTQl83UVBwNTJORWcybjVvWEdUbGJPQ0ZrcFhIVHJLdXNHV0s1czRVam9oMDVYWHpHUEVoUG85RDFLUTl2bE93Uks4UXhzZ21QNGZEcTd5WHlGRlEtUlhRVXBVOHU0YVl2dVFPZWFFNHVhdWRsWHVxM0diTWhGaGdHMk9hbzdPM2VWQ1ZPSFAzclJJLS1pMkVUMk9abFRLWVM3Y2VmbndUMU5HOTZrWk1OYlpMRlNWZw?oc=5"
-      },
-      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fVzNNblZkYm8tYUxhOFRJakR1bFZxdGp0UWlaNnFLTWlJb0hvRlIxSHVUMXhmX3BFZjVQVENyY0hrNDJfOWpiVFJlQVN6bjV1WkZJNjhwMXlLNWFWVUhCVkZtaVJaZUw3UE9rXzRLMXBvamdTQlhCZ2J3?oc=5"
       },
@@ -2627,13 +2585,13 @@
      "new": false
     },
     {
-     "title": "Proxmox VE corrige cinq importantes failles de sécurité",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWRHMDM4Y3ZNOGt2Y3ZfcFZBNDVWdGNkdjZiTlRVeG40OTRZend6djRiVEUzMWNJa0g2TkRKSEpMUzdaSWRDR2prOVRmbk9fVUlVdGtOM1VOVGU2eG9ueUU0b2NuUjJ4RTVuT3d0eEphaDY5WEdBLXUxRGR1MGhNTXJIaWVSSjdNQzk0Y1lPOTRtMnlhcDh3clFIYllnS205azZOSy0ta05mYXBJVVpNUzlZYVlQbVNZNEQydVVR?oc=5",
+     "title": "Proxmox VE fixes five critical security vulnerabilities",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5",
      "date": "2026-12-23T09:20:16Z",
      "source": "KarloBag.eu",
      "summary": "",
-     "lang": "fr",
-     "new": false
+     "lang": "en",
+     "new": true
     },
     {
      "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
@@ -2704,14 +2662,14 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.proxmox.com/en/about/company-details/press-releases"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3112,7 +3070,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47527,
+    "stars": 47529,
     "pushed": "2026-12-29T07:44:04Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3271,7 +3229,7 @@
      "new": false
     }
    ],
-   "news_count": 21,
+   "news_count": 20,
    "links": [
     {
      "label": "Site officiel",
@@ -3383,18 +3341,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "VirtualBox : bientôt la fin du célèbre logiciel de virtualisation ?",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oa0FvdGJnaFVuZ1BMRXVNaWIzeTFDRktDNkpCaFg0MFZPa3JRN3BGcGFuVnZXRHFsWnoyaDU3Nmlzczh0T3IyUFRqWGJscnVEdW82N3VXOExFd2RLNjk2TWM5ZVVxNHkx?oc=5",
-     "date": "2026-12-15T11:34:00Z",
-     "source": "JustGeek",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3476,7 +3425,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24643,
+    "stars": 24644,
     "pushed": "2026-12-29T16:03:59Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3628,15 +3577,6 @@
    ],
    "news": [
     {
-     "title": "Mullvad répond à la polémique des dons et défend la liberté d'expression et la vie privée",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5",
-     "date": "2026-12-16T08:00:00Z",
-     "source": "TechRitual",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "The new post-quantum guidance",
      "url": "https://www.mullvad.net/en/blog/2026/12/7/the-new-post-quantum-guidance/",
      "date": "2026-12-07T15:32:50Z",
@@ -3646,7 +3586,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -3850,7 +3790,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -3947,8 +3887,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 98,
-  "new": 16,
+  "news": 96,
+  "new": 18,
   "releases_week": 3
  },
  "history": {
@@ -5162,6 +5102,7 @@
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzJTRzdQRGdTaEN4OWlPc1ZFb3F6am85OXRmTDRCcThHVUZDLUNVTjdvajhiWHU1Unp5bnBqYVRwTEtkWTVqU2pQTlJXUHZ2WUR6dEo3Z0QxcGhxeGYwbkVmY3NOYkVsd3lvemFuWlZBLVNQZHdiYndNTFpjbmNNM1RQRDdSSEV1YWJQYw?oc=5": "2026-12-29",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWkZRaUNxTTJKVHNlUkNqeWhDU3dweVpocnVmRGhIQlhUeUtaWFR5eWRLTXFLcS1SWGlzZlJhaVp1UWRJM2gxRktzTEZYaDVNWl80M3BNRU0yaTNhUlRXQkZISE54Q3I2bEtsRENZLTEyODVDbkxmdC10bXRkalphVUcwei1xZm5BOVE?oc=5": "2026-12-29",
   "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/": "2026-12-29",
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX0NDQlN6OUNSeHpaeVhnYTd5NlZVV0FVZVdBYU9Wb0ZBM2x2X2c2dmNTVWFJU2FQRFNOQWtsM0QyOGd1dGJkV0FONWRDM3NvYmZIUVlTOEFBbWZEUUloY3NZZmIxYTVVZElVWjd4ZEtlTnhKVzRfdlN6aVJzMDVGYmFCby1yVk11M2ZVOHhTOS1LUQ?oc=5": "2026-12-29"
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX0NDQlN6OUNSeHpaeVhnYTd5NlZVV0FVZVdBYU9Wb0ZBM2x2X2c2dmNTVWFJU2FQRFNOQWtsM0QyOGd1dGJkV0FONWRDM3NvYmZIUVlTOEFBbWZEUUloY3NZZmIxYTVVZElVWjd4ZEtlTnhKVzRfdlN6aVJzMDVGYmFCby1yVk11M2ZVOHhTOS1LUQ?oc=5": "2026-12-29",
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZFV6cFpKaTlyUFFIQ1Q4U3dmdWd2dUxTRzZoZTRGSWpWV0FDaEs4NDcwLXAzT2Zwdk4xbUhqdjBMXy1aQzgwZHRIUmYtWnVQNXRKd3JNSEt4QW1QZVozaVdZak5SN0lfTk9rbzEybzBmc0RoVUZVTzU5bjRuQW1YYlNsbEJZRnFBdmJGNzJmVkFqdHhBR0loaFhmeUdDVlhVSFRhQVdaOURTSFpEcUZWY1NUdnNFTEFTY3duSDMtOGlmeDNEdVV4M01tYw?oc=5": "2026-12-29"
  }
 }
