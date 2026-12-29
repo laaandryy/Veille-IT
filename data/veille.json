@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:37:13Z",
+ "generated_at": "2026-12-29T18:07:15Z",
  "threats": {
   "posts": [
    {
@@ -548,6 +548,60 @@
   ],
   "kev": [
    {
+    "id": "CVE-2026-161211",
+    "vendor": "Validator",
+    "product": "Nu.Validator",
+    "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+    "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary…",
+    "added": "2026-12-29",
+    "due": "2027-01-01",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+    "epss": 0.02955,
+    "percentile": 0.87987,
+    "tech": null
+   },
+   {
+    "id": "CVE-2026-52728",
+    "vendor": "pluginsGLPI",
+    "product": "GenericObject",
+    "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+    "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale…",
+    "added": "2026-12-29",
+    "due": "2027-01-01",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+    "epss": 0.00685,
+    "percentile": 0.54233,
+    "tech": null
+   },
+   {
+    "id": "CVE-2020-15175",
+    "vendor": "GLPI Project / Teclib",
+    "product": "GLPI",
+    "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+    "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting…",
+    "added": "2026-12-29",
+    "due": "2027-01-01",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+    "epss": 0.69859,
+    "percentile": 0.99401,
+    "tech": null
+   },
+   {
+    "id": "CVE-2026-149358",
+    "vendor": "CAREL",
+    "product": "boss Supervisors",
+    "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+    "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can…",
+    "added": "2026-12-29",
+    "due": "2027-01-01",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+    "tech": null
+   },
+   {
     "id": "CVE-2026-152654",
     "vendor": "SonicWall",
     "product": "SMA1000 Appliances",
@@ -700,62 +754,6 @@
     "epss": 0.03171,
     "percentile": 0.88791,
     "tech": null
-   },
-   {
-    "id": "CVE-2026-146888",
-    "vendor": "Mitel",
-    "product": "MiCollab",
-    "name": "Mitel MiCollab OS Command Injection Vulnerability",
-    "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-    "added": "2026-12-18",
-    "due": "2026-12-21",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-    "epss": 0.03843,
-    "percentile": 0.9074,
-    "tech": null
-   },
-   {
-    "id": "CVE-2026-146879",
-    "vendor": "Mitel",
-    "product": "MiCollab",
-    "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-    "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality…",
-    "added": "2026-12-18",
-    "due": "2026-12-21",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
-    "epss": 0.01376,
-    "percentile": 0.73711,
-    "tech": null
-   },
-   {
-    "id": "CVE-2026-146868",
-    "vendor": "Mitel",
-    "product": "MiCollab and MiVoice",
-    "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-    "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker…",
-    "added": "2026-12-18",
-    "due": "2026-12-21",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
-    "epss": 0.02451,
-    "percentile": 0.85355,
-    "tech": null
-   },
-   {
-    "id": "CVE-2026-146859",
-    "vendor": "Mitel",
-    "product": "MiCollab",
-    "name": "Mitel MiCollab OS Command Injection Vulnerability",
-    "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within…",
-    "added": "2026-12-18",
-    "due": "2026-12-21",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
-    "epss": 0.0556,
-    "percentile": 0.93289,
-    "tech": null
    }
   ]
  },
@@ -903,15 +901,6 @@
    ],
    "news": [
     {
-     "title": "Pairing Obsidian with Claude has done more to fix my notes than months of tinkering",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW1PN0FEY2NoclA2VEl6VGRmUE1ZanBib21kZHhEZFdnVXlzeE5qYVlubnlXd1phU3BJclYzS0gwenZPZ083WG1vUzNpNDhySWpPOTNUOHU0YndoaGZMOFN1cUo1LVBCTVRmLTh5SGxTTVZud1lSbkxuclZqR0lQU2NwY0QxbnZCd3ZKZUU5TTRfZnBNRkRhaE5MN2lDc1RQUE1NZXkxRU5IeTJIbDAtR3QwQU1NRHVCcWZDd3RoTThQWW5XZ3YyOU1kS2FGUFpFZXl6Tl9NTXFvLTNLUFE?oc=5",
-     "date": "2026-12-28T01:19:41Z",
-     "source": "NewsBreak: Local News & Alerts",
-     "summary": "",
-     "lang": "en",
-     "new": true
-    },
-    {
      "title": "Obsidian survey finds 41% use AI with vaults, but satisfaction trails",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnlGbHoyQ2FiaXRaanVYWl9MT084X3E4bkZyV19YNm02YnVYSzViV1NYY2U3cVhNXy13X216elpnOF9NS05XQldNelRLamdTZXF5Y1dKYnhlQkt3RlVmNEw5blh6ZG01UzlIVkxSd21EUWgtcnFCa1VwTDFMT3liekZlVjVYN2RHeXhKLU8wdVFiZw?oc=5",
      "date": "2026-12-27T09:39:56Z",
@@ -948,7 +937,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -963,7 +952,7 @@
      "url": null
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1329,8 +1318,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157581,
-    "pushed": "2026-12-29T17:27:18Z",
+    "stars": 157580,
+    "pushed": "2026-12-29T18:06:50Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1472,7 +1461,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72551,
+    "stars": 72549,
     "pushed": "2026-12-28T09:45:09Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1564,7 +1553,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -1773,7 +1762,7 @@
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGlNZGJsZzA1eEtINHdxdHBPWmlzSnNhcHRYN1hnOXIyRC1ZRGZHQUJlSzNzb1llcXhyRXh5dmNfa2Rka242R2tzUDdfVVpwT1RFNjZxVlRqNWxpRDR4ckVSTUgzZlhILVpNN1RTYlFtVGpGOUlFQzNvRGNwWUhXZ21PSEw4T2gySC10cURxeVl3STFUX1VN?oc=5"
       },
       {
-       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+       "source": "HKCERT",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTljcGt2ZGdkN3NNeG81dWpZSmtQQWk1YVFGUmpXY2hqcmNUSlBENkxiNnYtMTlXYnY2TVBHSHhubVUzVG05anpYUVd1MU15Vzl5VlFWcVBXUk9DWnFramY3cEFZVmE1S1k0SDlkOTRENTE2MEpqXzhfc21xMEdDNm1TdmlXdDJFLVFaNmg5enFvNzBDM3dhZl9B?oc=5"
       },
       {
@@ -1792,7 +1781,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -1953,12 +1942,12 @@
      "lang": "en",
      "also": [
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX2tLVzhJQURzZUFKZ3RNYzNYbDUxdGF6a2ZKOEZVWEI3TGNaeHhZUmpQMGNiOTVwbFJ3dDhCVFJMSEwwUHlJOF8zWFVNbm5EalZBMW1XZldIemZnOG1iTm1DSlExMElCSEpSSmp4LTlMU0pvWE5mT3REcmNqWDRmNWtacEVXYW9ob25rWQ?oc=5"
-      },
-      {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUcxZXJuVkFreTZ4TzhOV0ZWTVI0VmVaSzlaUXNUeUVHY2dEaFc0Ny1pdGNueTU5bkNabFUyc210dXZqNTM1N3FRZ3J3ZUtuMkUyY1RjMlItQ2hSZ3ZZTkdxT0hKbFVnQXI1R0ZCVXVKNm1JTEc4bkJVTUc0Yl94R3V3TnhpWlV3bjRKVUxnbWV1aUJWNUwzVFQtbG53UQ?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX2tLVzhJQURzZUFKZ3RNYzNYbDUxdGF6a2ZKOEZVWEI3TGNaeHhZUmpQMGNiOTVwbFJ3dDhCVFJMSEwwUHlJOF8zWFVNbm5EalZBMW1XZldIemZnOG1iTm1DSlExMElCSEpSSmp4LTlMU0pvWE5mT3REcmNqWDRmNWtacEVXYW9ob25rWQ?oc=5"
       },
       {
        "source": "9to5Linux",
@@ -2088,7 +2077,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -2211,45 +2200,12 @@
    "releases": [],
    "news": [
     {
-     "title": "A Linux distro based on Arch Linux for retro gaming",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFBqaGxwRW9CYVBWaEJzQ1R3X1hXWkxLTmdfRHpianBVNmdIdDFYWlZ6dFpzVXV4cW1abEhPQzcycU1JZ21seE82Wko0NXY5cFB5TEdKWE1ubzdjVUxqNXhnWndmdzVJNzJKbUNpa0EwNlAySW9YVXdFZ3VpTTY0dlhmN09YRDFqZzk0T2YwVnJYbkE?oc=5",
-     "date": "2026-12-28T14:42:03Z",
-     "source": "Adafruit",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
      "url": "https://archlinux.org/news/gcc-libs-to-be-replaced-by-libgcc-libstdc-etc-by-next-gcc-release/",
      "date": "2026-12-24T19:10:55Z",
      "source": "archlinux.org",
      "summary": "Check your pacman -Qi gcc-libs \"Required By\" section. If there are still AUR packages depending on them please point their maintainer to this news item. gcc-libs has been replaced by: libasan libatomic libgfortran…",
      "official": true,
-     "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "Arch Linux AUR Will Reopen \"When It's Ready\"",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oYzQ3WmR3OXcwNmRxVUFpNlZUYjFvY1R3Q2MyMUhqeF9VaWt4ODQtS2NlQlRBRktRLXNGMjV0ZFRyeTRveVZLak9BWnJfYldVNUxZblQ5dEZwSUNpM3BSbVZwT1A2UQ?oc=5",
-     "date": "2026-12-22T12:36:00Z",
-     "source": "Phoronix",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkFHamtaR2VVV25lQ2RvaUFwNWRYNGhZRTM1SWw2NF9wU3N2amV0ZE16UVBLNFE3aHRfNk5FUHUwdE1Rd3UzY3RTS28zTUhoRzdaeTcwclVtdzJ2MXdjekNPSk1KZEE1VHU5UXNveFlFdURneUctWHNXVTFLUVZGVUFYQVlZMGZWM2lpNTRjODFfYjcyc0swd2FrODB3emdzSG9BTg?oc=5",
-     "date": "2026-12-22T07:55:41Z",
-     "source": "9to5Linux",
-     "summary": "",
-     "lang": "en",
      "new": false
     },
     {
@@ -2262,16 +2218,16 @@
      "new": false
     },
     {
-     "title": "Arch Linux Releases December 2026 ISO Powered by Linux Kernel 7.3.6",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazJZOVd0QTlKbERHMmJLcjNjR2JKTUt4OUtxMkVaN1R5dE0tVlBvd0F5NnRJOXpzVFFUVjN2N1hDTzNSbVNjNklvVjFrNGxaa0UtNUlsdkNaUUR2RXlyamwwUmQ3Z2w0S2dwM0Y3VTVwZUlGMzdyQjAtQ2hicXdkaThUdXJEakk2WTVOWGtwMEVKeU0?oc=5",
+     "title": "Installer Arch Linux avec archinstall et le maintenir à jour",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkRQaGdmdXlkTk55X1pLM3JnbXdiQ2k2WGFjZ01nM2htMmc5Zjdzd19ZRTZrd0MzZGl3bWtjOVlpellTTzFUajMweTdEX0J0bEtQTjdDX19HVVJjRk1nQ0tQWWdiMzJFYnVweDEtalp0Rk5hMklaWExvRGcyUWh3RTRnaDlaR2JPeHExcElqbHJfdFU?oc=5",
      "date": "2026-12-01T08:00:00Z",
-     "source": "Linuxiac",
+     "source": "Pasquale Pillitteri",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -2339,6 +2295,10 @@
       {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObTlKWU1aRHBiNWVpcG1FSHE1MllORHF5TDA0SFJWQVEwZ3ZUZllJQTR0cGpBT19jaUZjLThJeTVJems0SjAtNkhXYkhsbHJTUk0wM2l6WjZCMWxadDF6Rzgya3ZuUGRwX3JYY0pBVFRveVczSUlvV1c0RzVOSnRrM21GZw?oc=5"
+      },
+      {
+       "source": "eSecurity Planet",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTGZIV25TaXdYWWhBMWVCdUpNZ0FydEw5a2QyVnhhVU9LLS1oNVBoMlM5Z0VGS1cyd0JfeEV3YzQycXctSURZYkI1TW5qS0VwT2JzWkgzQVFaZlBMVFVTUWdRZmlZaExvM0E4b0UzVlFnRk01bUt6OUFPWHA3WHo2cDl3?oc=5"
       },
       {
        "source": "KarloBag.eu",
@@ -2699,9 +2659,9 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
-     "date": "2026-12-09T18:03:40Z",
-     "source": "The Columbus Dispatch",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLUJFZGxuUnk1N21UdWFyRGhON1hBU0dCeWVoR2VuaG14clZfcFJIb3h5bU8wTnZXdWZjWlhROVF0OXlxdnVZMUQ5WDlxRkJBYS04MXJjam9yOFNUalZSZlNld2s3ejE4bG5LMmtkZjJtZEdMdVNPV3ZwUklCZ1hRWkEzZWdjUnRhVHdzb2tsd0pvZ0liV0IwUU5zeGs4Sk1TOGVaZ3prRkNrOTFPMGs1U29pSUszMksyMmtzY24ycTFBbFJMaVBFb3VlYXNxc2lsWF8tT2taYkVPVXU5Mzg4VnFrczY?oc=5",
+     "date": "2026-12-09T08:00:00Z",
+     "source": "Star-Gazette",
      "summary": "",
      "lang": "en",
      "new": false
@@ -3142,7 +3102,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41994,
+    "stars": 41995,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3648,7 +3608,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5165,
+    "stars": 5166,
     "pushed": "2026-12-28T17:33:56Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3796,7 +3756,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -3893,8 +3853,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 96,
-  "new": 12,
+  "news": 92,
+  "new": 11,
   "releases_week": 4
  },
  "history": {
