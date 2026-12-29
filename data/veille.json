@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-29T00:37:15Z",
+ "generated_at": "2026-12-29T01:07:15Z",
  "threats": {
   "posts": [
+   {
+    "title": "Standard Insurance",
+    "group": "wasp",
+    "date": "2026-12-29T01:40:16Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/listing/672bb2ee3d61de09",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "iTalk Global Communications (iTalkBB)",
     "group": "wasp",
@@ -295,17 +305,6 @@
     "url": "https://www.ransomlook.io/group/osiris2026",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "REMASA",
-    "group": "payload",
-    "date": "2026-12-28T12:59:27Z",
-    "country": "ES",
-    "sector": "Manufacturing",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/UkVNQVNBQHBheWxvYWQ=",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 162,
@@ -314,7 +313,7 @@
   "groups": [
    {
     "name": "wasp",
-    "count": 20
+    "count": 21
    },
    {
     "name": "n0n",
@@ -329,10 +328,6 @@
     "count": 11
    },
    {
-    "name": "exodus",
-    "count": 9
-   },
-   {
     "name": "payload",
     "count": 8
    },
@@ -342,6 +337,10 @@
    },
    {
     "name": "gunra",
+    "count": 8
+   },
+   {
+    "name": "exodus",
     "count": 8
    }
   ],
@@ -844,7 +843,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24420,
-    "pushed": "2026-12-29T00:15:41Z",
+    "pushed": "2026-12-29T00:45:10Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1152,7 +1151,7 @@
    "repo": "ollama/ollama",
    "repo_meta": {
     "stars": 191752,
-    "pushed": "2026-12-29T00:31:38Z",
+    "pushed": "2026-12-29T00:50:49Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1233,21 +1232,29 @@
       {
        "source": "news.lavx.hu",
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlNIMG9RekZCUEhBdTRCWnd3c0RFVzRhWlMtbGl6ZTZIc0lUWVR2TUxndnRUOFA0UE85SGY1V0x4emVIQUphd2RZak1JRmYybC1xZkNiZy1HdzVNbndCdkU2Znk1RXVhOThrR3hSYzR4QWk5eTlnX0ZiV1Zya1hMVG9NbDcwelE2R1N4MTU2djMtZllyd3RSV0I5bjA1eFBJbDhKcnpxaDZkaDM5TVJ5RXJYblFWVDlBNUJSR1VfWQ?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5"
+      },
+      {
+       "source": "HackerNoon",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHdJUTNNQzkyQ3BhSVdKekJMQmF1bG5uTTE3c2NqLVpUdkk4M0hNQi1BTWhvM0dOMDlBWEdkdUpZVEg3QTFiZXFnQUZHY05nSVNnMmVhUVRDeTdVbUFmY2cxeFVKUEtRdS1UVERtcVpTN0JSQmJJbGdreDFHaWZTMnZrTW1MVzF1YWplOVk2YkRNZE1ZcjFmU3lTNEFacVczU3pxcWx3?oc=5"
       }
      ],
      "new": false
     },
     {
-     "title": "LLM local sur MacBook Pro : installer Ollama pas à pas",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5",
-     "date": "2026-12-07T08:00:00Z",
-     "source": "NeoTeo",
+     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "explainx.ai",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1277,7 +1284,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157572,
-    "pushed": "2026-12-29T00:27:11Z",
+    "pushed": "2026-12-29T00:45:19Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1864,16 +1871,6 @@
    ],
    "news": [
     {
-     "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
-     "url": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
-     "date": "2026-12-28T22:18:00Z",
-     "source": "IT-Connect",
-     "summary": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger. Le post Vim : un simple fichier texte peut exécuter des commandes à…",
-     "reference": true,
-     "ref_kind": "it",
-     "new": false
-    },
-    {
      "title": "Linux Remains the Top Choice for Self-Hosters, Debian Takes First Place",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQblRnX0hUaWNzS09OUWZZbUlUNGxCSjJfSWZ5TVJYc1RacTl6YVFLeENGcHNjVjhGV1VaRktya2VZZlVZei04VzNmVG9GUEdneDYxYW53a053SE1BMHVaTHB5bmwtYUQtVU1HOW5wV005TjVhdGJHbnlHdE5aelV6RDRmTEpsWkhad3k2TkJEckUwcDBCWlIw?oc=5",
      "date": "2026-12-26T16:22:16Z",
@@ -1943,7 +1940,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -3078,7 +3075,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41909,
+    "stars": 41910,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3573,7 +3570,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5155,
+    "stars": 5156,
     "pushed": "2026-12-28T17:33:56Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3806,7 +3803,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 94,
+  "news": 93,
   "new": 0,
   "releases_week": 6
  },
