@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:07:15Z",
+ "generated_at": "2026-12-29T18:37:16Z",
  "threats": {
   "posts": [
    {
@@ -411,6 +411,24 @@
   ],
   "news": [
    {
+    "title": "France Alumni victime d’un vol de données personnelles",
+    "url": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+    "date": "2026-12-29T18:29:52Z",
+    "source": "Zataz",
+    "summary": "France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis. Cet article France Alumni victime d’un vol de données personnelles est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Cyberattaque : Monoprix alerte les clients de son programme de fidélité",
+    "url": "https://www.cyberattaque.org/cyberattaque-monoprix-alerte-les-clients-de-son-programme-de-fidelite/",
+    "date": "2026-12-29T18:18:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Monoprix, enseigne majeure de la grande distribution française et filiale du groupe Casino, est à son tour confrontée... L’article Cyberattaque : Monoprix alerte les clients de son programme de fidélité est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Akatsuki Cyber Team : dans les coulisses d’un pirate",
     "url": "https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/",
     "date": "2026-12-29T17:15:18Z",
@@ -420,11 +438,11 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Google frappé par une cyberattaque : du code de deux de ses IA Gemini dérobé",
+    "title": "Google confirme une cyberattaque contre son IA Gemini",
     "url": "https://www.cyberattaque.org/google-frappe-par-une-cyberattaque-du-code-de-deux-de-ses-ia-gemini-derobe/",
     "date": "2026-12-29T16:59:10Z",
     "source": "Cyberattaque.org",
-    "summary": "Même les géants de l’intelligence artificielle ne sont plus épargnés. Ce mardi 29 décembre 2026, Google a confirmé... L’article Google frappé par une cyberattaque : du code de deux de ses IA Gemini dérobé est apparu en…",
+    "summary": "Même les géants de l’intelligence artificielle ne sont plus épargnés. Ce mardi 29 décembre 2026, Google a confirmé... L’article Google confirme une cyberattaque contre son IA Gemini est apparu en premier sur…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -524,24 +542,6 @@
     "date": "2026-12-29T09:40:00Z",
     "source": "Cyberattaque.org",
     "summary": "Spécialisé dans le déploiement d’infrastructures de télécommunications, l’installation de compteurs intelligents et de bornes de recharge pour véhicules... L’article Onefield : des données financières et accords…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Suisse : l’enseigne LANDI confirme une fuite de données après une cyberattaque",
-    "url": "https://www.cyberattaque.org/suisse-lenseigne-landi-confirme-une-fuite-de-donnees-apres-une-cyberattaque/",
-    "date": "2026-12-29T08:05:08Z",
-    "source": "Cyberattaque.org",
-    "summary": "Importante enseigne suisse de distribution spécialisée dans le jardinage, le bricolage, l’agriculture et les équipements de la maison,... L’article Suisse : l’enseigne LANDI confirme une fuite de données après une…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque contre Ansible Galaxy : des milliers d’entreprises en danger",
-    "url": "https://www.cyberattaque.org/cyberattaque-contre-ansible-galaxy-une-menace-pour-les-infrastructures-informatiques-du-monde-entier/",
-    "date": "2026-12-29T06:53:22Z",
-    "source": "Cyberattaque.org",
-    "summary": "L’une des principales plateformes de distribution de logiciels destinés à l’automatisation des infrastructures informatiques a été compromise. Le... L’article Cyberattaque contre Ansible Galaxy : des milliers…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -872,7 +872,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24436,
-    "pushed": "2026-12-29T17:21:21Z",
+    "pushed": "2026-12-29T18:24:25Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -900,6 +900,15 @@
     }
    ],
    "news": [
+    {
+     "title": "Pairing Obsidian with Claude has done more to fix my notes than months of tinkering",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW1PN0FEY2NoclA2VEl6VGRmUE1ZanBib21kZHhEZFdnVXlzeE5qYVlubnlXd1phU3BJclYzS0gwenZPZ083WG1vUzNpNDhySWpPOTNUOHU0YndoaGZMOFN1cUo1LVBCTVRmLTh5SGxTTVZud1lSbkxuclZqR0lQU2NwY0QxbnZCd3ZKZUU5TTRfZnBNRkRhaE5MN2lDc1RQUE1NZXkxRU5IeTJIbDAtR3QwQU1NRHVCcWZDd3RoTThQWW5XZ3YyOU1kS2FGUFpFZXl6Tl9NTXFvLTNLUFE?oc=5",
+     "date": "2026-12-28T01:19:41Z",
+     "source": "NewsBreak: Local News & Alerts",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
     {
      "title": "Obsidian survey finds 41% use AI with vaults, but satisfaction trails",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnlGbHoyQ2FiaXRaanVYWl9MT084X3E4bkZyV19YNm02YnVYSzViV1NYY2U3cVhNXy13X216elpnOF9NS05XQldNelRLamdTZXF5Y1dKYnhlQkt3RlVmNEw5blh6ZG01UzlIVkxSd21EUWgtcnFCa1VwTDFMT3liekZlVjVYN2RHeXhKLU8wdVFiZw?oc=5",
@@ -937,7 +946,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -952,7 +961,7 @@
      "url": null
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -1185,7 +1194,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191846,
+    "stars": 191851,
     "pushed": "2026-12-29T07:52:35Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1257,6 +1266,15 @@
      "new": false
     },
     {
+     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
+     "date": "2026-12-10T08:00:00Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
      "date": "2026-12-10T08:00:00Z",
@@ -1278,18 +1296,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "explainx.ai",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1319,7 +1328,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157580,
-    "pushed": "2026-12-29T18:06:50Z",
+    "pushed": "2026-12-29T18:23:36Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1461,7 +1470,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72549,
+    "stars": 72548,
     "pushed": "2026-12-28T09:45:09Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1703,7 +1712,7 @@
       },
       {
        "source": "Cryptonews.net",
-       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zLU1LN0ZER3Q5bTMtc1FnVXg0S2hreWRoUW56UTVMazU3OHhOb29OdUxZYTlFLUx0QjlxTks4UUZPOWlmQUxidGNvcklzblFiOXhPV1oxTQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15WFZJV3owMmxHcEZlNDVtTzJkc0dJTFhDZDVBNFd4MTBLeVhSTHVDbDZnN0ROT3BJSmEtbndGYkhzckUyalFKRGxlMjhYWjJiZ1EwZk1yNnN5Zw?oc=5"
       }
      ],
      "new": true
@@ -1946,10 +1955,6 @@
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUcxZXJuVkFreTZ4TzhOV0ZWTVI0VmVaSzlaUXNUeUVHY2dEaFc0Ny1pdGNueTU5bkNabFUyc210dXZqNTM1N3FRZ3J3ZUtuMkUyY1RjMlItQ2hSZ3ZZTkdxT0hKbFVnQXI1R0ZCVXVKNm1JTEc4bkJVTUc0Yl94R3V3TnhpWlV3bjRKVUxnbWV1aUJWNUwzVFQtbG53UQ?oc=5"
       },
       {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX2tLVzhJQURzZUFKZ3RNYzNYbDUxdGF6a2ZKOEZVWEI3TGNaeHhZUmpQMGNiOTVwbFJ3dDhCVFJMSEwwUHlJOF8zWFVNbm5EalZBMW1XZldIemZnOG1iTm1DSlExMElCSEpSSmp4LTlMU0pvWE5mT3REcmNqWDRmNWtacEVXYW9ob25rWQ?oc=5"
-      },
-      {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
       }
@@ -1984,7 +1989,7 @@
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 12,
    "links": [
     {
      "label": "Site officiel",
@@ -2042,6 +2047,10 @@
      "official": true,
      "also": [
       {
+       "source": "OMG! Ubuntu",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1X0ltUnhEaThVSGZrNThzWk5meU5maXVubkt4bkh5TVV4N0E0S2V1THdZRWQ3YmFSNGJUTnlfNXdacW91Z2oyMzF6OWZCbkRBSVF2VmI5VjRnSWx4QUlyWjlVT2FoRTZjTGVrWXd0LXhLZ9IBd0FVX3lxTE5fQ2xqcmg2aU82U2FoMzhSLTllS1ZHT09CSnNTM1RSem54WVZYOVIwaTNLdDJJbGEtanR4NXp1Y05HOXNac0J4V0FqeXAtaThUTGdZZnQ3elZlQkNFdjJFcDZuWmR0bVc5OVk1aWlObXhtNXBGaUtJ?oc=5"
+      },
+      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0azRpbmRPSGdIT2h3RWhrQjVneWlXWlRtRHFlRnRxaVhGdEp1YUR6LTFuN2phVDRiMFNiaGYzUlpNZlYyc3Zld2VMMEdFSTBYU0VtMVh1SWE4UTh1amc?oc=5"
       }
@@ -2077,7 +2086,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2200,12 +2209,45 @@
    "releases": [],
    "news": [
     {
+     "title": "A Linux distro based on Arch Linux for retro gaming",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFBqaGxwRW9CYVBWaEJzQ1R3X1hXWkxLTmdfRHpianBVNmdIdDFYWlZ6dFpzVXV4cW1abEhPQzcycU1JZ21seE82Wko0NXY5cFB5TEdKWE1ubzdjVUxqNXhnWndmdzVJNzJKbUNpa0EwNlAySW9YVXdFZ3VpTTY0dlhmN09YRDFqZzk0T2YwVnJYbkE?oc=5",
+     "date": "2026-12-28T14:42:03Z",
+     "source": "Adafruit",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
      "url": "https://archlinux.org/news/gcc-libs-to-be-replaced-by-libgcc-libstdc-etc-by-next-gcc-release/",
      "date": "2026-12-24T19:10:55Z",
      "source": "archlinux.org",
      "summary": "Check your pacman -Qi gcc-libs \"Required By\" section. If there are still AUR packages depending on them please point their maintainer to this news item. gcc-libs has been replaced by: libasan libatomic libgfortran…",
      "official": true,
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
+     "title": "Arch Linux AUR Will Reopen \"When It's Ready\"",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oYzQ3WmR3OXcwNmRxVUFpNlZUYjFvY1R3Q2MyMUhqeF9VaWt4ODQtS2NlQlRBRktRLXNGMjV0ZFRyeTRveVZLak9BWnJfYldVNUxZblQ5dEZwSUNpM3BSbVZwT1A2UQ?oc=5",
+     "date": "2026-12-22T12:36:00Z",
+     "source": "Phoronix",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkFHamtaR2VVV25lQ2RvaUFwNWRYNGhZRTM1SWw2NF9wU3N2amV0ZE16UVBLNFE3aHRfNk5FUHUwdE1Rd3UzY3RTS28zTUhoRzdaeTcwclVtdzJ2MXdjekNPSk1KZEE1VHU5UXNveFlFdURneUctWHNXVTFLUVZGVUFYQVlZMGZWM2lpNTRjODFfYjcyc0swd2FrODB3emdzSG9BTg?oc=5",
+     "date": "2026-12-22T07:55:41Z",
+     "source": "9to5Linux",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -2218,16 +2260,16 @@
      "new": false
     },
     {
-     "title": "Installer Arch Linux avec archinstall et le maintenir à jour",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkRQaGdmdXlkTk55X1pLM3JnbXdiQ2k2WGFjZ01nM2htMmc5Zjdzd19ZRTZrd0MzZGl3bWtjOVlpellTTzFUajMweTdEX0J0bEtQTjdDX19HVVJjRk1nQ0tQWWdiMzJFYnVweDEtalp0Rk5hMklaWExvRGcyUWh3RTRnaDlaR2JPeHExcElqbHJfdFU?oc=5",
+     "title": "Arch Linux Releases December 2026 ISO Powered by Linux Kernel 7.3.6",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazJZOVd0QTlKbERHMmJLcjNjR2JKTUt4OUtxMkVaN1R5dE0tVlBvd0F5NnRJOXpzVFFUVjN2N1hDTzNSbVNjNklvVjFrNGxaa0UtNUlsdkNaUUR2RXlyamwwUmQ3Z2w0S2dwM0Y3VTVwZUlGMzdyQjAtQ2hicXdkaThUdXJEakk2WTVOWGtwMEVKeU0?oc=5",
      "date": "2026-12-01T08:00:00Z",
-     "source": "Pasquale Pillitteri",
+     "source": "Linuxiac",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -2519,19 +2561,23 @@
      "also": [
       {
        "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdU14eUptR3FOSzRDaXR3ZW9oOFlCRFpkcGhkRXRaOHhpTGo4Z0FSZDdLX0Y5NWY5OVdxT3pVT0ZQSHptWVNBNTFXaGtSZFpOTGJKeHNSdE1XREFzcmxOUEh2dXBBQmdrdTl0Nm1SMnVVcUplUTZwRjRpcl8wcnhXRVpDN1VDeTkzTk5OTw?oc=5"
+      },
+      {
+       "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1FWTXBydFdrTk9KeHctUUVfQUxQQzhSUDlMeTh3V1pxdUVlaVlCSVljSGtDQ2xoTy1tb3JQYkhUZWhBUFhDZnBnRjhOR3FXSzRDV0pQYml6d25uRnd0cE0xUnBsMUJQX25KRWo0bW1remVkOGs3X0gwVEJ5dmV2SDdSbE4?oc=5"
       }
      ],
      "new": false
     },
     {
-     "title": "Proxmox VE corrige cinq importantes failles de sécurité",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWRHMDM4Y3ZNOGt2Y3ZfcFZBNDVWdGNkdjZiTlRVeG40OTRZend6djRiVEUzMWNJa0g2TkRKSEpMUzdaSWRDR2prOVRmbk9fVUlVdGtOM1VOVGU2eG9ueUU0b2NuUjJ4RTVuT3d0eEphaDY5WEdBLXUxRGR1MGhNTXJIaWVSSjdNQzk0Y1lPOTRtMnlhcDh3clFIYllnS205azZOSy0ta05mYXBJVVpNUzlZYVlQbVNZNEQydVVR?oc=5",
+     "title": "Proxmox VE fixes five critical security vulnerabilities",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5",
      "date": "2026-12-23T09:20:16Z",
      "source": "KarloBag.eu",
      "summary": "",
-     "lang": "fr",
-     "new": false
+     "lang": "en",
+     "new": true
     },
     {
      "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
@@ -2602,14 +2648,14 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.proxmox.com/en/about/company-details/press-releases"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2659,9 +2705,9 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLUJFZGxuUnk1N21UdWFyRGhON1hBU0dCeWVoR2VuaG14clZfcFJIb3h5bU8wTnZXdWZjWlhROVF0OXlxdnVZMUQ5WDlxRkJBYS04MXJjam9yOFNUalZSZlNld2s3ejE4bG5LMmtkZjJtZEdMdVNPV3ZwUklCZ1hRWkEzZWdjUnRhVHdzb2tsd0pvZ0liV0IwUU5zeGs4Sk1TOGVaZ3prRkNrOTFPMGs1U29pSUszMksyMmtzY24ycTFBbFJMaVBFb3VlYXNxc2lsWF8tT2taYkVPVXU5Mzg4VnFrczY?oc=5",
-     "date": "2026-12-09T08:00:00Z",
-     "source": "Star-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
+     "date": "2026-12-09T18:03:40Z",
+     "source": "The Columbus Dispatch",
      "summary": "",
      "lang": "en",
      "new": false
@@ -3608,7 +3654,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5166,
+    "stars": 5168,
     "pushed": "2026-12-28T17:33:56Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3853,8 +3899,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 92,
-  "new": 11,
+  "news": 96,
+  "new": 13,
   "releases_week": 4
  },
  "history": {
