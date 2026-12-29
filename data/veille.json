@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:07:15Z",
+ "generated_at": "2026-12-29T13:37:16Z",
  "threats": {
   "posts": [
    {
@@ -411,6 +411,15 @@
   ],
   "news": [
    {
+    "title": "Cyberattaque chez Abo-Online : les abonnés de magazines jeunesse exposés",
+    "url": "https://www.cyberattaque.org/cyberattaque-chez-abo-online-les-abonnes-de-magazines-jeunesse-exposes/",
+    "date": "2026-12-29T13:09:07Z",
+    "source": "Cyberattaque.org",
+    "summary": "Spécialisée dans la vente de magazines jeunesse et les abonnements à la presse, la plateforme Abo-Online informe ses... L’article Cyberattaque chez Abo-Online : les abonnés de magazines jeunesse exposés est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Oneytrust : le spécialiste français de la lutte contre la fraude victime d’une cyberattaque",
     "url": "https://www.cyberattaque.org/oneytrust-le-specialiste-francais-de-la-lutte-contre-la-fraude-victime-dun-vol-de-donnees/",
     "date": "2026-12-29T12:58:48Z",
@@ -533,15 +542,6 @@
     "date": "2026-12-29T05:03:55Z",
     "source": "Cyberattaque.org",
     "summary": "Au Fil d’Emma, une entreprise française spécialisée dans la vente de tissus, de matériel de couture et de... L’article Au Fil d’Emma : une base de 66 000 données clients diffusée sur le darkweb est apparu en premier…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Citrix confirme une cyberattaque : des données clients et des clés d’accès compromises",
-    "url": "https://www.cyberattaque.org/citrix-confirme-une-cyberattaque-des-donnees-clients-et-des-cles-dacces-compromises/",
-    "date": "2026-12-29T04:45:22Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le géant américain Citrix, spécialisé dans la virtualisation, l’accès à distance et la sécurisation des environnements informatiques professionnels,... L’article Citrix confirme une cyberattaque : des données clients…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -874,7 +874,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24433,
-    "pushed": "2026-12-29T11:21:03Z",
+    "pushed": "2026-12-29T13:21:32Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -902,15 +902,6 @@
     }
    ],
    "news": [
-    {
-     "title": "Pairing Obsidian with Claude has done more to fix my notes than months of tinkering",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW1PN0FEY2NoclA2VEl6VGRmUE1ZanBib21kZHhEZFdnVXlzeE5qYVlubnlXd1phU3BJclYzS0gwenZPZ083WG1vUzNpNDhySWpPOTNUOHU0YndoaGZMOFN1cUo1LVBCTVRmLTh5SGxTTVZud1lSbkxuclZqR0lQU2NwY0QxbnZCd3ZKZUU5TTRfZnBNRkRhaE5MN2lDc1RQUE1NZXkxRU5IeTJIbDAtR3QwQU1NRHVCcWZDd3RoTThQWW5XZ3YyOU1kS2FGUFpFZXl6Tl9NTXFvLTNLUFE?oc=5",
-     "date": "2026-12-28T01:19:41Z",
-     "source": "NewsBreak: Local News & Alerts",
-     "summary": "",
-     "lang": "en",
-     "new": true
-    },
     {
      "title": "Obsidian survey finds 41% use AI with vaults, but satisfaction trails",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnlGbHoyQ2FiaXRaanVYWl9MT084X3E4bkZyV19YNm02YnVYSzViV1NYY2U3cVhNXy13X216elpnOF9NS05XQldNelRLamdTZXF5Y1dKYnhlQkt3RlVmNEw5blh6ZG01UzlIVkxSd21EUWgtcnFCa1VwTDFMT3liekZlVjVYN2RHeXhKLU8wdVFiZw?oc=5",
@@ -948,7 +939,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -963,7 +954,7 @@
      "url": null
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1196,7 +1187,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191818,
+    "stars": 191819,
     "pushed": "2026-12-29T07:52:35Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1330,7 +1321,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157586,
-    "pushed": "2026-12-29T12:57:19Z",
+    "pushed": "2026-12-29T13:30:27Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1513,6 +1504,10 @@
       {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5"
+      },
+      {
+       "source": "The Hacker News",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UbWRYQW1oZ1J4Zy00NmNqR0VMck5rRkx3QXdoOWtLc3h5eG9idU14UExhOGVXZVJqalg5MzFVZXlzcmxpRVFQcWFucWMzcVNPQnFaZW44NUlROFVIaDlCR01lM0QtYmk3YWdHeDdiQ0xrWVJLTGxmNW04WEFBM2M?oc=5"
       }
      ],
      "new": false
@@ -1561,6 +1556,12 @@
      "source": "docker.com",
      "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We…",
      "official": true,
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNXJVTHpGSkdFcmp2WnAzWnBDbkJ3OUpnQjRCXy1DSUg1RkFlRG9BVVRsWURvNjhuN2Y2TW1QWXBUaUdkLURyYVBPUmN0bGc3a1FrT1MxYWRzZjdZRHVlUFhBRzFjRS0yZ0xjcDJVZXdDZlBUZVpWSTdBQzgxbGF2N0hXTnRuMzBHcjZZelllMA?oc=5"
+      }
+     ],
      "new": false
     }
    ],
@@ -1797,7 +1798,7 @@
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFJ2VDZ3MWhBemV6SndPMTZwTUFIZnRWN3R6a0g3Z0RJYXJsVnNaR2xURllSX2ExT2Fra1ItUWdjb1FqUmx6VHZLQVFIYVlxeHFHeEluMmczLUdNY2RYOHRWNEt2dG53Nkg0S2xLdGxkU2VJa2x2NXJkM1VKM0l4VVRzb2ZZMS16N3pkSXMyQU9IbS14TlQySE5R?oc=5"
       },
       {
-       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+       "source": "HKCERT",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmRZTU1fYTBIdXYxbE1XWnFYV24yYWtPeWt0clotd3FoYVEyVzlPYzlsLVVjYUl1Q0VObFk3UGt4ZmdIMTA4Rms0M1E3T1NOdDRyVVFyWC1JNkkzd19IOFVSeUxjc21ZLVJiN2tNenVYS01ROU9TVU04Q2xMQXJWTlM5OEZISGMxdXhjbmpla3dwQ185cXdj?oc=5"
       },
       {
@@ -1808,7 +1809,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -2011,7 +2012,7 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -2104,7 +2105,7 @@
      "new": false
     }
    ],
-   "news_count": 29,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2575,13 +2576,13 @@
      "new": false
     },
     {
-     "title": "Proxmox VE fixes five critical security vulnerabilities",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5",
+     "title": "Proxmox VE corrige cinq importantes failles de sécurité",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWRHMDM4Y3ZNOGt2Y3ZfcFZBNDVWdGNkdjZiTlRVeG40OTRZend6djRiVEUzMWNJa0g2TkRKSEpMUzdaSWRDR2prOVRmbk9fVUlVdGtOM1VOVGU2eG9ueUU0b2NuUjJ4RTVuT3d0eEphaDY5WEdBLXUxRGR1MGhNTXJIaWVSSjdNQzk0Y1lPOTRtMnlhcDh3clFIYllnS205azZOSy0ta05mYXBJVVpNUzlZYVlQbVNZNEQydVVR?oc=5",
      "date": "2026-12-23T09:20:16Z",
      "source": "KarloBag.eu",
      "summary": "",
-     "lang": "en",
-     "new": true
+     "lang": "fr",
+     "new": false
     },
     {
      "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
@@ -2652,14 +2653,14 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.proxmox.com/en/about/company-details/press-releases"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2699,25 +2700,16 @@
      "new": false
     },
     {
-     "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "The Register",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
-     "date": "2026-12-09T18:03:40Z",
-     "source": "The Columbus Dispatch",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLUJFZGxuUnk1N21UdWFyRGhON1hBU0dCeWVoR2VuaG14clZfcFJIb3h5bU8wTnZXdWZjWlhROVF0OXlxdnVZMUQ5WDlxRkJBYS04MXJjam9yOFNUalZSZlNld2s3ejE4bG5LMmtkZjJtZEdMdVNPV3ZwUklCZ1hRWkEzZWdjUnRhVHdzb2tsd0pvZ0liV0IwUU5zeGs4Sk1TOGVaZ3prRkNrOTFPMGs1U29pSUszMksyMmtzY24ycTFBbFJMaVBFb3VlYXNxc2lsWF8tT2taYkVPVXU5Mzg4VnFrczY?oc=5",
+     "date": "2026-12-09T08:00:00Z",
+     "source": "Star-Gazette",
      "summary": "",
      "lang": "en",
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3060,7 +3052,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47512,
+    "stars": 47515,
     "pushed": "2026-12-29T07:44:04Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3154,7 +3146,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41971,
+    "stars": 41974,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3444,7 +3436,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24639,
+    "stars": 24640,
     "pushed": "2026-12-29T12:33:58Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3511,16 +3503,16 @@
      "new": false
     },
     {
-     "title": "Brave now gives you 20 free email aliases",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
+     "title": "Navigateur Brave : avis, fonctions, prix et limites",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUk4wM1pYRUwtUk1mazNNaTMxeVlpejdQMUJHNnRhcTljWWdsX2xOMnR1UzVqOVlvU3hFdllpYUVOS2Q3NHg4enhtY3ZiVDhBUWwyQVAzdm4zNUhUMzVOVTBvSzgzc3lsTUdTWEV0bGQ?oc=5",
      "date": "2026-12-03T08:00:00Z",
-     "source": "Brave",
+     "source": "LEPTIDIGITAL",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -3579,6 +3571,15 @@
    ],
    "news": [
     {
+     "title": "Mullvad répond à la polémique des dons et défend la liberté d'expression et la vie privée",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5",
+     "date": "2026-12-16T08:00:00Z",
+     "source": "TechRitual",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "The new post-quantum guidance",
      "url": "https://www.mullvad.net/en/blog/2026/12/7/the-new-post-quantum-guidance/",
      "date": "2026-12-07T15:32:50Z",
@@ -3588,7 +3589,7 @@
      "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3885,9 +3886,9 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 96,
-  "new": 7,
-  "releases_week": 5
+  "news": 95,
+  "new": 5,
+  "releases_week": 4
  },
  "history": {
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tOFNBWFhYQXZqOXgybnhfa2FTU1h2aU5XdEVjX25wTkdEVTA1R3ZOWk1UNmFVSkNETlEtWkhzNUVtTFRaQnBLLUc1TzY2N2JvSENXVzhHMkVldw?oc=5": "2026-11-04",
