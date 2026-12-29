@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:37:16Z",
+ "generated_at": "2026-12-29T16:07:16Z",
  "threats": {
   "posts": [
    {
@@ -63,16 +63,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "SIRA KVINA",
-    "group": "sanguis",
-    "date": "2026-12-29T13:15:33Z",
-    "country": null,
-    "sector": null,
-    "url": "sirakvina/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "First Presbyterian Church",
     "group": "qilin",
     "date": "2026-12-29T13:15:30Z",
@@ -83,44 +73,59 @@
     "source": "RansomLook"
    },
    {
+    "title": "SIRA KVINA",
+    "group": "Sanguis",
+    "date": "2026-12-29T11:56:47Z",
+    "country": "NO",
+    "sector": "Energy & Utilities",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/U0lSQSBLVklOQUBTYW5ndWlz",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
     "title": "Marcali",
     "group": "rhysida",
-    "date": "2026-12-29T12:15:28Z",
-    "country": null,
-    "sector": null,
-    "url": "archive.php?company=366",
+    "date": "2026-12-29T11:35:20Z",
+    "country": "CO",
+    "sector": "Retail & E-Commerce",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/TWFyY2FsaUByaHlzaWRh",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Pan Brothers Associates Inc.",
     "group": "qilin",
-    "date": "2026-12-29T12:15:25Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=b733e5bb-5eea-4f3f-95c8-26ffaab89090",
+    "date": "2026-12-29T11:34:25Z",
+    "country": "US",
+    "sector": "Professional Services",
+    "domain": "www.panbrothers.com",
+    "url": "https://www.ransomware.live/id/UGFuIEJyb3RoZXJzIEFzc29jaWF0ZXMgSW5jLkBxaWxpbg==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Crue Universidades Españolas",
     "group": "qilin",
-    "date": "2026-12-29T12:15:24Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=270db721-0e3c-4e9b-bdc8-215888753921",
+    "date": "2026-12-29T11:33:05Z",
+    "country": "ES",
+    "sector": "Education",
+    "domain": "www.crue.org",
+    "url": "https://www.ransomware.live/id/Q3J1ZSBVbml2ZXJzaWRhZGVzIEVzcGHDsW9sYXNAcWlsaW4=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Resource One",
     "group": "qilin",
-    "date": "2026-12-29T12:15:23Z",
+    "date": "2026-12-29T11:31:42Z",
     "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=6b24d774-9127-48b8-93a2-2e378423b49c",
+    "sector": "Not Found",
+    "domain": " www.resource-1.com",
+    "url": "https://www.ransomware.live/id/UmVzb3VyY2UgT25lQHFpbGlu",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "QuickFee",
@@ -321,9 +326,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 156,
+  "week_total": 151,
   "week_capped": true,
-  "sample": 156,
+  "sample": 151,
   "groups": [
    {
     "name": "n0n",
@@ -338,16 +343,16 @@
     "count": 12
    },
    {
-    "name": "qilin",
-    "count": 9
-   },
-   {
     "name": "payload",
     "count": 8
    },
    {
     "name": "gunra",
     "count": 8
+   },
+   {
+    "name": "qilin",
+    "count": 7
    },
    {
     "name": "lockbit5",
@@ -408,6 +413,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Canal+ alerte ses abonnés après une cyberattaque",
+    "url": "https://www.cyberattaque.org/canal-alerte-ses-abonnes-apres-une-cyberattaque/",
+    "date": "2026-12-29T15:39:52Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les conséquences de la cyberattaque contre Isoskèle, filiale du groupe La Poste, continuent de s’étendre. Cette fois, c’est... L’article Canal+ alerte ses abonnés après une cyberattaque est apparu en premier sur…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
     "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
@@ -531,15 +545,6 @@
     "date": "2026-12-29T05:47:59Z",
     "source": "Cyberattaque.org",
     "summary": "Les données personnelles de milliers de travailleurs intérimaires français pourraient être compromises. Ce lundi 28 décembre 2026, un... L’article Vision Intérim : un hacker revendique le vol de 376 000 documents…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Simulassur : des dossiers de prêts immobiliers compromis lors d’une cyberattaque",
-    "url": "https://www.cyberattaque.org/simulassur-des-dossiers-de-prets-immobiliers-compromis-lors-dune-cyberattaque/",
-    "date": "2026-12-29T05:35:42Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le périmètre de la cyberattaque ayant touché le groupe Magnolia se précise. Simulassur.fr, sa plateforme d’assurance emprunteur destinée... L’article Simulassur : des dossiers de prêts immobiliers compromis lors d’une…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -871,7 +876,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24435,
+    "stars": 24436,
     "pushed": "2026-12-29T14:21:14Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -900,15 +905,6 @@
     }
    ],
    "news": [
-    {
-     "title": "Pairing Obsidian with Claude has done more to fix my notes than months of tinkering",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW1PN0FEY2NoclA2VEl6VGRmUE1ZanBib21kZHhEZFdnVXlzeE5qYVlubnlXd1phU3BJclYzS0gwenZPZ083WG1vUzNpNDhySWpPOTNUOHU0YndoaGZMOFN1cUo1LVBCTVRmLTh5SGxTTVZud1lSbkxuclZqR0lQU2NwY0QxbnZCd3ZKZUU5TTRfZnBNRkRhaE5MN2lDc1RQUE1NZXkxRU5IeTJIbDAtR3QwQU1NRHVCcWZDd3RoTThQWW5XZ3YyOU1kS2FGUFpFZXl6Tl9NTXFvLTNLUFE?oc=5",
-     "date": "2026-12-28T01:19:41Z",
-     "source": "NewsBreak: Local News & Alerts",
-     "summary": "",
-     "lang": "en",
-     "new": true
-    },
     {
      "title": "Obsidian survey finds 41% use AI with vaults, but satisfaction trails",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnlGbHoyQ2FiaXRaanVYWl9MT084X3E4bkZyV19YNm02YnVYSzViV1NYY2U3cVhNXy13X216elpnOF9NS05XQldNelRLamdTZXF5Y1dKYnhlQkt3RlVmNEw5blh6ZG01UzlIVkxSd21EUWgtcnFCa1VwTDFMT3liekZlVjVYN2RHeXhKLU8wdVFiZw?oc=5",
@@ -946,7 +942,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -961,7 +957,7 @@
      "url": null
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1194,7 +1190,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191837,
+    "stars": 191841,
     "pushed": "2026-12-29T07:52:35Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1266,6 +1262,15 @@
      "new": false
     },
     {
+     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
+     "date": "2026-12-10T08:00:00Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
      "date": "2026-12-10T08:00:00Z",
@@ -1287,18 +1292,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "explainx.ai",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1328,7 +1324,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157583,
-    "pushed": "2026-12-29T15:34:37Z",
+    "pushed": "2026-12-29T16:04:36Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1470,7 +1466,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72552,
+    "stars": 72553,
     "pushed": "2026-12-28T09:45:09Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1562,7 +1558,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -1989,7 +1985,7 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -2082,7 +2078,7 @@
      "new": false
     }
    ],
-   "news_count": 29,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2265,7 +2261,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -2551,10 +2547,6 @@
      "summary": "",
      "lang": "fr",
      "also": [
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdU14eUptR3FOSzRDaXR3ZW9oOFlCRFpkcGhkRXRaOHhpTGo4Z0FSZDdLX0Y5NWY5OVdxT3pVT0ZQSHptWVNBNTFXaGtSZFpOTGJKeHNSdE1XREFzcmxOUEh2dXBBQmdrdTl0Nm1SMnVVcUplUTZwRjRpcl8wcnhXRVpDN1VDeTkzTk5OTw?oc=5"
-      },
       {
        "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1FWTXBydFdrTk9KeHctUUVfQUxQQzhSUDlMeTh3V1pxdUVlaVlCSVljSGtDQ2xoTy1tb3JQYkhUZWhBUFhDZnBnRjhOR3FXSzRDV0pQYml6d25uRnd0cE0xUnBsMUJQX25KRWo0bW1remVkOGs3X0gwVEJ5dmV2SDdSbE4?oc=5"
@@ -3140,7 +3132,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41983,
+    "stars": 41988,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3423,19 +3415,26 @@
   {
    "name": "Brave",
    "installed": "lastest",
-   "latest_version": "v1.104.35",
+   "latest_version": "v1.104.36",
    "version_status": "latest",
-   "effective_version": "v1.104.35",
+   "effective_version": "v1.104.36",
    "eol": null,
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24641,
-    "pushed": "2026-12-29T12:33:58Z",
+    "stars": 24642,
+    "pushed": "2026-12-29T16:03:59Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
    "releases": [
+    {
+     "version": "v1.104.36",
+     "tag": "v1.104.36",
+     "date": null,
+     "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.36",
+     "new": true
+    },
     {
      "version": "v1.104.35",
      "tag": "v1.104.35",
@@ -3448,13 +3447,6 @@
      "tag": "v1.104.34",
      "date": null,
      "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.34",
-     "new": true
-    },
-    {
-     "version": "v1.104.33",
-     "tag": "v1.104.33",
-     "date": null,
-     "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.33",
      "new": true
     }
    ],
@@ -3597,7 +3589,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3747,21 +3739,6 @@
      "new": false
     },
     {
-     "title": "Apex Legends sur Steam Deck : état et options en 2026",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3N4VGhoWndqc0ptcVRRVXAzNVVWeEE3dmVYbFlFUzQ1VlNIX2JSSmtSMXYzbU1xdUd4QjVfcmhqOGRRYkVNSFRXQnFNQUJVOFBjUHRMd19TMGpWcFJhaXJET29FazlXMmlYMDdNckNDVzl5S2hzSFhLdkdQT3otS1UtSWRveGliQnZaVkhfMlJ1enpyNm5McThlVXFUdw?oc=5",
-     "date": "2026-12-26T15:58:10Z",
-     "source": "games.gg",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "4WeAreGamers",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xLVh6bHVDeWxEcHhpWjVURGUtcllrWjEzS0NDUjlNQUY1WVQyb3VpZ3lzUXdsbzBKT3VJckppVnhJNmlzOURMeS1SZkY2cHNFbnR4VTlYeUVDeUpONjc4QmlpTlAzbm9LMDF4dnZn?oc=5"
-      }
-     ],
-     "new": true
-    },
-    {
      "title": "Une mise à jour du Steam Deck corrige une limitation frustrante du mode hors ligne qui remontait à 2022",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOVRGVEpQdlY4d0Z6R3lEUm1aRWtaSmczYTcwb201WUtubU5SQkJQRUdhN29zS0VxbVlrMmdlT2txTTVlV2kyR1FwOEdseXZpMWtZczhnc0xqbkNYZWUzMEVvRkZJbU01elhPazJxY3VHdFdmLVVtX1NfaTNuN0VnYXhnTVMzVG5qT2FZY2tTRjR3anM0aE1vT2h3aTNVMllUaWs4TXljaFpPdHJEcE1wd0VYTmhnS0pubGxNNnNSbmREUUJnOU1FT0x3X3dJTGRnSnIwSmhxVEwxOGltWFZSUE9B?oc=5",
      "date": "2026-12-17T08:00:00Z",
@@ -3801,6 +3778,21 @@
      "summary": "",
      "lang": "en",
      "new": false
+    },
+    {
+     "title": "SteamOS 0.5 : la plus grosse mise à jour à ce jour pour le Steam Frame!",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQmhwdmhHajMybGdTLVNSNGE3OC1nNFdnZGNWTmwyTzV3VDQteXVTdUdyMnBtWENDOFhzcnVDZnozM1Z6Mml0R2gyS0tmd2FHWGxhUkhwQ2JfQkN5eXF5N2tVeEIyMVMxcjdCVFpXQi1DaGlicGdSQUtWUHBxR2VrLUE0UklPcWdUcWZFeS1Lb05BWEN0WGhnaHFEcmRNdjYtUzY5ZnV3?oc=5",
+     "date": "2026-12-03T09:43:22Z",
+     "source": "realite-virtuelle.com",
+     "summary": "",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "SpiritGamer",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tYzlhZ0ZWSUxtVHNTSlBDNEd6UXloQ24wbURobXBzVTFGZDN3Rk9oRGhEd1FlWnBFbGkzSjFMSjFvbWwwa25Rd1FxbWNBM0hxcGJXQjlndmRjM1pZUm10UjhOMHNNUXktQ1UxWFB5R1pJTHU2NHFFb0FsSlM?oc=5"
+      }
+     ],
+     "new": false
     }
    ],
    "news_count": 15,
@@ -3810,7 +3802,7 @@
      "url": "https://store.steampowered.com/news/collection/steam"
     }
    ],
-   "new_count": 2,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3900,8 +3892,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 97,
-  "new": 13,
+  "news": 96,
+  "new": 11,
   "releases_week": 4
  },
  "history": {
@@ -5107,6 +5099,7 @@
   "https://github.com/brave/brave-browser/releases/tag/v1.104.34": "2026-12-29",
   "https://github.com/brave/brave-browser/releases/tag/v1.104.33": "2026-12-29",
   "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/": "2026-12-29",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3N4VGhoWndqc0ptcVRRVXAzNVVWeEE3dmVYbFlFUzQ1VlNIX2JSSmtSMXYzbU1xdUd4QjVfcmhqOGRRYkVNSFRXQnFNQUJVOFBjUHRMd19TMGpWcFJhaXJET29FazlXMmlYMDdNckNDVzl5S2hzSFhLdkdQT3otS1UtSWRveGliQnZaVkhfMlJ1enpyNm5McThlVXFUdw?oc=5": "2026-12-29"
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3N4VGhoWndqc0ptcVRRVXAzNVVWeEE3dmVYbFlFUzQ1VlNIX2JSSmtSMXYzbU1xdUd4QjVfcmhqOGRRYkVNSFRXQnFNQUJVOFBjUHRMd19TMGpWcFJhaXJET29FazlXMmlYMDdNckNDVzl5S2hzSFhLdkdQT3otS1UtSWRveGliQnZaVkhfMlJ1enpyNm5McThlVXFUdw?oc=5": "2026-12-29",
+  "https://github.com/brave/brave-browser/releases/tag/v1.104.36": "2026-12-29"
  }
 }
