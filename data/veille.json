@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-29T21:07:13Z",
+ "generated_at": "2026-12-29T21:37:15Z",
  "threats": {
   "posts": [
+   {
+    "title": "blendresorts.com",
+    "group": "m3rx",
+    "date": "2026-12-29T22:16:08Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/m3rx",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Oliva & Associates CPAs",
+    "group": "insomnia",
+    "date": "2026-12-29T22:15:50Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/Company/Oliva/",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Howard McCray",
+    "group": "dark project",
+    "date": "2026-12-29T22:15:46Z",
+    "country": null,
+    "sector": null,
+    "url": "http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=howard-mccray",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Dorsey Trailer",
+    "group": "dark project",
+    "date": "2026-12-29T22:15:44Z",
+    "country": null,
+    "sector": null,
+    "url": "http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=dorsey-trailer",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Greater Miami Convention & Visitors Bureau",
     "group": "rhysida",
@@ -33,16 +73,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "Quinault Indian Nation",
-    "group": "rhysida",
-    "date": "2026-12-29T18:20:10Z",
-    "country": null,
-    "sector": null,
-    "url": "archive.php?company=366",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "KENSTONE",
     "group": "qilin",
     "date": "2026-12-29T18:20:07Z",
@@ -51,6 +81,17 @@
     "url": "https://www.ransomlook.io/site/blog?uuid=1ca2bd5d-d79f-47dc-84d4-4ebaa0e21925",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Quinault Indian Nation",
+    "group": "rhysida",
+    "date": "2026-12-29T17:27:49Z",
+    "country": "US",
+    "sector": "Government & Defense",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/UXVpbmF1bHQgSW5kaWFuIE5hdGlvbkByaHlzaWRh",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Pinewood Inc",
@@ -276,50 +317,6 @@
     "url": "https://www.ransomware.live/id/VmlzaGF5QHRoZWdlbnRsZW1lbg==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Siliconware Precision Industries",
-    "group": "thegentlemen",
-    "date": "2026-12-29T15:05:47Z",
-    "country": "TW",
-    "sector": "Manufacturing",
-    "domain": "spil.com.tw",
-    "url": "https://www.ransomware.live/id/U2lsaWNvbndhcmUgUHJlY2lzaW9uIEluZHVzdHJpZXNAdGhlZ2VudGxlbWVu",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "ASE Technology Holding",
-    "group": "thegentlemen",
-    "date": "2026-12-29T15:05:26Z",
-    "country": "TW",
-    "sector": "Manufacturing",
-    "domain": "aseglobal.com",
-    "url": "https://www.ransomware.live/id/QVNFIFRlY2hub2xvZ3kgSG9sZGluZ0B0aGVnZW50bGVtZW4=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Amkor Technology",
-    "group": "thegentlemen",
-    "date": "2026-12-29T15:05:05Z",
-    "country": "US",
-    "sector": "Manufacturing",
-    "domain": "amkor.com",
-    "url": "https://www.ransomware.live/id/QW1rb3IgVGVjaG5vbG9neUB0aGVnZW50bGVtZW4=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Advanced Micro Devices",
-    "group": "thegentlemen",
-    "date": "2026-12-29T15:04:44Z",
-    "country": "US",
-    "sector": "Technology",
-    "domain": "amd.com",
-    "url": "https://www.ransomware.live/id/QWR2YW5jZWQgTWljcm8gRGV2aWNlc0B0aGVnZW50bGVtZW4=",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 151,
@@ -327,12 +324,12 @@
   "sample": 151,
   "groups": [
    {
-    "name": "n0n",
-    "count": 26
-   },
-   {
     "name": "wasp",
     "count": 23
+   },
+   {
+    "name": "n0n",
+    "count": 22
    },
    {
     "name": "thegentlemen",
@@ -870,8 +867,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24440,
-    "pushed": "2026-12-29T20:21:41Z",
+    "stars": 24441,
+    "pushed": "2026-12-29T21:21:00Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -899,6 +896,15 @@
     }
    ],
    "news": [
+    {
+     "title": "State of Obsidian 2026",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbElVWXp3VG44dTNfOHBJOGtGVEpYbVB4VEtqekxZMFVVelZwUHA2cGZfWlpFRDUzZFUyWUNUMG1sbkJxaFBWRW54SzFiakFUeDNkNlEwTzNxcThuOFpNc2Z5ZFdEMVE?oc=5",
+     "date": "2026-12-29T21:30:59Z",
+     "source": "App Developer Magazine",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
     {
      "title": "Pairing Obsidian with Claude has done more to fix my notes than months of tinkering",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW1PN0FEY2NoclA2VEl6VGRmUE1ZanBib21kZHhEZFdnVXlzeE5qYVlubnlXd1phU3BJclYzS0gwenZPZ083WG1vUzNpNDhySWpPOTNUOHU0YndoaGZMOFN1cUo1LVBCTVRmLTh5SGxTTVZud1lSbkxuclZqR0lQU2NwY0QxbnZCd3ZKZUU5TTRfZnBNRkRhaE5MN2lDc1RQUE1NZXkxRU5IeTJIbDAtR3QwQU1NRHVCcWZDd3RoTThQWW5XZ3YyOU1kS2FGUFpFZXl6Tl9NTXFvLTNLUFE?oc=5",
@@ -945,7 +951,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -960,7 +966,7 @@
      "url": null
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [
     {
      "status": "cna",
@@ -1208,8 +1214,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191859,
-    "pushed": "2026-12-29T19:11:25Z",
+    "stars": 191861,
+    "pushed": "2026-12-29T21:35:47Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1341,8 +1347,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157583,
-    "pushed": "2026-12-29T21:04:41Z",
+    "stars": 157584,
+    "pushed": "2026-12-29T21:32:04Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1705,13 +1711,17 @@
    ],
    "news": [
     {
-     "title": "La faille du noyau Linux BunkerBuster contourne les règles de pare-feu IPv6",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1N1WWM2dXVpeWpQSV9OQTZVUnFUNjFaNVNGT2dTaDZGb1dPcC1zSGd6YUNmVlRfaDdPeW1ydElMcVQ5SFZHMVlUekhoRzFTVU1sMEN4ZE96VFBpbjZUcC12aF85THZRWkYyWkRRQzVPNzdQckREYUJqdmZmeTBYcm1wSkhoTDhEbW5COU1jcTJia2hnOFRncjN6NDEyQV9DaUxmSklnUDZSa0U?oc=5",
-     "date": "2026-12-29T13:46:21Z",
-     "source": "news.lavx.hu",
+     "title": "‼️ New Linux Kernel Vulnerability Allows Attackers To Bypass IPv6 Firewalls",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzJTRzdQRGdTaEN4OWlPc1ZFb3F6am85OXRmTDRCcThHVUZDLUNVTjdvajhiWHU1Unp5bnBqYVRwTEtkWTVqU2pQTlJXUHZ2WUR6dEo3Z0QxcGhxeGYwbkVmY3NOYkVsd3lvemFuWlZBLVNQZHdiYndNTFpjbmNNM1RQRDdSSEV1YWJQYw?oc=5",
+     "date": "2026-12-29T21:30:04Z",
+     "source": "LinkedIn",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "also": [
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1N1WWM2dXVpeWpQSV9OQTZVUnFUNjFaNVNGT2dTaDZGb1dPcC1zSGd6YUNmVlRfaDdPeW1ydElMcVQ5SFZHMVlUekhoRzFTVU1sMEN4ZE96VFBpbjZUcC12aF85THZRWkYyWkRRQzVPNzdQckREYUJqdmZmeTBYcm1wSkhoTDhEbW5COU1jcTJia2hnOFRncjN6NDEyQV9DaUxmSklnUDZSa0U?oc=5"
+      },
       {
        "source": "MLQ.ai",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcVRkRFZtSkJXNE43N0d6ZjY0MlFQS0M5eWQ5M0U0NXpObEVFUUNZVHlmbExQa0dJS3RZNDZsVWVyZlFkMFZTSXdfTktOTFBpVmxJX24zNmNjQ1FMYUJFcW9PUmd3ZWQ1emdtemVjNXZoeEZNcjAzaEtVRXhabHI5QTNjN0JyV3VnWVc3MVllLUw2eHl0TWc?oc=5"
@@ -1814,7 +1824,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
@@ -2017,7 +2027,7 @@
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 12,
    "links": [
     {
      "label": "Site officiel",
@@ -2169,12 +2179,6 @@
      "source": "alpinelinux.org",
      "summary": "Alpine 3.25.1 released",
      "official": true,
-     "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2I2Mlh1dEVmQ1B1aXZaY2pVU0FXU1M1b0xzSDAzZnhnMGk1VmEwR0plTDNPT0J5T1hxdUV5dldrUUs0TDNKcm9KbmpOSjZULVVfdUplY3VUdjhNQ0JOUDEyOEZXQ0NTbzhNUjAyWHFYM0sxRXNCTkFWWEI4VHhKSng3STdPUWNOMW9JaE5uUnJXUmdFN3NNeg?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -2371,6 +2375,10 @@
       {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObTlKWU1aRHBiNWVpcG1FSHE1MllORHF5TDA0SFJWQVEwZ3ZUZllJQTR0cGpBT19jaUZjLThJeTVJems0SjAtNkhXYkhsbHJTUk0wM2l6WjZCMWxadDF6Rzgya3ZuUGRwX3JYY0pBVFRveVczSUlvV1c0RzVOSnRrM21GZw?oc=5"
+      },
+      {
+       "source": "eSecurity Planet",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTGZIV25TaXdYWWhBMWVCdUpNZ0FydEw5a2QyVnhhVU9LLS1oNVBoMlM5Z0VGS1cyd0JfeEV3YzQycXctSURZYkI1TW5qS0VwT2JzWkgzQVFaZlBMVFVTUWdRZmlZaExvM0E4b0UzVlFnRk01bUt6OUFPWHA3WHo2cDl3?oc=5"
       },
       {
        "source": "KarloBag.eu",
@@ -2591,7 +2599,7 @@
      "also": [
       {
        "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1FWTXBydFdrTk9KeHctUUVfQUxQQzhSUDlMeTh3V1pxdUVlaVlCSVljSGtDQ2xoTy1tb3JQYkhUZWhBUFhDZnBnRjhOR3FXSzRDV0pQYml6d25uRnd0cE0xUnBsMUJQX25KRWo0bW1remVkOGs3X0gwVEJ5dmV2SDdSbE4?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdU14eUptR3FOSzRDaXR3ZW9oOFlCRFpkcGhkRXRaOHhpTGo4Z0FSZDdLX0Y5NWY5OVdxT3pVT0ZQSHptWVNBNTFXaGtSZFpOTGJKeHNSdE1XREFzcmxOUEh2dXBBQmdrdTl0Nm1SMnVVcUplUTZwRjRpcl8wcnhXRVpDN1VDeTkzTk5OTw?oc=5"
       }
      ],
      "new": false
@@ -3082,7 +3090,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47523,
+    "stars": 47524,
     "pushed": "2026-12-29T07:44:04Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3146,7 +3154,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42002,
+    "stars": 42004,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3241,7 +3249,7 @@
      "new": false
     }
    ],
-   "news_count": 21,
+   "news_count": 20,
    "links": [
     {
      "label": "Site officiel",
@@ -3590,15 +3598,6 @@
    ],
    "news": [
     {
-     "title": "Mullvad répond à la polémique des dons et défend la liberté d'expression et la vie privée",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5",
-     "date": "2026-12-16T08:00:00Z",
-     "source": "TechRitual",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "The new post-quantum guidance",
      "url": "https://www.mullvad.net/en/blog/2026/12/7/the-new-post-quantum-guidance/",
      "date": "2026-12-07T15:32:50Z",
@@ -3608,7 +3607,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -3785,6 +3784,15 @@
      "new": false
     },
     {
+     "title": "Steam Replay 2026 est disponible : découvrez le résumé de votre année sur Steam",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWkZRaUNxTTJKVHNlUkNqeWhDU3dweVpocnVmRGhIQlhUeUtaWFR5eWRLTXFLcS1SWGlzZlJhaVp1UWRJM2gxRktzTEZYaDVNWl80M3BNRU0yaTNhUlRXQkZISE54Q3I2bEtsRENZLTEyODVDbkxmdC10bXRkalphVUcwei1xZm5BOVE?oc=5",
+     "date": "2026-12-16T08:00:00Z",
+     "source": "Big N",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "Alors que l’espoir d’avoir des nouvelles de Half-Life 3 s’amenuise, la collection The Orange Box est mise à jour dans le backend de Steam",
      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNWtRekFiSXFlaEFpR3hRNW1abkkydUQxZ0xFUnh6aG5ZYUh0VGpHaE1MX1hxdVFqblh0d0FfYjdMMFJONnA4N3M2THI3eVNWeWpHUE9KZjJJcEREbGdBU2wxN0VqYXRkYnV4blIwOThSUzBjSXhwVG0wVVFEMXo4U3RueFRudlctYk44VE02d3pfd29NaFhOOXJJNXpFdmNfVnRpYlRsQXp0eVdQczZVam9fZEdQM18xUFRCNENLQThqZE45dTRGZkgwbDBxWGlVbDhKQjJ3Uk5EQWVkRnViVklqUUZGemwxXzVWdU94RGJIaEZSYmdxRDh0YWlmM3BmbWV4dXFLYzhlR1paSkE?oc=5",
      "date": "2026-12-10T08:00:00Z",
@@ -3801,31 +3809,16 @@
      "summary": "",
      "lang": "en",
      "new": false
-    },
-    {
-     "title": "SteamOS 0.5 : la plus grosse mise à jour à ce jour pour le Steam Frame!",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQmhwdmhHajMybGdTLVNSNGE3OC1nNFdnZGNWTmwyTzV3VDQteXVTdUdyMnBtWENDOFhzcnVDZnozM1Z6Mml0R2gyS0tmd2FHWGxhUkhwQ2JfQkN5eXF5N2tVeEIyMVMxcjdCVFpXQi1DaGlicGdSQUtWUHBxR2VrLUE0UklPcWdUcWZFeS1Lb05BWEN0WGhnaHFEcmRNdjYtUzY5ZnV3?oc=5",
-     "date": "2026-12-03T09:43:22Z",
-     "source": "realite-virtuelle.com",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "SpiritGamer",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tYzlhZ0ZWSUxtVHNTSlBDNEd6UXloQ24wbURobXBzVTFGZDN3Rk9oRGhEd1FlWnBFbGkzSjFMSjFvbWwwa25Rd1FxbWNBM0hxcGJXQjlndmRjM1pZUm10UjhOMHNNUXktQ1UxWFB5R1pJTHU2NHFFb0FsSlM?oc=5"
-      }
-     ],
-     "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://store.steampowered.com/news/collection/steam"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [
     {
      "status": "cna",
@@ -3916,7 +3909,7 @@
   "exploited": 2,
   "cves_critical": 22,
   "news": 97,
-  "new": 14,
+  "new": 16,
   "releases_week": 4
  },
  "history": {
@@ -5125,6 +5118,9 @@
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3N4VGhoWndqc0ptcVRRVXAzNVVWeEE3dmVYbFlFUzQ1VlNIX2JSSmtSMXYzbU1xdUd4QjVfcmhqOGRRYkVNSFRXQnFNQUJVOFBjUHRMd19TMGpWcFJhaXJET29FazlXMmlYMDdNckNDVzl5S2hzSFhLdkdQT3otS1UtSWRveGliQnZaVkhfMlJ1enpyNm5McThlVXFUdw?oc=5": "2026-12-29",
   "https://github.com/brave/brave-browser/releases/tag/v1.104.36": "2026-12-29",
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDM0QzQ5bHhmOXE1NFVwc1lUM0dnaGVqUDBYYVVXVHpwUk1mT2hnYUQtaDl6cTFWdXpJOVF4c0dXaVZqc2N1bnJRdmRMWk5fMTBvVWJQX2Z4cEhwSUQ3S2tNcEhQa2RTcWNkODdVNFhPd1pLbHRBd250NlRUV3dsUTlIQUtCbG9ROTN0SnJzdDRncnJ5d2xj?oc=5": "2026-12-29",
-  "https://news.google.com/rss/articles/CBMivgJBVV95cUxNLUZKN1RjTy00cmRIbExHWUFSS2R3M3h5VE9CSFQ5eHdtcGpBaXoxcEkwMGJPaVNfc1NidVc5OG9nUEhrZjhZbWlHYzRMTGlzQ3RUa1I1dllnTk5NN2pMYnlQeUpGVHVNUEVUYlF1eDM2aEsxWDV3Mmc1TGNlWWRDRGVuQTF0djJPLTI1eGZsM0xBUVVMZkZhQ2FCcjRKTU5LenN2eXplR0RGdTQ2eGxsWkxYaFFqSHVPZUZXcDY0S1U1THpHNUxhOS16SHhGT0VfeDlnWU5LU01wZWZSVDI4T19Za0lja0tyelRhbmVXZU5sY3JHVmJYWnFGQmNlZ1VaekJ0MW5XQUpnOS12MXBkUC1wUmhWWjhENHdHMFZCSkJNVFNoSjVWSERBRmV4d3VZNE1RekhyYzF1MTNlUkE?oc=5": "2026-12-29"
+  "https://news.google.com/rss/articles/CBMivgJBVV95cUxNLUZKN1RjTy00cmRIbExHWUFSS2R3M3h5VE9CSFQ5eHdtcGpBaXoxcEkwMGJPaVNfc1NidVc5OG9nUEhrZjhZbWlHYzRMTGlzQ3RUa1I1dllnTk5NN2pMYnlQeUpGVHVNUEVUYlF1eDM2aEsxWDV3Mmc1TGNlWWRDRGVuQTF0djJPLTI1eGZsM0xBUVVMZkZhQ2FCcjRKTU5LenN2eXplR0RGdTQ2eGxsWkxYaFFqSHVPZUZXcDY0S1U1THpHNUxhOS16SHhGT0VfeDlnWU5LU01wZWZSVDI4T19Za0lja0tyelRhbmVXZU5sY3JHVmJYWnFGQmNlZ1VaekJ0MW5XQUpnOS12MXBkUC1wUmhWWjhENHdHMFZCSkJNVFNoSjVWSERBRmV4d3VZNE1RekhyYzF1MTNlUkE?oc=5": "2026-12-29",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbElVWXp3VG44dTNfOHBJOGtGVEpYbVB4VEtqekxZMFVVelZwUHA2cGZfWlpFRDUzZFUyWUNUMG1sbkJxaFBWRW54SzFiakFUeDNkNlEwTzNxcThuOFpNc2Z5ZFdEMVE?oc=5": "2026-12-29",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzJTRzdQRGdTaEN4OWlPc1ZFb3F6am85OXRmTDRCcThHVUZDLUNVTjdvajhiWHU1Unp5bnBqYVRwTEtkWTVqU2pQTlJXUHZ2WUR6dEo3Z0QxcGhxeGYwbkVmY3NOYkVsd3lvemFuWlZBLVNQZHdiYndNTFpjbmNNM1RQRDdSSEV1YWJQYw?oc=5": "2026-12-29",
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWkZRaUNxTTJKVHNlUkNqeWhDU3dweVpocnVmRGhIQlhUeUtaWFR5eWRLTXFLcS1SWGlzZlJhaVp1UWRJM2gxRktzTEZYaDVNWl80M3BNRU0yaTNhUlRXQkZISE54Q3I2bEtsRENZLTEyODVDbkxmdC10bXRkalphVUcwei1xZm5BOVE?oc=5": "2026-12-29"
  }
 }
