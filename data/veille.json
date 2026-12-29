@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:37:13Z",
+ "generated_at": "2026-12-29T15:07:33Z",
  "threats": {
   "posts": [
    {
@@ -19,16 +19,6 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/site/blog?uuid=226ae677-3e9c-470d-b468-732cef6e3851",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "QuickFee",
-    "group": "syntax",
-    "date": "2026-12-29T12:15:30Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/publications/quickfee",
     "france": false,
     "source": "RansomLook"
    },
@@ -73,14 +63,26 @@
     "source": "RansomLook"
    },
    {
-    "title": "Company #437",
-    "group": "n0n",
-    "date": "2026-12-29T11:15:16Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/n0n",
+    "title": "QuickFee",
+    "group": "Syntax",
+    "date": "2026-12-29T10:59:18Z",
+    "country": "AU",
+    "sector": "Financial Services",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/UXVpY2tGZWVAU3ludGF4",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Company #437",
+    "group": "N0n",
+    "date": "2026-12-29T10:55:03Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDM3QE4wbg==",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Company #436",
@@ -323,9 +325,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 153,
+  "week_total": 151,
   "week_capped": true,
-  "sample": 153,
+  "sample": 151,
   "groups": [
    {
     "name": "n0n",
@@ -341,7 +343,7 @@
    },
    {
     "name": "qilin",
-    "count": 10
+    "count": 9
    },
    {
     "name": "payload",
@@ -410,6 +412,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Euroguitar : les coordonnées des clients dérobés après une cyberattaque",
+    "url": "https://www.cyberattaque.org/euroguitar-les-coordonnees-des-clients-derobes-apres-une-cyberattaque/",
+    "date": "2026-12-29T14:45:58Z",
+    "source": "Cyberattaque.org",
+    "summary": "Spécialisée dans la vente d’instruments de musique et de matériel audio, l’enseigne française Euroguitar informe ses clients d’une... L’article Euroguitar : les coordonnées des clients dérobés après une cyberattaque…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Cyberattaque contre les Crous : les données de 32 000 étudiants dérobées",
     "url": "https://www.cyberattaque.org/cyberattaque-contre-les-crous-les-donnees-de-32-000-etudiants-derobees/",
@@ -533,15 +544,6 @@
     "date": "2026-12-29T05:24:05Z",
     "source": "Cyberattaque.org",
     "summary": "Campus France est de nouveau confronté à une fuite de données personnelles. Ce lundi 28 décembre 2026, l’établissement... L’article Campus France confirme une fuite de données sur son réseau de 687 000 étudiants et…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque contre la Grande Loge de France : près de 38 000 documents maçonniques en fuite",
-    "url": "https://www.cyberattaque.org/cyberattaque-contre-la-grande-loge-de-france-pres-de-38-000-documents-maconniques-en-fuite/",
-    "date": "2026-12-29T05:15:22Z",
-    "source": "Cyberattaque.org",
-    "summary": "La franc-maçonnerie française de nouveau dans le viseur des cybercriminels. La Grande Loge de France (GLDF), l’une des... L’article Cyberattaque contre la Grande Loge de France : près de 38 000 documents maçonniques en…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -873,7 +875,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24434,
+    "stars": 24435,
     "pushed": "2026-12-29T14:21:14Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -902,6 +904,15 @@
     }
    ],
    "news": [
+    {
+     "title": "Pairing Obsidian with Claude has done more to fix my notes than months of tinkering",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW1PN0FEY2NoclA2VEl6VGRmUE1ZanBib21kZHhEZFdnVXlzeE5qYVlubnlXd1phU3BJclYzS0gwenZPZ083WG1vUzNpNDhySWpPOTNUOHU0YndoaGZMOFN1cUo1LVBCTVRmLTh5SGxTTVZud1lSbkxuclZqR0lQU2NwY0QxbnZCd3ZKZUU5TTRfZnBNRkRhaE5MN2lDc1RQUE1NZXkxRU5IeTJIbDAtR3QwQU1NRHVCcWZDd3RoTThQWW5XZ3YyOU1kS2FGUFpFZXl6Tl9NTXFvLTNLUFE?oc=5",
+     "date": "2026-12-28T01:19:41Z",
+     "source": "NewsBreak: Local News & Alerts",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
     {
      "title": "Obsidian survey finds 41% use AI with vaults, but satisfaction trails",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnlGbHoyQ2FiaXRaanVYWl9MT084X3E4bkZyV19YNm02YnVYSzViV1NYY2U3cVhNXy13X216elpnOF9NS05XQldNelRLamdTZXF5Y1dKYnhlQkt3RlVmNEw5blh6ZG01UzlIVkxSd21EUWgtcnFCa1VwTDFMT3liekZlVjVYN2RHeXhKLU8wdVFiZw?oc=5",
@@ -939,7 +950,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -954,12 +965,41 @@
      "url": null
     }
    ],
-   "new_count": 0,
-   "cves": [],
-   "cve_total": 0,
+   "new_count": 1,
+   "cves": [
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-87002",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87002",
+     "date": "2026-12-10T19:22:04Z",
+     "severity": "HIGH",
+     "score": 7.0,
+     "exploited": false,
+     "summary": "Note Toolbar is an Obsidian plugin that adds customizable, context-aware toolbars to notes. Prior to 1.34.13, Note Toolbar substitutes raw note frontmatter values referenced through {{prop_NAME}} in src/Toolbar/VariableResolver.ts replaceVars() before…",
+     "new": false,
+     "epss": 0.00455,
+     "percentile": 0.4082
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-86999",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86999",
+     "date": "2026-12-10T19:22:03Z",
+     "severity": "MEDIUM",
+     "score": 5.6,
+     "exploited": false,
+     "summary": "Supernote (Unofficial) is an Obsidian community plugin that integrates Supernote devices with Obsidian vaults. Prior to 3.0.2-beta.25, the device auto-sync workflow accepts a device-controlled uri field from the unauthenticated local HTTP directory listing…",
+     "new": false,
+     "epss": 0.00356,
+     "percentile": 0.3069
+    }
+   ],
+   "cve_total": 2,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 0,
+   "cves_cna": 2,
    "kev": []
   },
   {
@@ -1158,7 +1198,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191828,
+    "stars": 191832,
     "pushed": "2026-12-29T07:52:35Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1291,7 +1331,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157584,
+    "stars": 157583,
     "pushed": "2026-12-29T14:23:57Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1538,11 +1578,82 @@
     }
    ],
    "new_count": 0,
-   "cves": [],
-   "cve_total": 0,
+   "cves": [
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-152995",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152995",
+     "date": "2026-12-16T21:22:18Z",
+     "severity": "HIGH",
+     "score": 7.3,
+     "exploited": false,
+     "summary": "Docker Desktop Enhanced Container Isolation (ECI) left sensitive VM device nodes world-readable and writable. An attacker in an ECI container given a VM block device, through privileged mode or an explicit device mapping, could read or modify shared VM…",
+     "new": false,
+     "epss": 0.00238,
+     "percentile": 0.15207
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-138002",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138002",
+     "date": "2026-12-03T19:17:25Z",
+     "severity": "HIGH",
+     "score": 7.1,
+     "exploited": false,
+     "summary": "Sysbox special-volume synchronization did not sufficiently confine image-controlled paths or resolve symlinks within the container's root filesystem. A malicious system-container image or a root process inside a system container could redirect privileged…",
+     "new": false,
+     "epss": 0.00341,
+     "percentile": 0.2881
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-132634",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132634",
+     "date": "2026-12-03T19:17:20Z",
+     "severity": "MEDIUM",
+     "score": 6.0,
+     "exploited": false,
+     "summary": "Sysbox-fs remount authorization could be bypassed by spoofing the mount(2) filesystem-type argument, incorrectly exempting read-only procfs/sysfs bind submounts based on their real filesystem type, combining MS_REMOUNT with move or propagation flags that…",
+     "new": false,
+     "epss": 0.00245,
+     "percentile": 0.16081
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-138001",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138001",
+     "date": "2026-12-02T21:18:06Z",
+     "severity": "MEDIUM",
+     "score": 5.9,
+     "exploited": false,
+     "summary": "Docker Sandboxes versions since 0.27.0, before 0.55.0 substituted custom-secret placeholders in arbitrary outbound request headers without restricting the destination header or removing reflected values from responses. Code running inside a sandbox could…",
+     "new": false,
+     "epss": 0.00368,
+     "percentile": 0.32071
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-133304",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133304",
+     "date": "2026-12-02T20:20:31Z",
+     "severity": "MEDIUM",
+     "score": 5.7,
+     "exploited": false,
+     "summary": "Docker Desktop versions before 4.101.0 insufficiently restricted internal network addresses, allowing a malicious container to impersonate the host endpoint used by host.docker.internal. A user-defined bridge network encompassing the internal IPv4 network…",
+     "new": false,
+     "epss": 0.00246,
+     "percentile": 0.16309
+    }
+   ],
+   "cve_total": 23,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 0,
+   "cves_cna": 23,
    "kev": []
   },
   {
@@ -1591,10 +1702,6 @@
      "summary": "",
      "lang": "fr",
      "also": [
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGNXMHhwVk5JZ0Z1T0o0dkhZQWF5bHJnbmlJVDJFemNhSmlxV2s3N1ROQU0xS2dVUWlqSXJ4YXgxbjBxUGdiMVhJb29pNTVaUi1nWk9RclVxZTF2aTFIYi02bW1LRHJlZVZIUy12UktjZmdVRThyVDdaU0x1OWNMdUZKdmNfN0ZaWDlSQndfSmRldw?oc=5"
-      },
       {
        "source": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWEVaOExHN2lZeG9TMVJnQmMyU2U3ZE82MV9FTks3SkdhS09NTEZOSmVKamRfM2YzNFNITnc4dWstcFM1eEgwc1hvdjNoNFhKRnl6WlRwNEthQUpKRHJ1d1M3b0ZUa3N6Uzd3em5YTjE2NGpublRVcFlfVXUzd2pfV29sbEM?oc=5"
@@ -1668,7 +1775,7 @@
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFJ2VDZ3MWhBemV6SndPMTZwTUFIZnRWN3R6a0g3Z0RJYXJsVnNaR2xURllSX2ExT2Fra1ItUWdjb1FqUmx6VHZLQVFIYVlxeHFHeEluMmczLUdNY2RYOHRWNEt2dG53Nkg0S2xLdGxkU2VJa2x2NXJkM1VKM0l4VVRzb2ZZMS16N3pkSXMyQU9IbS14TlQySE5R?oc=5"
       },
       {
-       "source": "HKCERT",
+       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmRZTU1fYTBIdXYxbE1XWnFYV24yYWtPeWt0clotd3FoYVEyVzlPYzlsLVVjYUl1Q0VObFk3UGt4ZmdIMTA4Rms0M1E3T1NOdDRyVVFyWC1JNkkzd19IOFVSeUxjc21ZLVJiN2tNenVYS01ROU9TVU04Q2xMQXJWTlM5OEZISGMxdXhjbmpla3dwQ185cXdj?oc=5"
       },
       {
@@ -1679,7 +1786,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -1882,7 +1989,7 @@
      "new": false
     }
    ],
-   "news_count": 13,
+   "news_count": 12,
    "links": [
     {
      "label": "Site officiel",
@@ -2436,19 +2543,23 @@
      "also": [
       {
        "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdU14eUptR3FOSzRDaXR3ZW9oOFlCRFpkcGhkRXRaOHhpTGo4Z0FSZDdLX0Y5NWY5OVdxT3pVT0ZQSHptWVNBNTFXaGtSZFpOTGJKeHNSdE1XREFzcmxOUEh2dXBBQmdrdTl0Nm1SMnVVcUplUTZwRjRpcl8wcnhXRVpDN1VDeTkzTk5OTw?oc=5"
+      },
+      {
+       "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1FWTXBydFdrTk9KeHctUUVfQUxQQzhSUDlMeTh3V1pxdUVlaVlCSVljSGtDQ2xoTy1tb3JQYkhUZWhBUFhDZnBnRjhOR3FXSzRDV0pQYml6d25uRnd0cE0xUnBsMUJQX25KRWo0bW1remVkOGs3X0gwVEJ5dmV2SDdSbE4?oc=5"
       }
      ],
      "new": false
     },
     {
-     "title": "Proxmox VE corrige cinq importantes failles de sécurité",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWRHMDM4Y3ZNOGt2Y3ZfcFZBNDVWdGNkdjZiTlRVeG40OTRZend6djRiVEUzMWNJa0g2TkRKSEpMUzdaSWRDR2prOVRmbk9fVUlVdGtOM1VOVGU2eG9ueUU0b2NuUjJ4RTVuT3d0eEphaDY5WEdBLXUxRGR1MGhNTXJIaWVSSjdNQzk0Y1lPOTRtMnlhcDh3clFIYllnS205azZOSy0ta05mYXBJVVpNUzlZYVlQbVNZNEQydVVR?oc=5",
+     "title": "Proxmox VE fixes five critical security vulnerabilities",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5",
      "date": "2026-12-23T09:20:16Z",
      "source": "KarloBag.eu",
      "summary": "",
-     "lang": "fr",
-     "new": false
+     "lang": "en",
+     "new": true
     },
     {
      "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
@@ -2519,14 +2630,14 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.proxmox.com/en/about/company-details/press-releases"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2576,9 +2687,9 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLUJFZGxuUnk1N21UdWFyRGhON1hBU0dCeWVoR2VuaG14clZfcFJIb3h5bU8wTnZXdWZjWlhROVF0OXlxdnVZMUQ5WDlxRkJBYS04MXJjam9yOFNUalZSZlNld2s3ejE4bG5LMmtkZjJtZEdMdVNPV3ZwUklCZ1hRWkEzZWdjUnRhVHdzb2tsd0pvZ0liV0IwUU5zeGs4Sk1TOGVaZ3prRkNrOTFPMGs1U29pSUszMksyMmtzY24ycTFBbFJMaVBFb3VlYXNxc2lsWF8tT2taYkVPVXU5Mzg4VnFrczY?oc=5",
-     "date": "2026-12-09T08:00:00Z",
-     "source": "Star-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
+     "date": "2026-12-09T18:03:40Z",
+     "source": "The Columbus Dispatch",
      "summary": "",
      "lang": "en",
      "new": false
@@ -2592,11 +2703,82 @@
     }
    ],
    "new_count": 1,
-   "cves": [],
-   "cve_total": 0,
+   "cves": [
+    {
+     "status": "confirmed",
+     "affects": null,
+     "id": "CVE-2026-145330",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145330",
+     "date": "2026-12-08T18:24:00Z",
+     "severity": "HIGH",
+     "score": 8.2,
+     "exploited": false,
+     "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+     "new": false,
+     "epss": 0.0033,
+     "percentile": 0.2743
+    },
+    {
+     "status": "confirmed",
+     "affects": null,
+     "id": "CVE-2026-144370",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144370",
+     "date": "2026-12-08T18:23:37Z",
+     "severity": "HIGH",
+     "score": 7.5,
+     "exploited": false,
+     "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally.",
+     "new": false,
+     "epss": 0.00202,
+     "percentile": 0.09996
+    },
+    {
+     "status": "confirmed",
+     "affects": null,
+     "id": "CVE-2026-144371",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144371",
+     "date": "2026-12-08T18:23:37Z",
+     "severity": "CRITICAL",
+     "score": 9.0,
+     "exploited": false,
+     "summary": "Use after free in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.",
+     "new": false,
+     "epss": 0.01462,
+     "percentile": 0.75192
+    },
+    {
+     "status": "confirmed",
+     "affects": null,
+     "id": "CVE-2026-144372",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144372",
+     "date": "2026-12-08T18:23:37Z",
+     "severity": "HIGH",
+     "score": 7.5,
+     "exploited": false,
+     "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
+     "new": false,
+     "epss": 0.00565,
+     "percentile": 0.48188
+    },
+    {
+     "status": "confirmed",
+     "affects": null,
+     "id": "CVE-2026-144366",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144366",
+     "date": "2026-12-08T18:23:36Z",
+     "severity": "MEDIUM",
+     "score": 5.3,
+     "exploited": false,
+     "summary": "Use after free in Windows Hyper-V allows an authorized attacker to disclose information over a network.",
+     "new": false,
+     "epss": 0.00716,
+     "percentile": 0.55442
+    }
+   ],
+   "cve_total": 54,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 0,
+   "cves_cna": 1,
    "kev": []
   },
   {
@@ -2904,11 +3086,11 @@
       },
       {
        "source": "Korben",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LalNZS2dqckNBdmd1V3BoMjlXaUVuZGZyb0xQb01EM3NvQWQ2VXA5Wk51VC16N0tyZ2hydmNEN3FCWldTOHR4SjM0eVJ5Wm9UMU8yc3BKa1VWaVRLdjRwbTZPMWJSSWs?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0dDhjWGN6RlRxbDhibzlrM1JUTTA3dTVCb0l2cnlUbU05eVZSSEZ2bTN1S0NpczJyMDFORzJWUjRzVVBORFNVRjBFU21YM0o3Z0hTZ21QdXBORmpLVmJla0sxdkZzNkRQV2NHbG1RT0ZwQVB1SFNGNA?oc=5"
       },
       {
        "source": "Korben",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0dDhjWGN6RlRxbDhibzlrM1JUTTA3dTVCb0l2cnlUbU05eVZSSEZ2bTN1S0NpczJyMDFORzJWUjRzVVBORFNVRjBFU21YM0o3Z0hTZ21QdXBORmpLVmJla0sxdkZzNkRQV2NHbG1RT0ZwQVB1SFNGNA?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LalNZS2dqckNBdmd1V3BoMjlXaUVuZGZyb0xQb01EM3NvQWQ2VXA5Wk51VC16N0tyZ2hydmNEN3FCWldTOHR4SjM0eVJ5Wm9UMU8yc3BKa1VWaVRLdjRwbTZPMWJSSWs?oc=5"
       }
      ],
      "new": true
@@ -2948,7 +3130,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41979,
+    "stars": 41980,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3042,7 +3224,7 @@
      "new": false
     }
    ],
-   "news_count": 20,
+   "news_count": 19,
    "links": [
     {
      "label": "Site officiel",
@@ -3238,7 +3420,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24640,
+    "stars": 24641,
     "pushed": "2026-12-29T12:33:58Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3387,15 +3569,6 @@
    ],
    "news": [
     {
-     "title": "Mullvad répond à la polémique des dons et défend la liberté d'expression et la vie privée",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5",
-     "date": "2026-12-16T08:00:00Z",
-     "source": "TechRitual",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "The new post-quantum guidance",
      "url": "https://www.mullvad.net/en/blog/2026/12/7/the-new-post-quantum-guidance/",
      "date": "2026-12-07T15:32:50Z",
@@ -3405,7 +3578,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -3605,7 +3778,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -3696,14 +3869,14 @@
  ],
  "stats": {
   "technologies": 29,
-  "cves": 24,
+  "cves": 36,
   "to_update": 1,
   "eol_ended": 0,
   "cves_affecting": 0,
   "exploited": 2,
-  "cves_critical": 15,
+  "cves_critical": 22,
   "news": 95,
-  "new": 10,
+  "new": 12,
   "releases_week": 4
  },
  "history": {
