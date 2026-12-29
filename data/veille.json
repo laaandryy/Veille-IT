@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-29T08:07:35Z",
+ "generated_at": "2026-12-29T08:37:33Z",
  "threats": {
   "posts": [
+   {
+    "title": "Company #436",
+    "group": "n0n",
+    "date": "2026-12-29T09:15:16Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/n0n",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Chewy, Inc",
+    "group": "falcon",
+    "date": "2026-12-29T09:14:54Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/falcon",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Company #435",
     "group": "n0n",
@@ -292,26 +312,6 @@
     "url": "https://www.ransomware.live/id/c3RvbmVyaWRnZWluc3VyYW5jZS5jYUBCcmFpbkNpcGhlcg==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Franklin Street",
-    "group": "atlas",
-    "date": "2026-12-28T21:20:35Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/atlas",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Alkeme Insurance Services",
-    "group": "atlas",
-    "date": "2026-12-28T21:19:57Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/atlas",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 165,
@@ -320,7 +320,7 @@
   "groups": [
    {
     "name": "n0n",
-    "count": 26
+    "count": 27
    },
    {
     "name": "wasp",
@@ -850,7 +850,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24428,
-    "pushed": "2026-12-29T07:22:43Z",
+    "pushed": "2026-12-29T08:24:30Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1172,7 +1172,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191781,
+    "stars": 191784,
     "pushed": "2026-12-29T07:52:35Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1305,8 +1305,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157575,
-    "pushed": "2026-12-29T07:07:45Z",
+    "stars": 157576,
+    "pushed": "2026-12-29T08:26:34Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1448,7 +1448,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72540,
+    "stars": 72542,
     "pushed": "2026-12-28T09:45:09Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1485,12 +1485,6 @@
      "summary": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du code depuis…",
      "reference": true,
      "ref_kind": "it",
-     "also": [
-      {
-       "source": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -2322,18 +2316,12 @@
      "new": false
     },
     {
-     "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
-     "url": "https://archlinux.org/news/gcc-libs-to-be-replaced-by-libgcc-libstdc-etc-by-next-gcc-release/",
-     "date": "2026-12-24T19:10:55Z",
-     "source": "archlinux.org",
-     "summary": "Check your pacman -Qi gcc-libs \"Required By\" section. If there are still AUR packages depending on them please point their maintainer to this news item. gcc-libs has been replaced by: libasan libatomic libgfortran…",
-     "official": true,
-     "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5"
-      }
-     ],
+     "title": "Arch Linux to Drop gcc-libs With the Next GCC Release",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5",
+     "date": "2026-12-24T19:31:13Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -2355,15 +2343,6 @@
      "new": false
     },
     {
-     "title": "Delays in onboarding",
-     "url": "https://archlinux.org/news/delays-in-onboarding/",
-     "date": "2026-12-08T15:42:33Z",
-     "source": "archlinux.org",
-     "summary": "Onboarding of new users to our GitLab has been slow over the past months, with many new accounts still stuck in the process. We are currently working on resolving this matter. The underlying problems are a tricky…",
-     "official": true,
-     "new": false
-    },
-    {
      "title": "Arch Linux Releases December 2026 ISO Powered by Linux Kernel 7.3.6",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazJZOVd0QTlKbERHMmJLcjNjR2JKTUt4OUtxMkVaN1R5dE0tVlBvd0F5NnRJOXpzVFFUVjN2N1hDTzNSbVNjNklvVjFrNGxaa0UtNUlsdkNaUUR2RXlyamwwUmQ3Z2w0S2dwM0Y3VTVwZUlGMzdyQjAtQ2hicXdkaThUdXJEakk2WTVOWGtwMEVKeU0?oc=5",
      "date": "2026-12-01T08:00:00Z",
@@ -2371,9 +2350,18 @@
      "summary": "",
      "lang": "en",
      "new": false
+    },
+    {
+     "title": "Installer Arch Linux avec archinstall et le maintenir à jour",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkRQaGdmdXlkTk55X1pLM3JnbXdiQ2k2WGFjZ01nM2htMmc5Zjdzd19ZRTZrd0MzZGl3bWtjOVlpellTTzFUajMweTdEX0J0bEtQTjdDX19HVVJjRk1nQ0tQWWdiMzJFYnVweDEtalp0Rk5hMklaWExvRGcyUWh3RTRnaDlaR2JPeHExcElqbHJfdFU?oc=5",
+     "date": "2026-12-01T08:00:00Z",
+     "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -2661,13 +2649,13 @@
      "new": false
     },
     {
-     "title": "Proxmox VE corrige cinq importantes failles de sécurité",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWRHMDM4Y3ZNOGt2Y3ZfcFZBNDVWdGNkdjZiTlRVeG40OTRZend6djRiVEUzMWNJa0g2TkRKSEpMUzdaSWRDR2prOVRmbk9fVUlVdGtOM1VOVGU2eG9ueUU0b2NuUjJ4RTVuT3d0eEphaDY5WEdBLXUxRGR1MGhNTXJIaWVSSjdNQzk0Y1lPOTRtMnlhcDh3clFIYllnS205azZOSy0ta05mYXBJVVpNUzlZYVlQbVNZNEQydVVR?oc=5",
+     "title": "Proxmox VE fixes five critical security vulnerabilities",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5",
      "date": "2026-12-23T09:20:16Z",
      "source": "KarloBag.eu",
      "summary": "",
-     "lang": "fr",
-     "new": false
+     "lang": "en",
+     "new": true
     },
     {
      "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
@@ -2738,14 +2726,14 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.proxmox.com/en/about/company-details/press-releases"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2766,6 +2754,15 @@
    "releases": [],
    "news": [
     {
+     "title": "AltaStor Releases Free V2V Converter for VMware and Microsoft Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVHc1OEpNTEdra2RobVhNZW9vc1RhX0hIR09QOTBQY3BuV0loNkVYd0F2em9aSVRVbU5mUGdqOThqR0ZXX3ZEREtJNEl2N3FHQTVaWWJpdmRrdzA1eXptcEI1OHUtUWMyVzhvMFFfWHhlaEktTi1FSmltbWhobG84dFlkMENWcElnLU9mX0w0b0plSjVPZEJNQzlwMzdrZk1aUE9EWThtLVU5c1VyOVdqNjV6eEdoR2tpdk40Z3kyRnlzLXpDeWNrUk1DR0Y5U2s4cVE?oc=5",
+     "date": "2026-12-28T14:36:00Z",
+     "source": "FinancialContent",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
      "url": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
      "date": "2026-12-23T06:00:00Z",
@@ -2773,12 +2770,15 @@
      "summary": "La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant. Le post Windows 11 : Microsoft va supprimer le BIOS Legacy,…",
      "reference": true,
      "ref_kind": "it",
-     "also": [
-      {
-       "source": "VMblog",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTByNVhMSHR6cDdKWXhpV0RYTzc5RlhwVFJrRWR0RjFWQWFzWU9wX21TajJXNndUT0dMUGpXUHAwNEZ0aGFrUWNxekRIOHNEeFlISTNFS1dCb0VRRFVUWFdsamVBRW93M2w0VXFjUWtuMFlhbTNNYUxxSHIyUkhiNUdqZ1BHeFNzVFY2Z1hyM214SmFVakREQ1N3?oc=5"
-      }
-     ],
+     "new": false
+    },
+    {
+     "title": "Red Hat élargit la migration des VM à Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
+     "date": "2026-12-15T09:37:31Z",
+     "source": "Le Monde Informatique",
+     "summary": "",
+     "lang": "fr",
      "new": false
     },
     {
@@ -2791,14 +2791,14 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "confirmed",
@@ -2999,7 +2999,7 @@
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
     "stars": 27864,
-    "pushed": "2026-12-28T17:40:19Z",
+    "pushed": "2026-12-29T08:10:13Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
    },
@@ -3229,7 +3229,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41949,
+    "stars": 41954,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3519,7 +3519,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24640,
+    "stars": 24639,
     "pushed": "2026-12-29T07:26:03Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3730,7 +3730,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5159,
+    "stars": 5160,
     "pushed": "2026-12-28T17:33:56Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3969,8 +3969,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 95,
-  "new": 4,
+  "news": 97,
+  "new": 6,
   "releases_week": 5
  },
  "history": {
@@ -5165,6 +5165,7 @@
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kWFpVTmcwNGVFWTd0bTFpYXRILWtKSlNhcG9YbjJiMElaTkQ4dGxWM0Q5bFlBXzM4dnQ0cUdtODd6Z3lYZVUzVi1oa0tTQWQxZG8zSXJOV3NUNVc5Rk8tN1VRZ21IWmRyd1FqMk1wZUROc29JclhQV2V5MHY?oc=5": "2026-12-29",
   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW1PN0FEY2NoclA2VEl6VGRmUE1ZanBib21kZHhEZFdnVXlzeE5qYVlubnlXd1phU3BJclYzS0gwenZPZ083WG1vUzNpNDhySWpPOTNUOHU0YndoaGZMOFN1cUo1LVBCTVRmLTh5SGxTTVZud1lSbkxuclZqR0lQU2NwY0QxbnZCd3ZKZUU5TTRfZnBNRkRhaE5MN2lDc1RQUE1NZXkxRU5IeTJIbDAtR3QwQU1NRHVCcWZDd3RoTThQWW5XZ3YyOU1kS2FGUFpFZXl6Tl9NTXFvLTNLUFE?oc=5": "2026-12-29",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5": "2026-12-29",
-  "https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/": "2026-12-29"
+  "https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/": "2026-12-29",
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVHc1OEpNTEdra2RobVhNZW9vc1RhX0hIR09QOTBQY3BuV0loNkVYd0F2em9aSVRVbU5mUGdqOThqR0ZXX3ZEREtJNEl2N3FHQTVaWWJpdmRrdzA1eXptcEI1OHUtUWMyVzhvMFFfWHhlaEktTi1FSmltbWhobG84dFlkMENWcElnLU9mX0w0b0plSjVPZEJNQzlwMzdrZk1aUE9EWThtLVU5c1VyOVdqNjV6eEdoR2tpdk40Z3kyRnlzLXpDeWNrUk1DR0Y5U2s4cVE?oc=5": "2026-12-29"
  }
 }
