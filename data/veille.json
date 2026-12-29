@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:07:18Z",
+ "generated_at": "2026-12-29T22:37:13Z",
  "threats": {
   "posts": [
    {
@@ -868,7 +868,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24443,
-    "pushed": "2026-12-29T21:21:00Z",
+    "pushed": "2026-12-29T22:21:01Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -901,6 +901,15 @@
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbElVWXp3VG44dTNfOHBJOGtGVEpYbVB4VEtqekxZMFVVelZwUHA2cGZfWlpFRDUzZFUyWUNUMG1sbkJxaFBWRW54SzFiakFUeDNkNlEwTzNxcThuOFpNc2Z5ZFdEMVE?oc=5",
      "date": "2026-12-29T21:30:59Z",
      "source": "App Developer Magazine",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
+     "title": "Pairing Obsidian with Claude has done more to fix my notes than months of tinkering",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW1PN0FEY2NoclA2VEl6VGRmUE1ZanBib21kZHhEZFdnVXlzeE5qYVlubnlXd1phU3BJclYzS0gwenZPZ083WG1vUzNpNDhySWpPOTNUOHU0YndoaGZMOFN1cUo1LVBCTVRmLTh5SGxTTVZud1lSbkxuclZqR0lQU2NwY0QxbnZCd3ZKZUU5TTRfZnBNRkRhaE5MN2lDc1RQUE1NZXkxRU5IeTJIbDAtR3QwQU1NRHVCcWZDd3RoTThQWW5XZ3YyOU1kS2FGUFpFZXl6Tl9NTXFvLTNLUFE?oc=5",
+     "date": "2026-12-28T01:19:41Z",
+     "source": "NewsBreak: Local News & Alerts",
      "summary": "",
      "lang": "en",
      "new": true
@@ -942,7 +951,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -957,7 +966,7 @@
      "url": null
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [
     {
      "status": "cna",
@@ -1205,8 +1214,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191863,
-    "pushed": "2026-12-29T22:03:44Z",
+    "stars": 191865,
+    "pushed": "2026-12-29T22:36:10Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1234,6 +1243,15 @@
     }
    ],
    "news": [
+    {
+     "title": "IA locale : le cofondateur d'Ollama défend l'appui du cloud",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX0NDQlN6OUNSeHpaeVhnYTd5NlZVV0FVZVdBYU9Wb0ZBM2x2X2c2dmNTVWFJU2FQRFNOQWtsM0QyOGd1dGJkV0FONWRDM3NvYmZIUVlTOEFBbWZEUUloY3NZZmIxYTVVZElVWjd4ZEtlTnhKVzRfdlN6aVJzMDVGYmFCby1yVk11M2ZVOHhTOS1LUQ?oc=5",
+     "date": "2026-12-29T22:04:51Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
     {
      "title": "Connecter SearXNG en JSON à Open WebUI, Ollama, n8n et MCP",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTklHb2liUmhjZTZIbHpkRmZvQTZyZW8xaUN1aVpBckNZY0hldVhwd3ViTjJsc3c0MHNGbVFCNXBfM3pZZjVwUE5sVm1RWXBMZ1pCMVRlbWFmb3VJR3Z5c2YtSTd1TDl0dnF4bnJ3NmdscDlyS3VPdDZTRTJWeWlFZ0hLQUl4QQ?oc=5",
@@ -1284,32 +1302,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
-     "date": "2026-12-10T08:00:00Z",
-     "source": "KDnuggets",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlNIMG9RekZCUEhBdTRCWnd3c0RFVzRhWlMtbGl6ZTZIc0lUWVR2TUxndnRUOFA0UE85SGY1V0x4emVIQUphd2RZak1JRmYybC1xZkNiZy1HdzVNbndCdkU2Znk1RXVhOThrR3hSYzR4QWk5eTlnX0ZiV1Zya1hMVG9NbDcwelE2R1N4MTU2djMtZllyd3RSV0I5bjA1eFBJbDhKcnpxaDZkaDM5TVJ5RXJYblFWVDlBNUJSR1VfWQ?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5"
-      },
-      {
-       "source": "HackerNoon",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHdJUTNNQzkyQ3BhSVdKekJMQmF1bG5uTTE3c2NqLVpUdkk4M0hNQi1BTWhvM0dOMDlBWEdkdUpZVEg3QTFiZXFnQUZHY05nSVNnMmVhUVRDeTdVbUFmY2cxeFVKUEtRdS1UVERtcVpTN0JSQmJJbGdreDFHaWZTMnZrTW1MVzF1YWplOVk2YkRNZE1ZcjFmU3lTNEFacVczU3pxcWx3?oc=5"
-      }
-     ],
-     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -1320,7 +1315,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1338,8 +1333,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157584,
-    "pushed": "2026-12-29T21:45:49Z",
+    "stars": 157582,
+    "pushed": "2026-12-29T22:37:10Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1481,7 +1476,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72549,
+    "stars": 72551,
     "pushed": "2026-12-28T09:45:09Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1573,7 +1568,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -1832,7 +1827,7 @@
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGlNZGJsZzA1eEtINHdxdHBPWmlzSnNhcHRYN1hnOXIyRC1ZRGZHQUJlSzNzb1llcXhyRXh5dmNfa2Rka242R2tzUDdfVVpwT1RFNjZxVlRqNWxpRDR4ckVSTUgzZlhILVpNN1RTYlFtVGpGOUlFQzNvRGNwWUhXZ21PSEw4T2gySC10cURxeVl3STFUX1VN?oc=5"
       },
       {
-       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+       "source": "HKCERT",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTljcGt2ZGdkN3NNeG81dWpZSmtQQWk1YVFGUmpXY2hqcmNUSlBENkxiNnYtMTlXYnY2TVBHSHhubVUzVG05anpYUVd1MU15Vzl5VlFWcVBXUk9DWnFramY3cEFZVmE1S1k0SDlkOTRENTE2MEpqXzhfc21xMEdDNm1TdmlXdDJFLVFaNmg5enFvNzBDM3dhZl9B?oc=5"
       },
       {
@@ -1851,7 +1846,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
@@ -2528,7 +2523,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9608,
+    "stars": 9609,
     "pushed": "2026-12-25T06:30:10Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -2756,18 +2751,12 @@
      "new": false
     },
     {
-     "title": "Red Hat élargit la migration des VM à Hyper-V",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
+     "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5",
      "date": "2026-12-15T08:00:00Z",
-     "source": "Le Monde Informatique",
+     "source": "The Register",
      "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
-      }
-     ],
+     "lang": "en",
      "new": false
     },
     {
@@ -3123,7 +3112,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47526,
+    "stars": 47527,
     "pushed": "2026-12-29T07:44:04Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3153,34 +3142,6 @@
    ],
    "news": [
     {
-     "title": "Tailscale - Limitez votre agent IA à une seule machine",
-     "url": "https://korben.info/tailscale-agents-ia-acces-reseau.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-     "date": "2026-12-29T13:25:21Z",
-     "source": "Korben",
-     "summary": "Connecté avec votre compte, un agent IA passe pour vous sur votre réseau Tailscale. Voici comment n'y laisser qu'une machine et un port TCP à sa portée, règles essayées en labo sous Headscale.",
-     "reference": true,
-     "ref_kind": "it",
-     "also": [
-      {
-       "source": "Windows Forum",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSUd4ZmZEQS1LMTFWaktOTVJWRk5pNnhySVlTRGc3bEZqbUZCOVA0SXlpMlBybW50RnV0SGtxdGdwbUVYeGZ3NC1MR1VuaHFtQ1d1dGZpc1UyMHVHOEViZG43UDNKdDF5MU1hMEJLc3lLemxhaWVtSnZyRXlxSlJYQ3I4RHRYRU5rb29Gd3VRSzBzYmhoYTZRZTV2eklfT0tnRWFucms4Z0paNkIycWQxYjZDQXBJbGJiSFIw?oc=5"
-      },
-      {
-       "source": "How-To Geek",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaktCTG9GMnUtZXJ0dHIxMU5BMDFRbFhScWM4YTVWRWtMYk1fRk9oUmtDOHgxZ3BOQzdNR0gxalhraU9jbzdIbHJSRVNOQUc3NnBpYXBhejcwTUdFbTJjOE4ydElRR09pTjAxbmd0VWRUNEQwdTc5SWRITVJqUzVzcU5nMjBFcVlLYWowajBoR00xYWoyRTBBUmZneDFEOEE?oc=5"
-      },
-      {
-       "source": "Korben",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0dDhjWGN6RlRxbDhibzlrM1JUTTA3dTVCb0l2cnlUbU05eVZSSEZ2bTN1S0NpczJyMDFORzJWUjRzVVBORFNVRjBFU21YM0o3Z0hTZ21QdXBORmpLVmJla0sxdkZzNkRQV2NHbG1RT0ZwQVB1SFNGNA?oc=5"
-      },
-      {
-       "source": "Korben",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LalNZS2dqckNBdmd1V3BoMjlXaUVuZGZyb0xQb01EM3NvQWQ2VXA5Wk51VC16N0tyZ2hydmNEN3FCWldTOHR4SjM0eVJ5Wm9UMU8yc3BKa1VWaVRLdjRwbTZPMWJSSWs?oc=5"
-      }
-     ],
-     "new": true
-    },
-    {
      "title": "Comparer Tailscale à ZeroTier, NetBird, Headscale et Cloudflare",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzJacF9qamM1MWgzZllOWW14cFlyQVhBMm84bXp3TFhqeWJ4YjU4c3lONlFaY1JmVkJ5aHRTeHF4Zm51cXh2TW5EdXF6TXRXamZDaWl3MERUS3pveGRBdDkxZzR5LVotMWR2VWV2MzRpdk44U1UySTRkSnl2S1NhTWhlYnNJTFJiUW1HQkE0Rlg?oc=5",
      "date": "2026-12-24T15:11:01Z",
@@ -3197,7 +3158,7 @@
      "url": "https://github.com/juanfont/headscale"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3215,7 +3176,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42004,
+    "stars": 42006,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3244,6 +3205,16 @@
     }
    ],
    "news": [
+    {
+     "title": "Tailscale - Limitez votre agent IA à une seule machine",
+     "url": "https://korben.info/tailscale-agents-ia-acces-reseau.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+     "date": "2026-12-29T13:25:21Z",
+     "source": "Korben",
+     "summary": "Connecté avec votre compte, un agent IA passe pour vous sur votre réseau Tailscale. Voici comment n'y laisser qu'une machine et un port TCP à sa portée, règles essayées en labo sous Headscale.",
+     "reference": true,
+     "ref_kind": "it",
+     "new": true
+    },
     {
      "title": "Hack Week 2026: a Windows 98 client, jars for bugs, and Slack “RSS”",
      "url": "https://tailscale.com/blog/hack-week-2026",
@@ -3298,18 +3269,9 @@
      "summary": "Some AI agents sign in as you by default. Here’s how to stop that.",
      "official": true,
      "new": false
-    },
-    {
-     "title": "Tailscale 1.106: A window into windows on Windows",
-     "url": "https://tailscale.com/blog/windows-gui-features-1106",
-     "date": "2026-12-07T19:30:00Z",
-     "source": "tailscale.com",
-     "summary": "Plus: Apple TV shortcuts and setup, Linux efficiencies, and iPhone Duo support.",
-     "official": true,
-     "new": false
     }
    ],
-   "news_count": 20,
+   "news_count": 21,
    "links": [
     {
      "label": "Site officiel",
@@ -3320,7 +3282,7 @@
      "url": "https://github.com/tailscale/tailscale"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3421,9 +3383,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "VirtualBox : bientôt la fin du célèbre logiciel de virtualisation ?",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oa0FvdGJnaFVuZ1BMRXVNaWIzeTFDRktDNkpCaFg0MFZPa3JRN3BGcGFuVnZXRHFsWnoyaDU3Nmlzczh0T3IyUFRqWGJscnVEdW82N3VXOExFd2RLNjk2TWM5ZVVxNHkx?oc=5",
+     "date": "2026-12-15T11:34:00Z",
+     "source": "JustGeek",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3505,7 +3476,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24645,
+    "stars": 24643,
     "pushed": "2026-12-29T16:03:59Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3535,15 +3506,6 @@
    ],
    "news": [
     {
-     "title": "Brave CEO Says Ad Tech Is Probably Doomed",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb2JfSllPbktyYU9IdXVNcU5qR3dZYmY5QUFhb290QklhT0hCczFPWk9Fckt2WkxrM0EtcFFidWRnX3I4Mkt1c1RxZUk5WXotaUUySFRUa3l0S2szWEJNMl9BV21HQmZsSFpTMGg0Z2hOazhSOGphYjNTdUJJNjIzbnNKTmI?oc=5",
-     "date": "2026-12-28T15:00:00Z",
-     "source": "PCMag UK",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Millions of users are shifting from Chrome to Brave browser to protect their privacy",
      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNLUZKN1RjTy00cmRIbExHWUFSS2R3M3h5VE9CSFQ5eHdtcGpBaXoxcEkwMGJPaVNfc1NidVc5OG9nUEhrZjhZbWlHYzRMTGlzQ3RUa1I1dllnTk5NN2pMYnlQeUpGVHVNUEVUYlF1eDM2aEsxWDV3Mmc1TGNlWWRDRGVuQTF0djJPLTI1eGZsM0xBUVVMZkZhQ2FCcjRKTU5LenN2eXplR0RGdTQ2eGxsWkxYaFFqSHVPZUZXcDY0S1U1THpHNUxhOS16SHhGT0VfeDlnWU5LU01wZWZSVDI4T19Za0lja0tyelRhbmVXZU5sY3JHVmJYWnFGQmNlZ1VaekJ0MW5XQUpnOS12MXBkUC1wUmhWWjhENHdHMFZCSkJNVFNoSjVWSERBRmV4d3VZNE1RekhyYzF1MTNlUkE?oc=5",
      "date": "2026-12-23T05:46:38Z",
@@ -3553,11 +3515,19 @@
      "also": [
       {
        "source": "TechPana",
-       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQThIeDI3WUxjNHJlbzFrQk5oV1FJRGRJMXlsa1EyejZ3M0dpQlVQYlpWNEhzWmVsRWpLbWJpT0xxSmZkMk5Ha1lMaUFkeHA1UEFCNkpCS2tPYVRNQ2loU2s0cFdMbVBmU042bWVwMFVBQXpJR2RQU3JTUjZJYmI5clpjVTFfSWJWclhPVHJRSGVsd1BYMG5SX3ZJbUpCRXY2UFBjMnRmWU90cHR0d2g3emZQZGhaZkRfZU83Qmg2VnRtMXFINDVHMVRVTXBQbzZWVUR1T3E4Si1KMXFvbklaeGJLYW9Lc2Q3WTVFcWxiMG5iQUFXTjN6VHRpVlM0UmJZVmRzM2pYWGd1elhvdVZzQkZKUWJ1MkhwRnYyYTM2endkSU9lN25EMUNLM3l3cW5wdVNqZ2Qwa1BFWm5PYWc?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOMXo0VGlYc2ticnczUFlzN0xBYWFhbTQ3aFZvNHk4V0VlTFRYMXNRRGJCNW1jQkpjSXU1SmZvaFNaMVg3Q19QNF8zUDFVM2Y1cm5TSTlIX3FXc3RVNVR0NExZRjlKT0VVNGQ5Ml9qRnVqNVdYamhBSW8zVzQyMEFvcU55b2IwbmpEOW51d3RyeS1GcjdpZHVpbWxZM3JBQjFXSVlReWtrZ0xqaWJTRTVsdHZHZC0yQjZPMWVINUVCYURmazQwMXduLVBjSktIQWVGbHB0d2ItRVJSXzA5ckVoQVlaYURQQlJhNmdiUmxaY0pna3UwUDJiQUFPSkxoYUducTZaMG04VDZTSEJULXFYUy1XVm1pQWJvbzBIYlRSQ3diRHloMXF2cDk3NGFCeVlUOXVtOEpzV1Z6RXkxM3pJ?oc=5"
       },
       {
        "source": "TechPana",
-       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQT09oSzFkSUxrRF9DT25QSkoydTZkbHFYVWZpaW5GVlRJVVZQUlBscG9fUm1GSUE2bWhaeXBoYTNPWlRDaHlKQU9mT1ZNYVZFYmhxZDgxSjcwN2NSQno1dV91eDRNSWktdzZpQV9BOVgyUDljdWFxTk56eU5WaG4yR0RNdjIxbWdNTV9vQXhpQUV3OFVqN09aa3JSTi1xbTVHNW1iSF96ejl1NHgtckZxSVpKNldueXMxMjBOTFpOZ0c3V1hFdDY1Tzg2UUdCVGJLQWZERFVsd1ZpeDJNcGNZUGlUenhIalFvTks5aGVmMkxsbVF0UmNoWHo2cXVvMjBoWm52SmFvWWE3V0dpX3dKbXo1REd5TXVkWHNSZ0lOb3o4b0RtdDlwUFdPbi1CQ2c5SmlYeUxIX1BZM0pacnc?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQThIeDI3WUxjNHJlbzFrQk5oV1FJRGRJMXlsa1EyejZ3M0dpQlVQYlpWNEhzWmVsRWpLbWJpT0xxSmZkMk5Ha1lMaUFkeHA1UEFCNkpCS2tPYVRNQ2loU2s0cFdMbVBmU042bWVwMFVBQXpJR2RQU3JTUjZJYmI5clpjVTFfSWJWclhPVHJRSGVsd1BYMG5SX3ZJbUpCRXY2UFBjMnRmWU90cHR0d2g3emZQZGhaZkRfZU83Qmg2VnRtMXFINDVHMVRVTXBQbzZWVUR1T3E4Si1KMXFvbklaeGJLYW9Lc2Q3WTVFcWxiMG5iQUFXTjN6VHRpVlM0UmJZVmRzM2pYWGd1elhvdVZzQkZKUWJ1MkhwRnYyYTM2endkSU9lN25EMUNLM3l3cW5wdVNqZ2Qwa1BFWm5PYWc?oc=5"
+      },
+      {
+       "source": "EmarketerZ",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlFYTzNTMVY4UXA0cVB0REhiMEpydTVjSjJKYXktcmhDeHFxZVdCUmFHUm4xN3VXbXdIa0FTb0FxOUppVi1JSUFCZVpSTVhNOHBVbUR6RFh1ODN5ZExWekZjVm5lbi1EdWRuOGtJVk13YWM0VnJCMHB0ZHFmU2RHMFREUXJsOFhZZjJrVWlKT1NqUGpmWlZ2NVFRS2VSMU1yYXkyd0ZjdmoxNXc?oc=5"
+      },
+      {
+       "source": "TheDesk.net",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VZ0VWZS1WbWJlU3BEa2F6dG53bHJHN2tsTUt1U21wdmdKTS03MS1vcE5Ud0FRTE00MWRCTjhxd2xsZEdkMHNCMV95bm54ZUNfYjZOdE1hUGFGX05KWlZsQnJIb1FaTnVZdVpTNzM0a1dWMWc?oc=5"
       }
      ],
      "new": true
@@ -3581,15 +3551,6 @@
      "new": false
     },
     {
-     "title": "Retrait de médias de l’index Brave Search : quatre journaux américains introuvables",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlFYTzNTMVY4UXA0cVB0REhiMEpydTVjSjJKYXktcmhDeHFxZVdCUmFHUm4xN3VXbXdIa0FTb0FxOUppVi1JSUFCZVpSTVhNOHBVbUR6RFh1ODN5ZExWekZjVm5lbi1EdWRuOGtJVk13YWM0VnJCMHB0ZHFmU2RHMFREUXJsOFhZZjJrVWlKT1NqUGpmWlZ2NVFRS2VSMU1yYXkyd0ZjdmoxNXc?oc=5",
-     "date": "2026-12-08T08:00:00Z",
-     "source": "EmarketerZ",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Navigateur Brave : avis, fonctions, prix et limites",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUk4wM1pYRUwtUk1mazNNaTMxeVlpejdQMUJHNnRhcTljWWdsX2xOMnR1UzVqOVlvU3hFdllpYUVOS2Q3NHg4enhtY3ZiVDhBUWwyQVAzdm4zNUhUMzVOVTBvSzgzc3lsTUdTWEV0bGQ?oc=5",
      "date": "2026-12-03T08:00:00Z",
@@ -3597,9 +3558,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Brave now gives you 20 free email aliases",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "Brave",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3880,7 +3850,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -3978,7 +3948,7 @@
   "exploited": 2,
   "cves_critical": 22,
   "news": 98,
-  "new": 14,
+  "new": 16,
   "releases_week": 3
  },
  "history": {
@@ -5191,6 +5161,7 @@
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbElVWXp3VG44dTNfOHBJOGtGVEpYbVB4VEtqekxZMFVVelZwUHA2cGZfWlpFRDUzZFUyWUNUMG1sbkJxaFBWRW54SzFiakFUeDNkNlEwTzNxcThuOFpNc2Z5ZFdEMVE?oc=5": "2026-12-29",
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzJTRzdQRGdTaEN4OWlPc1ZFb3F6am85OXRmTDRCcThHVUZDLUNVTjdvajhiWHU1Unp5bnBqYVRwTEtkWTVqU2pQTlJXUHZ2WUR6dEo3Z0QxcGhxeGYwbkVmY3NOYkVsd3lvemFuWlZBLVNQZHdiYndNTFpjbmNNM1RQRDdSSEV1YWJQYw?oc=5": "2026-12-29",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWkZRaUNxTTJKVHNlUkNqeWhDU3dweVpocnVmRGhIQlhUeUtaWFR5eWRLTXFLcS1SWGlzZlJhaVp1UWRJM2gxRktzTEZYaDVNWl80M3BNRU0yaTNhUlRXQkZISE54Q3I2bEtsRENZLTEyODVDbkxmdC10bXRkalphVUcwei1xZm5BOVE?oc=5": "2026-12-29",
-  "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/": "2026-12-29"
+  "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/": "2026-12-29",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX0NDQlN6OUNSeHpaeVhnYTd5NlZVV0FVZVdBYU9Wb0ZBM2x2X2c2dmNTVWFJU2FQRFNOQWtsM0QyOGd1dGJkV0FONWRDM3NvYmZIUVlTOEFBbWZEUUloY3NZZmIxYTVVZElVWjd4ZEtlTnhKVzRfdlN6aVJzMDVGYmFCby1yVk11M2ZVOHhTOS1LUQ?oc=5": "2026-12-29"
  }
 }
