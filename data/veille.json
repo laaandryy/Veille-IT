@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T02:28:57Z",
+ "generated_at": "2026-12-29T02:37:17Z",
  "threats": {
   "posts": [
    {
@@ -456,6 +456,24 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 41: Automating Cyber Defense with Tracecat",
+    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-41-automating-cyber-defence-with-tracecat/",
+    "date": "2026-12-28T15:11:51Z",
+    "source": "Hackers-Arise",
+    "summary": "Tracecat is an open-source SOAR platform for automating security operations with AI agents. We built a phishing triage agent that analyzes suspicious emails and generates incident reports. The post Artificial…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Signals Intelligence Forensics: Tracking All Bluetooth and BLE Devices in Your Physical Environment, Part 1",
+    "url": "https://hackers-arise.com/signals-intelligence-forensics-tracking-all-bluetooth-and-ble-devices-in-your-physical-environment-part-1/",
+    "date": "2026-12-28T15:10:56Z",
+    "source": "Hackers-Arise",
+    "summary": "Welcome back, my aspiring cyberwarriors! The team at Hackers-Arise has been doing forensic investigations for a number of years and in recent years, the number of attacks against Bluetooth-enabled devices has increased…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Le quotidien suisse Le Temps confirme une cyberattaque",
     "url": "https://www.cyberattaque.org/le-quotidien-suisse-le-temps-confirme-une-cyberattaque/",
     "date": "2026-12-28T12:07:35Z",
@@ -497,24 +515,6 @@
     "date": "2026-12-28T06:49:21Z",
     "source": "Cyberattaque.org",
     "summary": "Quelques jours après Mistral AI, une autre figure majeure de l’intelligence artificielle française confirme avoir subi une cyberattaque.... L’article Dataiku : l’IA française confrontée à une nouvelle cyberattaque est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Pexip : une faille critique dans un logiciel de visioconférence utilisé par des banques et administrations françaises",
-    "url": "https://www.cyberattaque.org/pexip-faille-critique-cve-2026-138599/",
-    "date": "2026-12-28T06:24:22Z",
-    "source": "Cyberattaque.org",
-    "summary": "Spécialisé dans les solutions de visioconférence sécurisée, l’éditeur norvégien Pexip accompagne de nombreuses entreprises et administrations dans la... L’article Pexip : une faille critique dans un logiciel de…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Twimmo : 1,2 million de données immobilières en fuite",
-    "url": "https://www.cyberattaque.org/twimmo-12-million-de-donnees-immobilieres-en-fuite/",
-    "date": "2026-12-28T05:54:45Z",
-    "source": "Cyberattaque.org",
-    "summary": "Créée en 2008 et installée à Antibes, dans les Alpes-Maritimes, Twimmo développe des logiciels de gestion destinés aux... L’article Twimmo : 1,2 million de données immobilières en fuite est apparu en premier sur…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -847,7 +847,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24420,
-    "pushed": "2026-12-29T00:45:10Z",
+    "pushed": "2026-12-29T02:36:55Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1045,12 +1045,18 @@
      "new": false
     },
     {
-     "title": "LM Studio Launches 'Bionic' for iOS, Letting Users Control Home-PC AI Agents Remotely from iPhone and iPad",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MazlPVnJlbVV0TGZsMWJQc2JRSjNQcG96VGVucHgwQjk2aUw0cWh4U3pvbmxBQU5MSDBrY2ttb1RUenI5amZyYUw2ei1rTUNSVnNSNWhjX1NlUE5rQkxTVE1Kc0RmS01iTWF2dFg1QXBRSTVMcHc?oc=5",
-     "date": "2026-12-23T00:35:00Z",
-     "source": "BigGo Finance",
+     "title": "LM Studio launches Bionic agentic AI app for iPhone and iPad",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMzd6U1YyVXppR3VNYnZRY2FRVlVKTjhsZHVyVTJKYkY5ejRneVJ1WkFlMWQ1S1Q0eGtUaFd0cGtOQnNJdFJMcWc3dmpvX3NLNHo4ZzZTZzhnczNURGNDdzRpeFN3VnJqNFlYdnlFbE1oTFBrVjlQWHpZRG1VaGU1N19DZ1RScXgwMUhpTHFTblZoclE?oc=5",
+     "date": "2026-12-23T04:16:19Z",
+     "source": "news.lavx.hu",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MazlPVnJlbVV0TGZsMWJQc2JRSjNQcG96VGVucHgwQjk2aUw0cWh4U3pvbmxBQU5MSDBrY2ttb1RUenI5amZyYUw2ei1rTUNSVnNSNWhjX1NlUE5rQkxTVE1Kc0RmS01iTWF2dFg1QXBRSTVMcHc?oc=5"
+      }
+     ],
      "new": false
     }
    ],
@@ -1154,7 +1160,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191760,
+    "stars": 191761,
     "pushed": "2026-12-29T02:03:00Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1217,15 +1223,6 @@
      "new": false
     },
     {
-     "title": "MolmoWeb 2 débarque sur Ollama, l'agent de navigation ouvert en quatre tailles",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
-     "date": "2026-12-18T07:47:14Z",
-     "source": "Pasquale Pillitteri",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
      "date": "2026-12-10T08:00:00Z",
@@ -1258,7 +1255,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -1287,7 +1284,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157572,
+    "stars": 157570,
     "pushed": "2026-12-29T02:23:47Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1315,8 +1312,18 @@
      "new": false
     }
    ],
-   "news": [],
-   "news_count": 0,
+   "news": [
+    {
+     "title": "Langflow OSS 1.13.1 Fixes 29 CVEs Including Unauthenticated RCE CVE-2026-120068: Update Now",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjVJOG1VYzZuNzJac2xvcUE0NVRhODlNRWlnQTVURU5vYlVkWFRycFBwZnBSYkdsMDRTdDdwQzhRcV9WSWF2eE9BbHh5WVgwbzB2WmdvZHhGQ05NQzZYMkZrbGxsTmFfczFQU3JleW9LZVdmU2lXanRTV1hnZUVNTVFWVmdUaFFtY2s4SGRkQl9fdVRiRVZPekM0aHhyeUs4bUhCb2NYYVF2azlXYWN2LU9oeUR1Qnp3WGo0?oc=5",
+     "date": "2026-12-03T07:04:14Z",
+     "source": "Rescana",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    }
+   ],
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -1652,14 +1659,6 @@
      "lang": "en",
      "also": [
       {
-       "source": "TechTimes Vietnam",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYVA5bFhSb0U5TzRoeWtSZXIwSnlWa2FKTWU0NS0zZDZtSGFraVUyTkdnV2U3TjNwRnVYb01MWFBZNVItNEdyTGl1cGN2R3VVdnpyU29pRDhka1diU1JlOUFvMHJkS0FwV1dMWmUzVjBkZUczdnBNUmV4M1d0SG83b2MzMnF4TGFVXzQwOFFWNUI3ZDRpSmkzVHZESTRiZmVzdmc?oc=5"
-      },
-      {
-       "source": "MLQ.ai",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZlZ0X0VzWEVzMkJPRDNBWm1sLUxxUUc1bDNHZHdadjZvLV9qTTBuSGN0NnJTX0ttRWh1dnZOZEF3Mm91TFE1cks3dDZFYnFtNHc3dE54c1Vwb2VycnB4TXI5SmhJMlNxVk5NM0xHUUVUVXZZVDlmTVFzUkdjMjA4YW83NHJUd2g5SDhGOFRLd0xyM0NnQmswSU5UNG9uS3c?oc=5"
-      },
-      {
        "source": "igor´sLAB",
        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUGxUODRPc056TVdIc2twcjF4SVhJVFk3MkZmUjlTVjZsT056d2FtdzlwM1Nfa0tqbFdKX3VWd25EWEsyUFA2OThyZ01WRDZSUllqNFlKRm16ZmdKa21sdEp4UmVXUmpTdFlzSFpqdHp2Z29zZVAtUmVMdFp4cmdoYVJpVTlncEhwYVhocXpnOEVRbVlUdUwtUTNaVksyN1VpUEJ3X3Q4V3lXeEU5?oc=5"
       },
@@ -1729,7 +1728,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -1873,16 +1872,6 @@
    ],
    "news": [
     {
-     "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
-     "url": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
-     "date": "2026-12-28T22:18:00Z",
-     "source": "IT-Connect",
-     "summary": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger. Le post Vim : un simple fichier texte peut exécuter des commandes à…",
-     "reference": true,
-     "ref_kind": "it",
-     "new": false
-    },
-    {
      "title": "Linux Remains the Top Choice for Self-Hosters, Debian Takes First Place",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQblRnX0hUaWNzS09OUWZZbUlUNGxCSjJfSWZ5TVJYc1RacTl6YVFLeENGcHNjVjhGV1VaRktya2VZZlVZei04VzNmVG9GUEdneDYxYW53a053SE1BMHVaTHB5bmwtYUQtVU1HOW5wV005TjVhdGJHbnlHdE5aelV6RDRmTEpsWkhad3k2TkJEckUwcDBCWlIw?oc=5",
      "date": "2026-12-26T16:22:16Z",
@@ -1952,7 +1941,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2035,7 +2024,7 @@
      "new": false
     }
    ],
-   "news_count": 29,
+   "news_count": 31,
    "links": [
     {
      "label": "Site officiel",
@@ -2077,7 +2066,7 @@
     {
      "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
-     "date": "2026-12-26T08:00:00Z",
+     "date": "2026-12-24T08:00:00Z",
      "source": "eSecurity Planet",
      "summary": "",
      "lang": "en",
@@ -2568,26 +2557,16 @@
      "new": false
     },
     {
-     "title": "Proxmox Datacenter Manager 1.2 Released with Integrated Guest Consoles",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNelEyc3phUm9ZM2g4MFMzb3BFMEpCT2M4Q1dibHVRdzFqVklKZG9YUEhYLUxuYjYtQWo4bF9sNzlxS0lpTzFBcC1oN1pwNVJ0a2pJNXNGV0NUdEtlRkU5VzlhUzVWY1VFRnJ6TlRFQS1reG9VVVdnVDFTanE0M2ZqT2JsblZIRlUtOWFzTV9pU01FZDVhbjJn?oc=5",
-     "date": "2026-12-02T08:00:00Z",
-     "source": "Linuxiac",
+     "title": "Proxmox Datacenter Manager 1.2 Adds Guest Consoles, Bulk Guest Actions, and Ceph OSD Controls Across Clusters",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5",
+     "date": "2026-12-02T16:17:43Z",
+     "source": "StorageReview.com",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "StorageReview.com",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
-      }
-     ],
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 10,
    "links": [
     {
      "label": "Site officiel",
@@ -2947,18 +2926,8 @@
      "new": false
     }
    ],
-   "news": [
-    {
-     "title": "Comparer AdGuard Home à Pi-hole v6, NextDNS et Unbound local",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa1pQNmJxNEtsUm5QYy1uM0d0SzhXREpDdWtNWXlmbGVSeHd6Y2VhUlZPaVBWd01TZjBFSkIwc1h0aVlpcVg5RXR3QS1VYldLaDFDNFBGLW1Ta0pMOENLRjBIa3FVUmZiVWRfRTludnBDU1VQTGIwM2pnTm54NHhjWHJiTUVnQQ?oc=5",
-     "date": "2026-12-26T07:43:19Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    }
-   ],
-   "news_count": 1,
+   "news": [],
+   "news_count": 0,
    "links": [
     {
      "label": "Site officiel",
@@ -3515,6 +3484,21 @@
    ],
    "news": [
     {
+     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
+     "date": "2026-12-17T08:00:00Z",
+     "source": "TechRitual",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "TechRitual",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Mullvad répond à la polémique des dons et défend la liberté d'expression et la vie privée",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5",
      "date": "2026-12-16T08:00:00Z",
@@ -3533,7 +3517,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3622,9 +3606,9 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlFveE52UzRleEpBLVFPRWRoXzFhWHRWdUpXQTdxVjFJNHFHRklVaW9ZSWRDampzS1A1ZFhuMVh5dWFCZWF4M1pzVEhfZy03ejZ5U1pXM3VSSkRwNUhtalV3T0VZOFhNVXdUdm5sOVFOckJPWXdRNEYwa04tWjBUY0ZpR2w2QkN4dlV3S041TDFuZ0VXY0RsOXdBb0tkRHVadngyNlYzVmh3WXphUlE?oc=5",
-     "date": "2026-12-27T14:56:39Z",
-     "source": "TMCnet",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQODR3b0gzOTcxZkhDRWpWLUV6My1wcXA0RTc0Ujg4R3E4Skl5c3RhV1hQRklWN3JuRDVOTUhKbGZlNTctTjRBTWdnNzNGbGpCRzlyZFJjQWdwQldwX0tUQ1V5RTNaaUQwWGRVLWs1SS1BcmxDZlJpd2xQWFR3SmhIbF9ValNJSURWc3NSTGN3bXk1QUhET2xUalNIWURDN2JTY0gwcDVpMFVSSk5xTU82QXFMaWUwQWl5N2pLUXZNMmVXbHJQeExqcWJPMWVHczl2elVzQkt3Q3V6NkJIb2RsQlhJUmhweHRtb19lajVOMDIwYnZvdmNQWnpyN0kta1JDeTVuZUdEZkRwZUFiZlZweGdjWUNWUjQ?oc=5",
+     "date": "2026-12-28T01:06:26Z",
+     "source": "StreetInsider",
      "summary": "",
      "lang": "en",
      "new": false
@@ -3824,7 +3808,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 94,
+  "news": 93,
   "new": 0,
   "releases_week": 6
  },
