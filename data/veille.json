@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:37:14Z",
+ "generated_at": "2026-12-29T17:07:12Z",
  "threats": {
   "posts": [
    {
@@ -85,12 +85,13 @@
    {
     "title": "First Presbyterian Church",
     "group": "qilin",
-    "date": "2026-12-29T13:15:30Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=226ae677-3e9c-470d-b468-732cef6e3851",
+    "date": "2026-12-29T13:05:58Z",
+    "country": "US",
+    "sector": "Other",
+    "domain": "www.firstpreschurch.com",
+    "url": "https://www.ransomware.live/id/Rmlyc3QgUHJlc2J5dGVyaWFuIENodXJjaEBxaWxpbg==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "SIRA KVINA",
@@ -412,6 +413,15 @@
   ],
   "news": [
    {
+    "title": "Google frappé par une cyberattaque : du code de deux de ses IA Gemini dérobé",
+    "url": "https://www.cyberattaque.org/google-frappe-par-une-cyberattaque-du-code-de-deux-de-ses-ia-gemini-derobe/",
+    "date": "2026-12-29T16:59:10Z",
+    "source": "Cyberattaque.org",
+    "summary": "Même les géants de l’intelligence artificielle ne sont plus épargnés. Ce mardi 29 décembre 2026, Google a confirmé... L’article Google frappé par une cyberattaque : du code de deux de ses IA Gemini dérobé est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Virtual Regatta : le jeu officiel du Vendée Globe confirme une cyberattaque",
     "url": "https://www.cyberattaque.org/virtual-regatta-le-jeu-officiel-du-vendee-globe-confirme-une-cyberattaque/",
     "date": "2026-12-29T16:32:43Z",
@@ -534,15 +544,6 @@
     "date": "2026-12-29T06:23:21Z",
     "source": "Cyberattaque.org",
     "summary": "Une importante alerte de sécurité concerne les entreprises et les hébergeurs utilisant mailcow, une solution open source permettant... L’article Une faille critique de mailcow permet aux hackers d’accéder à toutes les…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Deloitte visé par une nouvelle revendication de cyberattaque",
-    "url": "https://www.cyberattaque.org/deloitte-vise-par-une-nouvelle-revendication-de-cyberattaque/",
-    "date": "2026-12-29T05:56:51Z",
-    "source": "Cyberattaque.org",
-    "summary": "Moins de trois semaines après avoir confirmé une cyberattaque ayant compromis les données personnelles et bancaires de ses... L’article Deloitte visé par une nouvelle revendication de cyberattaque est apparu en premier…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1071,8 +1072,33 @@
     "description": "LM Studio CLI"
    },
    "releases": [],
-   "news": [],
-   "news_count": 0,
+   "news": [
+    {
+     "title": "LM Studio Bionic Folder Limits: Shell Access Can Reach Beyond Your Project",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbURhdmtjckwyM0hzVHhHOVpkWEJndWV1bmRtZnNfOHk3dXlKME9HQmpueG9JdDliejZsc0ZzS1B1dEN0eWp4eVl5VGZRNG0xTklqOHU0TU0yYVZ2dW5abERLVXBHeDNiZnVQTzVuTUs1Z05NNEdzelh1aXN1MHlFcEkzQ3lIWmFTTGl5bFVaaURGeUlmWUdTTG5kYVNzeDdvTHB2ZmtmeTJyczZucE10ckZLUnB6RE5Y?oc=5",
+     "date": "2026-12-26T21:21:43Z",
+     "source": "Windows Forum",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
+     "title": "LM Studio launches Bionic agentic AI app for iPhone and iPad",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMzd6U1YyVXppR3VNYnZRY2FRVlVKTjhsZHVyVTJKYkY5ejRneVJ1WkFlMWQ1S1Q0eGtUaFd0cGtOQnNJdFJMcWc3dmpvX3NLNHo4ZzZTZzhnczNURGNDdzRpeFN3VnJqNFlYdnlFbE1oTFBrVjlQWHpZRG1VaGU1N19DZ1RScXgwMUhpTHFTblZoclE?oc=5",
+     "date": "2026-12-23T04:16:19Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MazlPVnJlbVV0TGZsMWJQc2JRSjNQcG96VGVucHgwQjk2aUw0cWh4U3pvbmxBQU5MSDBrY2ttb1RUenI5amZyYUw2ei1rTUNSVnNSNWhjX1NlUE5rQkxTVE1Kc0RmS01iTWF2dFg1QXBRSTVMcHc?oc=5"
+      }
+     ],
+     "new": false
+    }
+   ],
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1172,7 +1198,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191840,
+    "stars": 191843,
     "pushed": "2026-12-29T07:52:35Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1306,7 +1332,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157583,
-    "pushed": "2026-12-29T16:35:38Z",
+    "pushed": "2026-12-29T17:02:28Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1448,7 +1474,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72553,
+    "stars": 72551,
     "pushed": "2026-12-28T09:45:09Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1540,7 +1566,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -1931,10 +1957,6 @@
       {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUcxZXJuVkFreTZ4TzhOV0ZWTVI0VmVaSzlaUXNUeUVHY2dEaFc0Ny1pdGNueTU5bkNabFUyc210dXZqNTM1N3FRZ3J3ZUtuMkUyY1RjMlItQ2hSZ3ZZTkdxT0hKbFVnQXI1R0ZCVXVKNm1JTEc4bkJVTUc0Yl94R3V3TnhpWlV3bjRKVUxnbWV1aUJWNUwzVFQtbG53UQ?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX2tLVzhJQURzZUFKZ3RNYzNYbDUxdGF6a2ZKOEZVWEI3TGNaeHhZUmpQMGNiOTVwbFJ3dDhCVFJMSEwwUHlJOF8zWFVNbm5EalZBMW1XZldIemZnOG1iTm1DSlExMElCSEpSSmp4LTlMU0pvWE5mT3REcmNqWDRmNWtacEVXYW9ob25rWQ?oc=5"
       },
       {
        "source": "9to5Linux",
@@ -2599,26 +2621,16 @@
      "new": false
     },
     {
-     "title": "Proxmox Datacenter Manager 1.2 Released with Integrated Guest Consoles",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNelEyc3phUm9ZM2g4MFMzb3BFMEpCT2M4Q1dibHVRdzFqVklKZG9YUEhYLUxuYjYtQWo4bF9sNzlxS0lpTzFBcC1oN1pwNVJ0a2pJNXNGV0NUdEtlRkU5VzlhUzVWY1VFRnJ6TlRFQS1reG9VVVdnVDFTanE0M2ZqT2JsblZIRlUtOWFzTV9pU01FZDVhbjJn?oc=5",
-     "date": "2026-12-02T08:00:00Z",
-     "source": "Linuxiac",
+     "title": "Leaving VMware: Backups as the Bridge to Proxmox VE",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb254NElqNVlkQzYxYTRUNjVld19oTWo4YjB6cTdIUVUzN3lBUzFyUm5ubVlQcVdVWEdhX0hZcTlGdEYyWWRSLTNudl9IaFJqR2h0SEt1RUpsZTY5SnZxM1B0MWotZ3dLTm5BelpPVXVDYUZPWE53d0xJMlFkUFZiejJqZGQwVWRwZy1VM05BOWhaMFZRd1ZLWmln?oc=5",
+     "date": "2026-12-02T09:23:40Z",
+     "source": "Cloudmagazin",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "StorageReview.com",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
-      }
-     ],
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 10,
    "links": [
     {
      "label": "Site officiel",
@@ -2675,9 +2687,9 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLUJFZGxuUnk1N21UdWFyRGhON1hBU0dCeWVoR2VuaG14clZfcFJIb3h5bU8wTnZXdWZjWlhROVF0OXlxdnVZMUQ5WDlxRkJBYS04MXJjam9yOFNUalZSZlNld2s3ejE4bG5LMmtkZjJtZEdMdVNPV3ZwUklCZ1hRWkEzZWdjUnRhVHdzb2tsd0pvZ0liV0IwUU5zeGs4Sk1TOGVaZ3prRkNrOTFPMGs1U29pSUszMksyMmtzY24ycTFBbFJMaVBFb3VlYXNxc2lsWF8tT2taYkVPVXU5Mzg4VnFrczY?oc=5",
-     "date": "2026-12-09T08:00:00Z",
-     "source": "Star-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
+     "date": "2026-12-09T18:03:40Z",
+     "source": "The Columbus Dispatch",
      "summary": "",
      "lang": "en",
      "new": false
@@ -2953,7 +2965,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11894,
+    "stars": 11893,
     "pushed": "2026-12-29T16:36:13Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3118,7 +3130,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41991,
+    "stars": 41992,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3212,7 +3224,7 @@
      "new": false
     }
    ],
-   "news_count": 21,
+   "news_count": 20,
    "links": [
     {
      "label": "Site officiel",
@@ -3408,7 +3420,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24643,
+    "stars": 24644,
     "pushed": "2026-12-29T16:03:59Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3557,18 +3569,12 @@
    ],
    "news": [
     {
-     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
-     "date": "2026-12-17T08:00:00Z",
+     "title": "Mullvad répond à la polémique des dons et défend la liberté d'expression et la vie privée",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5",
+     "date": "2026-12-16T08:00:00Z",
      "source": "TechRitual",
      "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
-      }
-     ],
+     "lang": "fr",
      "new": false
     },
     {
@@ -3639,7 +3645,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5164,
+    "stars": 5165,
     "pushed": "2026-12-28T17:33:56Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3787,7 +3793,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -3884,7 +3890,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 95,
+  "news": 97,
   "new": 12,
   "releases_week": 4
  },
