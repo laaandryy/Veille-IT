@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-29T07:07:13Z",
+ "generated_at": "2026-12-29T07:37:27Z",
  "threats": {
   "posts": [
+   {
+    "title": "Company #435",
+    "group": "n0n",
+    "date": "2026-12-29T08:15:23Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/n0n",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Company #434",
+    "group": "n0n",
+    "date": "2026-12-29T08:15:22Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/n0n",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Company #433",
+    "group": "n0n",
+    "date": "2026-12-29T08:15:21Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/n0n",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Company #432",
     "group": "n0n",
@@ -9,6 +39,16 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/group/n0n",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "V.K.D. Transport Limited",
+    "group": "emperador",
+    "date": "2026-12-29T06:45:00Z",
+    "country": null,
+    "sector": null,
+    "url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/vkd-transport-limited/",
     "france": false,
     "source": "RansomLook"
    },
@@ -272,55 +312,15 @@
     "url": "https://www.ransomlook.io/group/atlas",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Vishay",
-    "group": "the gentlemen",
-    "date": "2026-12-28T21:13:16Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "TSMC",
-    "group": "the gentlemen",
-    "date": "2026-12-28T21:13:15Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Amkor Technology",
-    "group": "the gentlemen",
-    "date": "2026-12-28T21:01:31Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "ASE Technology Holding",
-    "group": "the gentlemen",
-    "date": "2026-12-28T21:01:30Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 163,
+  "week_total": 165,
   "week_capped": true,
-  "sample": 163,
+  "sample": 165,
   "groups": [
    {
     "name": "n0n",
-    "count": 23
+    "count": 26
    },
    {
     "name": "wasp",
@@ -339,16 +339,16 @@
     "count": 8
    },
    {
-    "name": "mimori",
-    "count": 8
-   },
-   {
     "name": "gunra",
     "count": 8
    },
    {
     "name": "lockbit5",
     "count": 7
+   },
+   {
+    "name": "qilin",
+    "count": 6
    }
   ],
   "france": [
@@ -849,8 +849,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24426,
-    "pushed": "2026-12-29T06:30:22Z",
+    "stars": 24428,
+    "pushed": "2026-12-29T07:22:43Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -878,6 +878,15 @@
     }
    ],
    "news": [
+    {
+     "title": "Pairing Obsidian with Claude has done more to fix my notes than months of tinkering",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW1PN0FEY2NoclA2VEl6VGRmUE1ZanBib21kZHhEZFdnVXlzeE5qYVlubnlXd1phU3BJclYzS0gwenZPZ083WG1vUzNpNDhySWpPOTNUOHU0YndoaGZMOFN1cUo1LVBCTVRmLTh5SGxTTVZud1lSbkxuclZqR0lQU2NwY0QxbnZCd3ZKZUU5TTRfZnBNRkRhaE5MN2lDc1RQUE1NZXkxRU5IeTJIbDAtR3QwQU1NRHVCcWZDd3RoTThQWW5XZ3YyOU1kS2FGUFpFZXl6Tl9NTXFvLTNLUFE?oc=5",
+     "date": "2026-12-28T01:19:41Z",
+     "source": "NewsBreak: Local News & Alerts",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
     {
      "title": "Obsidian survey finds 41% use AI with vaults, but satisfaction trails",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnlGbHoyQ2FiaXRaanVYWl9MT084X3E4bkZyV19YNm02YnVYSzViV1NYY2U3cVhNXy13X216elpnOF9NS05XQldNelRLamdTZXF5Y1dKYnhlQkt3RlVmNEw5blh6ZG01UzlIVkxSd21EUWgtcnFCa1VwTDFMT3liekZlVjVYN2RHeXhKLU8wdVFiZw?oc=5",
@@ -915,7 +924,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -930,7 +939,7 @@
      "url": null
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -1061,18 +1070,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "LM Studio relie Bionic 1.2.4 aux services Google",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHhyWXVsRzhLVXh2aFF4Q0ZLUE5uQnFOc3l4ajEyWVFlVUZHWDhlM3pJZVZJdE9yWFRMR3MwRHl5QUdnbXpkamdRVVdJS0ZrTVI5cUR1WGZxWUdoZEVtazNWck1UekZLdTFZNEttVlB4OVh4clN4Vm9ndEY5QlZIbTBJWU1XUQ?oc=5",
-     "date": "2026-12-03T23:04:54Z",
-     "source": "Brief IA",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1172,8 +1172,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191780,
-    "pushed": "2026-12-29T06:59:05Z",
+    "stars": 191781,
+    "pushed": "2026-12-29T07:31:21Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1305,8 +1305,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157573,
-    "pushed": "2026-12-29T06:14:53Z",
+    "stars": 157575,
+    "pushed": "2026-12-29T07:07:45Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1448,7 +1448,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72538,
+    "stars": 72539,
     "pushed": "2026-12-28T09:45:09Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1485,12 +1485,6 @@
      "summary": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du code depuis…",
      "reference": true,
      "ref_kind": "it",
-     "also": [
-      {
-       "source": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -1962,15 +1956,6 @@
      "new": false
     },
     {
-     "title": "Debian 14 prépare son gel pour le 15 mars 2027, tandis que Debian 16 s’appellera Gabby",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd01qNEgzbTFPSlJTd2sta1Z2cW8wcmVVOE4tWmV6STlQS0lBek91REIyLVFnb0dJOG9fOU5Ed0pGbWcwU01RUHBPYnlZQkMxYkZXdVNWZ1gtenZxYmxyWjEwZk1ETjFIS25SYzNSUW16Q0hSdXBCb2ZlXzlicDUwTW5iMkxCQQ?oc=5",
-     "date": "2026-12-17T07:10:16Z",
-     "source": "GoodTechInfo",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Debian 13 with GNOME runs on iPad Pro 2020 (A12Z) via tethered boot exploit",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5",
      "date": "2026-12-13T08:00:00Z",
@@ -1980,7 +1965,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -2063,7 +2048,7 @@
      "new": false
     }
    ],
-   "news_count": 31,
+   "news_count": 30,
    "links": [
     {
      "label": "Site officiel",
@@ -2105,7 +2090,7 @@
     {
      "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
-     "date": "2026-12-24T08:00:00Z",
+     "date": "2026-12-26T08:00:00Z",
      "source": "eSecurity Planet",
      "summary": "",
      "lang": "en",
@@ -2195,18 +2180,12 @@
      "new": false
     },
     {
-     "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
-     "url": "https://archlinux.org/news/gcc-libs-to-be-replaced-by-libgcc-libstdc-etc-by-next-gcc-release/",
-     "date": "2026-12-24T19:10:55Z",
-     "source": "archlinux.org",
-     "summary": "Check your pacman -Qi gcc-libs \"Required By\" section. If there are still AUR packages depending on them please point their maintainer to this news item. gcc-libs has been replaced by: libasan libatomic libgfortran…",
-     "official": true,
-     "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5"
-      }
-     ],
+     "title": "Arch Linux to Drop gcc-libs With the Next GCC Release",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5",
+     "date": "2026-12-24T19:31:13Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -2228,15 +2207,6 @@
      "new": false
     },
     {
-     "title": "Delays in onboarding",
-     "url": "https://archlinux.org/news/delays-in-onboarding/",
-     "date": "2026-12-08T15:42:33Z",
-     "source": "archlinux.org",
-     "summary": "Onboarding of new users to our GitLab has been slow over the past months, with many new accounts still stuck in the process. We are currently working on resolving this matter. The underlying problems are a tricky…",
-     "official": true,
-     "new": false
-    },
-    {
      "title": "Arch Linux Releases December 2026 ISO Powered by Linux Kernel 7.3.6",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazJZOVd0QTlKbERHMmJLcjNjR2JKTUt4OUtxMkVaN1R5dE0tVlBvd0F5NnRJOXpzVFFUVjN2N1hDTzNSbVNjNklvVjFrNGxaa0UtNUlsdkNaUUR2RXlyamwwUmQ3Z2w0S2dwM0Y3VTVwZUlGMzdyQjAtQ2hicXdkaThUdXJEakk2WTVOWGtwMEVKeU0?oc=5",
      "date": "2026-12-01T08:00:00Z",
@@ -2244,9 +2214,18 @@
      "summary": "",
      "lang": "en",
      "new": false
+    },
+    {
+     "title": "Installer Arch Linux avec archinstall et le maintenir à jour",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkRQaGdmdXlkTk55X1pLM3JnbXdiQ2k2WGFjZ01nM2htMmc5Zjdzd19ZRTZrd0MzZGl3bWtjOVlpellTTzFUajMweTdEX0J0bEtQTjdDX19HVVJjRk1nQ0tQWWdiMzJFYnVweDEtalp0Rk5hMklaWExvRGcyUWh3RTRnaDlaR2JPeHExcElqbHJfdFU?oc=5",
+     "date": "2026-12-01T08:00:00Z",
+     "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -2534,13 +2513,13 @@
      "new": false
     },
     {
-     "title": "Proxmox VE corrige cinq importantes failles de sécurité",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWRHMDM4Y3ZNOGt2Y3ZfcFZBNDVWdGNkdjZiTlRVeG40OTRZend6djRiVEUzMWNJa0g2TkRKSEpMUzdaSWRDR2prOVRmbk9fVUlVdGtOM1VOVGU2eG9ueUU0b2NuUjJ4RTVuT3d0eEphaDY5WEdBLXUxRGR1MGhNTXJIaWVSSjdNQzk0Y1lPOTRtMnlhcDh3clFIYllnS205azZOSy0ta05mYXBJVVpNUzlZYVlQbVNZNEQydVVR?oc=5",
+     "title": "Proxmox VE fixes five critical security vulnerabilities",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5",
      "date": "2026-12-23T09:20:16Z",
      "source": "KarloBag.eu",
      "summary": "",
-     "lang": "fr",
-     "new": false
+     "lang": "en",
+     "new": true
     },
     {
      "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
@@ -2611,14 +2590,14 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.proxmox.com/en/about/company-details/press-releases"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2655,15 +2634,6 @@
      "new": false
     },
     {
-     "title": "Red Hat élargit la migration des VM à Hyper-V",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
-     "date": "2026-12-15T09:37:31Z",
-     "source": "Le Monde Informatique",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
      "date": "2026-12-09T18:03:40Z",
@@ -2673,7 +2643,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -2962,8 +2932,18 @@
      "new": false
     }
    ],
-   "news": [],
-   "news_count": 0,
+   "news": [
+    {
+     "title": "Comparer AdGuard Home à Pi-hole v6, NextDNS et Unbound local",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa1pQNmJxNEtsUm5QYy1uM0d0SzhXREpDdWtNWXlmbGVSeHd6Y2VhUlZPaVBWd01TZjBFSkIwc1h0aVlpcVg5RXR3QS1VYldLaDFDNFBGLW1Ta0pMOENLRjBIa3FVUmZiVWRfRTludnBDU1VQTGIwM2pnTm54NHhjWHJiTUVnQQ?oc=5",
+     "date": "2026-12-26T07:43:19Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    }
+   ],
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -3008,7 +2988,7 @@
    "repo": "juanfont/headscale",
    "repo_meta": {
     "stars": 47507,
-    "pushed": "2026-12-29T07:06:25Z",
+    "pushed": "2026-12-29T07:30:11Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
    },
@@ -3101,7 +3081,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41943,
+    "stars": 41947,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3392,7 +3372,7 @@
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24639,
-    "pushed": "2026-12-29T04:04:02Z",
+    "pushed": "2026-12-29T07:26:03Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3497,7 +3477,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7985,
-    "pushed": "2026-12-28T23:25:04Z",
+    "pushed": "2026-12-29T07:37:09Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3525,21 +3505,6 @@
     }
    ],
    "news": [
-    {
-     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
-     "date": "2026-12-17T08:00:00Z",
-     "source": "TechRitual",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
-      }
-     ],
-     "new": false
-    },
     {
      "title": "Mullvad répond à la polémique des dons et défend la liberté d'expression et la vie privée",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5",
@@ -3645,18 +3610,8 @@
      "new": false
     }
    ],
-   "news": [
-    {
-     "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQODR3b0gzOTcxZkhDRWpWLUV6My1wcXA0RTc0Ujg4R3E4Skl5c3RhV1hQRklWN3JuRDVOTUhKbGZlNTctTjRBTWdnNzNGbGpCRzlyZFJjQWdwQldwX0tUQ1V5RTNaaUQwWGRVLWs1SS1BcmxDZlJpd2xQWFR3SmhIbF9ValNJSURWc3NSTGN3bXk1QUhET2xUalNIWURDN2JTY0gwcDVpMFVSSk5xTU82QXFMaWUwQWl5N2pLUXZNMmVXbHJQeExqcWJPMWVHczl2elVzQkt3Q3V6NkJIb2RsQlhJUmhweHRtb19lajVOMDIwYnZvdmNQWnpyN0kta1JDeTVuZUdEZkRwZUFiZlZweGdjWUNWUjQ?oc=5",
-     "date": "2026-12-28T01:06:26Z",
-     "source": "StreetInsider",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    }
-   ],
-   "news_count": 1,
+   "news": [],
+   "news_count": 0,
    "links": [
     {
      "label": "GitHub",
@@ -3856,8 +3811,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 95,
-  "new": 2,
+  "news": 92,
+  "new": 4,
   "releases_week": 5
  },
  "history": {
@@ -5050,6 +5005,7 @@
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMzd6U1YyVXppR3VNYnZRY2FRVlVKTjhsZHVyVTJKYkY5ejRneVJ1WkFlMWQ1S1Q0eGtUaFd0cGtOQnNJdFJMcWc3dmpvX3NLNHo4ZzZTZzhnczNURGNDdzRpeFN3VnJqNFlYdnlFbE1oTFBrVjlQWHpZRG1VaGU1N19DZ1RScXgwMUhpTHFTblZoclE?oc=5": "2026-12-28",
   "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQThIeDI3WUxjNHJlbzFrQk5oV1FJRGRJMXlsa1EyejZ3M0dpQlVQYlpWNEhzWmVsRWpLbWJpT0xxSmZkMk5Ha1lMaUFkeHA1UEFCNkpCS2tPYVRNQ2loU2s0cFdMbVBmU042bWVwMFVBQXpJR2RQU3JTUjZJYmI5clpjVTFfSWJWclhPVHJRSGVsd1BYMG5SX3ZJbUpCRXY2UFBjMnRmWU90cHR0d2g3emZQZGhaZkRfZU83Qmg2VnRtMXFINDVHMVRVTXBQbzZWVUR1T3E4Si1KMXFvbklaeGJLYW9Lc2Q3WTVFcWxiMG5iQUFXTjN6VHRpVlM0UmJZVmRzM2pYWGd1elhvdVZzQkZKUWJ1MkhwRnYyYTM2endkSU9lN25EMUNLM3l3cW5wdVNqZ2Qwa1BFWm5PYWc?oc=5": "2026-12-29",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kWFpVTmcwNGVFWTd0bTFpYXRILWtKSlNhcG9YbjJiMElaTkQ4dGxWM0Q5bFlBXzM4dnQ0cUdtODd6Z3lYZVUzVi1oa0tTQWQxZG8zSXJOV3NUNVc5Rk8tN1VRZ21IWmRyd1FqMk1wZUROc29JclhQV2V5MHY?oc=5": "2026-12-29",
-  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW1PN0FEY2NoclA2VEl6VGRmUE1ZanBib21kZHhEZFdnVXlzeE5qYVlubnlXd1phU3BJclYzS0gwenZPZ083WG1vUzNpNDhySWpPOTNUOHU0YndoaGZMOFN1cUo1LVBCTVRmLTh5SGxTTVZud1lSbkxuclZqR0lQU2NwY0QxbnZCd3ZKZUU5TTRfZnBNRkRhaE5MN2lDc1RQUE1NZXkxRU5IeTJIbDAtR3QwQU1NRHVCcWZDd3RoTThQWW5XZ3YyOU1kS2FGUFpFZXl6Tl9NTXFvLTNLUFE?oc=5": "2026-12-29"
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW1PN0FEY2NoclA2VEl6VGRmUE1ZanBib21kZHhEZFdnVXlzeE5qYVlubnlXd1phU3BJclYzS0gwenZPZ083WG1vUzNpNDhySWpPOTNUOHU0YndoaGZMOFN1cUo1LVBCTVRmLTh5SGxTTVZud1lSbkxuclZqR0lQU2NwY0QxbnZCd3ZKZUU5TTRfZnBNRkRhaE5MN2lDc1RQUE1NZXkxRU5IeTJIbDAtR3QwQU1NRHVCcWZDd3RoTThQWW5XZ3YyOU1kS2FGUFpFZXl6Tl9NTXFvLTNLUFE?oc=5": "2026-12-29",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5": "2026-12-29"
  }
 }
