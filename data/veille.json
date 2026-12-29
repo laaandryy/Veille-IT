@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:37:13Z",
+ "generated_at": "2026-12-29T00:07:12Z",
  "threats": {
   "posts": [
    {
@@ -49,26 +49,6 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/listing/de92dada92d7fd71",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Franklin Street",
-    "group": "atlas",
-    "date": "2026-12-28T21:20:35Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/atlas",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Alkeme Insurance Services",
-    "group": "atlas",
-    "date": "2026-12-28T21:19:57Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/atlas",
     "france": false,
     "source": "RansomLook"
    },
@@ -213,6 +193,28 @@
     "source": "RansomLook"
    },
    {
+    "title": "Franklin Street",
+    "group": "Atlas",
+    "date": "2026-12-28T19:43:06Z",
+    "country": "US",
+    "sector": "Professional Services",
+    "domain": "franklinst.com",
+    "url": "https://www.ransomware.live/id/RnJhbmtsaW4gU3RyZWV0QEF0bGFz",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Alkeme Insurance Services",
+    "group": "Atlas",
+    "date": "2026-12-28T19:42:46Z",
+    "country": "US",
+    "sector": "Financial Services",
+    "domain": "alkemeins.com",
+    "url": "https://www.ransomware.live/id/QWxrZW1lIEluc3VyYW5jZSBTZXJ2aWNlc0BBdGxhcw==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
     "title": "Mercer County Sheriff's Office",
     "group": "wasp",
     "date": "2026-12-28T17:04:48Z",
@@ -229,6 +231,16 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/listing/f3ee6b3cc5649882",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Washoe County",
+    "group": "wasp",
+    "date": "2026-12-28T17:04:27Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/listing/0a011b37f40bfd81",
     "france": false,
     "source": "RansomLook"
    },
@@ -294,21 +306,11 @@
     "url": "https://www.ransomware.live/id/UkVNQVNBQHBheWxvYWQ=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "CommonSpirit Health",
-    "group": "redwire",
-    "date": "2026-12-28T12:15:26Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/redwire",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 163,
+  "week_total": 162,
   "week_capped": true,
-  "sample": 163,
+  "sample": 162,
   "groups": [
    {
     "name": "wasp",
@@ -841,7 +843,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24418,
+    "stars": 24419,
     "pushed": "2026-12-28T23:21:26Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -969,7 +971,7 @@
    "category": "Outils",
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
-    "stars": 949,
+    "stars": 950,
     "pushed": "2026-12-24T20:37:28Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
@@ -1040,19 +1042,13 @@
      "new": false
     },
     {
-     "title": "LM Studio launches Bionic agentic AI app for iPhone and iPad",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMzd6U1YyVXppR3VNYnZRY2FRVlVKTjhsZHVyVTJKYkY5ejRneVJ1WkFlMWQ1S1Q0eGtUaFd0cGtOQnNJdFJMcWc3dmpvX3NLNHo4ZzZTZzhnczNURGNDdzRpeFN3VnJqNFlYdnlFbE1oTFBrVjlQWHpZRG1VaGU1N19DZ1RScXgwMUhpTHFTblZoclE?oc=5",
-     "date": "2026-12-23T04:16:19Z",
-     "source": "news.lavx.hu",
+     "title": "LM Studio Launches 'Bionic' for iOS, Letting Users Control Home-PC AI Agents Remotely from iPhone and iPad",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MazlPVnJlbVV0TGZsMWJQc2JRSjNQcG96VGVucHgwQjk2aUw0cWh4U3pvbmxBQU5MSDBrY2ttb1RUenI5amZyYUw2ei1rTUNSVnNSNWhjX1NlUE5rQkxTVE1Kc0RmS01iTWF2dFg1QXBRSTVMcHc?oc=5",
+     "date": "2026-12-23T00:35:00Z",
+     "source": "BigGo Finance",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "BigGo Finance",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MazlPVnJlbVV0TGZsMWJQc2JRSjNQcG96VGVucHgwQjk2aUw0cWh4U3pvbmxBQU5MSDBrY2ttb1RUenI5amZyYUw2ei1rTUNSVnNSNWhjX1NlUE5rQkxTVE1Kc0RmS01iTWF2dFg1QXBRSTVMcHc?oc=5"
-      }
-     ],
-     "new": true
+     "new": false
     }
    ],
    "news_count": 2,
@@ -1066,7 +1062,7 @@
      "url": "https://github.com/lmstudio-ai/lms"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1155,8 +1151,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191749,
-    "pushed": "2026-12-28T23:33:37Z",
+    "stars": 191752,
+    "pushed": "2026-12-28T23:39:47Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1191,7 +1187,7 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
-     "new": true
+     "new": false
     },
     {
      "title": "AI tool updates, Dec 25 PM: Ollama v0.40.26",
@@ -1237,21 +1233,29 @@
       {
        "source": "news.lavx.hu",
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlNIMG9RekZCUEhBdTRCWnd3c0RFVzRhWlMtbGl6ZTZIc0lUWVR2TUxndnRUOFA0UE85SGY1V0x4emVIQUphd2RZak1JRmYybC1xZkNiZy1HdzVNbndCdkU2Znk1RXVhOThrR3hSYzR4QWk5eTlnX0ZiV1Zya1hMVG9NbDcwelE2R1N4MTU2djMtZllyd3RSV0I5bjA1eFBJbDhKcnpxaDZkaDM5TVJ5RXJYblFWVDlBNUJSR1VfWQ?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5"
+      },
+      {
+       "source": "HackerNoon",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHdJUTNNQzkyQ3BhSVdKekJMQmF1bG5uTTE3c2NqLVpUdkk4M0hNQi1BTWhvM0dOMDlBWEdkdUpZVEg3QTFiZXFnQUZHY05nSVNnMmVhUVRDeTdVbUFmY2cxeFVKUEtRdS1UVERtcVpTN0JSQmJJbGdreDFHaWZTMnZrTW1MVzF1YWplOVk2YkRNZE1ZcjFmU3lTNEFacVczU3pxcWx3?oc=5"
       }
      ],
      "new": false
     },
     {
-     "title": "LLM local sur MacBook Pro : installer Ollama pas à pas",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5",
-     "date": "2026-12-07T08:00:00Z",
-     "source": "NeoTeo",
+     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "explainx.ai",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1262,7 +1266,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1281,7 +1285,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157572,
-    "pushed": "2026-12-28T23:37:26Z",
+    "pushed": "2026-12-28T23:55:32Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1460,7 +1464,7 @@
      "summary": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du code depuis…",
      "reference": true,
      "ref_kind": "it",
-     "new": true
+     "new": false
     },
     {
      "title": "Distrobox - Toutes les distros Linux dans votre terminal",
@@ -1520,7 +1524,7 @@
      "url": "https://github.com/moby/moby"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1644,7 +1648,7 @@
      "source": "9to5Linux",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "GeForce GPU Sharing Driver Gets a ‘Final’ No From the Linux Kernel, but a User-Space Version Already Boots Windows",
@@ -1731,7 +1735,7 @@
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1875,7 +1879,7 @@
      "summary": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger. Le post Vim : un simple fichier texte peut exécuter des commandes à…",
      "reference": true,
      "ref_kind": "it",
-     "new": true
+     "new": false
     },
     {
      "title": "Linux Remains the Top Choice for Self-Hosters, Debian Takes First Place",
@@ -1954,7 +1958,7 @@
      "url": "https://www.debian.org/News/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2030,7 +2034,7 @@
      "new": false
     }
    ],
-   "news_count": 30,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
@@ -2072,7 +2076,7 @@
     {
      "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
-     "date": "2026-12-24T08:00:00Z",
+     "date": "2026-12-26T08:00:00Z",
      "source": "eSecurity Planet",
      "summary": "",
      "lang": "en",
@@ -2159,7 +2163,7 @@
      "source": "Adafruit",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
@@ -2220,7 +2224,7 @@
      "url": "https://archlinux.org/news/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2308,6 +2312,15 @@
      "new": false
     },
     {
+     "title": "Kali Linux 2021.1 released with initial support for ARM Macs, several new tools",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa285WGp2eGNZRzFQNk1SUnR1T1hRc3NqbTcxcHhkb0NuMEpNbktaUUkwbU5qekNsV3E0ZU1ndUdEMVdkb1YzYWNSMmJnR2tpMjh5anlBYjdDN1hRc19tYWVWTllhLXlkVjFfbFFhZ0xiUFF6SF91R0pWUzBReGVjWlN5SnJKVG1HaW1NR3hxUmNMNThZaEpCT0R3cnpnR0xkNjJBV0tCdmVNREtueFRBb3QxTzdQMG1iMFpwZXZBb2o3WF9TMHR4VDdyaDkyNk4y?oc=5",
+     "date": "2026-12-20T09:27:56Z",
+     "source": "HT Tech",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Kali Linux 2026.1: BackTrack Mode & MetasploitMCP Update",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15RzZ0VDRHNUJvX0ZBMF9OTm5DYXhlakRFQkFZOWZBc1hwUVhpSEdRTkxMamhuaEZJUDExRVpRNnFNZHpIVG01aHhVdnVFOVJrT2pidDZZWkNpOUpVNEtxYWQ1ek5zbUo5N25sSHhqUnZaSFFCRUVN0gF3QVVfeXFMTXlHNnRUNEc1Qm9fRkEwX05ObkNheGVqREVCQVk5ZkFzWHBRWGlIR1FOTExqaG5oRklQMTFFWlE2cU1kekhUbTVoeFV2dUU5UmtPamJ0NllaQ2k5SlU0S3FhZDV6TnNtSjk3bmxIeGpSdlpIUUJFRU0?oc=5",
      "date": "2026-12-18T16:32:41Z",
@@ -2326,7 +2339,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -2378,7 +2391,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9607,
+    "stars": 9608,
     "pushed": "2026-12-25T06:30:10Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -2470,7 +2483,7 @@
        "url": "https://www.it-connect.fr/tuto-proxmox-backup-server/"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "Installer Navidrome v0.66 avec Docker sur NAS, Debian et Proxmox",
@@ -2580,7 +2593,7 @@
      "url": "https://www.proxmox.com/en/about/company-details/press-releases"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2632,7 +2645,7 @@
      "source": "Star-Gazette",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     }
    ],
    "news_count": 5,
@@ -2642,7 +2655,7 @@
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "confirmed",
@@ -2933,18 +2946,8 @@
      "new": false
     }
    ],
-   "news": [
-    {
-     "title": "Comparer AdGuard Home à Pi-hole v6, NextDNS et Unbound local",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa1pQNmJxNEtsUm5QYy1uM0d0SzhXREpDdWtNWXlmbGVSeHd6Y2VhUlZPaVBWd01TZjBFSkIwc1h0aVlpcVg5RXR3QS1VYldLaDFDNFBGLW1Ta0pMOENLRjBIa3FVUmZiVWRfRTludnBDU1VQTGIwM2pnTm54NHhjWHJiTUVnQQ?oc=5",
-     "date": "2026-12-26T07:43:19Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    }
-   ],
-   "news_count": 1,
+   "news": [],
+   "news_count": 0,
    "links": [
     {
      "label": "Site officiel",
@@ -3082,7 +3085,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41908,
+    "stars": 41909,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3122,6 +3125,10 @@
       {
        "source": "Korben",
        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wbG4zQlhQb1diNXUyLUpiaHFGNk9NWVJUMlNJem1Hb1hSWmdXNi1COGRWVVotVHhHWXlwZ3dKcHhKSmVHUmVPS2dMWDVyNFlQdkNyN3ZITTdhWWxPV1FtWW1FUVdkQQ?oc=5"
+      },
+      {
+       "source": "Korben",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01czQycVNCQ1k3c2s2UEZCRURHdzZqaGxtVGF2dDhpN09BbFRVU2tIMUU5N0dzaDBnTm1ibGtLdzFtYnhkWjJEMktSVV9UZUVEZ05kMlVVYXo0eTlkTE9FUUptdDlhVVBjODF4eEdxSjNad196eThTRDBzQQ?oc=5"
       }
      ],
      "new": false
@@ -3368,8 +3375,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24635,
-    "pushed": "2026-12-28T16:03:56Z",
+    "stars": 24634,
+    "pushed": "2026-12-29T00:03:53Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3390,7 +3397,7 @@
      "source": "PCMag UK",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "Brave launches its own search engine; Google will no longer be the default search engine",
@@ -3449,7 +3456,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3497,21 +3504,6 @@
    ],
    "news": [
     {
-     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
-     "date": "2026-12-17T08:00:00Z",
-     "source": "TechRitual",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Mullvad répond à la polémique des dons et défend la liberté d'expression et la vie privée",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5",
      "date": "2026-12-16T08:00:00Z",
@@ -3530,7 +3522,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3624,7 +3616,7 @@
      "source": "TMCnet",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     }
    ],
    "news_count": 1,
@@ -3634,7 +3626,7 @@
      "url": "https://github.com/donutbrowser/donutbrowser"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3821,8 +3813,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 95,
-  "new": 10,
+  "news": 94,
+  "new": 0,
   "releases_week": 6
  },
  "history": {
