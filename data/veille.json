@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:37:12Z",
+ "generated_at": "2026-12-29T21:07:13Z",
  "threats": {
   "posts": [
    {
@@ -64,13 +64,14 @@
    },
    {
     "title": "PLOMBIER.IN",
-    "group": "alduin",
-    "date": "2026-12-29T17:15:40Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/alduin",
-    "france": false,
-    "source": "RansomLook"
+    "group": "Alduin",
+    "date": "2026-12-29T16:50:17Z",
+    "country": "FR",
+    "sector": "Professional Services",
+    "domain": "PLOMBIER.IN",
+    "url": "https://www.ransomware.live/id/UExPTUJJRVIuSU5AQWxkdWlu",
+    "france": true,
+    "source": "ransomware.live"
    },
    {
     "title": "Montview Boulevard Presbyterian Church",
@@ -321,9 +322,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 152,
+  "week_total": 151,
   "week_capped": true,
-  "sample": 152,
+  "sample": 151,
   "groups": [
    {
     "name": "n0n",
@@ -360,6 +361,17 @@
   ],
   "france": [
    {
+    "title": "PLOMBIER.IN",
+    "group": "Alduin",
+    "date": "2026-12-29T16:50:17Z",
+    "country": "FR",
+    "sector": "Professional Services",
+    "domain": "PLOMBIER.IN",
+    "url": "https://www.ransomware.live/id/UExPTUJJRVIuSU5AQWxkdWlu",
+    "france": true,
+    "source": "ransomware.live"
+   },
+   {
     "title": "Company #435",
     "group": "N0n",
     "date": "2026-12-29T07:26:20Z",
@@ -384,11 +396,11 @@
   ],
   "france_sectors": [
    [
-    "Technology",
-    1
+    "Professional Services",
+    2
    ],
    [
-    "Professional Services",
+    "Technology",
     1
    ]
   ],
@@ -858,7 +870,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24439,
+    "stars": 24440,
     "pushed": "2026-12-29T20:21:41Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1196,7 +1208,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191858,
+    "stars": 191859,
     "pushed": "2026-12-29T19:11:25Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1330,7 +1342,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157583,
-    "pushed": "2026-12-29T20:34:29Z",
+    "pushed": "2026-12-29T21:04:41Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1783,7 +1795,7 @@
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGlNZGJsZzA1eEtINHdxdHBPWmlzSnNhcHRYN1hnOXIyRC1ZRGZHQUJlSzNzb1llcXhyRXh5dmNfa2Rka242R2tzUDdfVVpwT1RFNjZxVlRqNWxpRDR4ckVSTUgzZlhILVpNN1RTYlFtVGpGOUlFQzNvRGNwWUhXZ21PSEw4T2gySC10cURxeVl3STFUX1VN?oc=5"
       },
       {
-       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+       "source": "HKCERT",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTljcGt2ZGdkN3NNeG81dWpZSmtQQWk1YVFGUmpXY2hqcmNUSlBENkxiNnYtMTlXYnY2TVBHSHhubVUzVG05anpYUVd1MU15Vzl5VlFWcVBXUk9DWnFramY3cEFZVmE1S1k0SDlkOTRENTE2MEpqXzhfc21xMEdDNm1TdmlXdDJFLVFaNmg5enFvNzBDM3dhZl9B?oc=5"
       },
       {
@@ -2005,7 +2017,7 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -2102,7 +2114,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2157,6 +2169,12 @@
      "source": "alpinelinux.org",
      "summary": "Alpine 3.25.1 released",
      "official": true,
+     "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2I2Mlh1dEVmQ1B1aXZaY2pVU0FXU1M1b0xzSDAzZnhnMGk1VmEwR0plTDNPT0J5T1hxdUV5dldrUUs0TDNKcm9KbmpOSjZULVVfdUplY3VUdjhNQ0JOUDEyOEZXQ0NTbzhNUjAyWHFYM0sxRXNCTkFWWEI4VHhKSng3STdPUWNOMW9JaE5uUnJXUmdFN3NNeg?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2335,16 +2353,16 @@
        "url": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/"
       },
       {
-       "source": "IT-Connect",
-       "url": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/"
-      },
-      {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdncwRDBITXEweDFHYXFJTjhpclVmN2tIYk5sb0xHUkFCLVIxbXR0WEFKYjlzOE41YzQ3d0FvdXpmdnJJQ2gzREgxdTdBS3JLSVhVNndQWmRZbEFQMVdvOGZET29TVHR0bm9pazFHaVNCUnJndTNoYzlSMGxUSmF0M0hKcklqUGtTaW1Xc19NU0Z4enFwLXc?oc=5"
       },
       {
        "source": "KarloBag.eu",
        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNWFKWDV3QnphYzRCcUhXY1hfRjRhNTBWaExpSk0tWmU0aGhfNzNBaklXZm82dFZnS0gyVGxVVWhtYnFDMnVrcDhZcVJpSnB1NlN3ZU1yWlBRakxqSG1GcnZRbVJXMnFfVjNUNDZqLWlMc04zUFM3RGF4bVBoMWwzejFFSFVMdjlYWk5XUURmOU4zdzFYRDNtalhMRVNJeEgwSzh6SkdOUFlxUklRb2RWaDBDVEROcGctRnlkaVln?oc=5"
+      },
+      {
+       "source": "IT-Connect",
+       "url": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/"
       },
       {
        "source": "LinkedIn",
@@ -3128,7 +3146,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42000,
+    "stars": 42002,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3223,7 +3241,7 @@
      "new": false
     }
    ],
-   "news_count": 20,
+   "news_count": 21,
    "links": [
     {
      "label": "Site officiel",
@@ -3458,13 +3476,17 @@
      "new": false
     },
     {
-     "title": "Brave Browser launches its own search engine, can it compete with Google?",
-     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQThIeDI3WUxjNHJlbzFrQk5oV1FJRGRJMXlsa1EyejZ3M0dpQlVQYlpWNEhzWmVsRWpLbWJpT0xxSmZkMk5Ha1lMaUFkeHA1UEFCNkpCS2tPYVRNQ2loU2s0cFdMbVBmU042bWVwMFVBQXpJR2RQU3JTUjZJYmI5clpjVTFfSWJWclhPVHJRSGVsd1BYMG5SX3ZJbUpCRXY2UFBjMnRmWU90cHR0d2g3emZQZGhaZkRfZU83Qmg2VnRtMXFINDVHMVRVTXBQbzZWVUR1T3E4Si1KMXFvbklaeGJLYW9Lc2Q3WTVFcWxiMG5iQUFXTjN6VHRpVlM0UmJZVmRzM2pYWGd1elhvdVZzQkZKUWJ1MkhwRnYyYTM2endkSU9lN25EMUNLM3l3cW5wdVNqZ2Qwa1BFWm5PYWc?oc=5",
-     "date": "2026-12-22T20:44:56Z",
+     "title": "Millions of users are shifting from Chrome to Brave browser to protect their privacy",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNLUZKN1RjTy00cmRIbExHWUFSS2R3M3h5VE9CSFQ5eHdtcGpBaXoxcEkwMGJPaVNfc1NidVc5OG9nUEhrZjhZbWlHYzRMTGlzQ3RUa1I1dllnTk5NN2pMYnlQeUpGVHVNUEVUYlF1eDM2aEsxWDV3Mmc1TGNlWWRDRGVuQTF0djJPLTI1eGZsM0xBUVVMZkZhQ2FCcjRKTU5LenN2eXplR0RGdTQ2eGxsWkxYaFFqSHVPZUZXcDY0S1U1THpHNUxhOS16SHhGT0VfeDlnWU5LU01wZWZSVDI4T19Za0lja0tyelRhbmVXZU5sY3JHVmJYWnFGQmNlZ1VaekJ0MW5XQUpnOS12MXBkUC1wUmhWWjhENHdHMFZCSkJNVFNoSjVWSERBRmV4d3VZNE1RekhyYzF1MTNlUkE?oc=5",
+     "date": "2026-12-23T05:46:38Z",
      "source": "TechPana",
      "summary": "",
      "lang": "en",
      "also": [
+      {
+       "source": "TechPana",
+       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQThIeDI3WUxjNHJlbzFrQk5oV1FJRGRJMXlsa1EyejZ3M0dpQlVQYlpWNEhzWmVsRWpLbWJpT0xxSmZkMk5Ha1lMaUFkeHA1UEFCNkpCS2tPYVRNQ2loU2s0cFdMbVBmU042bWVwMFVBQXpJR2RQU3JTUjZJYmI5clpjVTFfSWJWclhPVHJRSGVsd1BYMG5SX3ZJbUpCRXY2UFBjMnRmWU90cHR0d2g3emZQZGhaZkRfZU83Qmg2VnRtMXFINDVHMVRVTXBQbzZWVUR1T3E4Si1KMXFvbklaeGJLYW9Lc2Q3WTVFcWxiMG5iQUFXTjN6VHRpVlM0UmJZVmRzM2pYWGd1elhvdVZzQkZKUWJ1MkhwRnYyYTM2endkSU9lN25EMUNLM3l3cW5wdVNqZ2Qwa1BFWm5PYWc?oc=5"
+      },
       {
        "source": "TechPana",
        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQT09oSzFkSUxrRF9DT25QSkoydTZkbHFYVWZpaW5GVlRJVVZQUlBscG9fUm1GSUE2bWhaeXBoYTNPWlRDaHlKQU9mT1ZNYVZFYmhxZDgxSjcwN2NSQno1dV91eDRNSWktdzZpQV9BOVgyUDljdWFxTk56eU5WaG4yR0RNdjIxbWdNTV9vQXhpQUV3OFVqN09aa3JSTi1xbTVHNW1iSF96ejl1NHgtckZxSVpKNldueXMxMjBOTFpOZ0c3V1hFdDY1Tzg2UUdCVGJLQWZERFVsd1ZpeDJNcGNZUGlUenhIalFvTks5aGVmMkxsbVF0UmNoWHo2cXVvMjBoWm52SmFvWWE3V0dpX3dKbXo1REd5TXVkWHNSZ0lOb3o4b0RtdDlwUFdPbi1CQ2c5SmlYeUxIX1BZM0pacnc?oc=5"
@@ -3644,7 +3666,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5169,
+    "stars": 5170,
     "pushed": "2026-12-28T17:33:56Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3796,7 +3818,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
