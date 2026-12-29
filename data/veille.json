@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:37:14Z",
+ "generated_at": "2026-12-29T20:07:12Z",
  "threats": {
   "posts": [
    {
@@ -101,6 +101,17 @@
     "url": "https://www.ransomlook.io/group/booba%20team",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Pinewood Inc",
+    "group": "Booba Project",
+    "date": "2026-12-29T15:51:13Z",
+    "country": "US",
+    "sector": "Other",
+    "domain": "www.pinewoodinc.com",
+    "url": "https://www.ransomware.live/id/UGluZXdvb2QgSW5jQEJvb2JhIFByb2plY3Q=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Dalian BJB Infotech Co",
@@ -310,17 +321,6 @@
     "url": "https://www.ransomware.live/id/VFNNQ0B0aGVnZW50bGVtZW4=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "First Presbyterian Church",
-    "group": "qilin",
-    "date": "2026-12-29T13:05:58Z",
-    "country": "US",
-    "sector": "Other",
-    "domain": "www.firstpreschurch.com",
-    "url": "https://www.ransomware.live/id/Rmlyc3QgUHJlc2J5dGVyaWFuIENodXJjaEBxaWxpbg==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 152,
@@ -356,8 +356,8 @@
     "count": 6
    },
    {
-    "name": "rhysida",
-    "count": 5
+    "name": "booba project",
+    "count": 6
    }
   ],
   "france": [
@@ -860,7 +860,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24438,
+    "stars": 24439,
     "pushed": "2026-12-29T19:21:05Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -889,15 +889,6 @@
     }
    ],
    "news": [
-    {
-     "title": "Pairing Obsidian with Claude has done more to fix my notes than months of tinkering",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW1PN0FEY2NoclA2VEl6VGRmUE1ZanBib21kZHhEZFdnVXlzeE5qYVlubnlXd1phU3BJclYzS0gwenZPZ083WG1vUzNpNDhySWpPOTNUOHU0YndoaGZMOFN1cUo1LVBCTVRmLTh5SGxTTVZud1lSbkxuclZqR0lQU2NwY0QxbnZCd3ZKZUU5TTRfZnBNRkRhaE5MN2lDc1RQUE1NZXkxRU5IeTJIbDAtR3QwQU1NRHVCcWZDd3RoTThQWW5XZ3YyOU1kS2FGUFpFZXl6Tl9NTXFvLTNLUFE?oc=5",
-     "date": "2026-12-28T01:19:41Z",
-     "source": "NewsBreak: Local News & Alerts",
-     "summary": "",
-     "lang": "en",
-     "new": true
-    },
     {
      "title": "Obsidian survey finds 41% use AI with vaults, but satisfaction trails",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnlGbHoyQ2FiaXRaanVYWl9MT084X3E4bkZyV19YNm02YnVYSzViV1NYY2U3cVhNXy13X216elpnOF9NS05XQldNelRLamdTZXF5Y1dKYnhlQkt3RlVmNEw5blh6ZG01UzlIVkxSd21EUWgtcnFCa1VwTDFMT3liekZlVjVYN2RHeXhKLU8wdVFiZw?oc=5",
@@ -935,7 +926,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -950,7 +941,7 @@
      "url": null
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1198,7 +1189,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191855,
+    "stars": 191856,
     "pushed": "2026-12-29T19:11:25Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1270,15 +1261,6 @@
      "new": false
     },
     {
-     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
-     "date": "2026-12-10T08:00:00Z",
-     "source": "news.lavx.hu",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
      "date": "2026-12-10T08:00:00Z",
@@ -1300,9 +1282,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "explainx.ai",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1331,8 +1322,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157582,
-    "pushed": "2026-12-29T19:35:56Z",
+    "stars": 157583,
+    "pushed": "2026-12-29T20:04:59Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1703,6 +1694,10 @@
      "lang": "fr",
      "also": [
       {
+       "source": "MLQ.ai",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcVRkRFZtSkJXNE43N0d6ZjY0MlFQS0M5eWQ5M0U0NXpObEVFUUNZVHlmbExQa0dJS3RZNDZsVWVyZlFkMFZTSXdfTktOTFBpVmxJX24zNmNjQ1FMYUJFcW9PUmd3ZWQ1emdtemVjNXZoeEZNcjAzaEtVRXhabHI5QTNjN0JyV3VnWVc3MVllLUw2eHl0TWc?oc=5"
+      },
+      {
        "source": "Cisco Blogs",
        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qUjZ2a2FNclpuTVNveU5IaWNYTERDbjV3UzdnOWxQcnBwRS1tTkhZa0Q2TXptX05sSU5OamFOSnlNMTN4UEFUSnpQUVg1dzR0VUxDNTFCUFdWcy1BX3h0Mk5RSVNQM0ZpdFRmTms5aDk?oc=5"
       },
@@ -1781,7 +1776,7 @@
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGlNZGJsZzA1eEtINHdxdHBPWmlzSnNhcHRYN1hnOXIyRC1ZRGZHQUJlSzNzb1llcXhyRXh5dmNfa2Rka242R2tzUDdfVVpwT1RFNjZxVlRqNWxpRDR4ckVSTUgzZlhILVpNN1RTYlFtVGpGOUlFQzNvRGNwWUhXZ21PSEw4T2gySC10cURxeVl3STFUX1VN?oc=5"
       },
       {
-       "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+       "source": "HKCERT",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbTljcGt2ZGdkN3NNeG81dWpZSmtQQWk1YVFGUmpXY2hqcmNUSlBENkxiNnYtMTlXYnY2TVBHSHhubVUzVG05anpYUVd1MU15Vzl5VlFWcVBXUk9DWnFramY3cEFZVmE1S1k0SDlkOTRENTE2MEpqXzhfc21xMEdDNm1TdmlXdDJFLVFaNmg5enFvNzBDM3dhZl9B?oc=5"
       },
       {
@@ -1800,7 +1795,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 29,
    "links": [
     {
      "label": "Site officiel",
@@ -2100,7 +2095,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2353,10 +2348,6 @@
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObTlKWU1aRHBiNWVpcG1FSHE1MllORHF5TDA0SFJWQVEwZ3ZUZllJQTR0cGpBT19jaUZjLThJeTVJems0SjAtNkhXYkhsbHJTUk0wM2l6WjZCMWxadDF6Rzgya3ZuUGRwX3JYY0pBVFRveVczSUlvV1c0RzVOSnRrM21GZw?oc=5"
       },
       {
-       "source": "eSecurity Planet",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTGZIV25TaXdYWWhBMWVCdUpNZ0FydEw5a2QyVnhhVU9LLS1oNVBoMlM5Z0VGS1cyd0JfeEV3YzQycXctSURZYkI1TW5qS0VwT2JzWkgzQVFaZlBMVFVTUWdRZmlZaExvM0E4b0UzVlFnRk01bUt6OUFPWHA3WHo2cDl3?oc=5"
-      },
-      {
        "source": "KarloBag.eu",
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeThPSXhDREJwZzM4Nl9XamRSZFRDWmNRSHl1VmxNUlRMWHhMRktBS2ZCamRlV0NKUV9EYVpyNjdZYktTM3F2TTJaS1dnOXRORmRkT0w0c1BDUmtQRzNvck5NV1hVMHAyX0hRazVwUkVkeURpSXFWbENGa2pkblk3YTd6MmhUUkY5TmtXSTdZek9kQ1FiaVQtZHhLX29IQ0EtSW5rek9oSEtySU8zd0xpWnI5ajhyOHpuSUJFSHpOWQ?oc=5"
       },
@@ -2573,6 +2564,10 @@
      "summary": "",
      "lang": "fr",
      "also": [
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdU14eUptR3FOSzRDaXR3ZW9oOFlCRFpkcGhkRXRaOHhpTGo4Z0FSZDdLX0Y5NWY5OVdxT3pVT0ZQSHptWVNBNTFXaGtSZFpOTGJKeHNSdE1XREFzcmxOUEh2dXBBQmdrdTl0Nm1SMnVVcUplUTZwRjRpcl8wcnhXRVpDN1VDeTkzTk5OTw?oc=5"
+      },
       {
        "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1FWTXBydFdrTk9KeHctUUVfQUxQQzhSUDlMeTh3V1pxdUVlaVlCSVljSGtDQ2xoTy1tb3JQYkhUZWhBUFhDZnBnRjhOR3FXSzRDV0pQYml6d25uRnd0cE0xUnBsMUJQX25KRWo0bW1remVkOGs3X0gwVEJ5dmV2SDdSbE4?oc=5"
@@ -3158,7 +3153,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41999,
+    "stars": 42000,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3487,16 +3482,16 @@
      "new": false
     },
     {
-     "title": "Brave Browser launches its own search engine, can it compete with Google?",
-     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQThIeDI3WUxjNHJlbzFrQk5oV1FJRGRJMXlsa1EyejZ3M0dpQlVQYlpWNEhzWmVsRWpLbWJpT0xxSmZkMk5Ha1lMaUFkeHA1UEFCNkpCS2tPYVRNQ2loU2s0cFdMbVBmU042bWVwMFVBQXpJR2RQU3JTUjZJYmI5clpjVTFfSWJWclhPVHJRSGVsd1BYMG5SX3ZJbUpCRXY2UFBjMnRmWU90cHR0d2g3emZQZGhaZkRfZU83Qmg2VnRtMXFINDVHMVRVTXBQbzZWVUR1T3E4Si1KMXFvbklaeGJLYW9Lc2Q3WTVFcWxiMG5iQUFXTjN6VHRpVlM0UmJZVmRzM2pYWGd1elhvdVZzQkZKUWJ1MkhwRnYyYTM2endkSU9lN25EMUNLM3l3cW5wdVNqZ2Qwa1BFWm5PYWc?oc=5",
-     "date": "2026-12-22T20:44:56Z",
+     "title": "Millions of users are shifting from Chrome to Brave browser to protect their privacy",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNLUZKN1RjTy00cmRIbExHWUFSS2R3M3h5VE9CSFQ5eHdtcGpBaXoxcEkwMGJPaVNfc1NidVc5OG9nUEhrZjhZbWlHYzRMTGlzQ3RUa1I1dllnTk5NN2pMYnlQeUpGVHVNUEVUYlF1eDM2aEsxWDV3Mmc1TGNlWWRDRGVuQTF0djJPLTI1eGZsM0xBUVVMZkZhQ2FCcjRKTU5LenN2eXplR0RGdTQ2eGxsWkxYaFFqSHVPZUZXcDY0S1U1THpHNUxhOS16SHhGT0VfeDlnWU5LU01wZWZSVDI4T19Za0lja0tyelRhbmVXZU5sY3JHVmJYWnFGQmNlZ1VaekJ0MW5XQUpnOS12MXBkUC1wUmhWWjhENHdHMFZCSkJNVFNoSjVWSERBRmV4d3VZNE1RekhyYzF1MTNlUkE?oc=5",
+     "date": "2026-12-23T05:46:38Z",
      "source": "TechPana",
      "summary": "",
      "lang": "en",
      "also": [
       {
        "source": "TechPana",
-       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQT09oSzFkSUxrRF9DT25QSkoydTZkbHFYVWZpaW5GVlRJVVZQUlBscG9fUm1GSUE2bWhaeXBoYTNPWlRDaHlKQU9mT1ZNYVZFYmhxZDgxSjcwN2NSQno1dV91eDRNSWktdzZpQV9BOVgyUDljdWFxTk56eU5WaG4yR0RNdjIxbWdNTV9vQXhpQUV3OFVqN09aa3JSTi1xbTVHNW1iSF96ejl1NHgtckZxSVpKNldueXMxMjBOTFpOZ0c3V1hFdDY1Tzg2UUdCVGJLQWZERFVsd1ZpeDJNcGNZUGlUenhIalFvTks5aGVmMkxsbVF0UmNoWHo2cXVvMjBoWm52SmFvWWE3V0dpX3dKbXo1REd5TXVkWHNSZ0lOb3o4b0RtdDlwUFdPbi1CQ2c5SmlYeUxIX1BZM0pacnc?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQThIeDI3WUxjNHJlbzFrQk5oV1FJRGRJMXlsa1EyejZ3M0dpQlVQYlpWNEhzWmVsRWpLbWJpT0xxSmZkMk5Ha1lMaUFkeHA1UEFCNkpCS2tPYVRNQ2loU2s0cFdMbVBmU042bWVwMFVBQXpJR2RQU3JTUjZJYmI5clpjVTFfSWJWclhPVHJRSGVsd1BYMG5SX3ZJbUpCRXY2UFBjMnRmWU90cHR0d2g3emZQZGhaZkRfZU83Qmg2VnRtMXFINDVHMVRVTXBQbzZWVUR1T3E4Si1KMXFvbklaeGJLYW9Lc2Q3WTVFcWxiMG5iQUFXTjN6VHRpVlM0UmJZVmRzM2pYWGd1elhvdVZzQkZKUWJ1MkhwRnYyYTM2endkSU9lN25EMUNLM3l3cW5wdVNqZ2Qwa1BFWm5PYWc?oc=5"
       }
      ],
      "new": true
@@ -3597,21 +3592,6 @@
    ],
    "news": [
     {
-     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
-     "date": "2026-12-17T08:00:00Z",
-     "source": "TechRitual",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Mullvad répond à la polémique des dons et défend la liberté d'expression et la vie privée",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5",
      "date": "2026-12-16T08:00:00Z",
@@ -3630,7 +3610,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3784,6 +3764,15 @@
      "new": false
     },
     {
+     "title": "Steam Deck : les ventes se seraient effondrées de 76 % en 2026",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xLVh6bHVDeWxEcHhpWjVURGUtcllrWjEzS0NDUjlNQUY1WVQyb3VpZ3lzUXdsbzBKT3VJckppVnhJNmlzOURMeS1SZkY2cHNFbnR4VTlYeUVDeUpONjc4QmlpTlAzbm9LMDF4dnZn?oc=5",
+     "date": "2026-12-26T15:31:44Z",
+     "source": "4WeAreGamers",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Une mise à jour du Steam Deck corrige une limitation frustrante du mode hors ligne qui remontait à 2022",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOVRGVEpQdlY4d0Z6R3lEUm1aRWtaSmczYTcwb201WUtubU5SQkJQRUdhN29zS0VxbVlrMmdlT2txTTVlV2kyR1FwOEdseXZpMWtZczhnc0xqbkNYZWUzMEVvRkZJbU01elhPazJxY3VHdFdmLVVtX1NfaTNuN0VnYXhnTVMzVG5qT2FZY2tTRjR3anM0aE1vT2h3aTNVMllUaWs4TXljaFpPdHJEcE1wd0VYTmhnS0pubGxNNnNSbmREUUJnOU1FT0x3X3dJTGRnSnIwSmhxVEwxOGltWFZSUE9B?oc=5",
      "date": "2026-12-17T08:00:00Z",
@@ -3816,15 +3805,6 @@
      "new": false
     },
     {
-     "title": "Steam gamers issued warning over major exploit that can leave your PC vulnerable",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckgwSnJsOUowREY4bnNJUFFfRDNmMXlJQ0xqeml0OFNiZWVUSVJSTm1pNjVrNVVXaWdMeEZRc1VyaEtaREZYWngxVHZ1ZzZzNVVIemFDVUtTcEpXQW1HeXlsNmtxMmVvTllKdklzZ3FmcTl4VlFLZ1otS1NMWnliSHpfaXZRaFJ3UGZhWjA5RG5KdXU3Umc?oc=5",
-     "date": "2026-12-06T08:00:00Z",
-     "source": "GAMINGbible",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "SteamOS 0.5 : la plus grosse mise à jour à ce jour pour le Steam Frame!",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQmhwdmhHajMybGdTLVNSNGE3OC1nNFdnZGNWTmwyTzV3VDQteXVTdUdyMnBtWENDOFhzcnVDZnozM1Z6Mml0R2gyS0tmd2FHWGxhUkhwQ2JfQkN5eXF5N2tVeEIyMVMxcjdCVFpXQi1DaGlicGdSQUtWUHBxR2VrLUE0UklPcWdUcWZFeS1Lb05BWEN0WGhnaHFEcmRNdjYtUzY5ZnV3?oc=5",
      "date": "2026-12-03T09:43:22Z",
@@ -3840,7 +3820,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -3881,7 +3861,7 @@
    "repo": "apache/guacamole-server",
    "repo_meta": {
     "stars": 4095,
-    "pushed": "2026-12-29T19:23:16Z",
+    "pushed": "2026-12-29T20:00:08Z",
     "url": "https://github.com/apache/guacamole-server",
     "description": "The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support."
    },
@@ -3937,8 +3917,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 99,
-  "new": 13,
+  "news": 97,
+  "new": 12,
   "releases_week": 4
  },
  "history": {
@@ -5146,6 +5126,7 @@
   "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/": "2026-12-29",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3N4VGhoWndqc0ptcVRRVXAzNVVWeEE3dmVYbFlFUzQ1VlNIX2JSSmtSMXYzbU1xdUd4QjVfcmhqOGRRYkVNSFRXQnFNQUJVOFBjUHRMd19TMGpWcFJhaXJET29FazlXMmlYMDdNckNDVzl5S2hzSFhLdkdQT3otS1UtSWRveGliQnZaVkhfMlJ1enpyNm5McThlVXFUdw?oc=5": "2026-12-29",
   "https://github.com/brave/brave-browser/releases/tag/v1.104.36": "2026-12-29",
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDM0QzQ5bHhmOXE1NFVwc1lUM0dnaGVqUDBYYVVXVHpwUk1mT2hnYUQtaDl6cTFWdXpJOVF4c0dXaVZqc2N1bnJRdmRMWk5fMTBvVWJQX2Z4cEhwSUQ3S2tNcEhQa2RTcWNkODdVNFhPd1pLbHRBd250NlRUV3dsUTlIQUtCbG9ROTN0SnJzdDRncnJ5d2xj?oc=5": "2026-12-29"
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDM0QzQ5bHhmOXE1NFVwc1lUM0dnaGVqUDBYYVVXVHpwUk1mT2hnYUQtaDl6cTFWdXpJOVF4c0dXaVZqc2N1bnJRdmRMWk5fMTBvVWJQX2Z4cEhwSUQ3S2tNcEhQa2RTcWNkODdVNFhPd1pLbHRBd250NlRUV3dsUTlIQUtCbG9ROTN0SnJzdDRncnJ5d2xj?oc=5": "2026-12-29",
+  "https://news.google.com/rss/articles/CBMivgJBVV95cUxNLUZKN1RjTy00cmRIbExHWUFSS2R3M3h5VE9CSFQ5eHdtcGpBaXoxcEkwMGJPaVNfc1NidVc5OG9nUEhrZjhZbWlHYzRMTGlzQ3RUa1I1dllnTk5NN2pMYnlQeUpGVHVNUEVUYlF1eDM2aEsxWDV3Mmc1TGNlWWRDRGVuQTF0djJPLTI1eGZsM0xBUVVMZkZhQ2FCcjRKTU5LenN2eXplR0RGdTQ2eGxsWkxYaFFqSHVPZUZXcDY0S1U1THpHNUxhOS16SHhGT0VfeDlnWU5LU01wZWZSVDI4T19Za0lja0tyelRhbmVXZU5sY3JHVmJYWnFGQmNlZ1VaekJ0MW5XQUpnOS12MXBkUC1wUmhWWjhENHdHMFZCSkJNVFNoSjVWSERBRmV4d3VZNE1RekhyYzF1MTNlUkE?oc=5": "2026-12-29"
  }
 }
