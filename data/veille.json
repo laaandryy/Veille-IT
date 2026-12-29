@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:37:16Z",
+ "generated_at": "2026-12-29T19:07:15Z",
  "threats": {
   "posts": [
    {
@@ -411,6 +411,15 @@
   ],
   "news": [
    {
+    "title": "Gemini : du code de Google dérobé lors d’une cyberattaque",
+    "url": "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/",
+    "date": "2026-12-29T18:39:22Z",
+    "source": "Zataz",
+    "summary": "Google révèle une cyberattaque ayant permis le vol de code de 2 modèles Gemini depuis un environnement tests. Cet article Gemini : du code de Google dérobé lors d’une cyberattaque est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "France Alumni victime d’un vol de données personnelles",
     "url": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
     "date": "2026-12-29T18:29:52Z",
@@ -533,15 +542,6 @@
     "date": "2026-12-29T10:23:17Z",
     "source": "Zataz",
     "summary": "Cadastre piraté : un internaute revendique la vente de 81 millions de lignes cadastrales et de 524 902 comptes. Cet article Cadastre piraté : 81 millions de lignes de données en vente est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Onefield : des données financières et accords confidentiels volés après une cyberattaque",
-    "url": "https://www.cyberattaque.org/onefield-des-donnees-financieres-et-accords-confidentiels-voles-apres-une-cyberattaque/",
-    "date": "2026-12-29T09:40:00Z",
-    "source": "Cyberattaque.org",
-    "summary": "Spécialisé dans le déploiement d’infrastructures de télécommunications, l’installation de compteurs intelligents et de bornes de recharge pour véhicules... L’article Onefield : des données financières et accords…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -871,7 +871,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24436,
+    "stars": 24438,
     "pushed": "2026-12-29T18:24:25Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1070,6 +1070,15 @@
    "releases": [],
    "news": [
     {
+     "title": "LM Studio guide to running AI locally on Windows, Mac and Linux",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDM0QzQ5bHhmOXE1NFVwc1lUM0dnaGVqUDBYYVVXVHpwUk1mT2hnYUQtaDl6cTFWdXpJOVF4c0dXaVZqc2N1bnJRdmRMWk5fMTBvVWJQX2Z4cEhwSUQ3S2tNcEhQa2RTcWNkODdVNFhPd1pLbHRBd250NlRUV3dsUTlIQUtCbG9ROTN0SnJzdDRncnJ5d2xj?oc=5",
+     "date": "2026-12-29T17:11:57Z",
+     "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "LM Studio Bionic Folder Limits: Shell Access Can Reach Beyond Your Project",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbURhdmtjckwyM0hzVHhHOVpkWEJndWV1bmRtZnNfOHk3dXlKME9HQmpueG9JdDliejZsc0ZzS1B1dEN0eWp4eVl5VGZRNG0xTklqOHU0TU0yYVZ2dW5abERLVXBHeDNiZnVQTzVuTUs1Z05NNEdzelh1aXN1MHlFcEkzQ3lIWmFTTGl5bFVaaURGeUlmWUdTTG5kYVNzeDdvTHB2ZmtmeTJyczZucE10ckZLUnB6RE5Y?oc=5",
      "date": "2026-12-26T21:21:43Z",
@@ -1094,7 +1103,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -1105,7 +1114,7 @@
      "url": "https://github.com/lmstudio-ai/lms"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -1194,7 +1203,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191851,
+    "stars": 191850,
     "pushed": "2026-12-29T07:52:35Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1266,15 +1275,6 @@
      "new": false
     },
     {
-     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
-     "date": "2026-12-10T08:00:00Z",
-     "source": "news.lavx.hu",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
      "date": "2026-12-10T08:00:00Z",
@@ -1296,9 +1296,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "explainx.ai",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -1327,8 +1336,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157580,
-    "pushed": "2026-12-29T18:23:36Z",
+    "stars": 157581,
+    "pushed": "2026-12-29T19:00:43Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1743,6 +1752,12 @@
      "summary": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer. Le post Noyau Linux : 548 CVE publiées en une journée, dont une faille…",
      "reference": true,
      "ref_kind": "it",
+     "also": [
+      {
+       "source": "Security Boulevard",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV1g0SzJQVjgxVWQ5ZWc2NmgwZkVZRXdmS0JrUTN1MHJqTmxwcWVscnAzOFNFWVY1NU41ZUQwRjVITjk1LTBoc0ZpdDlDSjYxQU01VG5Ud0ZkU0ZyRVFReUU4ZHBDS2hxQlAzbExHNTUwNG5RdmVITVA1Y2VqQWh5eGVGb3B6Z1ZBNV9oT0JFX0U2ekFUOTJQLXR0aVc4Sm1UVW5RYXhIMUVOSmJscW1XSFAwMlR1N0N3YjlqeU5iQUFJQkZwTTNZ?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -1955,6 +1970,10 @@
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUcxZXJuVkFreTZ4TzhOV0ZWTVI0VmVaSzlaUXNUeUVHY2dEaFc0Ny1pdGNueTU5bkNabFUyc210dXZqNTM1N3FRZ3J3ZUtuMkUyY1RjMlItQ2hSZ3ZZTkdxT0hKbFVnQXI1R0ZCVXVKNm1JTEc4bkJVTUc0Yl94R3V3TnhpWlV3bjRKVUxnbWV1aUJWNUwzVFQtbG53UQ?oc=5"
       },
       {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX2tLVzhJQURzZUFKZ3RNYzNYbDUxdGF6a2ZKOEZVWEI3TGNaeHhZUmpQMGNiOTVwbFJ3dDhCVFJMSEwwUHlJOF8zWFVNbm5EalZBMW1XZldIemZnOG1iTm1DSlExMElCSEpSSmp4LTlMU0pvWE5mT3REcmNqWDRmNWtacEVXYW9ob25rWQ?oc=5"
+      },
+      {
        "source": "9to5Linux",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
       }
@@ -1989,7 +2008,7 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -2086,7 +2105,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -2561,23 +2580,19 @@
      "also": [
       {
        "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdU14eUptR3FOSzRDaXR3ZW9oOFlCRFpkcGhkRXRaOHhpTGo4Z0FSZDdLX0Y5NWY5OVdxT3pVT0ZQSHptWVNBNTFXaGtSZFpOTGJKeHNSdE1XREFzcmxOUEh2dXBBQmdrdTl0Nm1SMnVVcUplUTZwRjRpcl8wcnhXRVpDN1VDeTkzTk5OTw?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1FWTXBydFdrTk9KeHctUUVfQUxQQzhSUDlMeTh3V1pxdUVlaVlCSVljSGtDQ2xoTy1tb3JQYkhUZWhBUFhDZnBnRjhOR3FXSzRDV0pQYml6d25uRnd0cE0xUnBsMUJQX25KRWo0bW1remVkOGs3X0gwVEJ5dmV2SDdSbE4?oc=5"
       }
      ],
      "new": false
     },
     {
-     "title": "Proxmox VE fixes five critical security vulnerabilities",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5",
+     "title": "Proxmox VE corrige cinq importantes failles de sécurité",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWRHMDM4Y3ZNOGt2Y3ZfcFZBNDVWdGNkdjZiTlRVeG40OTRZend6djRiVEUzMWNJa0g2TkRKSEpMUzdaSWRDR2prOVRmbk9fVUlVdGtOM1VOVGU2eG9ueUU0b2NuUjJ4RTVuT3d0eEphaDY5WEdBLXUxRGR1MGhNTXJIaWVSSjdNQzk0Y1lPOTRtMnlhcDh3clFIYllnS205azZOSy0ta05mYXBJVVpNUzlZYVlQbVNZNEQydVVR?oc=5",
      "date": "2026-12-23T09:20:16Z",
      "source": "KarloBag.eu",
      "summary": "",
-     "lang": "en",
-     "new": true
+     "lang": "fr",
+     "new": false
     },
     {
      "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
@@ -2648,14 +2663,14 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.proxmox.com/en/about/company-details/press-releases"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -2930,7 +2945,7 @@
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
     "stars": 27868,
-    "pushed": "2026-12-29T11:07:37Z",
+    "pushed": "2026-12-29T18:40:42Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
    },
@@ -3056,7 +3071,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47521,
+    "stars": 47520,
     "pushed": "2026-12-29T07:44:04Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3148,7 +3163,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41995,
+    "stars": 41996,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3242,7 +3257,7 @@
      "new": false
     }
    ],
-   "news_count": 20,
+   "news_count": 21,
    "links": [
     {
      "label": "Site officiel",
@@ -3587,6 +3602,15 @@
    ],
    "news": [
     {
+     "title": "Mullvad répond à la polémique des dons et défend la liberté d'expression et la vie privée",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5",
+     "date": "2026-12-16T08:00:00Z",
+     "source": "TechRitual",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "The new post-quantum guidance",
      "url": "https://www.mullvad.net/en/blog/2026/12/7/the-new-post-quantum-guidance/",
      "date": "2026-12-07T15:32:50Z",
@@ -3596,7 +3620,7 @@
      "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3728,6 +3752,10 @@
      "summary": "",
      "lang": "fr",
      "also": [
+      {
+       "source": "Big N",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMTlHQmNfM25iLWxNSl9SRUs3aVgwbDhUUVAzRzhuY1N2ZVNsM3lCZmdIcWRhbk1mZkhvaWR2XzhmZmNXZ0hVcE9GMjJyZzZtYUJUWFRWTjNXYUlIOF9KRVZvY19fanp1TGxWSHhqU1RsNExOc1hOdkZiUXFhejVkUDEteURRVFdnZmtUd0dTeFFjZk9CVUE?oc=5"
+      },
       {
        "source": "Head Topics",
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbmNKU1hNRFVZYk9PVHo5S2tGVXRxTXEwbmM1cGxvemIxeWh3LURHR0ZKWFllcTVPbjZCREx1bl9LTklnd2VqN2VQcTRKMUhqY0NJSlBlTVJHV05MRDl6WFhPWjFrMWE2X0F1SWVIc2NBQXFrN3gtUGQ4QkJ0cHJZS0NfSWJCcHpFUUNheW9rLXNSUzlPdklaVy0xMTV1dw?oc=5"
@@ -3899,7 +3927,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 96,
+  "news": 98,
   "new": 13,
   "releases_week": 4
  },
@@ -5107,6 +5135,7 @@
   "https://github.com/brave/brave-browser/releases/tag/v1.104.33": "2026-12-29",
   "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/": "2026-12-29",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3N4VGhoWndqc0ptcVRRVXAzNVVWeEE3dmVYbFlFUzQ1VlNIX2JSSmtSMXYzbU1xdUd4QjVfcmhqOGRRYkVNSFRXQnFNQUJVOFBjUHRMd19TMGpWcFJhaXJET29FazlXMmlYMDdNckNDVzl5S2hzSFhLdkdQT3otS1UtSWRveGliQnZaVkhfMlJ1enpyNm5McThlVXFUdw?oc=5": "2026-12-29",
-  "https://github.com/brave/brave-browser/releases/tag/v1.104.36": "2026-12-29"
+  "https://github.com/brave/brave-browser/releases/tag/v1.104.36": "2026-12-29",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDM0QzQ5bHhmOXE1NFVwc1lUM0dnaGVqUDBYYVVXVHpwUk1mT2hnYUQtaDl6cTFWdXpJOVF4c0dXaVZqc2N1bnJRdmRMWk5fMTBvVWJQX2Z4cEhwSUQ3S2tNcEhQa2RTcWNkODdVNFhPd1pLbHRBd250NlRUV3dsUTlIQUtCbG9ROTN0SnJzdDRncnJ5d2xj?oc=5": "2026-12-29"
  }
 }
