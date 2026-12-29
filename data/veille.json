@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-29T05:37:15Z",
+ "generated_at": "2026-12-29T06:07:26Z",
  "threats": {
   "posts": [
+   {
+    "title": "CCDRC",
+    "group": "wasp",
+    "date": "2026-12-29T06:40:13Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/listing/6bd263cc29ba0988",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "TriHealth",
+    "group": "wasp",
+    "date": "2026-12-29T06:40:10Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/listing/3768ae4a16a0aebe",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Company #431",
     "group": "n0n",
@@ -292,39 +312,19 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "ams OSRAM",
-    "group": "the gentlemen",
-    "date": "2026-12-28T21:01:28Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Siliconware Precision Industries",
-    "group": "the gentlemen",
-    "date": "2026-12-28T21:01:27Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/the%20gentlemen",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 161,
+  "week_total": 162,
   "week_capped": true,
-  "sample": 161,
+  "sample": 162,
   "groups": [
+   {
+    "name": "wasp",
+    "count": 23
+   },
    {
     "name": "n0n",
     "count": 22
-   },
-   {
-    "name": "wasp",
-    "count": 21
    },
    {
     "name": "the gentlemen",
@@ -386,6 +386,24 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Deloitte visé par une nouvelle revendication de cyberattaque",
+    "url": "https://www.cyberattaque.org/deloitte-vise-par-une-nouvelle-revendication-de-cyberattaque/",
+    "date": "2026-12-29T05:56:51Z",
+    "source": "Cyberattaque.org",
+    "summary": "Moins de trois semaines après avoir confirmé une cyberattaque ayant compromis les données personnelles et bancaires de ses... L’article Deloitte visé par une nouvelle revendication de cyberattaque est apparu en premier…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Vision Intérim : un hacker revendique le vol de 376 000 documents d’intérimaires",
+    "url": "https://www.cyberattaque.org/vision-interim-un-hacker-revendique-le-vol-de-376-000-documents-dinterimaires/",
+    "date": "2026-12-29T05:47:59Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les données personnelles de milliers de travailleurs intérimaires français pourraient être compromises. Ce lundi 28 décembre 2026, un... L’article Vision Intérim : un hacker revendique le vol de 376 000 documents…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Simulassur : des dossiers de prêts immobiliers compromis lors d’une cyberattaque",
     "url": "https://www.cyberattaque.org/simulassur-des-dossiers-de-prets-immobiliers-compromis-lors-dune-cyberattaque/",
@@ -500,24 +518,6 @@
     "date": "2026-12-28T15:58:04Z",
     "source": "Zataz",
     "summary": "Coinbase piraté à Noël. ZATAZ découvre la vente de 109 millions de données revendiquées de Coinbase et Binance. Cet article Coinbase piraté, 45 millions de données à vendre est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque : les aéroports de la Côte d’Azur touchés",
-    "url": "https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/",
-    "date": "2026-12-28T15:28:00Z",
-    "source": "Zataz",
-    "summary": "Cyberattaque contre Isoskèle : Aéroports de la Côte d’Azur confirme une violation de données personnelles de clients. Cet article Cyberattaque : les aéroports de la Côte d’Azur touchés est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Artificial Intelligence (AI) in Cybersecurity, Part 41: Automating Cyber Defense with Tracecat",
-    "url": "https://hackers-arise.com/artificial-intelligence-ai-in-cybersecurity-part-41-automating-cyber-defence-with-tracecat/",
-    "date": "2026-12-28T15:11:51Z",
-    "source": "Hackers-Arise",
-    "summary": "Tracecat is an open-source SOAR platform for automating security operations with AI agents. We built a phishing triage agent that analyzes suspicious emails and generates incident reports. The post Artificial…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -849,7 +849,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24425,
+    "stars": 24426,
     "pushed": "2026-12-29T05:30:02Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1061,18 +1061,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "LM Studio relie Bionic 1.2.4 aux services Google",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHhyWXVsRzhLVXh2aFF4Q0ZLUE5uQnFOc3l4ajEyWVFlVUZHWDhlM3pJZVZJdE9yWFRMR3MwRHl5QUdnbXpkamdRVVdJS0ZrTVI5cUR1WGZxWUdoZEVtazNWck1UekZLdTFZNEttVlB4OVh4clN4Vm9ndEY5QlZIbTBJWU1XUQ?oc=5",
-     "date": "2026-12-03T23:04:54Z",
-     "source": "Brief IA",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1172,8 +1163,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191774,
-    "pushed": "2026-12-29T05:37:26Z",
+    "stars": 191773,
+    "pushed": "2026-12-29T06:07:10Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1488,6 +1479,16 @@
      "new": false
     },
     {
+     "title": "Distrobox - Toutes les distros Linux dans votre terminal",
+     "url": "https://korben.info/distrobox-linux-dans-terminal-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+     "date": "2026-12-26T08:25:18Z",
+     "source": "Korben",
+     "summary": "Distrobox 2.0, réécrit en Go, lance Fedora, Alpine, openSUSE ou Rocky Linux dans un conteneur Podman ou Docker, directement depuis votre terminal Linux.",
+     "reference": true,
+     "ref_kind": "it",
+     "new": false
+    },
+    {
      "title": "What we shipped on Docker Hub in 2026",
      "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
      "date": "2026-12-18T17:00:00Z",
@@ -1524,7 +1525,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -1687,6 +1688,10 @@
       },
       {
        "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNblNRRGRONTRzbFVqQTZXWWRSTnlDdUM5dUpPcmdVVUNQaDZrcldwX1pQTkhJN3hWazZWYzk3cENRalgwRmlEVGxCS2o4QWV2MFdLQVdveDBDbk1DbkhKWHNLemJXdkFIY3lEWjdXeXZ2a3Y4aWYwcWtod1FCejBNakRpS19KekRQbnM0REZVSncxbXZJYTQwSTg4M3FIWmxPbXBhMHAyblZDZjRDekg2RGZCSm5vQkd0WGJla3BsdnE2a1N3eUxvRDNZc3F5czAzMXNWdjFUN2poei1jeVlRTWxJVTdPRVJzenhSU0hEV0ZJZw?oc=5"
+      },
+      {
+       "source": "news.lavx.hu",
        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbFk0T05hbzl1TjJYSm9wLWMxUEJacGV6T1ZuWWNNeVpXOEdlNjlybzZ6d2hpbzhUS2JXcGtVa1NzXzNySWVTang5R2VhUTJnby1hQk5HQlhvZG1XMjFfV1A2Z0x0aWhvQXB2MnFKMXRYZm13N0h1bkJXMWVyWWRld1l5bUZBSy1sdjlqOEN4YTEtZEp0U01mWHZ5bENKblBNanQyT1VMNTlkdVMyZnRJVk5vbkZsQQ?oc=5"
       }
      ],
@@ -1738,12 +1743,16 @@
       {
        "source": "HKCERT",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWmRZTU1fYTBIdXYxbE1XWnFYV24yYWtPeWt0clotd3FoYVEyVzlPYzlsLVVjYUl1Q0VObFk3UGt4ZmdIMTA4Rms0M1E3T1NOdDRyVVFyWC1JNkkzd19IOFVSeUxjc21ZLVJiN2tNenVYS01ROU9TVU04Q2xMQXJWTlM5OEZISGMxdXhjbmpla3dwQ185cXdj?oc=5"
+      },
+      {
+       "source": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR1NjMmJ2SU51cEVrbWtIS0J2U2ZtV21CZ0FYX1BBQi1DUTQ0UUo0UWIyTk1sWDNoU3QyMlNURXNSb0pKWExwdThHQmNfSnVjRDNUSGJlemF1VjA5ZUFVcHNyYkgtc2tibXVQLVQzODF2WUJ5Wkt1aENqbjJINi0zakpzRS1OOVBZN1NrV2pMaDI?oc=5"
       }
      ],
      "new": false
     }
    ],
-   "news_count": 22,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2029,7 +2038,7 @@
      "new": false
     }
    ],
-   "news_count": 31,
+   "news_count": 30,
    "links": [
     {
      "label": "Site officiel",
@@ -2068,6 +2077,15 @@
     }
    ],
    "news": [
+    {
+     "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
+     "date": "2026-12-26T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
     {
      "title": "Alpine 3.25.1 released",
      "url": "https://alpinelinux.org/posts/alpine-3.25.1-released/",
@@ -2115,7 +2133,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2549,16 +2567,26 @@
      "new": false
     },
     {
-     "title": "Leaving VMware: Backups as the Bridge to Proxmox VE",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb254NElqNVlkQzYxYTRUNjVld19oTWo4YjB6cTdIUVUzN3lBUzFyUm5ubVlQcVdVWEdhX0hZcTlGdEYyWWRSLTNudl9IaFJqR2h0SEt1RUpsZTY5SnZxM1B0MWotZ3dLTm5BelpPVXVDYUZPWE53d0xJMlFkUFZiejJqZGQwVWRwZy1VM05BOWhaMFZRd1ZLWmln?oc=5",
-     "date": "2026-12-02T09:23:40Z",
-     "source": "Cloudmagazin",
+     "title": "Proxmox Datacenter Manager 1.2 Released with Integrated Guest Consoles",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNelEyc3phUm9ZM2g4MFMzb3BFMEpCT2M4Q1dibHVRdzFqVklKZG9YUEhYLUxuYjYtQWo4bF9sNzlxS0lpTzFBcC1oN1pwNVJ0a2pJNXNGV0NUdEtlRkU5VzlhUzVWY1VFRnJ6TlRFQS1reG9VVVdnVDFTanE0M2ZqT2JsblZIRlUtOWFzTV9pU01FZDVhbjJn?oc=5",
+     "date": "2026-12-02T08:00:00Z",
+     "source": "Linuxiac",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "StorageReview.com",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmE4SmtxcXFWRFRXSGpMUnVHWVVVMjZwcE1EMEVLT3YwMjA4TEdjbDFVM3o0VU15dURZNzNFdDBDeTdrektHZEw3cFJtS3kxcE4taGlWUEZmeGFTekpnWTg5cEJ4VkpsOVZ1dVZZQUduTDRzeGxmMXBveVpDX210OEhZUC0tY0xqejl3ZEhGQ0MxMTdCVVRqYjREYXhuanY5ZnYyTUhWSDhmUm5V0gGyAUFVX3lxTE1TYTNTM2JDNGRpV25UWVp2Tk1vbVFmZWRNNWZmQ3dIZWNBQnQ4dGpSQlMwamVzM1A5ZUZfTDNXcXUwTHdVelFJenY5eldpeHZ6SkM2RHM1NG9TZnpvZFRnbkNtMEdiS1MxSXF6Z1JtcWZRVHdkemxRSHhWZFpvLXBKbDVGXzVGZGtfcTJGQm5QRl9Ca1V0SXBOZlg4c2ZVN1dtQXFVWG5fUm9WTGcwZlpCYlE?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHctMDIwaVVwODdXZFliUVduNDBLUVlHNFFGcXRiRnFwbk1pNWMyaFRSZ3ZuNkg2ZFllWmNqYVE1d2hHdVFVbkplcG4tdl9EV3M4eXplS2lOWEJyX205cDlMbnVVc192cHloem1wbTdTdG5PRHUzTUI4aWpHYkp2UDdOaGdRUQ?oc=5"
+      }
+     ],
      "new": false
     }
    ],
-   "news_count": 10,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
@@ -2602,15 +2630,6 @@
      "new": false
     },
     {
-     "title": "Red Hat élargit la migration des VM à Hyper-V",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
-     "date": "2026-12-15T09:37:31Z",
-     "source": "Le Monde Informatique",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLUJFZGxuUnk1N21UdWFyRGhON1hBU0dCeWVoR2VuaG14clZfcFJIb3h5bU8wTnZXdWZjWlhROVF0OXlxdnVZMUQ5WDlxRkJBYS04MXJjam9yOFNUalZSZlNld2s3ejE4bG5LMmtkZjJtZEdMdVNPV3ZwUklCZ1hRWkEzZWdjUnRhVHdzb2tsd0pvZ0liV0IwUU5zeGs4Sk1TOGVaZ3prRkNrOTFPMGs1U29pSUszMksyMmtzY24ycTFBbFJMaVBFb3VlYXNxc2lsWF8tT2taYkVPVXU5Mzg4VnFrczY?oc=5",
      "date": "2026-12-09T08:00:00Z",
@@ -2620,7 +2639,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -2755,15 +2774,6 @@
      "new": false
     },
     {
-     "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "WireGuard v2 : VPN et cryptographie post-quantique",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
      "date": "2026-12-05T08:00:00Z",
@@ -2811,7 +2821,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -2918,8 +2928,18 @@
      "new": false
     }
    ],
-   "news": [],
-   "news_count": 0,
+   "news": [
+    {
+     "title": "Comparer AdGuard Home à Pi-hole v6, NextDNS et Unbound local",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa1pQNmJxNEtsUm5QYy1uM0d0SzhXREpDdWtNWXlmbGVSeHd6Y2VhUlZPaVBWd01TZjBFSkIwc1h0aVlpcVg5RXR3QS1VYldLaDFDNFBGLW1Ta0pMOENLRjBIa3FVUmZiVWRfRTludnBDU1VQTGIwM2pnTm54NHhjWHJiTUVnQQ?oc=5",
+     "date": "2026-12-26T07:43:19Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    }
+   ],
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -2963,7 +2983,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47504,
+    "stars": 47505,
     "pushed": "2026-12-29T04:42:39Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3057,7 +3077,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 41933,
+    "stars": 41936,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3452,7 +3472,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7986,
+    "stars": 7985,
     "pushed": "2026-12-28T23:25:04Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3482,21 +3502,6 @@
    ],
    "news": [
     {
-     "title": "Mullvad Browser Alpha Moves to Firefox Rapid Release Channel and Adds Linux ARM Support",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUJqaXFzMDlsWTV0YzN4TkJic1pmZFctMTJtNkRGMVM5MmRCSjdvdkxuVUNCdlU2SVNpOURDZFFqQk1nZWxUcG5BWk9mZmV5TEdSNnhRc0paY2RnY2lVaTNFbjF5RURPLW5ZZjBEUlpZcE9aZWxOU19oeGExM0EwQzJOSFlFM3dZRlJDaG9oVQ?oc=5",
-     "date": "2026-12-17T08:00:00Z",
-     "source": "TechRitual",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "TechRitual",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWnBFYlpCWjdDSjU0QTkzZUNlbVAxa2NEai1NTmg0ZlNPQnVFSUtTUjA0cC1tN2VEYWtMYjd1aUY5TmxKSzFGTGlVSGJBYzNPRk5KWkppbVp0YjM4dDdxMWh1S18zem8zaXFnU2NaSGhIV2FQSUxZ?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Mullvad répond à la polémique des dons et défend la liberté d'expression et la vie privée",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5",
      "date": "2026-12-16T08:00:00Z",
@@ -3515,7 +3520,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3715,7 +3720,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -3812,7 +3817,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 93,
+  "news": 92,
   "new": 2,
   "releases_week": 5
  },
