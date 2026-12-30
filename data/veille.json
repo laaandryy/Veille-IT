@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-30T08:07:12Z",
+ "generated_at": "2026-12-30T08:37:19Z",
  "threats": {
   "posts": [
+   {
+    "title": "Softok2",
+    "group": "exodus",
+    "date": "2026-12-30T09:15:09Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/exodus",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "UNIS LLC (part 1)",
     "group": "majinahanashi",
@@ -309,21 +319,11 @@
     "url": "https://www.ransomlook.io/group/booba%20team",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "ELECTRONIC PROCESSING SERVICES LLC",
-    "group": "booba team",
-    "date": "2026-12-29T16:15:04Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/booba%20team",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 145,
+  "week_total": 146,
   "week_capped": true,
-  "sample": 145,
+  "sample": 146,
   "groups": [
    {
     "name": "wasp",
@@ -880,7 +880,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24449,
-    "pushed": "2026-12-30T07:22:08Z",
+    "pushed": "2026-12-30T08:24:41Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1226,7 +1226,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191904,
+    "stars": 191907,
     "pushed": "2026-12-30T07:56:54Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1488,7 +1488,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72555,
+    "stars": 72556,
     "pushed": "2026-12-28T09:45:09Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1580,7 +1580,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -1662,10 +1662,10 @@
      "percentile": 0.32071
     }
    ],
-   "cve_total": 24,
+   "cve_total": 8,
    "cves_affecting": 0,
    "cves_pending": 1,
-   "cves_cna": 23,
+   "cves_cna": 7,
    "kev": []
   },
   {
@@ -1924,6 +1924,62 @@
     {
      "status": "cna",
      "affects": null,
+     "id": "CVE-2026-143525",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143525",
+     "date": "2026-12-07T02:18:22Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: net: bridge: fix skb leak of reinjected link-local frames br_handle_frame() passes the link-local frames it neither forwards nor delivers (01:80:c2:00:00:02 to 0d and 0f, unless set in the…",
+     "new": false,
+     "epss": 0.0043,
+     "percentile": 0.38653
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-143526",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143526",
+     "date": "2026-12-07T02:18:22Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: xfs: wait for direct I/O before swapping extents An AIO direct write drops the iolock before its bios complete. XFS_IOC_SWAPEXT does not wait for it. The write can land in blocks that the…",
+     "new": false,
+     "epss": 0.004,
+     "percentile": 0.35775
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-143527",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143527",
+     "date": "2026-12-07T02:18:22Z",
+     "severity": "HIGH",
+     "score": 7.8,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: xfs: break layouts before swapping extents XFS_IOC_SWAPEXT does not break pNFS layouts. A client can keep writing to blocks that the swap moved to the temporary file. xfs_fsr frees those…",
+     "new": false,
+     "epss": 0.00339,
+     "percentile": 0.28534
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-143528",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143528",
+     "date": "2026-12-07T02:18:22Z",
+     "severity": "HIGH",
+     "score": 7.8,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: xarray: fix index jumping backwards in xas_find() A bug in the XArray iterator xas_find() causes the iterator's index (xas->xa_index) to jump backwards when iterating over a multi-index…",
+     "new": false,
+     "epss": 0.00329,
+     "percentile": 0.2737
+    },
+    {
+     "status": "cna",
+     "affects": null,
      "id": "CVE-2026-143518",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143518",
      "date": "2026-12-07T02:18:21Z",
@@ -1934,62 +1990,6 @@
      "new": false,
      "epss": 0.00389,
      "percentile": 0.34564
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-143515",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143515",
-     "date": "2026-12-07T02:18:20Z",
-     "severity": null,
-     "score": null,
-     "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: nvmet-fcloop: free the LS request when delivery fails fcloop_h2t_ls_req() allocates a fcloop_lsreq from lsreq_cache and hands it to nvmet_fc_rcv_ls_req(). That function only takes ownership…",
-     "new": false,
-     "epss": 0.00374,
-     "percentile": 0.32776
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-143516",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143516",
-     "date": "2026-12-07T02:18:20Z",
-     "severity": null,
-     "score": null,
-     "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: nvmet-fc: reject duplicate queue IDs on Create Connection nvmet_fc_alloc_target_queue() stores the new queue with WARN_ON(assoc->queues[qid]); assoc->queues[qid] = queue; The queue ID comes…",
-     "new": false,
-     "epss": 0.004,
-     "percentile": 0.35774
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-143517",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143517",
-     "date": "2026-12-07T02:18:20Z",
-     "severity": "HIGH",
-     "score": 7.5,
-     "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: nvme: stop asynchronous event work before ANA teardown NVMe ANA work has several producers, including ANA AER completion, namespace scanning and failover processing. An AER completion can…",
-     "new": false,
-     "epss": 0.0086,
-     "percentile": 0.60397
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-143506",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143506",
-     "date": "2026-12-07T02:18:19Z",
-     "severity": "HIGH",
-     "score": 8.8,
-     "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: smb: client: do not let the server grow a write subrequest smb2_writev_callback() takes the byte count from the SMB2 WRITE response, masks it with 0xFFFF if it is larger than the request…",
-     "new": false,
-     "epss": 0.00511,
-     "percentile": 0.44893
     }
    ],
    "cve_total": 2000,
@@ -2593,7 +2593,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9610,
+    "stars": 9611,
     "pushed": "2026-12-25T06:30:10Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -2801,18 +2801,12 @@
      "new": false
     },
     {
-     "title": "Red Hat élargit la migration des VM à Hyper-V",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
+     "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5",
      "date": "2026-12-15T08:00:00Z",
-     "source": "Le Monde Informatique",
+     "source": "The Register",
      "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
-      }
-     ],
+     "lang": "en",
      "new": false
     },
     {
@@ -3232,7 +3226,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42041,
+    "stars": 42042,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3439,9 +3433,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "VirtualBox : bientôt la fin du célèbre logiciel de virtualisation ?",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oa0FvdGJnaFVuZ1BMRXVNaWIzeTFDRktDNkpCaFg0MFZPa3JRN3BGcGFuVnZXRHFsWnoyaDU3Nmlzczh0T3IyUFRqWGJscnVEdW82N3VXOExFd2RLNjk2TWM5ZVVxNHkx?oc=5",
+     "date": "2026-12-15T11:34:00Z",
+     "source": "JustGeek",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3679,6 +3682,15 @@
    ],
    "news": [
     {
+     "title": "Mullvad répond à la polémique des dons et défend la liberté d'expression et la vie privée",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dFVoZjBYaFdiRDZDZjFHb2VvNEM1bllTUWdhc2xKNGVMRG9MUjRPRDRnRWNmLTAzTzIzNllUSVRqWGcxWV9jeVEtWFJiLXZJY28wVUpJbWVOcEVkODVzZ21WdWJtRm9Pa0E?oc=5",
+     "date": "2026-12-16T08:00:00Z",
+     "source": "TechRitual",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "The new post-quantum guidance",
      "url": "https://www.mullvad.net/en/blog/2026/12/7/the-new-post-quantum-guidance/",
      "date": "2026-12-07T15:32:50Z",
@@ -3688,7 +3700,7 @@
      "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3989,7 +4001,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 98,
+  "news": 100,
   "new": 2,
   "releases_week": 3
  },
