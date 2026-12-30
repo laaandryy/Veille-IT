@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-30T01:07:14Z",
+ "generated_at": "2026-12-30T01:37:12Z",
  "threats": {
   "posts": [
+   {
+    "title": "Blue Cross Blue Shield of Arizona",
+    "group": "n0n",
+    "date": "2026-12-30T02:15:52Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/n0n",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "studiodechiara.eu",
     "group": "lockbit5",
@@ -74,13 +84,14 @@
    },
    {
     "title": "Dorsey Trailer",
-    "group": "dark project",
-    "date": "2026-12-29T22:15:44Z",
-    "country": null,
-    "sector": null,
-    "url": "http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=dorsey-trailer",
+    "group": "Dark Project",
+    "date": "2026-12-29T21:21:37Z",
+    "country": "US",
+    "sector": "Manufacturing",
+    "domain": "dorseytrailer.net",
+    "url": "https://www.ransomware.live/id/RG9yc2V5IFRyYWlsZXJARGFyayBQcm9qZWN0",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Howard McCray",
@@ -302,17 +313,6 @@
     "sector": "Financial Services",
     "domain": "www.epsagain.com",
     "url": "https://www.ransomware.live/id/RUxFQ1RST05JQyBQUk9DRVNTSU5HIFNFUlZJQ0VTIExMQ0BCb29iYSBQcm9qZWN0",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Apunto Reformas",
-    "group": "thegentlemen",
-    "date": "2026-12-29T15:08:12Z",
-    "country": "ES",
-    "sector": "Other",
-    "domain": "apuntoreformas.com",
-    "url": "https://www.ransomware.live/id/QXB1bnRvIFJlZm9ybWFzQHRoZWdlbnRsZW1lbg==",
     "france": false,
     "source": "ransomware.live"
    }
@@ -866,7 +866,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24445,
-    "pushed": "2026-12-30T00:38:09Z",
+    "pushed": "2026-12-30T01:21:26Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1212,8 +1212,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191873,
-    "pushed": "2026-12-30T01:06:21Z",
+    "stars": 191875,
+    "pushed": "2026-12-30T01:31:16Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1331,7 +1331,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157585,
+    "stars": 157587,
     "pushed": "2026-12-30T00:22:31Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1566,7 +1566,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -1579,6 +1579,18 @@
    ],
    "new_count": 0,
    "cves": [
+    {
+     "status": "pending",
+     "affects": null,
+     "id": "CVE-2026-160338",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160338",
+     "date": "2026-12-30T01:18:10Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "Mojolicious::Command::Author::generate::dockerfile versions from 8.65 before 9.56 for Perl generate a Dockerfile that runs the application in development mode. Mojolicious::Command::Author::generate::dockerfile is the command that creates a Dockerfile for a…",
+     "new": true
+    },
     {
      "status": "cna",
      "affects": null,
@@ -1634,25 +1646,11 @@
      "new": false,
      "epss": 0.00368,
      "percentile": 0.32071
-    },
-    {
-     "status": "cna",
-     "affects": null,
-     "id": "CVE-2026-133304",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133304",
-     "date": "2026-12-02T20:20:31Z",
-     "severity": "MEDIUM",
-     "score": 5.7,
-     "exploited": false,
-     "summary": "Docker Desktop versions before 4.101.0 insufficiently restricted internal network addresses, allowing a malicious container to impersonate the host endpoint used by host.docker.internal. A user-defined bridge network encompassing the internal IPv4 network…",
-     "new": false,
-     "epss": 0.00246,
-     "percentile": 0.16309
     }
    ],
-   "cve_total": 23,
+   "cve_total": 24,
    "cves_affecting": 0,
-   "cves_pending": 0,
+   "cves_pending": 1,
    "cves_cna": 23,
    "kev": []
   },
@@ -1708,6 +1706,10 @@
        "url": "https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/"
       },
       {
+       "source": "LinkedIn",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzJTRzdQRGdTaEN4OWlPc1ZFb3F6am85OXRmTDRCcThHVUZDLUNVTjdvajhiWHU1Unp5bnBqYVRwTEtkWTVqU2pQTlJXUHZ2WUR6dEo3Z0QxcGhxeGYwbkVmY3NOYkVsd3lvemFuWlZBLVNQZHdiYndNTFpjbmNNM1RQRDdSSEV1YWJQYw?oc=5"
+      },
+      {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTnZSSXFZQWZrN3RPa0pxcUtCNEVXT2hENDRETlp1cTR4V3M4ZDdtdHZlUkhSeUx3RlV3N2pKcllQNlU4LUYycWVCdmhIS0xWbDFka3VwX0xQNWctbzVZdmJnSUliSFJYbjB6Q1dOdWV4ZEV0MDNENXpwMkk0YWVhRHJ2MzNuWUd6OU1CTmFWVVExTWVL?oc=5"
       },
@@ -1718,10 +1720,6 @@
       {
        "source": "news.lavx.hu",
        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd1Foay00MVF6UVU0OFlqcVNZU00xSkgwNTNSVjk1TUpuTU4yTWd5a3dnVFFoOGZhVk4tRGltNEcwWnJmNmNtYWNEMjNZTGFqZDNvSDhuZmIxaEFBWW1XeXM5djQ0cEc0RVlfeGg4bVhFY2hXZWZqVzJBQnZBRUNoNHZZbkQ1bWxFNGJEZkN5TTdYU1NqaDZxWjM3alNFejJPdG9KeE9fcV9Rdw?oc=5"
-      },
-      {
-       "source": "LinkedIn",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzJTRzdQRGdTaEN4OWlPc1ZFb3F6am85OXRmTDRCcThHVUZDLUNVTjdvajhiWHU1Unp5bnBqYVRwTEtkWTVqU2pQTlJXUHZ2WUR6dEo3Z0QxcGhxeGYwbkVmY3NOYkVsd3lvemFuWlZBLVNQZHdiYndNTFpjbmNNM1RQRDdSSEV1YWJQYw?oc=5"
       },
       {
        "source": "news.lavx.hu",
@@ -1888,7 +1886,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2427,16 +2425,16 @@
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdncwRDBITXEweDFHYXFJTjhpclVmN2tIYk5sb0xHUkFCLVIxbXR0WEFKYjlzOE41YzQ3d0FvdXpmdnJJQ2gzREgxdTdBS3JLSVhVNndQWmRZbEFQMVdvOGZET29TVHR0bm9pazFHaVNCUnJndTNoYzlSMGxUSmF0M0hKcklqUGtTaW1Xc19NU0Z4enFwLXc?oc=5"
       },
       {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNWFKWDV3QnphYzRCcUhXY1hfRjRhNTBWaExpSk0tWmU0aGhfNzNBaklXZm82dFZnS0gyVGxVVWhtYnFDMnVrcDhZcVJpSnB1NlN3ZU1yWlBRakxqSG1GcnZRbVJXMnFfVjNUNDZqLWlMc04zUFM3RGF4bVBoMWwzejFFSFVMdjlYWk5XUURmOU4zdzFYRDNtalhMRVNJeEgwSzh6SkdOUFlxUklRb2RWaDBDVEROcGctRnlkaVln?oc=5"
-      },
-      {
        "source": "IT-Connect",
        "url": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/"
       },
       {
        "source": "IT-Connect",
        "url": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNWFKWDV3QnphYzRCcUhXY1hfRjRhNTBWaExpSk0tWmU0aGhfNzNBaklXZm82dFZnS0gyVGxVVWhtYnFDMnVrcDhZcVJpSnB1NlN3ZU1yWlBRakxqSG1GcnZRbVJXMnFfVjNUNDZqLWlMc04zUFM3RGF4bVBoMWwzejFFSFVMdjlYWk5XUURmOU4zdzFYRDNtalhMRVNJeEgwSzh6SkdOUFlxUklRb2RWaDBDVEROcGctRnlkaVln?oc=5"
       },
       {
        "source": "LinkedIn",
@@ -3029,7 +3027,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27868,
+    "stars": 27869,
     "pushed": "2026-12-29T18:40:42Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3248,7 +3246,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42009,
+    "stars": 42013,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3342,7 +3340,7 @@
      "new": false
     }
    ],
-   "news_count": 21,
+   "news_count": 20,
    "links": [
     {
      "label": "Site officiel",
@@ -3568,6 +3566,15 @@
    ],
    "news": [
     {
+     "title": "Brave CEO Says Ad Tech Is Probably Doomed",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb2JfSllPbktyYU9IdXVNcU5qR3dZYmY5QUFhb290QklhT0hCczFPWk9Fckt2WkxrM0EtcFFidWRnX3I4Mkt1c1RxZUk5WXotaUUySFRUa3l0S2szWEJNMl9BV21HQmZsSFpTMGg0Z2hOazhSOGphYjNTdUJJNjIzbnNKTmI?oc=5",
+     "date": "2026-12-28T15:00:00Z",
+     "source": "PCMag UK",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Millions of users are shifting from Chrome to Brave browser to protect their privacy",
      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNLUZKN1RjTy00cmRIbExHWUFSS2R3M3h5VE9CSFQ5eHdtcGpBaXoxcEkwMGJPaVNfc1NidVc5OG9nUEhrZjhZbWlHYzRMTGlzQ3RUa1I1dllnTk5NN2pMYnlQeUpGVHVNUEVUYlF1eDM2aEsxWDV3Mmc1TGNlWWRDRGVuQTF0djJPLTI1eGZsM0xBUVVMZkZhQ2FCcjRKTU5LenN2eXplR0RGdTQ2eGxsWkxYaFFqSHVPZUZXcDY0S1U1THpHNUxhOS16SHhGT0VfeDlnWU5LU01wZWZSVDI4T19Za0lja0tyelRhbmVXZU5sY3JHVmJYWnFGQmNlZ1VaekJ0MW5XQUpnOS12MXBkUC1wUmhWWjhENHdHMFZCSkJNVFNoSjVWSERBRmV4d3VZNE1RekhyYzF1MTNlUkE?oc=5",
      "date": "2026-12-23T05:46:38Z",
@@ -3631,7 +3638,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -4009,7 +4016,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 99,
+  "news": 100,
   "new": 1,
   "releases_week": 3
  },
