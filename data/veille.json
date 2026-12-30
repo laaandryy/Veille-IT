@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:37:13Z",
+ "generated_at": "2026-12-30T15:07:13Z",
  "threats": {
   "posts": [
    {
@@ -21,6 +21,39 @@
     "url": "https://www.ransomlook.io/site/blog?uuid=1c7af3f1-c094-4ad9-8ffd-688136837649",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "moveciti.com",
+    "group": "Kodot",
+    "date": "2026-12-30T10:55:53Z",
+    "country": "BR",
+    "sector": "Transportation",
+    "domain": "moveciti.com",
+    "url": "https://www.ransomware.live/id/bW92ZWNpdGkuY29tQEtvZG90",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "interior.gov.kh",
+    "group": "Kodot",
+    "date": "2026-12-30T10:55:33Z",
+    "country": "KH",
+    "sector": "Government & Defense",
+    "domain": "interior.gov.kh",
+    "url": "https://www.ransomware.live/id/aW50ZXJpb3IuZ292LmtoQEtvZG90",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "mpwt.gov.kh",
+    "group": "Kodot",
+    "date": "2026-12-30T10:55:13Z",
+    "country": "KH",
+    "sector": "Government & Defense",
+    "domain": "mpwt.gov.kh",
+    "url": "https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "RJ-007 Redacted",
@@ -172,36 +205,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "moveciti.com",
-    "group": "kodot",
-    "date": "2026-12-30T09:43:54Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/blog/30e47bb0863906821793d4c00e09821bcae53f5b31419e6964b3a41cee88dec7",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "interior.gov.kh",
-    "group": "kodot",
-    "date": "2026-12-30T09:43:53Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/blog/8e727d2c25e6977f456254dcd8be14b8586951d2816d3ef3d8afb06b1de3f3ad",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "mpwt.gov.kh",
-    "group": "kodot",
-    "date": "2026-12-30T09:43:52Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/blog/e8b0c393c196a0a84226dbc2f8dab97d90324ab4da25e56c4ab5fab42d65d458",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "MIBA College",
     "group": "Nothing",
     "date": "2026-12-30T09:38:03Z",
@@ -320,9 +323,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 146,
+  "week_total": 143,
   "week_capped": true,
-  "sample": 146,
+  "sample": 143,
   "groups": [
    {
     "name": "n0n",
@@ -349,11 +352,11 @@
     "count": 8
    },
    {
-    "name": "rhysida",
+    "name": "booba team",
     "count": 6
    },
    {
-    "name": "booba team",
+    "name": "booba project",
     "count": 6
    }
   ],
@@ -411,6 +414,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Des milliers d’iPhone piratés : le malware P7 se cache dans les logos de grandes marques",
+    "url": "https://www.cyberattaque.org/des-milliers-diphone-pirates-le-malware-p7-se-cache-dans-les-logos-de-grandes-marques/",
+    "date": "2026-12-30T14:53:21Z",
+    "source": "Cyberattaque.org",
+    "summary": "Posséder un iPhone ne garantit pas d’être à l’abri des cybercriminels. Dans un rapport publié le 29 décembre... L’article Des milliers d’iPhone piratés : le malware P7 se cache dans les logos de grandes marques est…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Cyberattaque chez Libertic : l’intimité des membres du site libertin menacée",
     "url": "https://www.cyberattaque.org/cyberattaque-chez-libertic-lintimite-des-membres-du-site-libertin-menacee/",
@@ -534,15 +546,6 @@
     "date": "2026-12-30T00:06:24Z",
     "source": "Zataz",
     "summary": "Une pirate propose 2,9 millions d’e-mails associés à Crypto.com pour alimenter des campagnes de phishing. Cet article Crypto.com, 2,9 millions d’adresses électroniques à vendre est apparu en premier sur ZATAZ.COM .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
-    "date": "2026-12-30T00:00:00Z",
-    "source": "CERT-FR",
-    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Systancia. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une élévation de privilèges.",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -882,7 +885,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24451,
+    "stars": 24452,
     "pushed": "2026-12-30T14:23:11Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1120,12 +1123,6 @@
      "source": "news.lavx.hu",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "finance.biggo.com",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MazlPVnJlbVV0TGZsMWJQc2JRSjNQcG96VGVucHgwQjk2aUw0cWh4U3pvbmxBQU5MSDBrY2ttb1RUenI5amZyYUw2ei1rTUNSVnNSNWhjX1NlUE5rQkxTVE1Kc0RmS01iTWF2dFg1QXBRSTVMcHc?oc=5"
-      }
-     ],
      "new": false
     }
    ],
@@ -1348,7 +1345,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157598,
+    "stars": 157599,
     "pushed": "2026-12-30T13:37:21Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1583,7 +1580,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -1753,6 +1750,10 @@
        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1N1WWM2dXVpeWpQSV9OQTZVUnFUNjFaNVNGT2dTaDZGb1dPcC1zSGd6YUNmVlRfaDdPeW1ydElMcVQ5SFZHMVlUekhoRzFTVU1sMEN4ZE96VFBpbjZUcC12aF85THZRWkYyWkRRQzVPNzdQckREYUJqdmZmeTBYcm1wSkhoTDhEbW5COU1jcTJia2hnOFRncjN6NDEyQV9DaUxmSklnUDZSa0U?oc=5"
       },
       {
+       "source": "Observatorio Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSFdKODZfWDRiUExmbl9OMkxKYXl0Z2lzRTA3b0x5UnJ6VWFxRmVTMm5UN2U5aU9icDBMX2dqUTlRVkZVcFp3RTZqaUJJUC01UTZQVzl0N2JKV0pLMC1UTUNzY1J6VWZXWnBpOEdCVWFSSXRNaE5tc24xdG9naC1odmcxSGpRZlBVMTdIdno1OExFODRxajFtbnlsWXYxb0JZ?oc=5"
+      },
+      {
        "source": "MLQ.ai",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQWF2WXNWa1FnMU54NTF1dXJodnZJUTVGVmJnZkV4cWduVm1QdFNVdDBuSlpaV0RIeklWMWdUZlQxdl9lUzNfdjViLXBKd0xiMGpHQ2llSFRFazJrdzFuM2pFT2FiMU1lcjRTbHFuMk5KUkVkWDFtM1J2R1I4by1wTEJoY0dfbFVEOTJiWHEwdXo?oc=5"
       },
@@ -1809,42 +1810,6 @@
      "summary": "",
      "lang": "en",
      "also": [
-      {
-       "source": "igor´sLAB",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOalRaZXNRUm5ic2JTTnZJQzZGMzA2OTVxekVmc0JqZlZ0LU1Meks1R05PWFBzaHExV2dlSFZyelFvaVgwTGdUM1NfRzhOMEJ4aFJkNUtyTVVhZ2dxVk4zak5ZYmJBX0JzUjRNRTRGbVNoWmpDYXdsdVh2UlJGVzE2YVQ5UmZJeWc?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT0RrV2ozSk9EdEgtYXBTS0RXRVVDcUJnME5Qa3pwSG9TMWVXd0RXaWRINUg0anNnbWFpbFc1aXNJdm9JMjZEUjhvWWZwOHd2MGZlWHdvN2N6T0JJaGFsRllERndmem0wWHhxMzN6MUJaUlJTbnpfYS1EYmd4NW1oM3ZLdlNkRFNYZlZMUF9jcjZFYVg0SndHQ0FtWmNpNEV1QUFMZE16QlVmNmtUalhESGZWMVVJd3M2ZGhTWXpB?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT3daRHBVV0Vac1dYZXNuYU5FX2k3RzN1ZklNN1ZWcTBJWURmU2FKdGdGSlRxX25oSThwYU5IUmlBYzVhMEtLLVNoM05VWk5mNEZzbWlZVFhUQTR0R0pTVzJpVVUxUV90VVFFNWxJMFFmZGhrNGF3YWZnbmVvVHZYa0RNem15a0RHOHdkZUNmOUhvc1lpc0xLZVptTkJfV2FLdkRLLXYyTEJhLWtKUExwanJNUHEzNkFwRTBhbFpn?oc=5"
-      },
-      {
-       "source": "Hardware Busters",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN3BRX2w3SmNIcGFTLVBQeVhta0RlOTJLRXZuUkJ1UGF0bjNDeExFYkJjd2JJTzNWTEtJVThVX1owX3AzalVYSkE2Q1RDN04xai0zaGJlbUpPV0UxdlUtOWF3aGNDa2c3WFBlaE40ck5xR0EySXJYTml0Zmp5dWh4cnFHdGdMU0s5aE02Z1JodkNRYThEUXNGUDRhYkdyLUhhTE9pM1VadUc5d3lFZXVhSzVTandvQmhWZXM0V0J2WDdtbUp1SFdHZ2xNOA?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUkVqN2g3R3FzVVhVSVJwY3VtZWJ4aHEtR1YwQUk2eEJ5SWlaZmtMendHUDF4WUtBcTRBOGlNNy1aRHRGcEZjbzNWNTJialJ2emxQOXp4WWhUYjRuS1B4djZ6UDhZdlF2VjItcDVuRzdpZ3BrbTJBNjlHRGdxMXI1OThJVHRCaUlDYWFpR1NOVmJyUFJOSEp4UlM0Q0RnZU1Jdkl0TUhUZEo0elNCSTkyQkJta3RQcC1HS1hiNXVBV2E?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNkhCWEJpOGpPMy1qdF8wMWhIWDduWHMzMU40M3Z4VlFra2dFalZDV3ZyWWVpeFNjWk1ydWMzWTFsRDJ5MUxJME5ZYVc5NHE3QktXdmV2U1dXSW1jUDZRT3N3eEhWd1ZkX0VDY0RFc1dMVVpJUHZ6S3lFZVprSzB5aWhVYXFheG5MTUJ1YW1RTTYtMmVVR0UtNUhlRUpOUDdIeU9oVGpfeDBYZw?oc=5"
-      },
-      {
-       "source": "XenoSpectrum",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zZXRxZFZBSE9LWmQ2RkRUallTUUFQTzFGVkVkZThPMnR2LTRzdjZsd1VmN3IyMHRic1dfeUIyRGNpamNNX2pRYmhBUjJwVTZkU2J5N291bDN6TUdtTUw5YkZFV1Z2WFF6eG5ubA?oc=5"
-      },
-      {
-       "source": "TechTimes Vietnam",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYVA5bFhSb0U5TzRoeWtSZXIwSnlWa2FKTWU0NS0zZDZtSGFraVUyTkdnV2U3TjNwRnVYb01MWFBZNVItNEdyTGl1cGN2R3VVdnpyU29pRDhka1diU1JlOUFvMHJkS0FwV1dMWmUzVjBkZUczdnBNUmV4M1d0SG83b2MzMnF4TGFVXzQwOFFWNUI3ZDRpSmkzVHZESTRiZmVzdmc?oc=5"
-      },
-      {
-       "source": "MLQ.ai",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZlZ0X0VzWEVzMkJPRDNBWm1sLUxxUUc1bDNHZHdadjZvLV9qTTBuSGN0NnJTX0ttRWh1dnZOZEF3Mm91TFE1cks3dDZFYnFtNHc3dE54c1Vwb2VycnB4TXI5SmhJMlNxVk5NM0xHUUVUVXZZVDlmTVFzUkdjMjA4YW83NHJUd2g5SDhGOFRLd0xyM0NnQmswSU5UNG9uS3c?oc=5"
-      },
       {
        "source": "igor´sLAB",
        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUGxUODRPc056TVdIc2twcjF4SVhJVFk3MkZmUjlTVjZsT056d2FtdzlwM1Nfa0tqbFdKX3VWd25EWEsyUFA2OThyZ01WRDZSUllqNFlKRm16ZmdKa21sdEp4UmVXUmpTdFlzSFpqdHp2Z29zZVAtUmVMdFp4cmdoYVJpVTlncEhwYVhocXpnOEVRbVlUdUwtUTNaVksyN1VpUEJ3X3Q4V3lXeEU5?oc=5"
@@ -1921,7 +1886,7 @@
      "new": false
     }
    ],
-   "news_count": 24,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -2415,7 +2380,7 @@
     {
      "title": "Arch Linux AUR Will Reopen \"When It's Ready\"",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oYzQ3WmR3OXcwNmRxVUFpNlZUYjFvY1R3Q2MyMUhqeF9VaWt4ODQtS2NlQlRBRktRLXNGMjV0ZFRyeTRveVZLak9BWnJfYldVNUxZblQ5dEZwSUNpM3BSbVZwT1A2UQ?oc=5",
-     "date": "2026-12-22T08:00:00Z",
+     "date": "2026-12-22T12:36:00Z",
      "source": "Phoronix",
      "summary": "",
      "lang": "en",
@@ -2563,6 +2528,15 @@
      "new": false
     },
     {
+     "title": "Kali Linux 2026.1: BackTrack Mode & MetasploitMCP Update",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15RzZ0VDRHNUJvX0ZBMF9OTm5DYXhlakRFQkFZOWZBc1hwUVhpSEdRTkxMamhuaEZJUDExRVpRNnFNZHpIVG01aHhVdnVFOVJrT2pidDZZWkNpOUpVNEtxYWQ1ek5zbUo5N25sSHhqUnZaSFFCRUVN0gF3QVVfeXFMTXlHNnRUNEc1Qm9fRkEwX05ObkNheGVqREVCQVk5ZkFzWHBRWGlIR1FOTExqaG5oRklQMTFFWlE2cU1kekhUbTVoeFV2dUU5UmtPamJ0NllaQ2k5SlU0S3FhZDV6TnNtSjk3bmxIeGpSdlpIUUJFRU0?oc=5",
+     "date": "2026-12-18T16:32:41Z",
+     "source": "The Cyber Express",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
      "date": "2026-12-06T08:00:00Z",
@@ -2572,7 +2546,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -2735,19 +2709,13 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1FWTXBydFdrTk9KeHctUUVfQUxQQzhSUDlMeTh3V1pxdUVlaVlCSVljSGtDQ2xoTy1tb3JQYkhUZWhBUFhDZnBnRjhOR3FXSzRDV0pQYml6d25uRnd0cE0xUnBsMUJQX25KRWo0bW1remVkOGs3X0gwVEJ5dmV2SDdSbE4?oc=5"
-      }
-     ],
      "new": false
     },
     {
-     "title": "Proxmox VE fixes five critical security vulnerabilities",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5",
-     "date": "2026-12-23T09:20:16Z",
-     "source": "KarloBag.eu",
+     "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
+     "date": "2026-12-07T08:00:00Z",
+     "source": "SecurityBrief UK",
      "summary": "",
      "lang": "en",
      "new": false
@@ -2815,16 +2783,24 @@
      "source": "FinancialContent",
      "summary": "",
      "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
-     "url": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
-     "date": "2026-12-23T06:00:00Z",
-     "source": "IT-Connect",
-     "summary": "La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant. Le post Windows 11 : Microsoft va supprimer le BIOS Legacy,…",
-     "reference": true,
-     "ref_kind": "it",
+     "also": [
+      {
+       "source": "IT-Connect",
+       "url": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/"
+      },
+      {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNW9vbWVFYWc1aW43b0NUS0lSOGRXZGw5WDNENFNJZVZhWldlUkhSRDM0UTlNN3RoM09CeGctRlRXejRuWVZrcFIyb2ladVVoVmc2UlQ0ajRTSGFQS3BOaGJvWC11N041cWhHd3ktd2F4VmtqdWc?oc=5"
+      },
+      {
+       "source": "Le Monde Informatique",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5"
+      },
+      {
+       "source": "The Register",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2838,21 +2814,6 @@
      "new": false
     },
     {
-     "title": "Red Hat élargit la migration des VM à Hyper-V",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "Le Monde Informatique",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNejRJUE9zRmIzYTNqZ3FvSkFBNWJ5dTVDX3VWVzE2YmI2bHdNN2dTT2VJVDFvQVRyOHBwSm8xY0prTGVMeUpsenVxOUx0SnhpeWZyRENFY1RTZURMUDE0bkdFd3k3YVNELXVXYjhvc2xpT1J3aFdJLWVXV2Z2Y0Z5RTY3WEJrbFF2MFlRdDM0X0RwelFvNTZ1a1JjN3laME1RMy1qZTJiMHpSWnBDM2ZEZWcyMGExc0JfLXVwVTF2ZThULTZfZzA0V0JRUUJ1MENDNHAwdjIyRUxJbVp2aF80TldkSQ?oc=5",
      "date": "2026-12-09T18:03:08Z",
@@ -2862,7 +2823,7 @@
      "new": true
     }
    ],
-   "news_count": 5,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3575,8 +3536,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24650,
-    "pushed": "2026-12-30T12:33:59Z",
+    "stars": 24651,
+    "pushed": "2026-12-30T15:03:59Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
@@ -3627,10 +3588,6 @@
       {
        "source": "TechPana",
        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNdUNSSjFFMktKOUNheld5ZDQ5SGE1SFBRaDRKYjdTQzZpdHFWMkRoSlNOd1doaEE5b1J0MUpTSEl0ckhhMlg0TUwxZHl3QXhING5oYVVKSlhGczN4dGI3NHJuR09XRjdoUnhiZktHSnU1YTlWTVRKV24tRUdTNFFfRWxNanp6dUtzQzBvZE1lZTdERkdJWHZYdkJ2QWhXSmZwWTRKbGg2UzFpTFJWV1NFWTRBM1BMNGZTNnhVWTNhNHBZODRBRm84YnJkU0lfTmdLX1RlV3JtWHZRdDgtWWYzRmJkOWFFcTdwQUtzcmVfdnZpTV9vVHppWFhXcDJQRE4tVDNNRTFCcm0zTEVaWWl4d1RBRzQ3Mm1HdUFjYW5RZnIyeXU2WEJ4Q0FnaXNTSzF0VTdhZmdVUDhSQjRENEE?oc=5"
-      },
-      {
-       "source": "EmarketerZ",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlFYTzNTMVY4UXA0cVB0REhiMEpydTVjSjJKYXktcmhDeHFxZVdCUmFHUm4xN3VXbXdIa0FTb0FxOUppVi1JSUFCZVpSTVhNOHBVbUR6RFh1ODN5ZExWekZjVm5lbi1EdWRuOGtJVk13YWM0VnJCMHB0ZHFmU2RHMFREUXJsOFhZZjJrVWlKT1NqUGpmWlZ2NVFRS2VSMU1yYXkyd0ZjdmoxNXc?oc=5"
       },
       {
        "source": "TheDesk.net",
@@ -3706,7 +3663,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7987,
-    "pushed": "2026-12-30T14:20:49Z",
+    "pushed": "2026-12-30T14:38:24Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -4045,7 +4002,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 20,
-  "news": 98,
+  "news": 97,
   "new": 12,
   "releases_week": 3
  },
