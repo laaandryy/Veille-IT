@@ -1,46 +1,105 @@
 {
- "generated_at": "2026-12-30T13:37:15Z",
+ "generated_at": "2026-12-30T14:07:14Z",
  "threats": {
   "posts": [
    {
     "title": "RJ-007 Redacted",
-    "group": "red john",
-    "date": "2026-12-30T09:44:03Z",
+    "group": "Red John",
+    "date": "2026-12-30T10:03:17Z",
     "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/claims/rj-007",
+    "sector": "Other",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/UkotMDA3IFJlZGFjdGVkQFJlZCBKb2hu",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "RJ-013 Redacted",
-    "group": "red john",
-    "date": "2026-12-30T09:44:02Z",
+    "group": "Red John",
+    "date": "2026-12-30T10:02:44Z",
     "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/claims/rj-013",
+    "sector": "Professional Services",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/UkotMDEzIFJlZGFjdGVkQFJlZCBKb2hu",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "RJ-014 Redacted",
-    "group": "red john",
-    "date": "2026-12-30T09:44:01Z",
+    "group": "Red John",
+    "date": "2026-12-30T10:02:12Z",
     "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/claims/rj-014",
+    "sector": "Financial Services",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/UkotMDE0IFJlZGFjdGVkQFJlZCBKb2hu",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "RJ-015 Redacted",
-    "group": "red john",
-    "date": "2026-12-30T09:44:00Z",
+    "group": "Red John",
+    "date": "2026-12-30T10:01:39Z",
     "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/claims/rj-015",
+    "sector": "Financial Services",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/UkotMDE1IFJlZGFjdGVkQFJlZCBKb2hu",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Profex",
+    "group": "Red John",
+    "date": "2026-12-30T10:01:07Z",
+    "country": null,
+    "sector": "Healthcare",
+    "domain": "profex.com",
+    "url": "https://www.ransomware.live/id/UHJvZmV4QFJlZCBKb2hu",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Chiesi",
+    "group": "Red John",
+    "date": "2026-12-30T10:00:32Z",
+    "country": "IT",
+    "sector": "Healthcare",
+    "domain": "chiesi.com",
+    "url": "https://www.ransomware.live/id/Q2hpZXNpQFJlZCBKb2hu",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "AstraZeneca",
+    "group": "Red John",
+    "date": "2026-12-30T09:59:57Z",
+    "country": "GB",
+    "sector": "Healthcare",
+    "domain": "astrazeneca.com",
+    "url": "https://www.ransomware.live/id/QXN0cmFaZW5lY2FAUmVkIEpvaG4=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Takeda",
+    "group": "Red John",
+    "date": "2026-12-30T09:59:23Z",
+    "country": "JP",
+    "sector": "Healthcare",
+    "domain": "takeda.com",
+    "url": "https://www.ransomware.live/id/VGFrZWRhQFJlZCBKb2hu",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Sanofi",
+    "group": "Red John",
+    "date": "2026-12-30T09:58:48Z",
+    "country": "FR",
+    "sector": "Healthcare",
+    "domain": "sanofi.com",
+    "url": "https://www.ransomware.live/id/U2Fub2ZpQFJlZCBKb2hu",
+    "france": true,
+    "source": "ransomware.live"
    },
    {
     "title": "RJ-008 Profex",
@@ -121,6 +180,17 @@
     "url": "https://www.ransomlook.io/blog/e8b0c393c196a0a84226dbc2f8dab97d90324ab4da25e56c4ab5fab42d65d458",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "MIBA College",
+    "group": "Nothing",
+    "date": "2026-12-30T09:38:03Z",
+    "country": "MM",
+    "sector": "Education",
+    "domain": "mibacollege.com",
+    "url": "https://www.ransomware.live/id/TUlCQSBDb2xsZWdlQE5vdGhpbmc=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Softok2",
@@ -250,76 +320,11 @@
     "url": "https://www.ransomware.live/id/Q28tb3AgS3l1c2h1QFdhc3A=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "mccabes.com",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-29T23:20:58Z",
-    "country": "US",
-    "sector": "Retail & E-Commerce",
-    "domain": "mccabes.com",
-    "url": "https://www.ransomware.live/id/bWNjYWJlcy5jb21AMjAyNyBEYXRhbGVha3M=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "gpdgroup.com",
-    "group": "2027 Dataleaks",
-    "date": "2026-12-29T23:20:22Z",
-    "country": "US",
-    "sector": "Professional Services",
-    "domain": "gpdgroup.com",
-    "url": "https://www.ransomware.live/id/Z3BkZ3JvdXAuY29tQDIwMjcgRGF0YWxlYWtz",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Oliva & Associates CPAs",
-    "group": "insomnia",
-    "date": "2026-12-29T22:15:50Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/Company/Oliva/",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "blendresorts.com",
-    "group": "m3rx",
-    "date": "2026-12-29T22:05:54Z",
-    "country": "EG",
-    "sector": "Hospitality",
-    "domain": "blendresorts.com",
-    "url": "https://www.ransomware.live/id/YmxlbmRyZXNvcnRzLmNvbUBtM3J4",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Dorsey Trailer",
-    "group": "Dark Project",
-    "date": "2026-12-29T21:21:37Z",
-    "country": "US",
-    "sector": "Manufacturing",
-    "domain": "dorseytrailer.net",
-    "url": "https://www.ransomware.live/id/RG9yc2V5IFRyYWlsZXJARGFyayBQcm9qZWN0",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Howard McCray",
-    "group": "Dark Project",
-    "date": "2026-12-29T20:22:31Z",
-    "country": "US",
-    "sector": "Manufacturing",
-    "domain": "www.howardmccray.com",
-    "url": "https://www.ransomware.live/id/SG93YXJkIE1jQ3JheUBEYXJrIFByb2plY3Q=",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 150,
+  "week_total": 146,
   "week_capped": true,
-  "sample": 150,
+  "sample": 146,
   "groups": [
    {
     "name": "wasp",
@@ -330,19 +335,15 @@
     "count": 18
    },
    {
+    "name": "red john",
+    "count": 14
+   },
+   {
     "name": "thegentlemen",
     "count": 12
    },
    {
-    "name": "red john",
-    "count": 9
-   },
-   {
     "name": "the gentlemen",
-    "count": 8
-   },
-   {
-    "name": "gunra",
     "count": 8
    },
    {
@@ -350,11 +351,26 @@
     "count": 7
    },
    {
-    "name": "rhysida",
+    "name": "booba team",
+    "count": 6
+   },
+   {
+    "name": "booba project",
     "count": 6
    }
   ],
   "france": [
+   {
+    "title": "Sanofi",
+    "group": "Red John",
+    "date": "2026-12-30T09:58:48Z",
+    "country": "FR",
+    "sector": "Healthcare",
+    "domain": "sanofi.com",
+    "url": "https://www.ransomware.live/id/U2Fub2ZpQFJlZCBKb2hu",
+    "france": true,
+    "source": "ransomware.live"
+   },
    {
     "title": "PLOMBIER.IN",
     "group": "Alduin",
@@ -379,6 +395,10 @@
    }
   ],
   "france_sectors": [
+   [
+    "Healthcare",
+    1
+   ],
    [
     "Professional Services",
     1
@@ -864,7 +884,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24448,
+    "stars": 24451,
     "pushed": "2026-12-30T13:21:43Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1211,7 +1231,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191933,
+    "stars": 191934,
     "pushed": "2026-12-30T10:48:30Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1330,7 +1350,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157596,
+    "stars": 157597,
     "pushed": "2026-12-30T13:37:21Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -2181,6 +2201,18 @@
      "official": true,
      "also": [
       {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0NsWDJUaGxMZkx1OEl2ZXhHQklwMWdZY2lIZE0yS19Tc2xodkRHX2lnTjladWx2QUlrWHVQN2NmMHozNjNfcW5nYkxxQWNkTUZkMHlITEFJV092UWJaaVQybFRqMlJjUVpyX1Z5bzZJZUZXMkNwTmk0bUxDeFc1V19MLVVPOUhXT1E?oc=5"
+      },
+      {
+       "source": "Phoronix",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oUGFRMnFTRFplVGNaNW5jYUJyUzJ2cEIwLVNIenNrMzhjZWN5a2toblJqSks2cnY5cUlVMjBtZXMtb3RTNWNHdGhvV2hlNXlqN01JWXBuUFBrZzBpM01yZ2JXZFhqbTNaVEE?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGlNZGJsZzA1eEtINHdxdHBPWmlzSnNhcHRYN1hnOXIyRC1ZRGZHQUJlSzNzb1llcXhyRXh5dmNfa2Rka242R2tzUDdfVVpwT1RFNjZxVlRqNWxpRDR4ckVSTUgzZlhILVpNN1RTYlFtVGpGOUlFQzNvRGNwWUhXZ21PSEw4T2gySC10cURxeVl3STFUX1VN?oc=5"
+      },
+      {
        "source": "OMG! Ubuntu",
        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1X0ltUnhEaThVSGZrNThzWk5meU5maXVubkt4bkh5TVV4N0E0S2V1THdZRWQ3YmFSNGJUTnlfNXdacW91Z2oyMzF6OWZCbkRBSVF2VmI5VjRnSWx4QUlyWjlVT2FoRTZjTGVrWXd0LXhLZ9IBd0FVX3lxTE5fQ2xqcmg2aU82U2FoMzhSLTllS1ZHT09CSnNTM1RSem54WVZYOVIwaTNLdDJJbGEtanR4NXp1Y05HOXNac0J4V0FqeXAtaThUTGdZZnQ3elZlQkNFdjJFcDZuWmR0bVc5OVk1aWlObXhtNXBGaUtJ?oc=5"
       },
@@ -2220,7 +2252,7 @@
      "new": false
     }
    ],
-   "news_count": 27,
+   "news_count": 28,
    "links": [
     {
      "label": "Site officiel",
@@ -2963,6 +2995,15 @@
      "new": true
     },
     {
+     "title": "OpenVPN sera entièrement abandonné le 15 janvier 2026, les utilisateurs sont invités à passer à WireGuard",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rbmE1VEs1UVZOSTcwWWdJXzNtaXlEQWRSMnlycjNOVG5CSmRzcGhxUFVFMlZ2RGd1OXNteFVuX3hIbXBMOE5MNG9YTDJveXRCX21lV2k5MnkyOVAzSS1yUjlTeEVpenJjTER2MzNpQVdTTDVrcDlhUWFKYkluOXM?oc=5",
+     "date": "2026-12-17T13:18:51Z",
+     "source": "TechRitual",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "WireGuard v2 : VPN et cryptographie post-quantique",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
      "date": "2026-12-05T08:00:00Z",
@@ -3010,7 +3051,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3226,7 +3267,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42054,
+    "stars": 42056,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3526,7 +3567,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24648,
+    "stars": 24650,
     "pushed": "2026-12-30T12:33:59Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3652,7 +3693,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7986,
+    "stars": 7987,
     "pushed": "2026-12-30T09:47:56Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3992,7 +4033,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 97,
+  "news": 98,
   "new": 11,
   "releases_week": 3
  },
