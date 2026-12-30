@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:37:13Z",
+ "generated_at": "2026-12-30T18:07:33Z",
  "threats": {
   "posts": [
    {
@@ -420,15 +420,6 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Hacking: Setting Up a Deadman’s Switch on a VPS",
-    "url": "https://hackers-arise.com/hacking-setting-up-a-deadmans-switch-on-a-vps/",
-    "date": "2026-12-30T16:48:56Z",
-    "source": "Hackers-Arise",
-    "summary": "Setting up a switch that fires when you've been silent for too long. The post Hacking: Setting Up a Deadman’s Switch on a VPS first appeared on Hackers Arise .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Caisse d’Épargne : les IBAN de clients professionnels menacés après une cyberattaque",
     "url": "https://www.cyberattaque.org/caisse-depargne-les-iban-de-clients-professionnels-menaces-apres-une-cyberattaque/",
     "date": "2026-12-30T16:20:00Z",
@@ -542,6 +533,15 @@
     "date": "2026-12-30T01:04:29Z",
     "source": "Zataz",
     "summary": "Guerre des forums pirates : DarkForums piraté, 165 723 comptes volés, rivalités et menaces numériques. Cet article Guerre des forums pirates : DarkForums pris pour cible est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "LEAKED.CX ferme après le vol de sa base de données",
+    "url": "https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/",
+    "date": "2026-12-30T00:27:21Z",
+    "source": "Zataz",
+    "summary": "LEAKED.CX ferme après une cyberattaque. Son administrateur hl3 confirme le vol intégral de la base de données. Cet article LEAKED.CX ferme après le vol de sa base de données est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1119,6 +1119,12 @@
      "source": "news.lavx.hu",
      "summary": "",
      "lang": "en",
+     "also": [
+      {
+       "source": "finance.biggo.com",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MazlPVnJlbVV0TGZsMWJQc2JRSjNQcG96VGVucHgwQjk2aUw0cWh4U3pvbmxBQU5MSDBrY2ttb1RUenI5amZyYUw2ei1rTUNSVnNSNWhjX1NlUE5rQkxTVE1Kc0RmS01iTWF2dFg1QXBRSTVMcHc?oc=5"
+      }
+     ],
      "new": false
     }
    ],
@@ -1525,6 +1531,14 @@
       {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5"
+      },
+      {
+       "source": "The Hacker News",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UbWRYQW1oZ1J4Zy00NmNqR0VMck5rRkx3QXdoOWtLc3h5eG9idU14UExhOGVXZVJqalg5MzFVZXlzcmxpRVFQcWFucWMzcVNPQnFaZW44NUlROFVIaDlCR01lM0QtYmk3YWdHeDdiQ0xrWVJLTGxmNW04WEFBM2M?oc=5"
+      },
+      {
+       "source": "Cloud Security Alliance (CSA)",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS182ZlhBNEtXSHZkSzRxbzNGdUsxbU1YUTJGeFBwakw1alV5M0FkdTRod0kwQlhMeUx6VTIyaWNxODJiWWFjd1g3eGd5UTJlemV0eUEteFlxRl9fQTgyYWpDVnBzUXBadHZLSTBFWDcta1hOU1R4cXc0OGdQRk9LV0x5YnJ4ajJJTzc0TWFhaS1FYzZWeTREUjhfYnJLMG1MLXZSbUozMHZYRnoxWWc?oc=5"
       }
      ],
      "new": false
@@ -1567,7 +1581,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -1799,42 +1813,6 @@
      "also": [
       {
        "source": "igor´sLAB",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOalRaZXNRUm5ic2JTTnZJQzZGMzA2OTVxekVmc0JqZlZ0LU1Meks1R05PWFBzaHExV2dlSFZyelFvaVgwTGdUM1NfRzhOMEJ4aFJkNUtyTVVhZ2dxVk4zak5ZYmJBX0JzUjRNRTRGbVNoWmpDYXdsdVh2UlJGVzE2YVQ5UmZJeWc?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT0RrV2ozSk9EdEgtYXBTS0RXRVVDcUJnME5Qa3pwSG9TMWVXd0RXaWRINUg0anNnbWFpbFc1aXNJdm9JMjZEUjhvWWZwOHd2MGZlWHdvN2N6T0JJaGFsRllERndmem0wWHhxMzN6MUJaUlJTbnpfYS1EYmd4NW1oM3ZLdlNkRFNYZlZMUF9jcjZFYVg0SndHQ0FtWmNpNEV1QUFMZE16QlVmNmtUalhESGZWMVVJd3M2ZGhTWXpB?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT3daRHBVV0Vac1dYZXNuYU5FX2k3RzN1ZklNN1ZWcTBJWURmU2FKdGdGSlRxX25oSThwYU5IUmlBYzVhMEtLLVNoM05VWk5mNEZzbWlZVFhUQTR0R0pTVzJpVVUxUV90VVFFNWxJMFFmZGhrNGF3YWZnbmVvVHZYa0RNem15a0RHOHdkZUNmOUhvc1lpc0xLZVptTkJfV2FLdkRLLXYyTEJhLWtKUExwanJNUHEzNkFwRTBhbFpn?oc=5"
-      },
-      {
-       "source": "Hardware Busters",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN3BRX2w3SmNIcGFTLVBQeVhta0RlOTJLRXZuUkJ1UGF0bjNDeExFYkJjd2JJTzNWTEtJVThVX1owX3AzalVYSkE2Q1RDN04xai0zaGJlbUpPV0UxdlUtOWF3aGNDa2c3WFBlaE40ck5xR0EySXJYTml0Zmp5dWh4cnFHdGdMU0s5aE02Z1JodkNRYThEUXNGUDRhYkdyLUhhTE9pM1VadUc5d3lFZXVhSzVTandvQmhWZXM0V0J2WDdtbUp1SFdHZ2xNOA?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUkVqN2g3R3FzVVhVSVJwY3VtZWJ4aHEtR1YwQUk2eEJ5SWlaZmtMendHUDF4WUtBcTRBOGlNNy1aRHRGcEZjbzNWNTJialJ2emxQOXp4WWhUYjRuS1B4djZ6UDhZdlF2VjItcDVuRzdpZ3BrbTJBNjlHRGdxMXI1OThJVHRCaUlDYWFpR1NOVmJyUFJOSEp4UlM0Q0RnZU1Jdkl0TUhUZEo0elNCSTkyQkJta3RQcC1HS1hiNXVBV2E?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNkhCWEJpOGpPMy1qdF8wMWhIWDduWHMzMU40M3Z4VlFra2dFalZDV3ZyWWVpeFNjWk1ydWMzWTFsRDJ5MUxJME5ZYVc5NHE3QktXdmV2U1dXSW1jUDZRT3N3eEhWd1ZkX0VDY0RFc1dMVVpJUHZ6S3lFZVprSzB5aWhVYXFheG5MTUJ1YW1RTTYtMmVVR0UtNUhlRUpOUDdIeU9oVGpfeDBYZw?oc=5"
-      },
-      {
-       "source": "XenoSpectrum",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zZXRxZFZBSE9LWmQ2RkRUallTUUFQTzFGVkVkZThPMnR2LTRzdjZsd1VmN3IyMHRic1dfeUIyRGNpamNNX2pRYmhBUjJwVTZkU2J5N291bDN6TUdtTUw5YkZFV1Z2WFF6eG5ubA?oc=5"
-      },
-      {
-       "source": "TechTimes Vietnam",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYVA5bFhSb0U5TzRoeWtSZXIwSnlWa2FKTWU0NS0zZDZtSGFraVUyTkdnV2U3TjNwRnVYb01MWFBZNVItNEdyTGl1cGN2R3VVdnpyU29pRDhka1diU1JlOUFvMHJkS0FwV1dMWmUzVjBkZUczdnBNUmV4M1d0SG83b2MzMnF4TGFVXzQwOFFWNUI3ZDRpSmkzVHZESTRiZmVzdmc?oc=5"
-      },
-      {
-       "source": "MLQ.ai",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZlZ0X0VzWEVzMkJPRDNBWm1sLUxxUUc1bDNHZHdadjZvLV9qTTBuSGN0NnJTX0ttRWh1dnZOZEF3Mm91TFE1cks3dDZFYnFtNHc3dE54c1Vwb2VycnB4TXI5SmhJMlNxVk5NM0xHUUVUVXZZVDlmTVFzUkdjMjA4YW83NHJUd2g5SDhGOFRLd0xyM0NnQmswSU5UNG9uS3c?oc=5"
-      },
-      {
-       "source": "igor´sLAB",
        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUGxUODRPc056TVdIc2twcjF4SVhJVFk3MkZmUjlTVjZsT056d2FtdzlwM1Nfa0tqbFdKX3VWd25EWEsyUFA2OThyZ01WRDZSUllqNFlKRm16ZmdKa21sdEp4UmVXUmpTdFlzSFpqdHp2Z29zZVAtUmVMdFp4cmdoYVJpVTlncEhwYVhocXpnOEVRbVlUdUwtUTNaVksyN1VpUEJ3X3Q4V3lXeEU5?oc=5"
       },
       {
@@ -1909,7 +1887,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2412,7 +2390,7 @@
     {
      "title": "Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkFHamtaR2VVV25lQ2RvaUFwNWRYNGhZRTM1SWw2NF9wU3N2amV0ZE16UVBLNFE3aHRfNk5FUHUwdE1Rd3UzY3RTS28zTUhoRzdaeTcwclVtdzJ2MXdjekNPSk1KZEE1VHU5UXNveFlFdURneUctWHNXVTFLUVZGVUFYQVlZMGZWM2lpNTRjODFfYjcyc0swd2FrODB3emdzSG9BTg?oc=5",
-     "date": "2026-12-22T07:55:41Z",
+     "date": "2026-12-22T08:00:00Z",
      "source": "9to5Linux",
      "summary": "",
      "lang": "en",
@@ -2465,16 +2443,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
-     "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
-     "date": "2026-12-29T15:25:36Z",
-     "source": "Hackers-Arise",
-     "summary": "We showed how to add a Drone and UAV section to Kali Linux, install the relevant tools, and use MAVLink commands to mess with a drone simulator. The post Drone Hacking: Building Your Drone Hacking Toolkit first…",
-     "reference": true,
-     "ref_kind": "cyber",
-     "new": false
-    },
-    {
      "title": "Kali Linux 2026.4 Release (Security Updates & GNOME 51)",
      "url": "https://www.kali.org/blog/kali-linux-2026.4-release/",
      "date": "2026-12-24T00:00:00Z",
@@ -2505,6 +2473,10 @@
       {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObTlKWU1aRHBiNWVpcG1FSHE1MllORHF5TDA0SFJWQVEwZ3ZUZllJQTR0cGpBT19jaUZjLThJeTVJems0SjAtNkhXYkhsbHJTUk0wM2l6WjZCMWxadDF6Rzgya3ZuUGRwX3JYY0pBVFRveVczSUlvV1c0RzVOSnRrM21GZw?oc=5"
+      },
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQamN4YjJOZXI1UE1fb0lZejR4T0dpQzR6N1lvQV9oaXpwTUFBMXZ2dVdhTEttX3oxRDVneDY0SkRidXhiMXpiN3BGTDhkTzRZTHgtMUJpckQteXI5dEVWYTg5SXdJWWpnSVJua2Y5WlY4MlBpTkx2cnpPUkhpYi1mLW5UN0FQcGIyVHU3ZGJ1YkJsWFRKTnB3V1RJV0VBQVBDZE1EaGVEZDRsYndi?oc=5"
       },
       {
        "source": "GIGAZINE",
@@ -2551,15 +2523,6 @@
      "new": false
     },
     {
-     "title": "Kali Linux 2026.1: BackTrack Mode & MetasploitMCP Update",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15RzZ0VDRHNUJvX0ZBMF9OTm5DYXhlakRFQkFZOWZBc1hwUVhpSEdRTkxMamhuaEZJUDExRVpRNnFNZHpIVG01aHhVdnVFOVJrT2pidDZZWkNpOUpVNEtxYWQ1ek5zbUo5N25sSHhqUnZaSFFCRUVN0gF3QVVfeXFMTXlHNnRUNEc1Qm9fRkEwX05ObkNheGVqREVCQVk5ZkFzWHBRWGlIR1FOTExqaG5oRklQMTFFWlE2cU1kekhUbTVoeFV2dUU5UmtPamJ0NllaQ2k5SlU0S3FhZDV6TnNtSjk3bmxIeGpSdlpIUUJFRU0?oc=5",
-     "date": "2026-12-18T16:32:41Z",
-     "source": "The Cyber Express",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
      "date": "2026-12-06T08:00:00Z",
@@ -2569,7 +2532,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -2806,24 +2769,16 @@
      "source": "FinancialContent",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "IT-Connect",
-       "url": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/"
-      },
-      {
-       "source": "BigGo Finance",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNW9vbWVFYWc1aW43b0NUS0lSOGRXZGw5WDNENFNJZVZhWldlUkhSRDM0UTlNN3RoM09CeGctRlRXejRuWVZrcFIyb2ladVVoVmc2UlQ0ajRTSGFQS3BOaGJvWC11N041cWhHd3ktd2F4VmtqdWc?oc=5"
-      },
-      {
-       "source": "Le Monde Informatique",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5"
-      },
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
-      }
-     ],
+     "new": false
+    },
+    {
+     "title": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
+     "url": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
+     "date": "2026-12-23T06:00:00Z",
+     "source": "IT-Connect",
+     "summary": "La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant. Le post Windows 11 : Microsoft va supprimer le BIOS Legacy,…",
+     "reference": true,
+     "ref_kind": "it",
      "new": false
     },
     {
@@ -2837,23 +2792,38 @@
      "new": false
     },
     {
+     "title": "Red Hat élargit la migration des VM à Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
+     "date": "2026-12-15T08:00:00Z",
+     "source": "Le Monde Informatique",
+     "summary": "",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "The Register",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNejRJUE9zRmIzYTNqZ3FvSkFBNWJ5dTVDX3VWVzE2YmI2bHdNN2dTT2VJVDFvQVRyOHBwSm8xY0prTGVMeUpsenVxOUx0SnhpeWZyRENFY1RTZURMUDE0bkdFd3k3YVNELXVXYjhvc2xpT1J3aFdJLWVXV2Z2Y0Z5RTY3WEJrbFF2MFlRdDM0X0RwelFvNTZ1a1JjN3laME1RMy1qZTJiMHpSWnBDM2ZEZWcyMGExc0JfLXVwVTF2ZThULTZfZzA0V0JRUUJ1MENDNHAwdjIyRUxJbVp2aF80TldkSQ?oc=5",
-     "date": "2026-12-09T18:03:08Z",
-     "source": "The Tennessean",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWjg3eHJlZFBxQTktd0hpM0RYSXY2ZFdqYUJYazQ1LU1nUDJqUmZsU1dTdXFNRzVMZEVlT2QtekNjcS11U0c5dERuQmxianZEcW9GNHZXUVJ2bnZCN3R1WEduQVB5YlpLVExVbjdIS2g5VmNIeUgwS2NEYjEyY1NqS00zUzc4RWlnREVKdmtIeUQ0YmU5OVlicV9OQndpbFBXSi1BVDFna01CQ25OWTAtR1dsT3NlQ2M3Z2YxVkFrLUNOZ2w4dDNLWTc0aW5xTjVocTJ1MHNFVENfZDhESngyTg?oc=5",
+     "date": "2026-12-09T18:03:40Z",
+     "source": "The Columbus Dispatch",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "confirmed",
@@ -3059,7 +3029,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27872,
+    "stars": 27873,
     "pushed": "2026-12-29T18:40:42Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3186,7 +3156,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47566,
+    "stars": 47568,
     "pushed": "2026-12-30T05:01:52Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3250,7 +3220,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42064,
+    "stars": 42066,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3602,6 +3572,10 @@
       {
        "source": "TechPana",
        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNdUNSSjFFMktKOUNheld5ZDQ5SGE1SFBRaDRKYjdTQzZpdHFWMkRoSlNOd1doaEE5b1J0MUpTSEl0ckhhMlg0TUwxZHl3QXhING5oYVVKSlhGczN4dGI3NHJuR09XRjdoUnhiZktHSnU1YTlWTVRKV24tRUdTNFFfRWxNanp6dUtzQzBvZE1lZTdERkdJWHZYdkJ2QWhXSmZwWTRKbGg2UzFpTFJWV1NFWTRBM1BMNGZTNnhVWTNhNHBZODRBRm84YnJkU0lfTmdLX1RlV3JtWHZRdDgtWWYzRmJkOWFFcTdwQUtzcmVfdnZpTV9vVHppWFhXcDJQRE4tVDNNRTFCcm0zTEVaWWl4d1RBRzQ3Mm1HdUFjYW5RZnIyeXU2WEJ4Q0FnaXNTSzF0VTdhZmdVUDhSQjRENEE?oc=5"
+      },
+      {
+       "source": "EmarketerZ",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlFYTzNTMVY4UXA0cVB0REhiMEpydTVjSjJKYXktcmhDeHFxZVdCUmFHUm4xN3VXbXdIa0FTb0FxOUppVi1JSUFCZVpSTVhNOHBVbUR6RFh1ODN5ZExWekZjVm5lbi1EdWRuOGtJVk13YWM0VnJCMHB0ZHFmU2RHMFREUXJsOFhZZjJrVWlKT1NqUGpmWlZ2NVFRS2VSMU1yYXkyd0ZjdmoxNXc?oc=5"
       },
       {
        "source": "TheDesk.net",
@@ -4017,7 +3991,7 @@
   "exploited": 2,
   "cves_critical": 20,
   "news": 95,
-  "new": 12,
+  "new": 11,
   "releases_week": 3
  },
  "history": {
