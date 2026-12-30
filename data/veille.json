@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-30T00:07:30Z",
+ "generated_at": "2026-12-30T00:37:16Z",
  "threats": {
   "posts": [
+   {
+    "title": "studiodechiara.eu",
+    "group": "lockbit5",
+    "date": "2026-12-30T01:20:15Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/17100b2b109fc369ccbe64137b8475cb",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Fujifilm",
+    "group": "climax",
+    "date": "2026-12-30T01:19:52Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/p/90a08318-2a5f-42f1-9e78-c3390bdb5239/",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Co-op Kyushu",
     "group": "wasp",
@@ -53,16 +73,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "Howard McCray",
-    "group": "dark project",
-    "date": "2026-12-29T22:15:46Z",
-    "country": null,
-    "sector": null,
-    "url": "http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=howard-mccray",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "Dorsey Trailer",
     "group": "dark project",
     "date": "2026-12-29T22:15:44Z",
@@ -73,24 +83,15 @@
     "source": "RansomLook"
    },
    {
-    "title": "Greater Miami Convention & Visitors Bureau",
-    "group": "rhysida",
-    "date": "2026-12-29T21:15:51Z",
-    "country": null,
-    "sector": null,
-    "url": "archive.php?company=366",
+    "title": "Howard McCray",
+    "group": "Dark Project",
+    "date": "2026-12-29T20:22:31Z",
+    "country": "US",
+    "sector": "Manufacturing",
+    "domain": "www.howardmccray.com",
+    "url": "https://www.ransomware.live/id/SG93YXJkIE1jQ3JheUBEYXJrIFByb2plY3Q=",
     "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Vertex",
-    "group": "qilin",
-    "date": "2026-12-29T21:15:48Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/site/blog?uuid=edf87676-068a-4939-ab4a-ba8c823f6125",
-    "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Company #11www.**b*.com",
@@ -101,6 +102,28 @@
     "url": "https://www.ransomlook.io/posts/dicslzxfgoutusjggjlbsskqlhupmw",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Greater Miami Convention & Visitors Bureau",
+    "group": "rhysida",
+    "date": "2026-12-29T19:56:31Z",
+    "country": "US",
+    "sector": "Hospitality",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/R3JlYXRlciBNaWFtaSBDb252ZW50aW9uICYgVmlzaXRvcnMgQnVyZWF1QHJoeXNpZGE=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Vertex",
+    "group": "qilin",
+    "date": "2026-12-29T19:55:34Z",
+    "country": "US",
+    "sector": "Technology",
+    "domain": "www.vertexinc.com",
+    "url": "https://www.ransomware.live/id/VmVydGV4QHFpbGlu",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Company #11",
@@ -292,33 +315,11 @@
     "url": "https://www.ransomware.live/id/QXB1bnRvIFJlZm9ybWFzQHRoZWdlbnRsZW1lbg==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "AGB Ingeniería",
-    "group": "thegentlemen",
-    "date": "2026-12-29T15:07:52Z",
-    "country": "ES",
-    "sector": "Professional Services",
-    "domain": "agbingenieria.com",
-    "url": "https://www.ransomware.live/id/QUdCIEluZ2VuaWVyw61hQHRoZWdlbnRsZW1lbg==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Teadit North America",
-    "group": "thegentlemen",
-    "date": "2026-12-29T15:07:31Z",
-    "country": "US",
-    "sector": "Manufacturing",
-    "domain": "teadit.com",
-    "url": "https://www.ransomware.live/id/VGVhZGl0IE5vcnRoIEFtZXJpY2FAdGhlZ2VudGxlbWVu",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 151,
+  "week_total": 150,
   "week_capped": true,
-  "sample": 151,
+  "sample": 150,
   "groups": [
    {
     "name": "wasp",
@@ -326,15 +327,11 @@
    },
    {
     "name": "n0n",
-    "count": 19
+    "count": 17
    },
    {
     "name": "thegentlemen",
     "count": 13
-   },
-   {
-    "name": "qilin",
-    "count": 8
    },
    {
     "name": "the gentlemen",
@@ -343,6 +340,10 @@
    {
     "name": "gunra",
     "count": 8
+   },
+   {
+    "name": "qilin",
+    "count": 7
    },
    {
     "name": "rhysida",
@@ -403,6 +404,24 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "LEAKED.CX ferme après le vol de sa base de données",
+    "url": "https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/",
+    "date": "2026-12-30T00:27:21Z",
+    "source": "Zataz",
+    "summary": "LEAKED.CX ferme après une cyberattaque. Son administrateur hl3 confirme le vol intégral de la base de données. Cet article LEAKED.CX ferme après le vol de sa base de données est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "TikTok Hunter, l’étrange chasse aux dollars",
+    "url": "https://www.zataz.com/tiktok-hunter-letrange-chasse-aux-dollars/",
+    "date": "2026-12-30T00:19:01Z",
+    "source": "Zataz",
+    "summary": "TikTok Hunter promet des revenus grâce à l’IA et à l’automatisation. ZATAZ décrypte cette offre à 25€. Cet article TikTok Hunter, l’étrange chasse aux dollars est apparu en premier sur ZATAZ.COM .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Crypto.com, 2,9 millions d’adresses électroniques à vendre",
     "url": "https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/",
@@ -503,38 +522,20 @@
     "ref_kind": "cyber"
    },
    {
+    "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
+    "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
+    "date": "2026-12-29T15:25:36Z",
+    "source": "Hackers-Arise",
+    "summary": "We showed how to add a Drone and UAV section to Kali Linux, install the relevant tools, and use MAVLink commands to mess with a drone simulator. The post Drone Hacking: Building Your Drone Hacking Toolkit first…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Euroguitar : les coordonnées des clients dérobés après une cyberattaque",
     "url": "https://www.cyberattaque.org/euroguitar-les-coordonnees-des-clients-derobes-apres-une-cyberattaque/",
     "date": "2026-12-29T14:45:58Z",
     "source": "Cyberattaque.org",
     "summary": "Spécialisée dans la vente d’instruments de musique et de matériel audio, l’enseigne française Euroguitar informe ses clients d’une... L’article Euroguitar : les coordonnées des clients dérobés après une cyberattaque…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque contre les Crous : les données de 32 000 étudiants dérobées",
-    "url": "https://www.cyberattaque.org/cyberattaque-contre-les-crous-les-donnees-de-32-000-etudiants-derobees/",
-    "date": "2026-12-29T14:30:35Z",
-    "source": "Cyberattaque.org",
-    "summary": "Révélation cyberattaque.org : neuf mois après une importante cyberattaque ayant touché 774 000 personnes, le réseau des Crous... L’article Cyberattaque contre les Crous : les données de 32 000 étudiants dérobées est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque chez Abo-Online : les abonnés de magazines jeunesse exposés",
-    "url": "https://www.cyberattaque.org/cyberattaque-chez-abo-online-les-abonnes-de-magazines-jeunesse-exposes/",
-    "date": "2026-12-29T13:09:07Z",
-    "source": "Cyberattaque.org",
-    "summary": "Spécialisée dans la vente de magazines jeunesse et les abonnements à la presse, la plateforme Abo-Online informe ses... L’article Cyberattaque chez Abo-Online : les abonnés de magazines jeunesse exposés est apparu en…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Oneytrust : le spécialiste français de la lutte contre la fraude victime d’une cyberattaque",
-    "url": "https://www.cyberattaque.org/oneytrust-le-specialiste-francais-de-la-lutte-contre-la-fraude-victime-dun-vol-de-donnees/",
-    "date": "2026-12-29T12:58:48Z",
-    "source": "Cyberattaque.org",
-    "summary": "Spécialisée dans la lutte contre la fraude en ligne et la vérification des identités numériques, Oneytrust, filiale d’Oney... L’article Oneytrust : le spécialiste français de la lutte contre la fraude victime d’une…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -797,6 +798,15 @@
      "new": false
     },
     {
+     "title": "Discord Minecraft",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13eXBKUkJaR1AwSjl3YmV2TVk0eVc3WkhiVzRsU0ZEVW5uV2FaU3FKWjMzU0oxSGJWanQxaVdRVzdxY2V2d2pkNlpfZGhUZ3FtT3dEbWx0dlBQazFHMzJJ?oc=5",
+     "date": "2026-12-14T08:00:00Z",
+     "source": "Minecraft-France",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "L'application de bureau de Discord obtient Phoenix après des plaintes concernant l'utilisation de la RAM",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaE9VUEZ1M3FZbmk2Mm9aMnpqNHZVSks4WUxMS1FkS0pXWmllQV9hWkZtMVREelRVNjEwMXhqa2l6aV9hYlROZWZFSnNNSzZOeGV5WEswX0p1cEEzbDdPaEM3TVZxbV9WSXdBbEtnR3daV055M3h2UUp4VEE3dEM1SjlCRExUbWNBbDNOWFJmWlU?oc=5",
      "date": "2026-12-11T22:38:49Z",
@@ -813,18 +823,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "War Thunder ferme son forum officiel et bascule sur Discord",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYkw1Z2FaNzhlOVRMMG5vNFN0WDFKNTJIeEJXMUVsWkE5Ui1CSTJFV1lWM3JEaU8tRG9wM1ZFcHRydkVCSnFEeERCLUZET1ZWSDZONm95RW5rSV9MamJPSEk3eUpiSHY3UVNfTFNfaktiS3dQSHlXNlRB?oc=5",
-     "date": "2026-12-08T08:00:00Z",
-     "source": "Always For Keyboard",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 11,
    "links": [
     {
      "label": "Site officiel",
@@ -865,7 +866,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24445,
-    "pushed": "2026-12-29T23:20:54Z",
+    "pushed": "2026-12-30T00:13:06Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1211,8 +1212,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191871,
-    "pushed": "2026-12-30T00:02:48Z",
+    "stars": 191874,
+    "pushed": "2026-12-30T00:32:17Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1330,8 +1331,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157583,
-    "pushed": "2026-12-29T23:12:52Z",
+    "stars": 157584,
+    "pushed": "2026-12-30T00:22:31Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1565,7 +1566,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -1703,6 +1704,10 @@
      "ref_kind": "it",
      "also": [
       {
+       "source": "IT-Connect",
+       "url": "https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/"
+      },
+      {
        "source": "news.lavx.hu",
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZFV6cFpKaTlyUFFIQ1Q4U3dmdWd2dUxTRzZoZTRGSWpWV0FDaEs4NDcwLXAzT2Zwdk4xbUhqdjBMXy1aQzgwZHRIUmYtWnVQNXRKd3JNSEt4QW1QZVozaVdZak5SN0lfTk9rbzEybzBmc0RoVUZVTzU5bjRuQW1YYlNsbEJZRnFBdmJGNzJmVkFqdHhBR0loaFhmeUdDVlhVSFRhQVdaOURTSFpEcUZWY1NUdnNFTEFTY3duSDMtOGlmeDNEdVV4M01tYw?oc=5"
       },
@@ -1717,6 +1722,10 @@
       {
        "source": "news.lavx.hu",
        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1N1WWM2dXVpeWpQSV9OQTZVUnFUNjFaNVNGT2dTaDZGb1dPcC1zSGd6YUNmVlRfaDdPeW1ydElMcVQ5SFZHMVlUekhoRzFTVU1sMEN4ZE96VFBpbjZUcC12aF85THZRWkYyWkRRQzVPNzdQckREYUJqdmZmeTBYcm1wSkhoTDhEbW5COU1jcTJia2hnOFRncjN6NDEyQV9DaUxmSklnUDZSa0U?oc=5"
+      },
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOejR1MlZURUNXMEwzemhadkFBemNVQ00tc0NfSVVybTBLSGtXSi1FUXNweFMwOXJ1S2swSUNqUXFsSExkSkJ2YUU3QUsyLUxlN3RjM1RfRk1fR0s1QmxvbVFiYTZGVF9PY2p0VGRIMHYxUUNPRURaYWx1S0VuM1p5VUdYaThFSkZUQUF2Uw?oc=5"
       },
       {
        "source": "MLQ.ai",
@@ -1815,6 +1824,22 @@
      "new": false
     },
     {
+     "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
+     "url": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
+     "date": "2026-12-23T18:20:00Z",
+     "source": "IT-Connect",
+     "summary": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer. Le post Noyau Linux : 548 CVE publiées en une journée, dont une faille…",
+     "reference": true,
+     "ref_kind": "it",
+     "also": [
+      {
+       "source": "Security Boulevard",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV1g0SzJQVjgxVWQ5ZWc2NmgwZkVZRXdmS0JrUTN1MHJqTmxwcWVscnAzOFNFWVY1NU41ZUQwRjVITjk1LTBoc0ZpdDlDSjYxQU01VG5Ud0ZkU0ZyRVFReUU4ZHBDS2hxQlAzbExHNTUwNG5RdmVITVA1Y2VqQWh5eGVGb3B6Z1ZBNV9oT0JFX0U2ekFUOTJQLXR0aVc4Sm1UVW5RYXhIMUVOSmJscW1XSFAwMlR1N0N3YjlqeU5iQUFJQkZwTTNZ?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
      "date": "2026-12-18T00:00:00Z",
@@ -1859,7 +1884,7 @@
      "new": false
     }
    ],
-   "news_count": 28,
+   "news_count": 26,
    "links": [
     {
      "label": "Site officiel",
@@ -2297,12 +2322,18 @@
      "new": false
     },
     {
-     "title": "Arch Linux to Drop gcc-libs With the Next GCC Release",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5",
-     "date": "2026-12-24T19:31:13Z",
-     "source": "Linuxiac",
-     "summary": "",
-     "lang": "en",
+     "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
+     "url": "https://archlinux.org/news/gcc-libs-to-be-replaced-by-libgcc-libstdc-etc-by-next-gcc-release/",
+     "date": "2026-12-24T19:10:55Z",
+     "source": "archlinux.org",
+     "summary": "Check your pacman -Qi gcc-libs \"Required By\" section. If there are still AUR packages depending on them please point their maintainer to this news item. gcc-libs has been replaced by: libasan libatomic libgfortran…",
+     "official": true,
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2324,6 +2355,15 @@
      "new": false
     },
     {
+     "title": "Delays in onboarding",
+     "url": "https://archlinux.org/news/delays-in-onboarding/",
+     "date": "2026-12-08T15:42:33Z",
+     "source": "archlinux.org",
+     "summary": "Onboarding of new users to our GitLab has been slow over the past months, with many new accounts still stuck in the process. We are currently working on resolving this matter. The underlying problems are a tricky…",
+     "official": true,
+     "new": false
+    },
+    {
      "title": "Arch Linux Releases December 2026 ISO Powered by Linux Kernel 7.3.6",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazJZOVd0QTlKbERHMmJLcjNjR2JKTUt4OUtxMkVaN1R5dE0tVlBvd0F5NnRJOXpzVFFUVjN2N1hDTzNSbVNjNklvVjFrNGxaa0UtNUlsdkNaUUR2RXlyamwwUmQ3Z2w0S2dwM0Y3VTVwZUlGMzdyQjAtQ2hicXdkaThUdXJEakk2WTVOWGtwMEVKeU0?oc=5",
      "date": "2026-12-01T08:00:00Z",
@@ -2331,18 +2371,9 @@
      "summary": "",
      "lang": "en",
      "new": false
-    },
-    {
-     "title": "Installer Arch Linux avec archinstall et le maintenir à jour",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkRQaGdmdXlkTk55X1pLM3JnbXdiQ2k2WGFjZ01nM2htMmc5Zjdzd19ZRTZrd0MzZGl3bWtjOVlpellTTzFUajMweTdEX0J0bEtQTjdDX19HVVJjRk1nQ0tQWWdiMzJFYnVweDEtalp0Rk5hMklaWExvRGcyUWh3RTRnaDlaR2JPeHExcElqbHJfdFU?oc=5",
-     "date": "2026-12-01T08:00:00Z",
-     "source": "Pasquale Pillitteri",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -2369,6 +2400,16 @@
    "repo_meta": null,
    "releases": [],
    "news": [
+    {
+     "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
+     "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
+     "date": "2026-12-29T15:25:36Z",
+     "source": "Hackers-Arise",
+     "summary": "We showed how to add a Drone and UAV section to Kali Linux, install the relevant tools, and use MAVLink commands to mess with a drone simulator. The post Drone Hacking: Building Your Drone Hacking Toolkit first…",
+     "reference": true,
+     "ref_kind": "cyber",
+     "new": false
+    },
     {
      "title": "Kali Linux 2026.4 Release (Security Updates & GNOME 51)",
      "url": "https://www.kali.org/blog/kali-linux-2026.4-release/",
@@ -2468,7 +2509,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -2624,12 +2665,12 @@
      "new": false
     },
     {
-     "title": "Proxmox VE fixes five critical security vulnerabilities",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5",
+     "title": "Proxmox VE corrige cinq importantes failles de sécurité",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWRHMDM4Y3ZNOGt2Y3ZfcFZBNDVWdGNkdjZiTlRVeG40OTRZend6djRiVEUzMWNJa0g2TkRKSEpMUzdaSWRDR2prOVRmbk9fVUlVdGtOM1VOVGU2eG9ueUU0b2NuUjJ4RTVuT3d0eEphaDY5WEdBLXUxRGR1MGhNTXJIaWVSSjdNQzk0Y1lPOTRtMnlhcDh3clFIYllnS205azZOSy0ta05mYXBJVVpNUzlZYVlQbVNZNEQydVVR?oc=5",
      "date": "2026-12-23T09:20:16Z",
      "source": "KarloBag.eu",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "new": false
     },
     {
@@ -2701,7 +2742,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
@@ -2748,18 +2789,12 @@
      "new": false
     },
     {
-     "title": "Red Hat élargit la migration des VM à Hyper-V",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
+     "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5",
      "date": "2026-12-15T08:00:00Z",
-     "source": "Le Monde Informatique",
+     "source": "The Register",
      "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
-      }
-     ],
+     "lang": "en",
      "new": false
     },
     {
@@ -2988,7 +3023,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27867,
+    "stars": 27866,
     "pushed": "2026-12-29T18:40:42Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3301,7 +3336,7 @@
      "new": false
     }
    ],
-   "news_count": 20,
+   "news_count": 21,
    "links": [
     {
      "label": "Site officiel",
@@ -3862,7 +3897,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -3959,7 +3994,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 96,
+  "news": 98,
   "new": 1,
   "releases_week": 3
  },
