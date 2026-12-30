@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:37:15Z",
+ "generated_at": "2026-12-30T12:07:17Z",
  "threats": {
   "posts": [
    {
@@ -124,13 +124,14 @@
    },
    {
     "title": "Softok2",
-    "group": "exodus",
-    "date": "2026-12-30T09:15:09Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/exodus",
+    "group": "Exodus",
+    "date": "2026-12-30T07:53:04Z",
+    "country": "MX",
+    "sector": "Technology",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/U29mdG9rMkBFeG9kdXM=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "UNIS LLC (part 1)",
@@ -316,9 +317,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 151,
+  "week_total": 150,
   "week_capped": true,
-  "sample": 151,
+  "sample": 150,
   "groups": [
    {
     "name": "wasp",
@@ -375,23 +376,12 @@
     "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDM1QE4wbg==",
     "france": true,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Darrois Villey Maillot Brochier",
-    "group": "anubis",
-    "date": "2026-12-27T09:39:18Z",
-    "country": "FR",
-    "sector": "Professional Services",
-    "domain": "darrois.com",
-    "url": "https://www.ransomware.live/id/RGFycm9pcyBWaWxsZXkgTWFpbGxvdCBCcm9jaGllckBhbnViaXM=",
-    "france": true,
-    "source": "ransomware.live"
    }
   ],
   "france_sectors": [
    [
     "Professional Services",
-    2
+    1
    ],
    [
     "Technology",
@@ -931,6 +921,15 @@
      "new": false
     },
     {
+     "title": "Comparer Obsidian à Logseq, Joplin, OneNote et Apple Notes",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOE9DMmNSb3hPYnVjNWlRRmpSMWdKb3pkcFR0UU9tTXBrckFGU1A1bWVoZXpYZm15b2tfckpsZnRSOTRrZjRYY3E3RXpvY1hySFpsZWY5ejJmMmhldVFERDctYVpkTG1kZEJKZjc2NmpyXzNQNEtxLS1Pb2F2UktCN0ZRLXpub3AzRVE?oc=5",
+     "date": "2026-12-22T07:56:03Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Obsidian, Notion or OneNote? I used all 3 for a month, and one clear winner stayed",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUFVGRUtjdTJLMzdUX05nWVZ6LXJMN1I2TWRERVVyZlRJckpyWWFSeW5ZclhGTnJ1eDZpX1VJbjlxbjJ0QktYZHF0LWpELUpYcWE2RXhkY3Z3R1JnMHRIcTNMMHNqdk9YdmJLcklmMnMxNUN3ZkdpcldPNlBoRXA1TEJwa3RkSEg2eEp5NktqMXk1dW53eEd0eEpvWUtFenI1?oc=5",
      "date": "2026-12-17T08:00:00Z",
@@ -949,7 +948,7 @@
      "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1073,16 +1072,46 @@
    "releases": [],
    "news": [
     {
-     "title": "LM Studio, le guide de l'IA en local sur Windows, Mac et Linux",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSWphZkZGVEI0X2lrbjN5cVMtLW11UkRUVm9MeThNNlA1SUhsXzJ5LTFZaERfODB0UjFROWc0XzNaU3BNWWhWaXUwSXl0NEJUUXNHeDVLMDdKVzdIVGxLb2ozNEhHSzA3Q2dkZHYzenFqQ05YdTZCTjVEYXRyNnFUdzBMQmRwQQ?oc=5",
-     "date": "2026-12-29T17:10:15Z",
+     "title": "LM Studio guide to running AI locally on Windows, Mac and Linux",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDM0QzQ5bHhmOXE1NFVwc1lUM0dnaGVqUDBYYVVXVHpwUk1mT2hnYUQtaDl6cTFWdXpJOVF4c0dXaVZqc2N1bnJRdmRMWk5fMTBvVWJQX2Z4cEhwSUQ3S2tNcEhQa2RTcWNkODdVNFhPd1pLbHRBd250NlRUV3dsUTlIQUtCbG9ROTN0SnJzdDRncnJ5d2xj?oc=5",
+     "date": "2026-12-29T17:11:57Z",
      "source": "Pasquale Pillitteri",
      "summary": "",
-     "lang": "fr",
-     "new": true
+     "lang": "en",
+     "also": [
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSWphZkZGVEI0X2lrbjN5cVMtLW11UkRUVm9MeThNNlA1SUhsXzJ5LTFZaERfODB0UjFROWc0XzNaU3BNWWhWaXUwSXl0NEJUUXNHeDVLMDdKVzdIVGxLb2ozNEhHSzA3Q2dkZHYzenFqQ05YdTZCTjVEYXRyNnFUdzBMQmRwQQ?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
+     "title": "LM Studio Bionic Folder Limits: Shell Access Can Reach Beyond Your Project",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbURhdmtjckwyM0hzVHhHOVpkWEJndWV1bmRtZnNfOHk3dXlKME9HQmpueG9JdDliejZsc0ZzS1B1dEN0eWp4eVl5VGZRNG0xTklqOHU0TU0yYVZ2dW5abERLVXBHeDNiZnVQTzVuTUs1Z05NNEdzelh1aXN1MHlFcEkzQ3lIWmFTTGl5bFVaaURGeUlmWUdTTG5kYVNzeDdvTHB2ZmtmeTJyczZucE10ckZLUnB6RE5Y?oc=5",
+     "date": "2026-12-26T21:21:43Z",
+     "source": "Windows Forum",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
+     "title": "LM Studio launches Bionic agentic AI app for iPhone and iPad",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMzd6U1YyVXppR3VNYnZRY2FRVlVKTjhsZHVyVTJKYkY5ejRneVJ1WkFlMWQ1S1Q0eGtUaFd0cGtOQnNJdFJMcWc3dmpvX3NLNHo4ZzZTZzhnczNURGNDdzRpeFN3VnJqNFlYdnlFbE1oTFBrVjlQWHpZRG1VaGU1N19DZ1RScXgwMUhpTHFTblZoclE?oc=5",
+     "date": "2026-12-23T04:16:19Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "finance.biggo.com",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MazlPVnJlbVV0TGZsMWJQc2JRSjNQcG96VGVucHgwQjk2aUw0cWh4U3pvbmxBQU5MSDBrY2ttb1RUenI5amZyYUw2ei1rTUNSVnNSNWhjX1NlUE5rQkxTVE1Kc0RmS01iTWF2dFg1QXBRSTVMcHc?oc=5"
+      }
+     ],
+     "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -1093,7 +1122,7 @@
      "url": "https://github.com/lmstudio-ai/lms"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1182,7 +1211,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191924,
+    "stars": 191927,
     "pushed": "2026-12-30T10:48:30Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1212,6 +1241,24 @@
    ],
    "news": [
     {
+     "title": "IA locale : le cofondateur d'Ollama défend l'appui du cloud",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX0NDQlN6OUNSeHpaeVhnYTd5NlZVV0FVZVdBYU9Wb0ZBM2x2X2c2dmNTVWFJU2FQRFNOQWtsM0QyOGd1dGJkV0FONWRDM3NvYmZIUVlTOEFBbWZEUUloY3NZZmIxYTVVZElVWjd4ZEtlTnhKVzRfdlN6aVJzMDVGYmFCby1yVk11M2ZVOHhTOS1LUQ?oc=5",
+     "date": "2026-12-29T22:04:51Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Connecter SearXNG en JSON à Open WebUI, Ollama, n8n et MCP",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTklHb2liUmhjZTZIbHpkRmZvQTZyZW8xaUN1aVpBckNZY0hldVhwd3ViTjJsc3c0MHNGbVFCNXBfM3pZZjVwUE5sVm1RWXBMZ1pCMVRlbWFmb3VJR3Z5c2YtSTd1TDl0dnF4bnJ3NmdscDlyS3VPdDZTRTJWeWlFZ0hLQUl4QQ?oc=5",
+     "date": "2026-12-28T21:03:44Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "AI tool updates, Dec 25 PM: Ollama v0.40.26",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wOWxxd2J4cG1ncmU0VWVCREtXSFJTTWo5clEtbVp0SmpNTzdHSUtETTFYNVNSWUd1MHlpNDBnaTY2TDc5YjQ0bXoycEV5dlhFb2ppUEQ4T1lYQTVUM016U3JBU3lRZmlqcjMwLTZEOHZfSFh1RFNYbFBMOWc?oc=5",
      "date": "2026-12-26T12:06:00Z",
@@ -1221,35 +1268,40 @@
      "new": false
     },
     {
-     "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
-     "date": "2026-12-10T08:00:00Z",
-     "source": "KDnuggets",
+     "title": "Configurer les extensions Linkwarden, import Chrome et Ollama",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcS16U1h4enRDaFdUOURrczlvMWVqaXd6SnRmZG93UFY3RnFIU1BKSTZTT2lZYnZhYVNIQXl3ajJQU1l5SWRsUC1VeGREQXdJUW1iU05PVmtKS3pJV3RPLV8ybXBIY2NqZG4xVS1yOXF3M09BZUV2dlYyd2xSWWpBVzM0MXRfV3pZUjBkag?oc=5",
+     "date": "2026-12-26T01:17:02Z",
+     "source": "Linformatique.org",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "also": [
       {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlNIMG9RekZCUEhBdTRCWnd3c0RFVzRhWlMtbGl6ZTZIc0lUWVR2TUxndnRUOFA0UE85SGY1V0x4emVIQUphd2RZak1JRmYybC1xZkNiZy1HdzVNbndCdkU2Znk1RXVhOThrR3hSYzR4QWk5eTlnX0ZiV1Zya1hMVG9NbDcwelE2R1N4MTU2djMtZllyd3RSV0I5bjA1eFBJbDhKcnpxaDZkaDM5TVJ5RXJYblFWVDlBNUJSR1VfWQ?oc=5"
-      },
-      {
-       "source": "HackerNoon",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHdJUTNNQzkyQ3BhSVdKekJMQmF1bG5uTTE3c2NqLVpUdkk4M0hNQi1BTWhvM0dOMDlBWEdkdUpZVEg3QTFiZXFnQUZHY05nSVNnMmVhUVRDeTdVbUFmY2cxeFVKUEtRdS1UVERtcVpTN0JSQmJJbGdreDFHaWZTMnZrTW1MVzF1YWplOVk2YkRNZE1ZcjFmU3lTNEFacVczU3pxcWx3?oc=5"
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWg5VkxfRlE1M2FvSVhYUXYtLXFMUm95N25JQTN2ZkprbEQ0TDFBNGpVOGxvY0VRamFSOHRZUzNtQ2Yyak1YZFp6TXpBcXVSODNycnVtVlVza1JMQ2lzbkhKQVZhVVVDMlVlMFB6OF9XSlpEWTMtNk1KR1d2UDFnVQ?oc=5"
       }
      ],
      "new": false
     },
     {
-     "title": "Fake Qwen3 Ollama Model: \"What is\" Trigger Drops Remcos",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnRtdjA0RU9lZ1dsNWlEbnh3OVZEUjlBLWxObXV3MXNSMFhWSzZyN1EtV1pOMy1HLVNwOWlmNnppS2ZNQTlmaWUtUTNNeUJKN1FZRHZ2bXNtc2pOZXNTZm5jUElOVmEzMW1kZl9iZERYeHBXRl92c2FYeHBoaFdEMWljbWdLb1g4TjJfczVhSWxfNFZJWHNiWl9NYmdrczNPbDllVHliWWJ5OXdGc3pVaW1RZ05MRkE0czNMQ0NvRUg?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "explainx.ai",
+     "title": "MolmoWeb 2 débarque sur Ollama, l'agent de navigation ouvert en quatre tailles",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
+     "date": "2026-12-18T08:00:00Z",
+     "source": "Pasquale Pillitteri",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Ollama apporte l’IA locale aux ordinateurs portables du quotidien, permettant aux utilisateurs d’exécuter des modèles hors ligne en toute confidentialité.",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTDFnWUdlYzlfZmJKUnhhUWc1cXpITWhSQTNPenlncWlJUDE3aV9DZXptTlhFZTV3Y1VlekJHeTVkUGlERkxNa2R3LXYwem1OXzJuNkkxWVFwUlRkMnNHaUhsa3FQU2JrQ05DRnJnMDZuR0Iyb0tLa3BleHBoWFVuTXp3aGg3MmtUT3pwdGc4d1VqWENhbl8zZ2dTWGptc082Y3YzZnJrWWp3Y292MlJ6Q2tiZVRhNmVvcEN5UjgwOHY2NmNhbmlUbjdHODdMMktXZ0lDQ0l4U3pzVm5CZ2lqcGJIbXRfeEVLRWo3VGpvVnE1V0x4dWFmalNZeGxWLVdWUUxZMHJkUFc3U3BRZTduWG5B?oc=5",
+     "date": "2026-12-10T08:00:00Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "fr",
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -1421,7 +1473,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72557,
+    "stars": 72558,
     "pushed": "2026-12-28T09:45:09Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1513,7 +1565,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -2471,6 +2523,15 @@
      "new": false
     },
     {
+     "title": "Kali Linux 2026.1: BackTrack Mode & MetasploitMCP Update",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15RzZ0VDRHNUJvX0ZBMF9OTm5DYXhlakRFQkFZOWZBc1hwUVhpSEdRTkxMamhuaEZJUDExRVpRNnFNZHpIVG01aHhVdnVFOVJrT2pidDZZWkNpOUpVNEtxYWQ1ek5zbUo5N25sSHhqUnZaSFFCRUVN0gF3QVVfeXFMTXlHNnRUNEc1Qm9fRkEwX05ObkNheGVqREVCQVk5ZkFzWHBRWGlIR1FOTExqaG5oRklQMTFFWlE2cU1kekhUbTVoeFV2dUU5UmtPamJ0NllaQ2k5SlU0S3FhZDV6TnNtSjk3bmxIeGpSdlpIUUJFRU0?oc=5",
+     "date": "2026-12-18T16:32:41Z",
+     "source": "The Cyber Express",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
      "date": "2026-12-06T08:00:00Z",
@@ -2480,7 +2541,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3098,7 +3159,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47553,
+    "stars": 47555,
     "pushed": "2026-12-30T05:01:52Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3257,7 +3318,7 @@
      "new": false
     }
    ],
-   "news_count": 19,
+   "news_count": 18,
    "links": [
     {
      "label": "Site officiel",
@@ -3369,9 +3430,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "VirtualBox : bientôt la fin du célèbre logiciel de virtualisation ?",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oa0FvdGJnaFVuZ1BMRXVNaWIzeTFDRktDNkpCaFg0MFZPa3JRN3BGcGFuVnZXRHFsWnoyaDU3Nmlzczh0T3IyUFRqWGJscnVEdW82N3VXOExFd2RLNjk2TWM5ZVVxNHkx?oc=5",
+     "date": "2026-12-15T11:34:00Z",
+     "source": "JustGeek",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3446,19 +3516,26 @@
   {
    "name": "Brave",
    "installed": "lastest",
-   "latest_version": "v1.104.37",
+   "latest_version": "v1.104.38",
    "version_status": "latest",
-   "effective_version": "v1.104.37",
+   "effective_version": "v1.104.38",
    "eol": null,
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24644,
-    "pushed": "2026-12-30T04:04:33Z",
+    "pushed": "2026-12-30T12:03:59Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
    "releases": [
+    {
+     "version": "v1.104.38",
+     "tag": "v1.104.38",
+     "date": null,
+     "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.38",
+     "new": true
+    },
     {
      "version": "v1.104.37",
      "tag": "v1.104.37",
@@ -3471,13 +3548,6 @@
      "tag": "v1.104.36",
      "date": null,
      "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.36",
-     "new": false
-    },
-    {
-     "version": "v1.104.35",
-     "tag": "v1.104.35",
-     "date": null,
-     "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.35",
      "new": false
     }
    ],
@@ -3501,6 +3571,10 @@
       {
        "source": "TechPana",
        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNdUNSSjFFMktKOUNheld5ZDQ5SGE1SFBRaDRKYjdTQzZpdHFWMkRoSlNOd1doaEE5b1J0MUpTSEl0ckhhMlg0TUwxZHl3QXhING5oYVVKSlhGczN4dGI3NHJuR09XRjdoUnhiZktHSnU1YTlWTVRKV24tRUdTNFFfRWxNanp6dUtzQzBvZE1lZTdERkdJWHZYdkJ2QWhXSmZwWTRKbGg2UzFpTFJWV1NFWTRBM1BMNGZTNnhVWTNhNHBZODRBRm84YnJkU0lfTmdLX1RlV3JtWHZRdDgtWWYzRmJkOWFFcTdwQUtzcmVfdnZpTV9vVHppWFhXcDJQRE4tVDNNRTFCcm0zTEVaWWl4d1RBRzQ3Mm1HdUFjYW5RZnIyeXU2WEJ4Q0FnaXNTSzF0VTdhZmdVUDhSQjRENEE?oc=5"
+      },
+      {
+       "source": "EmarketerZ",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlFYTzNTMVY4UXA0cVB0REhiMEpydTVjSjJKYXktcmhDeHFxZVdCUmFHUm4xN3VXbXdIa0FTb0FxOUppVi1JSUFCZVpSTVhNOHBVbUR6RFh1ODN5ZExWekZjVm5lbi1EdWRuOGtJVk13YWM0VnJCMHB0ZHFmU2RHMFREUXJsOFhZZjJrVWlKT1NqUGpmWlZ2NVFRS2VSMU1yYXkyd0ZjdmoxNXc?oc=5"
       },
       {
        "source": "TheDesk.net",
@@ -3528,6 +3602,15 @@
      "new": false
     },
     {
+     "title": "Navigateur Brave : avis, fonctions, prix et limites",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUk4wM1pYRUwtUk1mazNNaTMxeVlpejdQMUJHNnRhcTljWWdsX2xOMnR1UzVqOVlvU3hFdllpYUVOS2Q3NHg4enhtY3ZiVDhBUWwyQVAzdm4zNUhUMzVOVTBvSzgzc3lsTUdTWEV0bGQ?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "LEPTIDIGITAL",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Brave now gives you 20 free email aliases",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
      "date": "2026-12-03T08:00:00Z",
@@ -3537,7 +3620,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3548,7 +3631,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3906,7 +3989,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 89,
+  "news": 98,
   "new": 5,
   "releases_week": 2
  },
@@ -5127,6 +5210,7 @@
   "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/": "2026-12-30",
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSlA5OXdRbVhDZjJobDNkSlEtc2F1X0FxVGhvblpYN1pJLTZQQXhjOERxdUNNQURFb21qWUlRaUh3QWlqYy1KT285cG5BY3RoNVNBVk5VMzdJd0pCRE1WMVF1X24xQ3R3YmQ5WlJROU9NcnV6TTFGLUZaWkN1dW1zcXN3cw?oc=5": "2026-12-30",
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1NlZTNWIwVjlpcG1hcm9XYVNjNFpha1Z5MWRtbXFoUTJXb1VCcHJ3QkJxMDY0OVpaa2JmaTByVE50TGpPcGRDbHZqSWNxYmphU2dGY2tZQXdkdWdJZ3BIOVpDZTg?oc=5": "2026-12-30",
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSWphZkZGVEI0X2lrbjN5cVMtLW11UkRUVm9MeThNNlA1SUhsXzJ5LTFZaERfODB0UjFROWc0XzNaU3BNWWhWaXUwSXl0NEJUUXNHeDVLMDdKVzdIVGxLb2ozNEhHSzA3Q2dkZHYzenFqQ05YdTZCTjVEYXRyNnFUdzBMQmRwQQ?oc=5": "2026-12-30"
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSWphZkZGVEI0X2lrbjN5cVMtLW11UkRUVm9MeThNNlA1SUhsXzJ5LTFZaERfODB0UjFROWc0XzNaU3BNWWhWaXUwSXl0NEJUUXNHeDVLMDdKVzdIVGxLb2ozNEhHSzA3Q2dkZHYzenFqQ05YdTZCTjVEYXRyNnFUdzBMQmRwQQ?oc=5": "2026-12-30",
+  "https://github.com/brave/brave-browser/releases/tag/v1.104.38": "2026-12-30"
  }
 }
