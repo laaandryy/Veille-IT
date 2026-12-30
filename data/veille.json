@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:07:13Z",
+ "generated_at": "2026-12-30T13:37:15Z",
  "threats": {
   "posts": [
    {
@@ -865,7 +865,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24448,
-    "pushed": "2026-12-30T12:26:01Z",
+    "pushed": "2026-12-30T13:21:43Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1211,7 +1211,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191932,
+    "stars": 191933,
     "pushed": "2026-12-30T10:48:30Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1331,7 +1331,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157596,
-    "pushed": "2026-12-30T12:45:30Z",
+    "pushed": "2026-12-30T13:37:21Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -1565,7 +1565,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -1669,25 +1669,25 @@
    "repo_meta": null,
    "releases": [
     {
+     "version": "6.12.124 (longterm)",
+     "tag": "6.12.124",
+     "date": "2026-12-30T13:00:13Z",
+     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.124",
+     "new": true
+    },
+    {
+     "version": "6.6.167 (longterm)",
+     "tag": "6.6.167",
+     "date": "2026-12-30T12:55:52Z",
+     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.167",
+     "new": true
+    },
+    {
      "version": "6.1.197 (longterm)",
      "tag": "6.1.197",
      "date": "2026-12-30T12:53:44Z",
      "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.1.197",
      "new": true
-    },
-    {
-     "version": "7.3.11 (stable)",
-     "tag": "7.3.11",
-     "date": "2026-12-23T09:45:53Z",
-     "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.11",
-     "new": false
-    },
-    {
-     "version": "6.18.71 (longterm)",
-     "tag": "6.18.71",
-     "date": "2026-12-23T09:43:43Z",
-     "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.71",
-     "new": false
     }
    ],
    "news": [
@@ -1901,14 +1901,14 @@
      "new": false
     }
    ],
-   "news_count": 23,
+   "news_count": 24,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.kernel.org"
     }
    ],
-   "new_count": 1,
+   "new_count": 3,
    "cves": [
     {
      "status": "cna",
@@ -2180,18 +2180,6 @@
      "summary": "In Part 1, we went from a clean Ubuntu installation to a working leader-follower teleoperation setup using two SO-101 robotic arms, ROS 2, and two modular snaps (so101-bringup and so101-teleop). Without compiling a…",
      "official": true,
      "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0NsWDJUaGxMZkx1OEl2ZXhHQklwMWdZY2lIZE0yS19Tc2xodkRHX2lnTjladWx2QUlrWHVQN2NmMHozNjNfcW5nYkxxQWNkTUZkMHlITEFJV092UWJaaVQybFRqMlJjUVpyX1Z5bzZJZUZXMkNwTmk0bUxDeFc1V19MLVVPOUhXT1E?oc=5"
-      },
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oUGFRMnFTRFplVGNaNW5jYUJyUzJ2cEIwLVNIenNrMzhjZWN5a2toblJqSks2cnY5cUlVMjBtZXMtb3RTNWNHdGhvV2hlNXlqN01JWXBuUFBrZzBpM01yZ2JXZFhqbTNaVEE?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGlNZGJsZzA1eEtINHdxdHBPWmlzSnNhcHRYN1hnOXIyRC1ZRGZHQUJlSzNzb1llcXhyRXh5dmNfa2Rka242R2tzUDdfVVpwT1RFNjZxVlRqNWxpRDR4ckVSTUgzZlhILVpNN1RTYlFtVGpGOUlFQzNvRGNwWUhXZ21PSEw4T2gySC10cURxeVl3STFUX1VN?oc=5"
-      },
       {
        "source": "OMG! Ubuntu",
        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1X0ltUnhEaThVSGZrNThzWk5meU5maXVubkt4bkh5TVV4N0E0S2V1THdZRWQ3YmFSNGJUTnlfNXdacW91Z2oyMzF6OWZCbkRBSVF2VmI5VjRnSWx4QUlyWjlVT2FoRTZjTGVrWXd0LXhLZ9IBd0FVX3lxTE5fQ2xqcmg2aU82U2FoMzhSLTllS1ZHT09CSnNTM1RSem54WVZYOVIwaTNLdDJJbGEtanR4NXp1Y05HOXNac0J4V0FqeXAtaThUTGdZZnQ3elZlQkNFdjJFcDZuWmR0bVc5OVk1aWlObXhtNXBGaUtJ?oc=5"
@@ -2713,12 +2701,6 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1FWTXBydFdrTk9KeHctUUVfQUxQQzhSUDlMeTh3V1pxdUVlaVlCSVljSGtDQ2xoTy1tb3JQYkhUZWhBUFhDZnBnRjhOR3FXSzRDV0pQYml6d25uRnd0cE0xUnBsMUJQX25KRWo0bW1remVkOGs3X0gwVEJ5dmV2SDdSbE4?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -2966,31 +2948,19 @@
    "releases": [],
    "news": [
     {
-     "title": "Comparer Gluetun à WireGuard natif, Tailscale et conteneurs VPN",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTTZGTTBrOFhZUVV2anV0cHlrRzJ6LVNmTTV0M0I1X3NFV0dEdDdfdXJRS3h3REZvVVlkRlZTRjlNa0duTmU1c2Z6S1ZoZUx1dUhSMzh6alNXSllMLThfc21fYzBISlRfc3dSRUtkQUFURFRodTNkMUlIbVpnbkFsaXhUUFJYVzQzSXM2NmI4bHNyQU0?oc=5",
-     "date": "2026-12-30T12:18:09Z",
+     "title": "Installer Gluetun en Docker Compose avec WireGuard et kill switch",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMVZEUUhsS1pnNG51MGpRS3dSV0RFdkNIdGZTWlo3NGhEc0pseVVpdmVCWE5UZm5NRGhnWnNUMjV2djFmSFRPOFN3N0d0MFZKZXN2TEd6dk5ITGtVa1BnbXBrczVidzI5QXJKVTZsQlNiUXdMYjYzajhfYjZZTnRNYkxmLW8zYy1fWFFVN3hB?oc=5",
+     "date": "2026-12-30T12:48:09Z",
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTTZGTTBrOFhZUVV2anV0cHlrRzJ6LVNmTTV0M0I1X3NFV0dEdDdfdXJRS3h3REZvVVlkRlZTRjlNa0duTmU1c2Z6S1ZoZUx1dUhSMzh6alNXSllMLThfc21fYzBISlRfc3dSRUtkQUFURFRodTNkMUlIbVpnbkFsaXhUUFJYVzQzSXM2NmI4bHNyQU0?oc=5"
+      }
+     ],
      "new": true
-    },
-    {
-     "title": "OpenVPN sera entièrement abandonné le 15 janvier 2026, les utilisateurs sont invités à passer à WireGuard",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rbmE1VEs1UVZOSTcwWWdJXzNtaXlEQWRSMnlycjNOVG5CSmRzcGhxUFVFMlZ2RGd1OXNteFVuX3hIbXBMOE5MNG9YTDJveXRCX21lV2k5MnkyOVAzSS1yUjlTeEVpenJjTER2MzNpQVdTTDVrcDlhUWFKYkluOXM?oc=5",
-     "date": "2026-12-17T13:18:51Z",
-     "source": "TechRitual",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     },
     {
      "title": "WireGuard v2 : VPN et cryptographie post-quantique",
@@ -3040,7 +3010,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3065,7 +3035,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27870,
+    "stars": 27871,
     "pushed": "2026-12-29T18:40:42Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3192,7 +3162,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47556,
+    "stars": 47559,
     "pushed": "2026-12-30T05:01:52Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3256,7 +3226,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42050,
+    "stars": 42054,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3556,7 +3526,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24647,
+    "stars": 24648,
     "pushed": "2026-12-30T12:33:59Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3604,6 +3574,10 @@
       {
        "source": "TechPana",
        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNdUNSSjFFMktKOUNheld5ZDQ5SGE1SFBRaDRKYjdTQzZpdHFWMkRoSlNOd1doaEE5b1J0MUpTSEl0ckhhMlg0TUwxZHl3QXhING5oYVVKSlhGczN4dGI3NHJuR09XRjdoUnhiZktHSnU1YTlWTVRKV24tRUdTNFFfRWxNanp6dUtzQzBvZE1lZTdERkdJWHZYdkJ2QWhXSmZwWTRKbGg2UzFpTFJWV1NFWTRBM1BMNGZTNnhVWTNhNHBZODRBRm84YnJkU0lfTmdLX1RlV3JtWHZRdDgtWWYzRmJkOWFFcTdwQUtzcmVfdnZpTV9vVHppWFhXcDJQRE4tVDNNRTFCcm0zTEVaWWl4d1RBRzQ3Mm1HdUFjYW5RZnIyeXU2WEJ4Q0FnaXNTSzF0VTdhZmdVUDhSQjRENEE?oc=5"
+      },
+      {
+       "source": "EmarketerZ",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlFYTzNTMVY4UXA0cVB0REhiMEpydTVjSjJKYXktcmhDeHFxZVdCUmFHUm4xN3VXbXdIa0FTb0FxOUppVi1JSUFCZVpSTVhNOHBVbUR6RFh1ODN5ZExWekZjVm5lbi1EdWRuOGtJVk13YWM0VnJCMHB0ZHFmU2RHMFREUXJsOFhZZjJrVWlKT1NqUGpmWlZ2NVFRS2VSMU1yYXkyd0ZjdmoxNXc?oc=5"
       },
       {
        "source": "TheDesk.net",
@@ -4018,8 +3992,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 99,
-  "new": 9,
+  "news": 97,
+  "new": 11,
   "releases_week": 3
  },
  "history": {
@@ -5244,6 +5218,9 @@
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZnFGXzhJeGlTR29jMk00ODljRHNxaEZtZHNldDdKUThFak9TMFpnTmlVRzk4MDVBX29Dc09tdEVwYmVMZXhSLXlTZVlINGxCZS1TWWhTVmhEeGxFZU5Hb0NaM0tLUHVuREZVaGVGX1FvNW5WcVhpUzV5NldrOHRBRS1SZk52UXhEVGllZg?oc=5": "2026-12-30",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTTZGTTBrOFhZUVV2anV0cHlrRzJ6LVNmTTV0M0I1X3NFV0dEdDdfdXJRS3h3REZvVVlkRlZTRjlNa0duTmU1c2Z6S1ZoZUx1dUhSMzh6alNXSllMLThfc21fYzBISlRfc3dSRUtkQUFURFRodTNkMUlIbVpnbkFsaXhUUFJYVzQzSXM2NmI4bHNyQU0?oc=5": "2026-12-30",
   "https://github.com/brave/brave-browser/releases/tag/v1.104.39": "2026-12-30",
-  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.1.197": "2026-12-30"
+  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.1.197": "2026-12-30",
+  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.12.124": "2026-12-30",
+  "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.6.167": "2026-12-30",
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMVZEUUhsS1pnNG51MGpRS3dSV0RFdkNIdGZTWlo3NGhEc0pseVVpdmVCWE5UZm5NRGhnWnNUMjV2djFmSFRPOFN3N0d0MFZKZXN2TEd6dk5ITGtVa1BnbXBrczVidzI5QXJKVTZsQlNiUXdMYjYzajhfYjZZTnRNYkxmLW8zYy1fWFFVN3hB?oc=5": "2026-12-30"
  }
 }
