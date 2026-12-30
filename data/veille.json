@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T10:07:16Z",
+ "generated_at": "2026-12-30T10:37:13Z",
  "threats": {
   "posts": [
    {
@@ -404,6 +404,15 @@
   ],
   "news": [
    {
+    "title": "Keepcool : les adhérents exposés après une cyberattaque",
+    "url": "https://www.cyberattaque.org/keepcool-les-adherents-exposes-apres-une-cyberattaque/",
+    "date": "2026-12-30T10:20:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Avec plus de 270 salles de sport et un réseau revendiquant plus de 500 000 adhérents, Keepcool figure... L’article Keepcool : les adhérents exposés après une cyberattaque est apparu en premier sur Cyberattaque.org .",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Linux : une faille permet de devenir administrateur sans mot de passe",
     "url": "https://www.cyberattaque.org/linux-faille-glibc-26-ans-root-cve-2026-136270/",
     "date": "2026-12-30T10:06:43Z",
@@ -526,15 +535,6 @@
     "date": "2026-12-29T22:59:19Z",
     "source": "Cyberattaque.org",
     "summary": "Le constructeur informatique taïwanais ASUS vient de prendre une décision radicale face à la découverte d’une vulnérabilité informatique... L’article Faille critique : ASUS demande de ne plus utiliser 239 modèles…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Gemini : du code de Google dérobé lors d’une cyberattaque",
-    "url": "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/",
-    "date": "2026-12-29T18:39:22Z",
-    "source": "Zataz",
-    "summary": "Google révèle une cyberattaque ayant permis le vol de code de 2 modèles Gemini depuis un environnement tests. Cet article Gemini : du code de Google dérobé lors d’une cyberattaque est apparu en premier sur ZATAZ.COM .",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -875,7 +875,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24449,
-    "pushed": "2026-12-30T09:22:10Z",
+    "pushed": "2026-12-30T10:21:07Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1221,7 +1221,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191916,
+    "stars": 191920,
     "pushed": "2026-12-30T09:54:11Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1340,7 +1340,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157592,
+    "stars": 157593,
     "pushed": "2026-12-30T09:54:21Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1907,7 +1907,7 @@
      "new": false
     }
    ],
-   "news_count": 24,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -2187,10 +2187,6 @@
      "official": true,
      "also": [
       {
-       "source": "How-To Geek",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlk0aXBOWWpxLXhQMnlGV3E2ZGNoTGVMUExhOWcyYjRkWnAwaHVHMFd3MGU4aEdIZnF1MUFxSWlvMWI5SHlzZ282M0d5ZUtCd3M0U2JuR1hGLVBuTGNsaE5kWm5PS2VDeGg1eWV0akZzZnRCcFc1Y2tOQ1h1c2hGaHZ1MHQ5QkduT2NFclg5QWE?oc=5"
-      },
-      {
        "source": "OMG! Ubuntu",
        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1X0ltUnhEaThVSGZrNThzWk5meU5maXVubkt4bkh5TVV4N0E0S2V1THdZRWQ3YmFSNGJUTnlfNXdacW91Z2oyMzF6OWZCbkRBSVF2VmI5VjRnSWx4QUlyWjlVT2FoRTZjTGVrWXd0LXhLZ9IBd0FVX3lxTE5fQ2xqcmg2aU82U2FoMzhSLTllS1ZHT09CSnNTM1RSem54WVZYOVIwaTNLdDJJbGEtanR4NXp1Y05HOXNac0J4V0FqeXAtaThUTGdZZnQ3elZlQkNFdjJFcDZuWmR0bVc5OVk1aWlObXhtNXBGaUtJ?oc=5"
       },
@@ -2230,7 +2226,7 @@
      "new": false
     }
    ],
-   "news_count": 26,
+   "news_count": 27,
    "links": [
     {
      "label": "Site officiel",
@@ -3178,7 +3174,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47548,
+    "stars": 47551,
     "pushed": "2026-12-30T05:01:52Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3592,10 +3588,6 @@
        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNdUNSSjFFMktKOUNheld5ZDQ5SGE1SFBRaDRKYjdTQzZpdHFWMkRoSlNOd1doaEE5b1J0MUpTSEl0ckhhMlg0TUwxZHl3QXhING5oYVVKSlhGczN4dGI3NHJuR09XRjdoUnhiZktHSnU1YTlWTVRKV24tRUdTNFFfRWxNanp6dUtzQzBvZE1lZTdERkdJWHZYdkJ2QWhXSmZwWTRKbGg2UzFpTFJWV1NFWTRBM1BMNGZTNnhVWTNhNHBZODRBRm84YnJkU0lfTmdLX1RlV3JtWHZRdDgtWWYzRmJkOWFFcTdwQUtzcmVfdnZpTV9vVHppWFhXcDJQRE4tVDNNRTFCcm0zTEVaWWl4d1RBRzQ3Mm1HdUFjYW5RZnIyeXU2WEJ4Q0FnaXNTSzF0VTdhZmdVUDhSQjRENEE?oc=5"
       },
       {
-       "source": "EmarketerZ",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlFYTzNTMVY4UXA0cVB0REhiMEpydTVjSjJKYXktcmhDeHFxZVdCUmFHUm4xN3VXbXdIa0FTb0FxOUppVi1JSUFCZVpSTVhNOHBVbUR6RFh1ODN5ZExWekZjVm5lbi1EdWRuOGtJVk13YWM0VnJCMHB0ZHFmU2RHMFREUXJsOFhZZjJrVWlKT1NqUGpmWlZ2NVFRS2VSMU1yYXkyd0ZjdmoxNXc?oc=5"
-      },
-      {
        "source": "TheDesk.net",
        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VZ0VWZS1WbWJlU3BEa2F6dG53bHJHN2tsTUt1U21wdmdKTS03MS1vcE5Ud0FRTE00MWRCTjhxd2xsZEdkMHNCMV95bm54ZUNfYjZOdE1hUGFGX05KWlZsQnJIb1FaTnVZdVpTNzM0a1dWMWc?oc=5"
       }
@@ -3832,6 +3824,15 @@
    "releases": [],
    "news": [
     {
+     "title": "SteamOS 3.10.3 bêta corrige un défaut de rendu dans Minecraft",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1NlZTNWIwVjlpcG1hcm9XYVNjNFpha1Z5MWRtbXFoUTJXb1VCcHJ3QkJxMDY0OVpaa2JmaTByVE50TGpPcGRDbHZqSWNxYmphU2dGY2tZQXdkdWdJZ3BIOVpDZTg?oc=5",
+     "date": "2026-12-30T09:44:49Z",
+     "source": "jeu.video",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "File d'approbation du Workshop Steam : quels jeux vérifient désormais les mods ?",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kWFpVTmcwNGVFWTd0bTFpYXRILWtKSlNhcG9YbjJiMElaTkQ4dGxWM0Q5bFlBXzM4dnQ0cUdtODd6Z3lYZVUzVi1oa0tTQWQxZG8zSXJOV3NUNVc5Rk8tN1VRZ21IWmRyd1FqMk1wZUROc29JclhQV2V5MHY?oc=5",
      "date": "2026-12-28T17:58:37Z",
@@ -3900,25 +3901,16 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Steam gamers issued warning over major exploit that can leave your PC vulnerable",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckgwSnJsOUowREY4bnNJUFFfRDNmMXlJQ0xqeml0OFNiZWVUSVJSTm1pNjVrNVVXaWdMeEZRc1VyaEtaREZYWngxVHZ1ZzZzNVVIemFDVUtTcEpXQW1HeXlsNmtxMmVvTllKdklzZ3FmcTl4VlFLZ1otS1NMWnliSHpfaXZRaFJ3UGZhWjA5RG5KdXU3Umc?oc=5",
-     "date": "2026-12-06T08:00:00Z",
-     "source": "GAMINGbible",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://store.steampowered.com/news/collection/steam"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -4009,7 +4001,7 @@
   "exploited": 2,
   "cves_critical": 22,
   "news": 99,
-  "new": 3,
+  "new": 4,
   "releases_week": 2
  },
  "history": {
@@ -5227,6 +5219,7 @@
   "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZFV6cFpKaTlyUFFIQ1Q4U3dmdWd2dUxTRzZoZTRGSWpWV0FDaEs4NDcwLXAzT2Zwdk4xbUhqdjBMXy1aQzgwZHRIUmYtWnVQNXRKd3JNSEt4QW1QZVozaVdZak5SN0lfTk9rbzEybzBmc0RoVUZVTzU5bjRuQW1YYlNsbEJZRnFBdmJGNzJmVkFqdHhBR0loaFhmeUdDVlhVSFRhQVdaOURTSFpEcUZWY1NUdnNFTEFTY3duSDMtOGlmeDNEdVV4M01tYw?oc=5": "2026-12-29",
   "https://github.com/brave/brave-browser/releases/tag/v1.104.37": "2026-12-30",
   "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/": "2026-12-30",
-  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSlA5OXdRbVhDZjJobDNkSlEtc2F1X0FxVGhvblpYN1pJLTZQQXhjOERxdUNNQURFb21qWUlRaUh3QWlqYy1KT285cG5BY3RoNVNBVk5VMzdJd0pCRE1WMVF1X24xQ3R3YmQ5WlJROU9NcnV6TTFGLUZaWkN1dW1zcXN3cw?oc=5": "2026-12-30"
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSlA5OXdRbVhDZjJobDNkSlEtc2F1X0FxVGhvblpYN1pJLTZQQXhjOERxdUNNQURFb21qWUlRaUh3QWlqYy1KT285cG5BY3RoNVNBVk5VMzdJd0pCRE1WMVF1X24xQ3R3YmQ5WlJROU9NcnV6TTFGLUZaWkN1dW1zcXN3cw?oc=5": "2026-12-30",
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1NlZTNWIwVjlpcG1hcm9XYVNjNFpha1Z5MWRtbXFoUTJXb1VCcHJ3QkJxMDY0OVpaa2JmaTByVE50TGpPcGRDbHZqSWNxYmphU2dGY2tZQXdkdWdJZ3BIOVpDZTg?oc=5": "2026-12-30"
  }
 }
