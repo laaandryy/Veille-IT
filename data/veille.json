@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-30T03:07:14Z",
+ "generated_at": "2026-12-30T03:37:12Z",
  "threats": {
   "posts": [
+   {
+    "title": "Blue Cross and Blue Shield of Texas",
+    "group": "n0n",
+    "date": "2026-12-30T04:15:29Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/n0n",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Blue Cross Blue Shield of Oklahoma",
+    "group": "n0n",
+    "date": "2026-12-30T04:15:28Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/n0n",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Blue Cross and Blue Shield of Montana",
+    "group": "n0n",
+    "date": "2026-12-30T04:15:27Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/n0n",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Blue Cross and Blue Shield of Illinois",
+    "group": "n0n",
+    "date": "2026-12-30T04:15:26Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/n0n",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Blue Cross Blue Shield of Arizona",
     "group": "n0n",
@@ -44,23 +84,25 @@
    },
    {
     "title": "mccabes.com",
-    "group": "2027 dataleaks",
-    "date": "2026-12-30T00:15:14Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/leak/mccabes/",
+    "group": "2027 Dataleaks",
+    "date": "2026-12-29T23:20:58Z",
+    "country": "US",
+    "sector": "Retail & E-Commerce",
+    "domain": "mccabes.com",
+    "url": "https://www.ransomware.live/id/bWNjYWJlcy5jb21AMjAyNyBEYXRhbGVha3M=",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "gpdgroup.com",
-    "group": "2027 dataleaks",
-    "date": "2026-12-30T00:15:12Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/leak/gpdgroupcom/",
+    "group": "2027 Dataleaks",
+    "date": "2026-12-29T23:20:22Z",
+    "country": "US",
+    "sector": "Professional Services",
+    "domain": "gpdgroup.com",
+    "url": "https://www.ransomware.live/id/Z3BkZ3JvdXAuY29tQDIwMjcgRGF0YWxlYWtz",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "Oliva & Associates CPAs",
@@ -272,55 +314,11 @@
     "url": "https://www.ransomware.live/id/TW9udHZpZXcgQm91bGV2YXJkIFByZXNieXRlcmlhbiBDaHVyY2hAQm9vYmEgUHJvamVjdA==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Greenwich House",
-    "group": "Booba Project",
-    "date": "2026-12-29T15:21:59Z",
-    "country": "US",
-    "sector": "Other",
-    "domain": "www.greenwichhouse.org",
-    "url": "https://www.ransomware.live/id/R3JlZW53aWNoIEhvdXNlQEJvb2JhIFByb2plY3Q=",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Southwest Water Authority",
-    "group": "Booba Project",
-    "date": "2026-12-29T15:21:39Z",
-    "country": "US",
-    "sector": "Energy & Utilities",
-    "domain": "www.swwater.com",
-    "url": "https://www.ransomware.live/id/U291dGh3ZXN0IFdhdGVyIEF1dGhvcml0eUBCb29iYSBQcm9qZWN0",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "Galax Police Dept",
-    "group": "Booba Project",
-    "date": "2026-12-29T15:21:18Z",
-    "country": "US",
-    "sector": "Government & Defense",
-    "domain": "www.galaxva.com",
-    "url": "https://www.ransomware.live/id/R2FsYXggUG9saWNlIERlcHRAQm9vYmEgUHJvamVjdA==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "ELECTRONIC PROCESSING SERVICES LLC",
-    "group": "Booba Project",
-    "date": "2026-12-29T15:20:57Z",
-    "country": "US",
-    "sector": "Financial Services",
-    "domain": "www.epsagain.com",
-    "url": "https://www.ransomware.live/id/RUxFQ1RST05JQyBQUk9DRVNTSU5HIFNFUlZJQ0VTIExMQ0BCb29iYSBQcm9qZWN0",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 150,
+  "week_total": 149,
   "week_capped": true,
-  "sample": 150,
+  "sample": 149,
   "groups": [
    {
     "name": "wasp",
@@ -328,11 +326,11 @@
    },
    {
     "name": "n0n",
-    "count": 17
+    "count": 18
    },
    {
     "name": "thegentlemen",
-    "count": 13
+    "count": 12
    },
    {
     "name": "the gentlemen",
@@ -877,7 +875,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24447,
-    "pushed": "2026-12-30T02:24:40Z",
+    "pushed": "2026-12-30T03:23:59Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1223,8 +1221,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 191885,
-    "pushed": "2026-12-30T02:50:12Z",
+    "stars": 191886,
+    "pushed": "2026-12-30T03:24:37Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1342,7 +1340,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157588,
+    "stars": 157587,
     "pushed": "2026-12-30T00:22:31Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1577,7 +1575,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -1717,10 +1715,6 @@
        "url": "https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/"
       },
       {
-       "source": "LinkedIn",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzJTRzdQRGdTaEN4OWlPc1ZFb3F6am85OXRmTDRCcThHVUZDLUNVTjdvajhiWHU1Unp5bnBqYVRwTEtkWTVqU2pQTlJXUHZ2WUR6dEo3Z0QxcGhxeGYwbkVmY3NOYkVsd3lvemFuWlZBLVNQZHdiYndNTFpjbmNNM1RQRDdSSEV1YWJQYw?oc=5"
-      },
-      {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTnZSSXFZQWZrN3RPa0pxcUtCNEVXT2hENDRETlp1cTR4V3M4ZDdtdHZlUkhSeUx3RlV3N2pKcllQNlU4LUYycWVCdmhIS0xWbDFka3VwX0xQNWctbzVZdmJnSUliSFJYbjB6Q1dOdWV4ZEV0MDNENXpwMkk0YWVhRHJ2MzNuWUd6OU1CTmFWVVExTWVL?oc=5"
       },
@@ -1733,8 +1727,16 @@
        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd1Foay00MVF6UVU0OFlqcVNZU00xSkgwNTNSVjk1TUpuTU4yTWd5a3dnVFFoOGZhVk4tRGltNEcwWnJmNmNtYWNEMjNZTGFqZDNvSDhuZmIxaEFBWW1XeXM5djQ0cEc0RVlfeGg4bVhFY2hXZWZqVzJBQnZBRUNoNHZZbkQ1bWxFNGJEZkN5TTdYU1NqaDZxWjM3alNFejJPdG9KeE9fcV9Rdw?oc=5"
       },
       {
+       "source": "LinkedIn",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzJTRzdQRGdTaEN4OWlPc1ZFb3F6am85OXRmTDRCcThHVUZDLUNVTjdvajhiWHU1Unp5bnBqYVRwTEtkWTVqU2pQTlJXUHZ2WUR6dEo3Z0QxcGhxeGYwbkVmY3NOYkVsd3lvemFuWlZBLVNQZHdiYndNTFpjbmNNM1RQRDdSSEV1YWJQYw?oc=5"
+      },
+      {
        "source": "news.lavx.hu",
        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1N1WWM2dXVpeWpQSV9OQTZVUnFUNjFaNVNGT2dTaDZGb1dPcC1zSGd6YUNmVlRfaDdPeW1ydElMcVQ5SFZHMVlUekhoRzFTVU1sMEN4ZE96VFBpbjZUcC12aF85THZRWkYyWkRRQzVPNzdQckREYUJqdmZmeTBYcm1wSkhoTDhEbW5COU1jcTJia2hnOFRncjN6NDEyQV9DaUxmSklnUDZSa0U?oc=5"
+      },
+      {
+       "source": "MLQ.ai",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQWF2WXNWa1FnMU54NTF1dXJodnZJUTVGVmJnZkV4cWduVm1QdFNVdDBuSlpaV0RIeklWMWdUZlQxdl9lUzNfdjViLXBKd0xiMGpHQ2llSFRFazJrdzFuM2pFT2FiMU1lcjRTbHFuMk5KUkVkWDFtM1J2R1I4by1wTEJoY0dfbFVEOTJiWHEwdXo?oc=5"
       },
       {
        "source": "Pasquale Pillitteri",
@@ -2157,18 +2159,6 @@
      "summary": "In Part 1, we went from a clean Ubuntu installation to a working leader-follower teleoperation setup using two SO-101 robotic arms, ROS 2, and two modular snaps (so101-bringup and so101-teleop). Without compiling a…",
      "official": true,
      "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU0NsWDJUaGxMZkx1OEl2ZXhHQklwMWdZY2lIZE0yS19Tc2xodkRHX2lnTjladWx2QUlrWHVQN2NmMHozNjNfcW5nYkxxQWNkTUZkMHlITEFJV092UWJaaVQybFRqMlJjUVpyX1Z5bzZJZUZXMkNwTmk0bUxDeFc1V19MLVVPOUhXT1E?oc=5"
-      },
-      {
-       "source": "Phoronix",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oUGFRMnFTRFplVGNaNW5jYUJyUzJ2cEIwLVNIenNrMzhjZWN5a2toblJqSks2cnY5cUlVMjBtZXMtb3RTNWNHdGhvV2hlNXlqN01JWXBuUFBrZzBpM01yZ2JXZFhqbTNaVEE?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGlNZGJsZzA1eEtINHdxdHBPWmlzSnNhcHRYN1hnOXIyRC1ZRGZHQUJlSzNzb1llcXhyRXh5dmNfa2Rka242R2tzUDdfVVpwT1RFNjZxVlRqNWxpRDR4ckVSTUgzZlhILVpNN1RTYlFtVGpGOUlFQzNvRGNwWUhXZ21PSEw4T2gySC10cURxeVl3STFUX1VN?oc=5"
-      },
       {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlk0aXBOWWpxLXhQMnlGV3E2ZGNoTGVMUExhOWcyYjRkWnAwaHVHMFd3MGU4aEdIZnF1MUFxSWlvMWI5SHlzZ282M0d5ZUtCd3M0U2JuR1hGLVBuTGNsaE5kWm5PS2VDeGg1eWV0akZzZnRCcFc1Y2tOQ1h1c2hGaHZ1MHQ5QkduT2NFclg5QWE?oc=5"
@@ -2687,6 +2677,12 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1FWTXBydFdrTk9KeHctUUVfQUxQQzhSUDlMeTh3V1pxdUVlaVlCSVljSGtDQ2xoTy1tb3JQYkhUZWhBUFhDZnBnRjhOR3FXSzRDV0pQYml6d25uRnd0cE0xUnBsMUJQX25KRWo0bW1remVkOGs3X0gwVEJ5dmV2SDdSbE4?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -3048,7 +3044,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27870,
+    "stars": 27871,
     "pushed": "2026-12-29T18:40:42Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3661,7 +3657,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7984,
+    "stars": 7985,
     "pushed": "2026-12-30T01:39:52Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
