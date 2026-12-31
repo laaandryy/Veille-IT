@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:07:33Z",
+ "generated_at": "2026-12-31T16:37:17Z",
  "threats": {
   "posts": [
    {
@@ -549,6 +549,20 @@
   ],
   "kev": [
    {
+    "id": "CVE-2026-160777",
+    "vendor": "Halo Service Solutions",
+    "product": "HaloPSA",
+    "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and…",
+    "added": "2026-12-31",
+    "due": "2027-01-03",
+    "ransomware": false,
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+    "epss": 0.01446,
+    "percentile": 0.74947,
+    "tech": null
+   },
+   {
     "id": "CVE-2026-107105",
     "vendor": "Trellix",
     "product": "Trellix HX Console",
@@ -740,20 +754,6 @@
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
     "epss": 0.09362,
     "percentile": 0.9568,
-    "tech": null
-   },
-   {
-    "id": "CVE-2026-155261",
-    "vendor": "Rocket Software",
-    "product": "Rocket Terminal Emulator",
-    "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-    "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to…",
-    "added": "2026-12-28",
-    "due": "2026-12-31",
-    "ransomware": false,
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
-    "epss": 0.01601,
-    "percentile": 0.7735,
     "tech": null
    }
   ]
@@ -1226,7 +1226,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192037,
+    "stars": 192039,
     "pushed": "2026-12-31T04:38:00Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1283,15 +1283,6 @@
      "new": false
     },
     {
-     "title": "Importer des recettes sur Mealie depuis URL, photo ou Ollama",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWg5VkxfRlE1M2FvSVhYUXYtLXFMUm95N25JQTN2ZkprbEQ0TDFBNGpVOGxvY0VRamFSOHRZUzNtQ2Yyak1YZFp6TXpBcXVSODNycnVtVlVza1JMQ2lzbkhKQVZhVVVDMlVlMFB6OF9XSlpEWTMtNk1KR1d2UDFnVQ?oc=5",
-     "date": "2026-12-25T20:47:02Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": true
-    },
-    {
      "title": "MolmoWeb 2 débarque sur Ollama, l'agent de navigation ouvert en quatre tailles",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
      "date": "2026-12-18T08:00:00Z",
@@ -1322,6 +1313,15 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Ollama : cinq scripts Python pour automatiser les tâches locales",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWlzc0IyenY4OV9IdWRaLWxGaTRFd0FUNFhDYVFKQzNsTjF6a3BrRlVxeWxGTVFIVmFEckNuUl9jakwxazBTUkl4eE9fQTlMX0ktVXJmVDF4RVEyRWVraldIVGtxM1BxNTdSZkcySlJJbXBHbXFrNU5xdGtBTndYTUlpU2xTcUtKTTNJOVJPQ3BOZVBHYjIzMA?oc=5",
+     "date": "2026-12-05T08:00:00Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
    "news_count": 7,
@@ -1335,7 +1335,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1580,6 +1580,12 @@
      "summary": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du code depuis…",
      "reference": true,
      "ref_kind": "it",
+     "also": [
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -1620,7 +1626,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -1920,7 +1926,7 @@
      "new": false
     }
    ],
-   "news_count": 23,
+   "news_count": 22,
    "links": [
     {
      "label": "Site officiel",
@@ -2302,15 +2308,6 @@
      "new": false
     },
     {
-     "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
-     "date": "2026-12-26T08:00:00Z",
-     "source": "eSecurity Planet",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Alpine 3.25.1 released",
      "url": "https://alpinelinux.org/posts/alpine-3.25.1-released/",
      "date": "2026-12-15T00:00:00Z",
@@ -2323,6 +2320,15 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2I2Mlh1dEVmQ1B1aXZaY2pVU0FXU1M1b0xzSDAzZnhnMGk1VmEwR0plTDNPT0J5T1hxdUV5dldrUUs0TDNKcm9KbmpOSjZULVVfdUplY3VUdjhNQ0JOUDEyOEZXQ0NTbzhNUjAyWHFYM0sxRXNCTkFWWEI4VHhKSng3STdPUWNOMW9JaE5uUnJXUmdFN3NNeg?oc=5"
       }
      ],
+     "new": false
+    },
+    {
+     "title": "Alpine Linux gives the all clear for AI-assisted code",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5",
+     "date": "2026-12-08T08:00:00Z",
+     "source": "The Register",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -2354,7 +2360,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2470,6 +2476,16 @@
    "releases": [],
    "news": [
     {
+     "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
+     "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
+     "date": "2026-12-29T15:25:36Z",
+     "source": "Hackers-Arise",
+     "summary": "We showed how to add a Drone and UAV section to Kali Linux, install the relevant tools, and use MAVLink commands to mess with a drone simulator. The post Drone Hacking: Building Your Drone Hacking Toolkit first…",
+     "reference": true,
+     "ref_kind": "cyber",
+     "new": false
+    },
+    {
      "title": "Kali Linux 2026.4 Release (Security Updates & GNOME 51)",
      "url": "https://www.kali.org/blog/kali-linux-2026.4-release/",
      "date": "2026-12-24T00:00:00Z",
@@ -2538,10 +2554,6 @@
        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU2RxYVJ5TWtXWG5BamVJZDI1M3YtWkx3ZE5GU3FzMjN1OGE0Zi0xOGNFMFdZOEhfcUE2eFdQSG4zQzhjdmN1ZkVXblliUWlrUjNWaFNkNlhONHRvcEhfcEZoLXY0ZUM3alBvTi1KbXZ0QlNfZlJld2llRlR6Q1preW13ZmF6OW5QMlItQkdPa2Nzdlg4YTZNLURHd01DYURDVTBOTlo1U1FNRE5VNV9N?oc=5"
       },
       {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTGZ1cHpEUEpTQl83UVBwNTJORWcybjVvWEdUbGJPQ0ZrcFhIVHJLdXNHV0s1czRVam9oMDVYWHpHUEVoUG85RDFLUTl2bE93Uks4UXhzZ21QNGZEcTd5WHlGRlEtUlhRVXBVOHU0YVl2dVFPZWFFNHVhdWRsWHVxM0diTWhGaGdHMk9hbzdPM2VWQ1ZPSFAzclJJLS1pMkVUMk9abFRLWVM3Y2VmbndUMU5HOTZrWk1OYlpMRlNWZw?oc=5"
-      },
-      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fVzNNblZkYm8tYUxhOFRJakR1bFZxdGp0UWlaNnFLTWlJb0hvRlIxSHVUMXhmX3BFZjVQVENyY0hrNDJfOWpiVFJlQVN6bjV1WkZJNjhwMXlLNWFWVUhCVkZtaVJaZUw3UE9rXzRLMXBvamdTQlhCZ2J3?oc=5"
       },
@@ -2575,7 +2587,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3252,7 +3264,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42143,
+    "stars": 42145,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3347,7 +3359,7 @@
      "new": false
     }
    ],
-   "news_count": 20,
+   "news_count": 21,
    "links": [
     {
      "label": "Site officiel",
@@ -3400,6 +3412,15 @@
      "new": false
     },
     {
+     "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
+     "date": "2026-12-16T14:34:26Z",
+     "source": "Next.ink",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Rumors of Development Halt and Team Layoffs Swirl Around VirtualBox; Oracle Rushes Out 7.2.24 Release",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11SjczWWVjaGpRd0k1RFNXN0lrU21HWGhFSS1XNDI1anZYcUtUa29sM1F0aXhYUnl2cUE0U3FDY3BMbURha3J5OEJiVU5RYTgyWlh0NVZCcHBfUHZRMGYtWVZ2clg4RU1QQ0FoMHFoN2xNaVFPcVE?oc=5",
      "date": "2026-12-16T08:00:00Z",
@@ -3444,15 +3465,6 @@
        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16aTFkVXdTMENBekdzbzVSeE1XdlJ2ZTQ4RUxUMnVnVGpZZ2dwV0VSdjhoUmxjSWJTejlBNjh3N3dmZkRuUGJzVUpmYmNMYW40TXlkbWxFMFAzVEV0NGJKQTAtWEtwQjJ6Y0c3eg?oc=5"
       }
      ],
-     "new": false
-    },
-    {
-     "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
-     "date": "2026-12-16T08:00:00Z",
-     "source": "Next.ink",
-     "summary": "",
-     "lang": "fr",
      "new": false
     },
     {
@@ -3782,7 +3794,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5192,
+    "stars": 5193,
     "pushed": "2026-12-31T15:55:33Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3858,21 +3870,6 @@
      "new": false
     },
     {
-     "title": "File d'approbation du Workshop Steam : quels jeux vérifient désormais les mods ?",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kWFpVTmcwNGVFWTd0bTFpYXRILWtKSlNhcG9YbjJiMElaTkQ4dGxWM0Q5bFlBXzM4dnQ0cUdtODd6Z3lYZVUzVi1oa0tTQWQxZG8zSXJOV3NUNVc5Rk8tN1VRZ21IWmRyd1FqMk1wZUROc29JclhQV2V5MHY?oc=5",
-     "date": "2026-12-28T17:58:37Z",
-     "source": "Outsider Gaming",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "Head Topics",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbmNKU1hNRFVZYk9PVHo5S2tGVXRxTXEwbmM1cGxvemIxeWh3LURHR0ZKWFllcTVPbjZCREx1bl9LTklnd2VqN2VQcTRKMUhqY0NJSlBlTVJHV05MRDl6WFhPWjFrMWE2X0F1SWVIc2NBQXFrN3gtUGQ4QkJ0cHJZS0NfSWJCcHpFUUNheW9rLXNSUzlPdklaVy0xMTV1dw?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "Steamgrator - Dark Souls III PC tourne sur une Switch 2 débridée",
      "url": "https://korben.info/steamgrator-switch-2-steam.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
      "date": "2026-12-27T11:00:00Z",
@@ -3921,6 +3918,15 @@
      "source": "Notebookcheck.fr",
      "summary": "",
      "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Steam gamers issued warning over major exploit that can leave your PC vulnerable",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckgwSnJsOUowREY4bnNJUFFfRDNmMXlJQ0xqeml0OFNiZWVUSVJSTm1pNjVrNVVXaWdMeEZRc1VyaEtaREZYWngxVHZ1ZzZzNVVIemFDVUtTcEpXQW1HeXlsNmtxMmVvTllKdklzZ3FmcTl4VlFLZ1otS1NMWnliSHpfaXZRaFJ3UGZhWjA5RG5KdXU3Umc?oc=5",
+     "date": "2026-12-06T08:00:00Z",
+     "source": "GAMINGbible",
+     "summary": "",
+     "lang": "en",
      "new": false
     }
    ],
@@ -4021,8 +4027,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 21,
-  "news": 91,
-  "new": 8,
+  "news": 92,
+  "new": 7,
   "releases_week": 2
  },
  "history": {
