@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-31T15:07:32Z",
+ "generated_at": "2026-12-31T15:37:13Z",
  "threats": {
   "posts": [
+   {
+    "title": "Thrustmaster",
+    "group": "whitearmor",
+    "date": "2026-12-31T16:15:31Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/thrustmaster",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "WorkWell",
     "group": "spirals",
@@ -59,7 +69,7 @@
     "date": "2026-12-31T04:05:46Z",
     "country": null,
     "sector": "Technology",
-    "domain": "",
+    "domain": "misterhiwashdry.com",
     "url": "https://www.ransomware.live/id/TXIuSGkgU21hcnQrQGV2ZXJlc3Q=",
     "france": false,
     "source": "ransomware.live"
@@ -308,17 +318,6 @@
     "url": "https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "RJ-007 Redacted",
-    "group": "Red John",
-    "date": "2026-12-30T10:03:17Z",
-    "country": null,
-    "sector": "Other",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/UkotMDA3IFJlZGFjdGVkQFJlZCBKb2hu",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 139,
@@ -412,6 +411,42 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "Marne : les données personnelles de jeunes sapeurs-pompiers en fuite",
+    "url": "https://www.cyberattaque.org/marne-les-donnees-personnelles-de-jeunes-sapeurs-pompiers-en-fuite/",
+    "date": "2026-12-31T15:34:02Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les données personnelles de jeunes sapeurs-pompiers de la Marne et de leurs familles ont été diffusées sur un... L’article Marne : les données personnelles de jeunes sapeurs-pompiers en fuite est apparu en premier sur…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Cyberattaque de Suez : les utilisateurs de « Tout Sur Mon Eau » alertés d’un risque de fuite de données",
+    "url": "https://www.cyberattaque.org/cyberattaque-de-suez-les-utilisateurs-de-tout-sur-mon-eau-alertes-dun-risque-de-fuite-de-donnees/",
+    "date": "2026-12-31T15:29:18Z",
+    "source": "Cyberattaque.org",
+    "summary": "Une semaine après la suspension de nombreux services en ligne de Suez à la suite d’une cyberattaque, le... L’article Cyberattaque de Suez : les utilisateurs de « Tout Sur Mon Eau » alertés d’un risque de fuite de…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Fitness Park victime d’une nouvelle cyberattaque : les habitudes des adhérents exposées",
+    "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/",
+    "date": "2026-12-31T15:16:09Z",
+    "source": "Cyberattaque.org",
+    "summary": "Au lendemain de l’annonce d’une cyberattaque chez Keepcool, c’est au tour d’un autre géant français du fitness d’alerter... L’article Fitness Park victime d’une nouvelle cyberattaque : les habitudes des adhérents…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Galeries Lafayette : les historiques d’achats des clients en fuite",
+    "url": "https://www.cyberattaque.org/galeries-lafayette-les-historiques-dachats-des-clients-en-fuite/",
+    "date": "2026-12-31T15:12:20Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les cyberattaques et incidents de sécurité se multiplient dans le secteur du commerce français en cette fin d’année... L’article Galeries Lafayette : les historiques d’achats des clients en fuite est apparu en premier…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Alptis : des données de santé et bancaires dérobées après une cyberattaque",
     "url": "https://www.cyberattaque.org/alptis-des-donnees-de-sante-et-bancaires-derobees-apres-une-cyberattaque/",
@@ -508,42 +543,6 @@
     "date": "2026-12-30T20:12:44Z",
     "source": "Cyberattaque.org",
     "summary": "Éditeur indien de logiciels professionnels, notamment connu pour ses solutions de gestion de la relation client (CRM), de... L’article Zoho : des hackers accèdent aux données de facturation des clients après une…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque : l’École de Navigation Française découvre des fichiers suspects datant de 2018",
-    "url": "https://www.cyberattaque.org/permis-bateau-cyberattaque-lecole-de-navigation-francaise-decouvre-des-fichiers-suspects-datant-de-2018/",
-    "date": "2026-12-30T20:04:37Z",
-    "source": "Cyberattaque.org",
-    "summary": "Exclu cyberattaque.org. Spécialisée dans la formation des candidats au permis bateau, l’École de Navigation Française (ENF Paris) informe... L’article Cyberattaque : l’École de Navigation Française découvre des…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Le site des impôts inaccessible, quelques heures après les avertissements de Sébastien Lecornu",
-    "url": "https://www.cyberattaque.org/le-site-des-impots-inaccessible-quelques-heures-apres-les-avertissements-de-sebastien-lecornu/",
-    "date": "2026-12-30T19:26:28Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le site Internet de l’administration fiscale française, impots.gouv.fr, est inaccessible ce mercredi 30 décembre 2026. Le portail affiche... L’article Le site des impôts inaccessible, quelques heures après les…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Après l’Assemblée nationale, le hacker 0xRuby s’en prend à Jacques Bompard et à la Ligue du Sud",
-    "url": "https://www.cyberattaque.org/apres-lassemblee-nationale-le-hacker-0xruby-sen-prend-a-jacques-bompard-et-a-la-ligue-du-sud/",
-    "date": "2026-12-30T18:50:00Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le hacker 0xRuby poursuit son offensive contre les sites Internet liés à la vie politique française. Ce mercredi... L’article Après l’Assemblée nationale, le hacker 0xRuby s’en prend à Jacques Bompard et à la Ligue du…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Properstar : le portail immobilier suisse victime de deux cyberattaques en moins d’un mois",
-    "url": "https://www.cyberattaque.org/properstar-le-portail-immobilier-suisse-victime-de-deux-cyberattaques-en-moins-dun-mois/",
-    "date": "2026-12-30T18:28:21Z",
-    "source": "Cyberattaque.org",
-    "summary": "Le portail international d’annonces immobilières Properstar, dont le siège est situé à Lausanne, en Suisse, informe ses utilisateurs... L’article Properstar : le portail immobilier suisse victime de deux cyberattaques…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -884,7 +883,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24475,
-    "pushed": "2026-12-31T14:21:24Z",
+    "pushed": "2026-12-31T15:21:14Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -995,11 +994,40 @@
     }
    ],
    "new_count": 1,
-   "cves": [],
-   "cve_total": 0,
+   "cves": [
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-87002",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87002",
+     "date": "2026-12-10T19:22:04Z",
+     "severity": "HIGH",
+     "score": 7.0,
+     "exploited": false,
+     "summary": "Note Toolbar is an Obsidian plugin that adds customizable, context-aware toolbars to notes. Prior to 1.34.13, Note Toolbar substitutes raw note frontmatter values referenced through {{prop_NAME}} in src/Toolbar/VariableResolver.ts replaceVars() before…",
+     "new": false,
+     "epss": 0.00455,
+     "percentile": 0.40801
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-86999",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86999",
+     "date": "2026-12-10T19:22:03Z",
+     "severity": "MEDIUM",
+     "score": 5.6,
+     "exploited": false,
+     "summary": "Supernote (Unofficial) is an Obsidian community plugin that integrates Supernote devices with Obsidian vaults. Prior to 3.0.2-beta.25, the device auto-sync workflow accepts a device-controlled uri field from the unauthenticated local HTTP directory listing…",
+     "new": false,
+     "epss": 0.00356,
+     "percentile": 0.30673
+    }
+   ],
+   "cve_total": 2,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 0,
+   "cves_cna": 2,
    "kev": []
   },
   {
@@ -1198,7 +1226,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192030,
+    "stars": 192034,
     "pushed": "2026-12-31T04:38:00Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1556,14 +1584,6 @@
       {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5"
-      },
-      {
-       "source": "The Hacker News",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UbWRYQW1oZ1J4Zy00NmNqR0VMck5rRkx3QXdoOWtLc3h5eG9idU14UExhOGVXZVJqalg5MzFVZXlzcmxpRVFQcWFucWMzcVNPQnFaZW44NUlROFVIaDlCR01lM0QtYmk3YWdHeDdiQ0xrWVJLTGxmNW04WEFBM2M?oc=5"
-      },
-      {
-       "source": "Cloud Security Alliance (CSA)",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS182ZlhBNEtXSHZkSzRxbzNGdUsxbU1YUTJGeFBwakw1alV5M0FkdTRod0kwQlhMeUx6VTIyaWNxODJiWWFjd1g3eGd5UTJlemV0eUEteFlxRl9fQTgyYWpDVnBzUXBadHZLSTBFWDcta1hOU1R4cXc0OGdQRk9LV0x5YnJ4ajJJTzc0TWFhaS1FYzZWeTREUjhfYnJLMG1MLXZSbUozMHZYRnoxWWc?oc=5"
       }
      ],
      "new": false
@@ -1606,7 +1626,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -1912,7 +1932,7 @@
      "new": false
     }
    ],
-   "news_count": 21,
+   "news_count": 22,
    "links": [
     {
      "label": "Site officiel",
@@ -1920,11 +1940,82 @@
     }
    ],
    "new_count": 0,
-   "cves": [],
-   "cve_total": 0,
+   "cves": [
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-157784",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157784",
+     "date": "2026-12-29T12:19:16Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: LoongArch: Handle faults when saving and restoring FTOP Haoyu Sun reported a kernel oops in _save_ftop_context() during signal delivery on a Loongson-3B6000. The FTOP store to the user…",
+     "new": false,
+     "epss": 0.00306,
+     "percentile": 0.2447
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-157785",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157785",
+     "date": "2026-12-29T12:19:16Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: LoongArch: Fix return address offset in function graph tracing Enabling the function graph tracer on LoongArch breaks tracing: the recorded call tree does not match what the traced function…",
+     "new": false,
+     "epss": 0.00306,
+     "percentile": 0.24472
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-157786",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157786",
+     "date": "2026-12-29T12:19:16Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: LoongArch: Enforce 16-byte alignment for rt_sigreturn() frames On LoongArch, get_sigframe() and extframe_alloc() align the rt_sigframe and sctx_info records to 16 bytes, but the…",
+     "new": false,
+     "epss": 0.00306,
+     "percentile": 0.24426
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-157787",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157787",
+     "date": "2026-12-29T12:19:16Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: LoongArch: Call fixup_exception() for unaligned accesses On LoongArch, atomic memory instructions (AM*) require a natural alignment and always raise an EXCCODE_ALE exception when given an…",
+     "new": false,
+     "epss": 0.00365,
+     "percentile": 0.31721
+    },
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-157788",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157788",
+     "date": "2026-12-29T12:19:16Z",
+     "severity": null,
+     "score": null,
+     "exploited": false,
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: LoongArch: BPF: Fix the offset of stptr.w and stptr.d stores When testing bpf selftests \"jit_insns\" and \"jit_insns_blinded\", the \"ldst_offsets\" subtest fails for word and doubleword stores:…",
+     "new": false,
+     "epss": 0.00306,
+     "percentile": 0.24472
+    }
+   ],
+   "cve_total": 2000,
    "cves_affecting": 0,
-   "cves_pending": 0,
-   "cves_cna": 0,
+   "cves_pending": 1850,
+   "cves_cna": 150,
    "kev": [
     {
      "id": "CVE-2026-52910",
@@ -2055,11 +2146,26 @@
     }
    ],
    "new_count": 1,
-   "cves": [],
-   "cve_total": 0,
+   "cves": [
+    {
+     "status": "cna",
+     "affects": null,
+     "id": "CVE-2026-162393",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162393",
+     "date": "2026-12-30T09:18:24Z",
+     "severity": "MEDIUM",
+     "score": 6.8,
+     "exploited": false,
+     "summary": "dpkg-www-installer in the Debian dpkg-www package 2.64 through 2.66 passes the Install-host value of an application/dpkg-www-installer file to ssh without preventing it from being read as an option. A remote attacker can run arbitrary commands as a user who…",
+     "new": true,
+     "epss": 0.00441,
+     "percentile": 0.39604
+    }
+   ],
+   "cve_total": 1,
    "cves_affecting": 0,
    "cves_pending": 0,
-   "cves_cna": 0,
+   "cves_cna": 1,
    "kev": []
   },
   {
@@ -2208,15 +2314,6 @@
      "new": false
     },
     {
-     "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
-     "date": "2026-12-26T08:00:00Z",
-     "source": "eSecurity Planet",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Alpine 3.25.1 released",
      "url": "https://alpinelinux.org/posts/alpine-3.25.1-released/",
      "date": "2026-12-15T00:00:00Z",
@@ -2229,6 +2326,15 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2I2Mlh1dEVmQ1B1aXZaY2pVU0FXU1M1b0xzSDAzZnhnMGk1VmEwR0plTDNPT0J5T1hxdUV5dldrUUs0TDNKcm9KbmpOSjZULVVfdUplY3VUdjhNQ0JOUDEyOEZXQ0NTbzhNUjAyWHFYM0sxRXNCTkFWWEI4VHhKSng3STdPUWNOMW9JaE5uUnJXUmdFN3NNeg?oc=5"
       }
      ],
+     "new": false
+    },
+    {
+     "title": "Alpine Linux gives the all clear for AI-assisted code",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5",
+     "date": "2026-12-08T08:00:00Z",
+     "source": "The Register",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -2260,7 +2366,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2376,6 +2482,16 @@
    "releases": [],
    "news": [
     {
+     "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
+     "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
+     "date": "2026-12-29T15:25:36Z",
+     "source": "Hackers-Arise",
+     "summary": "We showed how to add a Drone and UAV section to Kali Linux, install the relevant tools, and use MAVLink commands to mess with a drone simulator. The post Drone Hacking: Building Your Drone Hacking Toolkit first…",
+     "reference": true,
+     "ref_kind": "cyber",
+     "new": false
+    },
+    {
      "title": "Kali Linux 2026.4 Release (Security Updates & GNOME 51)",
      "url": "https://www.kali.org/blog/kali-linux-2026.4-release/",
      "date": "2026-12-24T00:00:00Z",
@@ -2418,10 +2534,6 @@
       {
        "source": "eSecurity Planet",
        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTGZIV25TaXdYWWhBMWVCdUpNZ0FydEw5a2QyVnhhVU9LLS1oNVBoMlM5Z0VGS1cyd0JfeEV3YzQycXctSURZYkI1TW5qS0VwT2JzWkgzQVFaZlBMVFVTUWdRZmlZaExvM0E4b0UzVlFnRk01bUt6OUFPWHA3WHo2cDl3?oc=5"
-      },
-      {
-       "source": "mspbusiness.com",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT01pRVhOU2YxUjMwT0RSdG1aQy11LXZhb0RGdFJoeERoMHNMbDlGd3hDRnE2NGtkbHc0WnRKRXVDS2R0dXpBM0w1QjcyaTJ1Zm1DZ2l1a1Zmb1RuMVdSVTd4a0hPMlRqeTRlR2M3RkF4UUw1bHhCYlROZkp0ZTFlOGlyV214aHJmR2R5VjRIUHNRLTdPTDBfQTkwbw?oc=5"
       },
       {
        "source": "GIGAZINE",
@@ -2481,7 +2593,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -2895,17 +3007,22 @@
      "new": false
     },
     {
-     "title": "WireGuard v2 : VPN et cryptographie post-quantique",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
-     "date": "2026-12-05T08:00:00Z",
-     "source": "KarloBag.eu",
+     "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
+     "date": "2026-12-15T08:00:00Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Le créateur de WireGuard explore un protocole VPN résistant aux ordinateurs quantiques",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5",
+     "date": "2026-12-04T08:00:00Z",
+     "source": "Notebookcheck.fr",
      "summary": "",
      "lang": "fr",
      "also": [
-      {
-       "source": "Notebookcheck.fr",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
-      },
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5"
@@ -2938,7 +3055,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3090,7 +3207,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47597,
+    "stars": 47598,
     "pushed": "2026-12-31T04:38:32Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3154,7 +3271,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42140,
+    "stars": 42141,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3608,6 +3725,15 @@
    ],
    "news": [
     {
+     "title": "Alerte NSA : Mullvad soupçonne une faille dans les courbes elliptiques des VPN et HTTPS",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHN4dTRvVjl0by1tYTNUeks5SmMwNmpFV0plOXh0VzRqU092OUVOd3JoSjczNHI2TlM3Tk43QjZSZ1R2aER0cjgzUnpKRkFoOWNMeGJhYUFEeHd3c1FZLXlGV2l0VWQxd3h3TkhpTkl5bmx1UEk4RFRKOTNfZnJmYWVub210blRFRERZRjJHenBiSWdkMDFsWW5QV3Q?oc=5",
+     "date": "2026-12-08T09:11:00Z",
+     "source": "Head Topics",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "The new post-quantum guidance",
      "url": "https://www.mullvad.net/en/blog/2026/12/7/the-new-post-quantum-guidance/",
      "date": "2026-12-07T15:32:50Z",
@@ -3617,7 +3743,7 @@
      "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3628,7 +3754,7 @@
      "url": "https://github.com/mullvad/mullvadvpn-app"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3908,14 +4034,14 @@
  ],
  "stats": {
   "technologies": 29,
-  "cves": 29,
+  "cves": 37,
   "to_update": 1,
   "eol_ended": 0,
   "cves_affecting": 0,
   "exploited": 2,
-  "cves_critical": 20,
-  "news": 90,
-  "new": 7,
+  "cves_critical": 21,
+  "news": 93,
+  "new": 8,
   "releases_week": 2
  },
  "history": {
