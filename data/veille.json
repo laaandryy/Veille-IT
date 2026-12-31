@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-31T17:07:11Z",
+ "generated_at": "2026-12-31T17:37:16Z",
  "threats": {
   "posts": [
+   {
+    "title": "medsimple.com",
+    "group": "kodot",
+    "date": "2026-12-31T18:14:49Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/blog/efcc06636b8343665024cac5fca80b93a04e96c5a54ccf8c4fbe7f3c1986c5c6",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Thrustmaster",
     "group": "whitearmor",
@@ -14,13 +24,14 @@
    },
    {
     "title": "WorkWell",
-    "group": "spirals",
-    "date": "2026-12-31T13:16:10Z",
+    "group": "Spirals",
+    "date": "2026-12-31T13:03:16Z",
     "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/spirals",
+    "sector": "Healthcare",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/V29ya1dlbGxAU3BpcmFscw==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "profileproducts.com.au",
@@ -308,22 +319,11 @@
     "url": "https://www.ransomware.live/id/aW50ZXJpb3IuZ292LmtoQEtvZG90",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "mpwt.gov.kh",
-    "group": "Kodot",
-    "date": "2026-12-30T10:55:13Z",
-    "country": "KH",
-    "sector": "Government & Defense",
-    "domain": "mpwt.gov.kh",
-    "url": "https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q=",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 138,
+  "week_total": 137,
   "week_capped": true,
-  "sample": 138,
+  "sample": 137,
   "groups": [
    {
     "name": "n0n",
@@ -354,8 +354,8 @@
     "count": 6
    },
    {
-    "name": "thegentlemen",
-    "count": 6
+    "name": "rhysida",
+    "count": 5
    }
   ],
   "france": [
@@ -883,8 +883,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24478,
-    "pushed": "2026-12-31T15:21:14Z",
+    "stars": 24481,
+    "pushed": "2026-12-31T17:21:07Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1227,7 +1227,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192039,
+    "stars": 192040,
     "pushed": "2026-12-31T04:38:00Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1284,15 +1284,6 @@
      "new": false
     },
     {
-     "title": "Importer des recettes sur Mealie depuis URL, photo ou Ollama",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWg5VkxfRlE1M2FvSVhYUXYtLXFMUm95N25JQTN2ZkprbEQ0TDFBNGpVOGxvY0VRamFSOHRZUzNtQ2Yyak1YZFp6TXpBcXVSODNycnVtVlVza1JMQ2lzbkhKQVZhVVVDMlVlMFB6OF9XSlpEWTMtNk1KR1d2UDFnVQ?oc=5",
-     "date": "2026-12-25T20:47:02Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": true
-    },
-    {
      "title": "MolmoWeb 2 débarque sur Ollama, l'agent de navigation ouvert en quatre tailles",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
      "date": "2026-12-18T08:00:00Z",
@@ -1323,6 +1314,15 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Ollama : cinq scripts Python pour automatiser les tâches locales",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWlzc0IyenY4OV9IdWRaLWxGaTRFd0FUNFhDYVFKQzNsTjF6a3BrRlVxeWxGTVFIVmFEckNuUl9jakwxazBTUkl4eE9fQTlMX0ktVXJmVDF4RVEyRWVraldIVGtxM1BxNTdSZkcySlJJbXBHbXFrNU5xdGtBTndYTUlpU2xTcUtKTTNJOVJPQ3BOZVBHYjIzMA?oc=5",
+     "date": "2026-12-05T08:00:00Z",
+     "source": "Brief IA",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
    "news_count": 7,
@@ -1336,7 +1336,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1627,7 +1627,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -1813,10 +1813,6 @@
        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVE9ESGV5eThtUWhCUzgzYXdFQzR2Mm9aU3FhR2lJazRfc3IzSVpDenJOVzh4ZFRwNW5LWWJDVDlUbEZkaTVzbGhFcEtwU3dMVUpTb2dZS3A4SHN2TUx0MGc2MllJcUdjV25DTzJYYWZneU05aTVnV2pfM3h4aGxiaVNhNHZ2SzJnaXY4eU5sUUNkbmZOQ0tOQ2dXNE1PVEp5WUJUM0RBZEdpYnB2TXZLRDVHVmY0MWo5MWwyeVFGMGw2a3czWmF5aXNDWFhfWlF5T1U0?oc=5"
       },
       {
-       "source": "TechnoSports Media Group",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pYjlDYm03VzhSX2lxcXFWY19ENzVOWFM0SC16WGZheHB1ckx2S2xDNXVfT004Nmlncm9WX29XVGp6ZWZheUhmTzZzY0h2RkppU25LZHVjRWZQYnhGcXpySU4zNmxUcWJhR28yNXNqLVZaX3NEcFlvOGw2cnpIZw?oc=5"
-      },
-      {
        "source": "MLQ.ai",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQWF2WXNWa1FnMU54NTF1dXJodnZJUTVGVmJnZkV4cWduVm1QdFNVdDBuSlpaV0RIeklWMWdUZlQxdl9lUzNfdjViLXBKd0xiMGpHQ2llSFRFazJrdzFuM2pFT2FiMU1lcjRTbHFuMk5KUkVkWDFtM1J2R1I4by1wTEJoY0dfbFVEOTJiWHEwdXo?oc=5"
       },
@@ -1889,10 +1885,6 @@
       },
       {
        "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNblNRRGRONTRzbFVqQTZXWWRSTnlDdUM5dUpPcmdVVUNQaDZrcldwX1pQTkhJN3hWazZWYzk3cENRalgwRmlEVGxCS2o4QWV2MFdLQVdveDBDbk1DbkhKWHNLemJXdkFIY3lEWjdXeXZ2a3Y4aWYwcWtod1FCejBNakRpS19KekRQbnM0REZVSncxbXZJYTQwSTg4M3FIWmxPbXBhMHAyblZDZjRDekg2RGZCSm5vQkd0WGJla3BsdnE2a1N3eUxvRDNZc3F5czAzMXNWdjFUN2poei1jeVlRTWxJVTdPRVJzenhSU0hEV0ZJZw?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbFk0T05hbzl1TjJYSm9wLWMxUEJacGV6T1ZuWWNNeVpXOEdlNjlybzZ6d2hpbzhUS2JXcGtVa1NzXzNySWVTang5R2VhUTJnby1hQk5HQlhvZG1XMjFfV1A2Z0x0aWhvQXB2MnFKMXRYZm13N0h1bkJXMWVyWWRld1l5bUZBSy1sdjlqOEN4YTEtZEp0U01mWHZ5bENKblBNanQyT1VMNTlkdVMyZnRJVk5vbkZsQQ?oc=5"
       }
      ],
@@ -1927,7 +1919,7 @@
      "new": false
     }
    ],
-   "news_count": 22,
+   "news_count": 23,
    "links": [
     {
      "label": "Site officiel",
@@ -2536,7 +2528,7 @@
       },
       {
        "source": "GIGAZINE",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwb3NpeXVodlpVSnQtSHlMc1lrcGJTdGswM0pyM19wNmU1am10aThWQlVfdXhRcTQwdnh5b3VIamdmaVg4ZzlVRHhtVTd5VGw5X3FBQ0hoTVRURmZLSUJHcWZGNC1FeWtzVmpwdG9NZmhFQXlqT0xN?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uYkhRRUdvNjM3UWhHTzJKS1lEUlpWRXMxTXg4M1JnWWQ4T1Q4SHhzNE5oaVRxQXAtN3BXdUVDc3JHSC1TclhjeWlvN2ttT0g0bjBSdnN1NjJVUnZybnZQckZFc0hXbFZLWUg0NXp1blpkcUpWQ3c?oc=5"
       },
       {
        "source": "KarloBag.eu",
@@ -2833,13 +2825,17 @@
    "releases": [],
    "news": [
     {
-     "title": "Microsoft Brings Dark Mode to Hyper-V Manager in Latest Windows 11 Preview",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNW9vbWVFYWc1aW43b0NUS0lSOGRXZGw5WDNENFNJZVZhWldlUkhSRDM0UTlNN3RoM09CeGctRlRXejRuWVZrcFIyb2ladVVoVmc2UlQ0ajRTSGFQS3BOaGJvWC11N041cWhHd3ktd2F4VmtqdWc?oc=5",
-     "date": "2026-12-28T08:54:30Z",
-     "source": "BigGo Finance",
+     "title": "AltaStor Releases Free V2V Converter for VMware and Microsoft Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVHc1OEpNTEdra2RobVhNZW9vc1RhX0hIR09QOTBQY3BuV0loNkVYd0F2em9aSVRVbU5mUGdqOThqR0ZXX3ZEREtJNEl2N3FHQTVaWWJpdmRrdzA1eXptcEI1OHUtUWMyVzhvMFFfWHhlaEktTi1FSmltbWhobG84dFlkMENWcElnLU9mX0w0b0plSjVPZEJNQzlwMzdrZk1aUE9EWThtLVU5c1VyOVdqNjV6eEdoR2tpdk40Z3kyRnlzLXpDeWNrUk1DR0Y5U2s4cVE?oc=5",
+     "date": "2026-12-28T14:36:00Z",
+     "source": "FinancialContent",
      "summary": "",
      "lang": "en",
      "also": [
+      {
+       "source": "BigGo Finance",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNW9vbWVFYWc1aW43b0NUS0lSOGRXZGw5WDNENFNJZVZhWldlUkhSRDM0UTlNN3RoM09CeGctRlRXejRuWVZrcFIyb2ladVVoVmc2UlQ0ajRTSGFQS3BOaGJvWC11N041cWhHd3ktd2F4VmtqdWc?oc=5"
+      },
       {
        "source": "Le Monde Informatique",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5"
@@ -2852,15 +2848,6 @@
      "new": false
     },
     {
-     "title": "AltaStor Releases Free V2V Converter for VMware and Microsoft Hyper-V",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTByNVhMSHR6cDdKWXhpV0RYTzc5RlhwVFJrRWR0RjFWQWFzWU9wX21TajJXNndUT0dMUGpXUHAwNEZ0aGFrUWNxekRIOHNEeFlISTNFS1dCb0VRRFVUWFdsamVBRW93M2w0VXFjUWtuMFlhbTNNYUxxSHIyUkhiNUdqZ1BHeFNzVFY2Z1hyM214SmFVakREQ1N3?oc=5",
-     "date": "2026-12-21T18:15:39Z",
-     "source": "VMblog",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNejRJUE9zRmIzYTNqZ3FvSkFBNWJ5dTVDX3VWVzE2YmI2bHdNN2dTT2VJVDFvQVRyOHBwSm8xY0prTGVMeUpsenVxOUx0SnhpeWZyRENFY1RTZURMUDE0bkdFd3k3YVNELXVXYjhvc2xpT1J3aFdJLWVXV2Z2Y0Z5RTY3WEJrbFF2MFlRdDM0X0RwelFvNTZ1a1JjN3laME1RMy1qZTJiMHpSWnBDM2ZEZWcyMGExc0JfLXVwVTF2ZThULTZfZzA0V0JRUUJ1MENDNHAwdjIyRUxJbVp2aF80TldkSQ?oc=5",
      "date": "2026-12-09T18:03:08Z",
@@ -2870,7 +2857,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3011,15 +2998,6 @@
      "new": false
     },
     {
-     "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "WireGuard v2 : VPN et cryptographie post-quantique",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
      "date": "2026-12-05T08:00:00Z",
@@ -3030,6 +3008,10 @@
       {
        "source": "Notebookcheck.fr",
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
+      },
+      {
+       "source": "news.lavx.hu",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOEFGVG9sNnhsaGs1NlpCUkM1dEdJNkQ3ZlYzQWNhU2FuMkQ4Y2FmRnltcUNMSGNoM1RpUHZ2d052UllCVm9BUl9jb01zUVZwRGwyd3BXaFQ1dnJnLXo0X0JVdEJyaVRsZDA0R05ST01IWGFxUS1qTkowYWowLXNidjBiNEYydDk0MTJiU3poOTZsbmpzRDBUa1FNeVhwQXRXYzdjRU5WSVNuZERuTW5TTjdzanp3ckdUeWlmTHB5WVVvNXd0OHNRcy0zSm9BemlYczBQZnhWZDc4QW1J?oc=5"
       },
       {
        "source": "Notebookcheck",
@@ -3063,7 +3045,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3215,7 +3197,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47600,
+    "stars": 47601,
     "pushed": "2026-12-31T04:38:32Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3279,7 +3261,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42145,
+    "stars": 42146,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3427,15 +3409,6 @@
      "new": false
     },
     {
-     "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
-     "date": "2026-12-16T14:34:26Z",
-     "source": "Next.ink",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Rumors of Development Halt and Team Layoffs Swirl Around VirtualBox; Oracle Rushes Out 7.2.24 Release",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11SjczWWVjaGpRd0k1RFNXN0lrU21HWGhFSS1XNDI1anZYcUtUa29sM1F0aXhYUnl2cUE0U3FDY3BMbURha3J5OEJiVU5RYTgyWlh0NVZCcHBfUHZRMGYtWVZ2clg4RU1QQ0FoMHFoN2xNaVFPcVE?oc=5",
      "date": "2026-12-16T08:00:00Z",
@@ -3480,6 +3453,15 @@
        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16aTFkVXdTMENBekdzbzVSeE1XdlJ2ZTQ4RUxUMnVnVGpZZ2dwV0VSdjhoUmxjSWJTejlBNjh3N3dmZkRuUGJzVUpmYmNMYW40TXlkbWxFMFAzVEV0NGJKQTAtWEtwQjJ6Y0c3eg?oc=5"
       }
      ],
+     "new": false
+    },
+    {
+     "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
+     "date": "2026-12-16T08:00:00Z",
+     "source": "Next.ink",
+     "summary": "",
+     "lang": "fr",
      "new": false
     },
     {
@@ -3656,6 +3638,15 @@
      "new": false
     },
     {
+     "title": "Navigateur Brave : avis, fonctions, prix et limites",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUk4wM1pYRUwtUk1mazNNaTMxeVlpejdQMUJHNnRhcTljWWdsX2xOMnR1UzVqOVlvU3hFdllpYUVOS2Q3NHg4enhtY3ZiVDhBUWwyQVAzdm4zNUhUMzVOVTBvSzgzc3lsTUdTWEV0bGQ?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "LEPTIDIGITAL",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Brave now gives you 20 free email aliases",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
      "date": "2026-12-03T08:00:00Z",
@@ -3665,7 +3656,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3726,7 +3717,7 @@
     {
      "title": "Alerte NSA : Mullvad soupçonne une faille dans les courbes elliptiques des VPN et HTTPS",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHN4dTRvVjl0by1tYTNUeks5SmMwNmpFV0plOXh0VzRqU092OUVOd3JoSjczNHI2TlM3Tk43QjZSZ1R2aER0cjgzUnpKRkFoOWNMeGJhYUFEeHd3c1FZLXlGV2l0VWQxd3h3TkhpTkl5bmx1UEk4RFRKOTNfZnJmYWVub210blRFRERZRjJHenBiSWdkMDFsWW5QV3Q?oc=5",
-     "date": "2026-12-08T09:11:00Z",
+     "date": "2026-12-08T08:00:00Z",
      "source": "Head Topics",
      "summary": "",
      "lang": "fr",
@@ -3876,6 +3867,21 @@
      "new": false
     },
     {
+     "title": "File d'approbation du Workshop Steam : quels jeux vérifient désormais les mods ?",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kWFpVTmcwNGVFWTd0bTFpYXRILWtKSlNhcG9YbjJiMElaTkQ4dGxWM0Q5bFlBXzM4dnQ0cUdtODd6Z3lYZVUzVi1oa0tTQWQxZG8zSXJOV3NUNVc5Rk8tN1VRZ21IWmRyd1FqMk1wZUROc29JclhQV2V5MHY?oc=5",
+     "date": "2026-12-28T17:58:37Z",
+     "source": "Outsider Gaming",
+     "summary": "",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "Head Topics",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbmNKU1hNRFVZYk9PVHo5S2tGVXRxTXEwbmM1cGxvemIxeWh3LURHR0ZKWFllcTVPbjZCREx1bl9LTklnd2VqN2VQcTRKMUhqY0NJSlBlTVJHV05MRDl6WFhPWjFrMWE2X0F1SWVIc2NBQXFrN3gtUGQ4QkJ0cHJZS0NfSWJCcHpFUUNheW9rLXNSUzlPdklaVy0xMTV1dw?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Steamgrator - Dark Souls III PC tourne sur une Switch 2 débridée",
      "url": "https://korben.info/steamgrator-switch-2-steam.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
      "date": "2026-12-27T11:00:00Z",
@@ -3925,18 +3931,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Steam gamers issued warning over major exploit that can leave your PC vulnerable",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckgwSnJsOUowREY4bnNJUFFfRDNmMXlJQ0xqeml0OFNiZWVUSVJSTm1pNjVrNVVXaWdMeEZRc1VyaEtaREZYWngxVHZ1ZzZzNVVIemFDVUtTcEpXQW1HeXlsNmtxMmVvTllKdklzZ3FmcTl4VlFLZ1otS1NMWnliSHpfaXZRaFJ3UGZhWjA5RG5KdXU3Umc?oc=5",
-     "date": "2026-12-06T08:00:00Z",
-     "source": "GAMINGbible",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 18,
    "links": [
     {
      "label": "Site officiel",
@@ -4033,8 +4030,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 21,
-  "news": 93,
-  "new": 8,
+  "news": 92,
+  "new": 7,
   "releases_week": 2
  },
  "history": {
