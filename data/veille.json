@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:37:19Z",
+ "generated_at": "2026-12-31T07:07:26Z",
  "threats": {
   "posts": [
    {
@@ -494,15 +494,6 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Hacking: Setting Up a Deadman’s Switch on a VPS",
-    "url": "https://hackers-arise.com/hacking-setting-up-a-deadmans-switch-on-a-vps/",
-    "date": "2026-12-30T16:48:56Z",
-    "source": "Hackers-Arise",
-    "summary": "Setting up a switch that fires when you've been silent for too long. The post Hacking: Setting Up a Deadman’s Switch on a VPS first appeared on Hackers Arise .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Caisse d’Épargne : les IBAN de clients professionnels menacés après une cyberattaque",
     "url": "https://www.cyberattaque.org/caisse-depargne-les-iban-de-clients-professionnels-menaces-apres-une-cyberattaque/",
     "date": "2026-12-30T16:20:00Z",
@@ -544,6 +535,15 @@
     "date": "2026-12-30T11:22:30Z",
     "source": "Cyberattaque.org",
     "summary": "Alors que les cyberattaques contre les institutions françaises se multiplient, le Premier ministre Sébastien Lecornu a pris la... L’article Cyberattaques : Sébastien Lecornu prévient les Français que de nouvelles…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Keepcool : les adhérents exposés après une cyberattaque",
+    "url": "https://www.cyberattaque.org/keepcool-les-adherents-exposes-apres-une-cyberattaque/",
+    "date": "2026-12-30T10:20:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Avec plus de 270 salles de sport et un réseau revendiquant plus de 500 000 adhérents, Keepcool figure... L’article Keepcool : les adhérents exposés après une cyberattaque est apparu en premier sur Cyberattaque.org .",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -883,7 +883,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24471,
+    "stars": 24472,
     "pushed": "2026-12-31T06:30:59Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1106,15 +1106,6 @@
      "new": false
     },
     {
-     "title": "LM Studio Bionic Folder Limits: Shell Access Can Reach Beyond Your Project",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbURhdmtjckwyM0hzVHhHOVpkWEJndWV1bmRtZnNfOHk3dXlKME9HQmpueG9JdDliejZsc0ZzS1B1dEN0eWp4eVl5VGZRNG0xTklqOHU0TU0yYVZ2dW5abERLVXBHeDNiZnVQTzVuTUs1Z05NNEdzelh1aXN1MHlFcEkzQ3lIWmFTTGl5bFVaaURGeUlmWUdTTG5kYVNzeDdvTHB2ZmtmeTJyczZucE10ckZLUnB6RE5Y?oc=5",
-     "date": "2026-12-26T21:21:43Z",
-     "source": "Windows Forum",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "LM Studio launches Bionic agentic AI app for iPhone and iPad",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMzd6U1YyVXppR3VNYnZRY2FRVlVKTjhsZHVyVTJKYkY5ejRneVJ1WkFlMWQ1S1Q0eGtUaFd0cGtOQnNJdFJMcWc3dmpvX3NLNHo4ZzZTZzhnczNURGNDdzRpeFN3VnJqNFlYdnlFbE1oTFBrVjlQWHpZRG1VaGU1N19DZ1RScXgwMUhpTHFTblZoclE?oc=5",
      "date": "2026-12-23T04:16:19Z",
@@ -1124,7 +1115,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1224,7 +1215,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192005,
+    "stars": 192007,
     "pushed": "2026-12-31T04:38:00Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1321,6 +1312,10 @@
        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5"
       },
       {
+       "source": "Brief IA",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONi1ySGpkM3ZFdE9xMnpHNGh1UFVZV0dwV0pVbmlYVlVwVldVeTl6bzI1ekpiZkdYajltWEE4OUh4UDJlakdqd0FKTFlXNERCN1dLWWloYlVSX1RUMmpnRU1iM1RaSEtzbGZ5WjQ1R1dXTVBvQUl2NEVCMkZGdkd1SHp3V3NvT1piZnV4ZA?oc=5"
+      },
+      {
        "source": "HackerNoon",
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHdJUTNNQzkyQ3BhSVdKekJMQmF1bG5uTTE3c2NqLVpUdkk4M0hNQi1BTWhvM0dOMDlBWEdkdUpZVEg3QTFiZXFnQUZHY05nSVNnMmVhUVRDeTdVbUFmY2cxeFVKUEtRdS1UVERtcVpTN0JSQmJJbGdreDFHaWZTMnZrTW1MVzF1YWplOVk2YkRNZE1ZcjFmU3lTNEFacVczU3pxcWx3?oc=5"
       }
@@ -1357,7 +1352,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157611,
+    "stars": 157610,
     "pushed": "2026-12-31T06:22:22Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -2218,6 +2213,16 @@
      "new": false
     },
     {
+     "title": "Une seule appli pour virer toutes vos applis sous Ubuntu / ZorinOS",
+     "url": "https://korben.info/desinstalleur-linux-ubuntu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+     "date": "2026-12-23T14:53:42Z",
+     "source": "Korben",
+     "summary": "Florian, un lecteur, a développé un désinstalleur en français pour Ubuntu qui réunit APT, Snap, Flatpak, AppImage et Pipx. Attention à ce que chaque mode efface.",
+     "reference": true,
+     "ref_kind": "it",
+     "new": false
+    },
+    {
      "title": "Ubuntu for robotics demo part 2: how to manage robot fleets and updates on Ubuntu",
      "url": "https://ubuntu.com//blog/ubuntu-for-robotics-demo-part-2-how-to-manage-robot-fleets-and-updates-on-ubuntu",
      "date": "2026-12-17T07:57:26Z",
@@ -2242,15 +2247,6 @@
        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0azRpbmRPSGdIT2h3RWhrQjVneWlXWlRtRHFlRnRxaVhGdEp1YUR6LTFuN2phVDRiMFNiaGYzUlpNZlYyc3Zld2VMMEdFSTBYU0VtMVh1SWE4UTh1amc?oc=5"
       }
      ],
-     "new": false
-    },
-    {
-     "title": "Introducing Ubuntu images optimized for Google Cloud Accelerator-optimized machine family, powered by NVIDIA GPUs",
-     "url": "https://ubuntu.com//blog/introducing-ubuntu-images-optimized-for-google-cloud-accelerator-optimized-machine-family-powered-by-nvidia-gpus",
-     "date": "2026-12-16T16:45:26Z",
-     "source": "ubuntu.com",
-     "summary": "New optimized Ubuntu images for next-generation Google Cloud GPU infrastructure. The combination of Ubuntu Accelerator-optimized OS and Google Cloud Accelerator-optimized VMs delivers breakthrough computing power and…",
-     "official": true,
      "new": false
     },
     {
@@ -2496,16 +2492,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
-     "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
-     "date": "2026-12-29T15:25:36Z",
-     "source": "Hackers-Arise",
-     "summary": "We showed how to add a Drone and UAV section to Kali Linux, install the relevant tools, and use MAVLink commands to mess with a drone simulator. The post Drone Hacking: Building Your Drone Hacking Toolkit first…",
-     "reference": true,
-     "ref_kind": "cyber",
-     "new": false
-    },
-    {
      "title": "Kali Linux 2026.4 Release (Security Updates & GNOME 51)",
      "url": "https://www.kali.org/blog/kali-linux-2026.4-release/",
      "date": "2026-12-24T00:00:00Z",
@@ -2524,10 +2510,6 @@
       {
        "source": "IT-Connect",
        "url": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNWFKWDV3QnphYzRCcUhXY1hfRjRhNTBWaExpSk0tWmU0aGhfNzNBaklXZm82dFZnS0gyVGxVVWhtYnFDMnVrcDhZcVJpSnB1NlN3ZU1yWlBRakxqSG1GcnZRbVJXMnFfVjNUNDZqLWlMc04zUFM3RGF4bVBoMWwzejFFSFVMdjlYWk5XUURmOU4zdzFYRDNtalhMRVNJeEgwSzh6SkdOUFlxUklRb2RWaDBDVEROcGctRnlkaVln?oc=5"
       },
       {
        "source": "LinkedIn",
@@ -2552,10 +2534,6 @@
       {
        "source": "eSecurity Planet",
        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTGZIV25TaXdYWWhBMWVCdUpNZ0FydEw5a2QyVnhhVU9LLS1oNVBoMlM5Z0VGS1cyd0JfeEV3YzQycXctSURZYkI1TW5qS0VwT2JzWkgzQVFaZlBMVFVTUWdRZmlZaExvM0E4b0UzVlFnRk01bUt6OUFPWHA3WHo2cDl3?oc=5"
-      },
-      {
-       "source": "mspbusiness.com",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT01pRVhOU2YxUjMwT0RSdG1aQy11LXZhb0RGdFJoeERoMHNMbDlGd3hDRnE2NGtkbHc0WnRKRXVDS2R0dXpBM0w1QjcyaTJ1Zm1DZ2l1a1Zmb1RuMVdSVTd4a0hPMlRqeTRlR2M3RkF4UUw1bHhCYlROZkp0ZTFlOGlyV214aHJmR2R5VjRIUHNRLTdPTDBfQTkwbw?oc=5"
       },
       {
        "source": "GIGAZINE",
@@ -2615,7 +2593,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3018,40 +2996,13 @@
    "releases": [],
    "news": [
     {
-     "title": "Installer Gluetun en Docker Compose avec WireGuard et kill switch",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMVZEUUhsS1pnNG51MGpRS3dSV0RFdkNIdGZTWlo3NGhEc0pseVVpdmVCWE5UZm5NRGhnWnNUMjV2djFmSFRPOFN3N0d0MFZKZXN2TEd6dk5ITGtVa1BnbXBrczVidzI5QXJKVTZsQlNiUXdMYjYzajhfYjZZTnRNYkxmLW8zYy1fWFFVN3hB?oc=5",
-     "date": "2026-12-30T12:48:09Z",
-     "source": "Linformatique.org",
+     "title": "WireGuard creator explores quantum-resistant VPN protocol",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5",
+     "date": "2026-12-03T08:00:00Z",
+     "source": "Notebookcheck",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "also": [
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTTZGTTBrOFhZUVV2anV0cHlrRzJ6LVNmTTV0M0I1X3NFV0dEdDdfdXJRS3h3REZvVVlkRlZTRjlNa0duTmU1c2Z6S1ZoZUx1dUhSMzh6alNXSllMLThfc21fYzBISlRfc3dSRUtkQUFURFRodTNkMUlIbVpnbkFsaXhUUFJYVzQzSXM2NmI4bHNyQU0?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "WireGuard v2 : VPN et cryptographie post-quantique",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
-     "date": "2026-12-05T08:00:00Z",
-     "source": "KarloBag.eu",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "Notebookcheck.fr",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOEFGVG9sNnhsaGs1NlpCUkM1dEdJNkQ3ZlYzQWNhU2FuMkQ4Y2FmRnltcUNMSGNoM1RpUHZ2d052UllCVm9BUl9jb01zUVZwRGwyd3BXaFQ1dnJnLXo0X0JVdEJyaVRsZDA0R05ST01IWGFxUS1qTkowYWowLXNidjBiNEYydDk0MTJiU3poOTZsbmpzRDBUa1FNeVhwQXRXYzdjRU5WSVNuZERuTW5TTjdzanp3ckdUeWlmTHB5WVVvNXd0OHNRcy0zSm9BemlYczBQZnhWZDc4QW1J?oc=5"
-      },
-      {
-       "source": "Notebookcheck",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5"
-      },
       {
        "source": "SC Media",
        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1JHQ1d3WlkwV205UmNtRVJfNXhCZktTVFdKQjU0MW9JZ0t4ZWZhZU1jWUVLbWpzWG5PMklYZ3Q5YmdSQXNmZFFmUjB6NTVfelBXak5lNlJMTGZXaVp4dVRVN3Q4bk9Ia203N0FmaXJ0U2ZqZkVVWVc5cTNBLXlYX1hFYXRDbFpWbDNSRUFuVVJEZTNhYi1Z?oc=5"
@@ -3077,17 +3028,17 @@
        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVpDYm9wTUZMb3hJc3pCTnEtaEYtNFZOVkFGS2JQM0twYXo0aVJMRHpCWHNHRnJ6MW01NkhEbXV2SXpiOHRleVA5bEJ4VFd6RFhLamVDTjVnVHZKcUFYemlzeVlGdU9RVUxrTE9wMGNIemI3ZU1oN1lXVWxGSzlDdkh1aFZwODhoRmllNGJiRQ?oc=5"
       }
      ],
-     "new": false
+     "new": true
     }
    ],
-   "news_count": 2,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.wireguard.com"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3232,7 +3183,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47588,
+    "stars": 47589,
     "pushed": "2026-12-31T04:38:32Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3260,18 +3211,8 @@
      "new": false
     }
    ],
-   "news": [
-    {
-     "title": "Comparer Tailscale à ZeroTier, NetBird, Headscale et Cloudflare",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzJacF9qamM1MWgzZllOWW14cFlyQVhBMm84bXp3TFhqeWJ4YjU4c3lONlFaY1JmVkJ5aHRTeHF4Zm51cXh2TW5EdXF6TXRXamZDaWl3MERUS3pveGRBdDkxZzR5LVotMWR2VWV2MzRpdk44U1UySTRkSnl2S1NhTWhlYnNJTFJiUW1HQkE0Rlg?oc=5",
-     "date": "2026-12-24T15:11:01Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    }
-   ],
-   "news_count": 2,
+   "news": [],
+   "news_count": 1,
    "links": [
     {
      "label": "GitHub",
@@ -3296,7 +3237,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42104,
+    "stars": 42107,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3444,6 +3385,15 @@
      "new": false
     },
     {
+     "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
+     "date": "2026-12-16T14:34:26Z",
+     "source": "Next.ink",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Rumors of Development Halt and Team Layoffs Swirl Around VirtualBox; Oracle Rushes Out 7.2.24 Release",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11SjczWWVjaGpRd0k1RFNXN0lrU21HWGhFSS1XNDI1anZYcUtUa29sM1F0aXhYUnl2cUE0U3FDY3BMbURha3J5OEJiVU5RYTgyWlh0NVZCcHBfUHZRMGYtWVZ2clg4RU1QQ0FoMHFoN2xNaVFPcVE?oc=5",
      "date": "2026-12-16T08:00:00Z",
@@ -3484,15 +3434,6 @@
        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16aTFkVXdTMENBekdzbzVSeE1XdlJ2ZTQ4RUxUMnVnVGpZZ2dwV0VSdjhoUmxjSWJTejlBNjh3N3dmZkRuUGJzVUpmYmNMYW40TXlkbWxFMFAzVEV0NGJKQTAtWEtwQjJ6Y0c3eg?oc=5"
       }
      ],
-     "new": false
-    },
-    {
-     "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
-     "date": "2026-12-16T08:00:00Z",
-     "source": "Next.ink",
-     "summary": "",
-     "lang": "fr",
      "new": false
     },
     {
@@ -3822,7 +3763,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5185,
+    "stars": 5186,
     "pushed": "2026-12-28T17:33:56Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -4055,8 +3996,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 21,
-  "news": 93,
-  "new": 1,
+  "news": 89,
+  "new": 2,
   "releases_week": 2
  },
  "history": {
@@ -5296,6 +5237,7 @@
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSVRQUXlyS2hYOFoyZVVTWXRSMUdVV2Z3SVpBeERqd3VtQ21VR1lxdDFzTXRLdWtCNFpmWTQ5S0tidlp4ajNTQVVicktvVmtLV1gzdDBXVUNqZ3N4aUpwRFlTZ2hKeGNleXJtS0FBTk5FaXE3dFE3cGdoX1BMa0dtRzkyWDJCMF8yMTJCdzhVTnVmbG4yd0puUnNPc3BFWlpIQTg0VGFCTkR1OVFvVzJYSW5UTmtmQmE0OXhoWGxrMmVnZw?oc=5": "2026-12-30",
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkhCbnUwbzJVU0tndFZ2YXExT2s5VDVNTGtKd0lLanJueWVGTmVpNjdsZTRydXZZWWs0OHdnaGVwLU9XcElYXzdkSmJwTG0zU3lNLXdyUFdjc1RkWUlNRVh3aVd4UG1MeXQyNDBIN2s3RHZFR1RsdEVFMTFkdG9NeVp1X1UxUQ?oc=5": "2026-12-30",
   "https://github.com/brave/brave-browser/releases/tag/v1.104.41": "2026-12-31",
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWg5VkxfRlE1M2FvSVhYUXYtLXFMUm95N25JQTN2ZkprbEQ0TDFBNGpVOGxvY0VRamFSOHRZUzNtQ2Yyak1YZFp6TXpBcXVSODNycnVtVlVza1JMQ2lzbkhKQVZhVVVDMlVlMFB6OF9XSlpEWTMtNk1KR1d2UDFnVQ?oc=5": "2026-12-31"
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWg5VkxfRlE1M2FvSVhYUXYtLXFMUm95N25JQTN2ZkprbEQ0TDFBNGpVOGxvY0VRamFSOHRZUzNtQ2Yyak1YZFp6TXpBcXVSODNycnVtVlVza1JMQ2lzbkhKQVZhVVVDMlVlMFB6OF9XSlpEWTMtNk1KR1d2UDFnVQ?oc=5": "2026-12-31",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5": "2026-12-31"
  }
 }
