@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:37:14Z",
+ "generated_at": "2026-12-31T12:07:11Z",
  "threats": {
   "posts": [
    {
@@ -532,20 +532,20 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Hacking: Setting Up a Deadman’s Switch on a VPS",
-    "url": "https://hackers-arise.com/hacking-setting-up-a-deadmans-switch-on-a-vps/",
-    "date": "2026-12-30T16:48:56Z",
-    "source": "Hackers-Arise",
-    "summary": "Setting up a switch that fires when you've been silent for too long. The post Hacking: Setting Up a Deadman’s Switch on a VPS first appeared on Hackers Arise .",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
     "title": "Caisse d’Épargne : les IBAN de clients professionnels menacés après une cyberattaque",
     "url": "https://www.cyberattaque.org/caisse-depargne-les-iban-de-clients-professionnels-menaces-apres-une-cyberattaque/",
     "date": "2026-12-30T16:20:00Z",
     "source": "Cyberattaque.org",
     "summary": "La série noire se poursuit pour les plateformes de facturation électronique. La Caisse d’Épargne informe ses clients professionnels... L’article Caisse d’Épargne : les IBAN de clients professionnels menacés après une…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Des milliers d’iPhone piratés : le malware P7 se cache dans les logos de grandes marques",
+    "url": "https://www.cyberattaque.org/des-milliers-diphone-pirates-le-malware-p7-se-cache-dans-les-logos-de-grandes-marques/",
+    "date": "2026-12-30T14:53:21Z",
+    "source": "Cyberattaque.org",
+    "summary": "Posséder un iPhone ne garantit pas d’être à l’abri des cybercriminels. Dans un rapport publié le 29 décembre... L’article Des milliers d’iPhone piratés : le malware P7 se cache dans les logos de grandes marques est…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1043,7 +1043,7 @@
    "category": "Outils",
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
-    "stars": 954,
+    "stars": 955,
     "pushed": "2026-12-30T20:36:12Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
@@ -1229,7 +1229,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192026,
+    "stars": 192025,
     "pushed": "2026-12-31T04:38:00Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1356,7 +1356,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157611,
+    "stars": 157612,
     "pushed": "2026-12-31T06:22:22Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -2432,7 +2432,7 @@
      "new": false
     }
    ],
-   "news_count": 24,
+   "news_count": 23,
    "links": [
     {
      "label": "Site officiel",
@@ -2487,15 +2487,6 @@
      "new": false
     },
     {
-     "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
-     "date": "2026-12-26T08:00:00Z",
-     "source": "eSecurity Planet",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Alpine 3.25.1 released",
      "url": "https://alpinelinux.org/posts/alpine-3.25.1-released/",
      "date": "2026-12-15T00:00:00Z",
@@ -2508,6 +2499,15 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2I2Mlh1dEVmQ1B1aXZaY2pVU0FXU1M1b0xzSDAzZnhnMGk1VmEwR0plTDNPT0J5T1hxdUV5dldrUUs0TDNKcm9KbmpOSjZULVVfdUplY3VUdjhNQ0JOUDEyOEZXQ0NTbzhNUjAyWHFYM0sxRXNCTkFWWEI4VHhKSng3STdPUWNOMW9JaE5uUnJXUmdFN3NNeg?oc=5"
       }
      ],
+     "new": false
+    },
+    {
+     "title": "Alpine Linux gives the all clear for AI-assisted code",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5",
+     "date": "2026-12-08T08:00:00Z",
+     "source": "The Register",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -2539,7 +2539,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2655,16 +2655,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
-     "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
-     "date": "2026-12-29T15:25:36Z",
-     "source": "Hackers-Arise",
-     "summary": "We showed how to add a Drone and UAV section to Kali Linux, install the relevant tools, and use MAVLink commands to mess with a drone simulator. The post Drone Hacking: Building Your Drone Hacking Toolkit first…",
-     "reference": true,
-     "ref_kind": "cyber",
-     "new": false
-    },
-    {
      "title": "Kali Linux 2026.4 Release (Security Updates & GNOME 51)",
      "url": "https://www.kali.org/blog/kali-linux-2026.4-release/",
      "date": "2026-12-24T00:00:00Z",
@@ -2707,10 +2697,6 @@
       {
        "source": "eSecurity Planet",
        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTGZIV25TaXdYWWhBMWVCdUpNZ0FydEw5a2QyVnhhVU9LLS1oNVBoMlM5Z0VGS1cyd0JfeEV3YzQycXctSURZYkI1TW5qS0VwT2JzWkgzQVFaZlBMVFVTUWdRZmlZaExvM0E4b0UzVlFnRk01bUt6OUFPWHA3WHo2cDl3?oc=5"
-      },
-      {
-       "source": "mspbusiness.com",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT01pRVhOU2YxUjMwT0RSdG1aQy11LXZhb0RGdFJoeERoMHNMbDlGd3hDRnE2NGtkbHc0WnRKRXVDS2R0dXpBM0w1QjcyaTJ1Zm1DZ2l1a1Zmb1RuMVdSVTd4a0hPMlRqeTRlR2M3RkF4UUw1bHhCYlROZkp0ZTFlOGlyV214aHJmR2R5VjRIUHNRLTdPTDBfQTkwbw?oc=5"
       },
       {
        "source": "GIGAZINE",
@@ -2770,7 +2756,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3384,7 +3370,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47594,
+    "stars": 47595,
     "pushed": "2026-12-31T04:38:32Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3448,7 +3434,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42123,
+    "stars": 42124,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3732,19 +3718,26 @@
   {
    "name": "Brave",
    "installed": "lastest",
-   "latest_version": "v1.104.41",
+   "latest_version": "v1.104.42",
    "version_status": "latest",
-   "effective_version": "v1.104.41",
+   "effective_version": "v1.104.42",
    "eol": null,
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24662,
-    "pushed": "2026-12-31T04:59:36Z",
+    "pushed": "2026-12-31T12:03:58Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
    "releases": [
+    {
+     "version": "v1.104.42",
+     "tag": "v1.104.42",
+     "date": null,
+     "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.42",
+     "new": true
+    },
     {
      "version": "v1.104.41",
      "tag": "v1.104.41",
@@ -3757,13 +3750,6 @@
      "tag": "v1.104.40",
      "date": null,
      "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.40",
-     "new": false
-    },
-    {
-     "version": "v1.104.39",
-     "tag": "v1.104.39",
-     "date": null,
-     "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.39",
      "new": false
     }
    ],
@@ -3850,7 +3836,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -4204,8 +4190,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 21,
-  "news": 93,
-  "new": 4,
+  "news": 92,
+  "new": 5,
   "releases_week": 2
  },
  "history": {
@@ -5450,6 +5436,7 @@
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDNsWDEzWEp6TktIOTlXaEJjY0R4Tl93NzdacU0ySVZQUUhMb20wNGktMG92OGIzanVKY2NuM1BVM2lqLUx0VzRLUFVIV2xnX0FZOWtSYWhZaUw3SS1BRVZIb1NLRUgxdkt4Q25FQzgwREZGdDBNdm85aXdtb3ZWcFBZTXpNWDVoR3NNWXR0RUM4VTMxWUdUNVEtOEZkdkNNV0FTWmx4cnlYcHgwUktyU3FaTFhsZGRPWndQOWhtdw?oc=5": "2026-12-31",
   "https://korben.info/frostwire-bittorrent-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-31",
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHN4dTRvVjl0by1tYTNUeks5SmMwNmpFV0plOXh0VzRqU092OUVOd3JoSjczNHI2TlM3Tk43QjZSZ1R2aER0cjgzUnpKRkFoOWNMeGJhYUFEeHd3c1FZLXlGV2l0VWQxd3h3TkhpTkl5bmx1UEk4RFRKOTNfZnJmYWVub210blRFRERZRjJHenBiSWdkMDFsWW5QV3Q?oc=5": "2026-12-31",
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVlkU1VRZkVRVGFQOWs0Q3hwaTRwb1dhYjQ3TG5sN1gtS1NRMmRlYnZtamF6XzBnbmgwaUdKWHRRalhTUWZYa1pPakVqcEJhcVJwMUN2ZWRsTmpoR0VGTzAxM05HVkZpTjBDZ0prWUUwLUNDdzZMTHJJV3RQbTJZTmZnUnY1WnRXbjZHNURKdnk1Rks5Zk5jU05MazVBNGs1dVNmMzQxQml4YlcwdHFXTW1yZHFBNExKMXNwazZ3?oc=5": "2026-12-31"
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVlkU1VRZkVRVGFQOWs0Q3hwaTRwb1dhYjQ3TG5sN1gtS1NRMmRlYnZtamF6XzBnbmgwaUdKWHRRalhTUWZYa1pPakVqcEJhcVJwMUN2ZWRsTmpoR0VGTzAxM05HVkZpTjBDZ0prWUUwLUNDdzZMTHJJV3RQbTJZTmZnUnY1WnRXbjZHNURKdnk1Rks5Zk5jU05MazVBNGs1dVNmMzQxQml4YlcwdHFXTW1yZHFBNExKMXNwazZ3?oc=5": "2026-12-31",
+  "https://github.com/brave/brave-browser/releases/tag/v1.104.42": "2026-12-31"
  }
 }
