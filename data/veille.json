@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:37:17Z",
+ "generated_at": "2026-12-31T17:07:11Z",
  "threats": {
   "posts": [
    {
@@ -25,12 +25,13 @@
    {
     "title": "profileproducts.com.au",
     "group": "m3rx",
-    "date": "2026-12-31T13:16:03Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/m3rx",
+    "date": "2026-12-31T12:39:01Z",
+    "country": "AU",
+    "sector": "Retail & E-Commerce",
+    "domain": "profileproducts.com.au",
+    "url": "https://www.ransomware.live/id/cHJvZmlsZXByb2R1Y3RzLmNvbS5hdUBtM3J4",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "tdk.com",
@@ -320,9 +321,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 139,
+  "week_total": 138,
   "week_capped": true,
-  "sample": 139,
+  "sample": 138,
   "groups": [
    {
     "name": "n0n",
@@ -345,15 +346,15 @@
     "count": 7
    },
    {
-    "name": "thegentlemen",
-    "count": 7
-   },
-   {
     "name": "booba team",
     "count": 6
    },
    {
     "name": "booba project",
+    "count": 6
+   },
+   {
+    "name": "thegentlemen",
     "count": 6
    }
   ],
@@ -882,7 +883,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24477,
+    "stars": 24478,
     "pushed": "2026-12-31T15:21:14Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1283,6 +1284,15 @@
      "new": false
     },
     {
+     "title": "Importer des recettes sur Mealie depuis URL, photo ou Ollama",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWg5VkxfRlE1M2FvSVhYUXYtLXFMUm95N25JQTN2ZkprbEQ0TDFBNGpVOGxvY0VRamFSOHRZUzNtQ2Yyak1YZFp6TXpBcXVSODNycnVtVlVza1JMQ2lzbkhKQVZhVVVDMlVlMFB6OF9XSlpEWTMtNk1KR1d2UDFnVQ?oc=5",
+     "date": "2026-12-25T20:47:02Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "MolmoWeb 2 débarque sur Ollama, l'agent de navigation ouvert en quatre tailles",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
      "date": "2026-12-18T08:00:00Z",
@@ -1313,15 +1323,6 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Ollama : cinq scripts Python pour automatiser les tâches locales",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWlzc0IyenY4OV9IdWRaLWxGaTRFd0FUNFhDYVFKQzNsTjF6a3BrRlVxeWxGTVFIVmFEckNuUl9jakwxazBTUkl4eE9fQTlMX0ktVXJmVDF4RVEyRWVraldIVGtxM1BxNTdSZkcySlJJbXBHbXFrNU5xdGtBTndYTUlpU2xTcUtKTTNJOVJPQ3BOZVBHYjIzMA?oc=5",
-     "date": "2026-12-05T08:00:00Z",
-     "source": "Brief IA",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
    "news_count": 7,
@@ -1335,7 +1336,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1626,7 +1627,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2554,6 +2555,10 @@
        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU2RxYVJ5TWtXWG5BamVJZDI1M3YtWkx3ZE5GU3FzMjN1OGE0Zi0xOGNFMFdZOEhfcUE2eFdQSG4zQzhjdmN1ZkVXblliUWlrUjNWaFNkNlhONHRvcEhfcEZoLXY0ZUM3alBvTi1KbXZ0QlNfZlJld2llRlR6Q1preW13ZmF6OW5QMlItQkdPa2Nzdlg4YTZNLURHd01DYURDVTBOTlo1U1FNRE5VNV9N?oc=5"
       },
       {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTGZ1cHpEUEpTQl83UVBwNTJORWcybjVvWEdUbGJPQ0ZrcFhIVHJLdXNHV0s1czRVam9oMDVYWHpHUEVoUG85RDFLUTl2bE93Uks4UXhzZ21QNGZEcTd5WHlGRlEtUlhRVXBVOHU0YVl2dVFPZWFFNHVhdWRsWHVxM0diTWhGaGdHMk9hbzdPM2VWQ1ZPSFAzclJJLS1pMkVUMk9abFRLWVM3Y2VmbndUMU5HOTZrWk1OYlpMRlNWZw?oc=5"
+      },
+      {
        "source": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fVzNNblZkYm8tYUxhOFRJakR1bFZxdGp0UWlaNnFLTWlJb0hvRlIxSHVUMXhmX3BFZjVQVENyY0hrNDJfOWpiVFJlQVN6bjV1WkZJNjhwMXlLNWFWVUhCVkZtaVJaZUw3UE9rXzRLMXBvamdTQlhCZ2J3?oc=5"
       },
@@ -2828,17 +2833,13 @@
    "releases": [],
    "news": [
     {
-     "title": "AltaStor Releases Free V2V Converter for VMware and Microsoft Hyper-V",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVHc1OEpNTEdra2RobVhNZW9vc1RhX0hIR09QOTBQY3BuV0loNkVYd0F2em9aSVRVbU5mUGdqOThqR0ZXX3ZEREtJNEl2N3FHQTVaWWJpdmRrdzA1eXptcEI1OHUtUWMyVzhvMFFfWHhlaEktTi1FSmltbWhobG84dFlkMENWcElnLU9mX0w0b0plSjVPZEJNQzlwMzdrZk1aUE9EWThtLVU5c1VyOVdqNjV6eEdoR2tpdk40Z3kyRnlzLXpDeWNrUk1DR0Y5U2s4cVE?oc=5",
-     "date": "2026-12-28T14:36:00Z",
-     "source": "FinancialContent",
+     "title": "Microsoft Brings Dark Mode to Hyper-V Manager in Latest Windows 11 Preview",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNW9vbWVFYWc1aW43b0NUS0lSOGRXZGw5WDNENFNJZVZhWldlUkhSRDM0UTlNN3RoM09CeGctRlRXejRuWVZrcFIyb2ladVVoVmc2UlQ0ajRTSGFQS3BOaGJvWC11N041cWhHd3ktd2F4VmtqdWc?oc=5",
+     "date": "2026-12-28T08:54:30Z",
+     "source": "BigGo Finance",
      "summary": "",
      "lang": "en",
      "also": [
-      {
-       "source": "BigGo Finance",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNW9vbWVFYWc1aW43b0NUS0lSOGRXZGw5WDNENFNJZVZhWldlUkhSRDM0UTlNN3RoM09CeGctRlRXejRuWVZrcFIyb2ladVVoVmc2UlQ0ajRTSGFQS3BOaGJvWC11N041cWhHd3ktd2F4VmtqdWc?oc=5"
-      },
       {
        "source": "Le Monde Informatique",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5"
@@ -2851,6 +2852,15 @@
      "new": false
     },
     {
+     "title": "AltaStor Releases Free V2V Converter for VMware and Microsoft Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTByNVhMSHR6cDdKWXhpV0RYTzc5RlhwVFJrRWR0RjFWQWFzWU9wX21TajJXNndUT0dMUGpXUHAwNEZ0aGFrUWNxekRIOHNEeFlISTNFS1dCb0VRRFVUWFdsamVBRW93M2w0VXFjUWtuMFlhbTNNYUxxSHIyUkhiNUdqZ1BHeFNzVFY2Z1hyM214SmFVakREQ1N3?oc=5",
+     "date": "2026-12-21T18:15:39Z",
+     "source": "VMblog",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNejRJUE9zRmIzYTNqZ3FvSkFBNWJ5dTVDX3VWVzE2YmI2bHdNN2dTT2VJVDFvQVRyOHBwSm8xY0prTGVMeUpsenVxOUx0SnhpeWZyRENFY1RTZURMUDE0bkdFd3k3YVNELXVXYjhvc2xpT1J3aFdJLWVXV2Z2Y0Z5RTY3WEJrbFF2MFlRdDM0X0RwelFvNTZ1a1JjN3laME1RMy1qZTJiMHpSWnBDM2ZEZWcyMGExc0JfLXVwVTF2ZThULTZfZzA0V0JRUUJ1MENDNHAwdjIyRUxJbVp2aF80TldkSQ?oc=5",
      "date": "2026-12-09T18:03:08Z",
@@ -2860,7 +2870,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3001,6 +3011,15 @@
      "new": false
     },
     {
+     "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
+     "date": "2026-12-15T08:00:00Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "WireGuard v2 : VPN et cryptographie post-quantique",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
      "date": "2026-12-05T08:00:00Z",
@@ -3011,10 +3030,6 @@
       {
        "source": "Notebookcheck.fr",
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOEFGVG9sNnhsaGs1NlpCUkM1dEdJNkQ3ZlYzQWNhU2FuMkQ4Y2FmRnltcUNMSGNoM1RpUHZ2d052UllCVm9BUl9jb01zUVZwRGwyd3BXaFQ1dnJnLXo0X0JVdEJyaVRsZDA0R05ST01IWGFxUS1qTkowYWowLXNidjBiNEYydDk0MTJiU3poOTZsbmpzRDBUa1FNeVhwQXRXYzdjRU5WSVNuZERuTW5TTjdzanp3ckdUeWlmTHB5WVVvNXd0OHNRcy0zSm9BemlYczBQZnhWZDc4QW1J?oc=5"
       },
       {
        "source": "Notebookcheck",
@@ -3048,7 +3063,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3128,7 +3143,7 @@
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
     "stars": 11898,
-    "pushed": "2026-12-29T16:36:13Z",
+    "pushed": "2026-12-31T17:01:06Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
    },
@@ -3559,7 +3574,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24665,
+    "stars": 24666,
     "pushed": "2026-12-31T16:03:57Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3641,15 +3656,6 @@
      "new": false
     },
     {
-     "title": "Navigateur Brave : avis, fonctions, prix et limites",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUk4wM1pYRUwtUk1mazNNaTMxeVlpejdQMUJHNnRhcTljWWdsX2xOMnR1UzVqOVlvU3hFdllpYUVOS2Q3NHg4enhtY3ZiVDhBUWwyQVAzdm4zNUhUMzVOVTBvSzgzc3lsTUdTWEV0bGQ?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "LEPTIDIGITAL",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Brave now gives you 20 free email aliases",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Y2FISWlxZGJiUzdGNFhrcmdQNEFGZ2luOXdpNmpHcndrVGRKYmVoTTdnZTNFdDBQckR4Y0ZsVGpwcm5RVlJ0OVAzTGNwX0c0YzVCWEp0bFZEZ3cwdTBoZ3FWai14WTJ6T2p6SnFMZw?oc=5",
      "date": "2026-12-03T08:00:00Z",
@@ -3659,7 +3665,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3720,7 +3726,7 @@
     {
      "title": "Alerte NSA : Mullvad soupçonne une faille dans les courbes elliptiques des VPN et HTTPS",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHN4dTRvVjl0by1tYTNUeks5SmMwNmpFV0plOXh0VzRqU092OUVOd3JoSjczNHI2TlM3Tk43QjZSZ1R2aER0cjgzUnpKRkFoOWNMeGJhYUFEeHd3c1FZLXlGV2l0VWQxd3h3TkhpTkl5bmx1UEk4RFRKOTNfZnJmYWVub210blRFRERZRjJHenBiSWdkMDFsWW5QV3Q?oc=5",
-     "date": "2026-12-08T08:00:00Z",
+     "date": "2026-12-08T09:11:00Z",
      "source": "Head Topics",
      "summary": "",
      "lang": "fr",
@@ -4027,8 +4033,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 21,
-  "news": 92,
-  "new": 7,
+  "news": 93,
+  "new": 8,
   "releases_week": 2
  },
  "history": {
