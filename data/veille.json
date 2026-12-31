@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-31T12:07:11Z",
+ "generated_at": "2026-12-31T12:37:08Z",
  "threats": {
   "posts": [
+   {
+    "title": "WorkWell",
+    "group": "spirals",
+    "date": "2026-12-31T13:16:10Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/spirals",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "profileproducts.com.au",
+    "group": "m3rx",
+    "date": "2026-12-31T13:16:03Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/m3rx",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "tdk.com",
     "group": "brain cipher",
@@ -11,6 +31,17 @@
     "url": "https://www.ransomlook.io/n/tdk-com",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "tdk.com",
+    "group": "BrainCipher",
+    "date": "2026-12-31T08:21:19Z",
+    "country": "JP",
+    "sector": "Manufacturing",
+    "domain": "tdk.com",
+    "url": "https://www.ransomware.live/id/dGRrLmNvbUBCcmFpbkNpcGhlcg==",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Wilshire Law Firm",
@@ -288,39 +319,6 @@
     "url": "https://www.ransomware.live/id/UkotMDA3IFJlZGFjdGVkQFJlZCBKb2hu",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "RJ-013 Redacted",
-    "group": "Red John",
-    "date": "2026-12-30T10:02:44Z",
-    "country": null,
-    "sector": "Professional Services",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/UkotMDEzIFJlZGFjdGVkQFJlZCBKb2hu",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "RJ-014 Redacted",
-    "group": "Red John",
-    "date": "2026-12-30T10:02:12Z",
-    "country": null,
-    "sector": "Financial Services",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/UkotMDE0IFJlZGFjdGVkQFJlZCBKb2hu",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "RJ-015 Redacted",
-    "group": "Red John",
-    "date": "2026-12-30T10:01:39Z",
-    "country": null,
-    "sector": "Financial Services",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/UkotMDE1IFJlZGFjdGVkQFJlZCBKb2hu",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
   "week_total": 139,
@@ -344,11 +342,11 @@
     "count": 8
    },
    {
-    "name": "thegentlemen",
-    "count": 8
+    "name": "payload",
+    "count": 7
    },
    {
-    "name": "payload",
+    "name": "thegentlemen",
     "count": 7
    },
    {
@@ -414,6 +412,15 @@
    "ransomware.live"
   ],
   "news": [
+   {
+    "title": "La Banque Populaire alerte ses clients après une cyberattaque",
+    "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/",
+    "date": "2026-12-31T12:17:34Z",
+    "source": "Cyberattaque.org",
+    "summary": "L’incident de sécurité survenu chez iPaidThat touche désormais les deux principaux réseaux bancaires du groupe BPCE. Après la... L’article La Banque Populaire alerte ses clients après une cyberattaque est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "ANTS : une nouvelle cyberattaque confirmée, les demandes de permis de conduire suspendues",
     "url": "https://www.cyberattaque.org/ants-une-nouvelle-cyberattaque-confirmee-les-demandes-de-permis-de-conduire-suspendues/",
@@ -532,20 +539,11 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Caisse d’Épargne : les IBAN de clients professionnels menacés après une cyberattaque",
-    "url": "https://www.cyberattaque.org/caisse-depargne-les-iban-de-clients-professionnels-menaces-apres-une-cyberattaque/",
-    "date": "2026-12-30T16:20:00Z",
-    "source": "Cyberattaque.org",
-    "summary": "La série noire se poursuit pour les plateformes de facturation électronique. La Caisse d’Épargne informe ses clients professionnels... L’article Caisse d’Épargne : les IBAN de clients professionnels menacés après une…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Des milliers d’iPhone piratés : le malware P7 se cache dans les logos de grandes marques",
-    "url": "https://www.cyberattaque.org/des-milliers-diphone-pirates-le-malware-p7-se-cache-dans-les-logos-de-grandes-marques/",
-    "date": "2026-12-30T14:53:21Z",
-    "source": "Cyberattaque.org",
-    "summary": "Posséder un iPhone ne garantit pas d’être à l’abri des cybercriminels. Dans un rapport publié le 29 décembre... L’article Des milliers d’iPhone piratés : le malware P7 se cache dans les logos de grandes marques est…",
+    "title": "Hacking: Setting Up a Deadman’s Switch on a VPS",
+    "url": "https://hackers-arise.com/hacking-setting-up-a-deadmans-switch-on-a-vps/",
+    "date": "2026-12-30T16:48:56Z",
+    "source": "Hackers-Arise",
+    "summary": "Setting up a switch that fires when you've been silent for too long. The post Hacking: Setting Up a Deadman’s Switch on a VPS first appeared on Hackers Arise .",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -886,7 +884,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24474,
-    "pushed": "2026-12-31T11:20:54Z",
+    "pushed": "2026-12-31T12:25:34Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1229,7 +1227,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192025,
+    "stars": 192027,
     "pushed": "2026-12-31T04:38:00Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1301,6 +1299,12 @@
      "source": "Pasquale Pillitteri",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDdwb3Z5bmJFX25RZjc1bEpiLWVfT250RGl3Y0x2Q1VJX2pzYUxIR0JjbDZfbzVORkVxQm1qODlfc0tpQmJtNGNONll6WWhIbndzVzlQdFZHSU9DTEpvWmxNQXFyT0RzeEtra3Q2SEx4bE90Q3BfRjNuYTNjeEdWNDBVUDNLY2c?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -1629,7 +1633,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -1884,8 +1888,16 @@
        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaTM3SU5YeGxFLU5kV0VnaU9NN0tuLUpMV2E4OVRTU3F6d05IXy1mUG5xTnMxYTVySWJ5cWp4TzFsMTJwNmJ4ancxV0FtRUxtT2ZwdUNfTmduV0ZLTGg3b0JOS0xwVVpWSENYSF81ZTBKX0RaMjFOY196elZFMC1HazZNdllYUW11WFYwM2dtajRjZw?oc=5"
       },
       {
+       "source": "TOKENPOST",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ENkxDN2xzNHpSdFRlU0QtVVhQZmxyYUlVUWRNQU91NklxMDBZRDBoNXZBRmRtSlpkQWN5Y0UwNnJNR0EzRlVwTVNLQllWaF9fYzJ6ZU1FMjRsZWM?oc=5"
+      },
+      {
        "source": "dev.ua",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSGc5U0htZU9nRTl0Q3hCdGR4d1E4c1VBa2lGTkZuRUNxRFpPQ0VLTWVNNzJveW5UeVBZdjA0X0ZwLVpGZ2d3MGlDa1J3a0REMEptd3NGRTNCV0MyZk82TnltbmV1d0VDS1JhdC10anROWmJndVFEajFsUVFvY08tT2w5ZjhGbzBhUzlSeXRIVkNhNDFtbXljaE9WbEUxQWtoSWNZ?oc=5"
+      },
+      {
+       "source": "OfficeChai",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUhsS3NKSm44SEpVX3NpLXdqODRHck5QeHFFN0FNTFhlVFZleDlad28wRGI2dXRDbjRKdS12SHVaMkZ0VUM3TzlndVJQOUN2c3VVRUtxdWxoNm5rcGtkSHVpMjJaYk5rWGw1bEJNY2JZVTBJY3Q0NjQ2VVZIUWxRc1BDN2UwbXMySHVqNmRkYmI3Y2I0am93ZGh4d05QX0tYbmtv?oc=5"
       },
       {
        "source": "TechSpot",
@@ -2095,7 +2107,7 @@
      "new": false
     }
    ],
-   "news_count": 21,
+   "news_count": 20,
    "links": [
     {
      "label": "Site officiel",
@@ -2114,7 +2126,7 @@
      "score": null,
      "exploited": false,
      "summary": "In the Linux kernel, the following vulnerability has been resolved: LoongArch: Handle faults when saving and restoring FTOP Haoyu Sun reported a kernel oops in _save_ftop_context() during signal delivery on a Loongson-3B6000. The FTOP store to the user…",
-     "new": true,
+     "new": false,
      "epss": 0.00306,
      "percentile": 0.24462
     },
@@ -2128,7 +2140,7 @@
      "score": null,
      "exploited": false,
      "summary": "In the Linux kernel, the following vulnerability has been resolved: LoongArch: Fix return address offset in function graph tracing Enabling the function graph tracer on LoongArch breaks tracing: the recorded call tree does not match what the traced function…",
-     "new": true,
+     "new": false,
      "epss": 0.00306,
      "percentile": 0.2446
     },
@@ -2142,7 +2154,7 @@
      "score": null,
      "exploited": false,
      "summary": "In the Linux kernel, the following vulnerability has been resolved: LoongArch: Enforce 16-byte alignment for rt_sigreturn() frames On LoongArch, get_sigframe() and extframe_alloc() align the rt_sigframe and sctx_info records to 16 bytes, but the…",
-     "new": true,
+     "new": false,
      "epss": 0.00306,
      "percentile": 0.2446
     },
@@ -2156,7 +2168,7 @@
      "score": null,
      "exploited": false,
      "summary": "In the Linux kernel, the following vulnerability has been resolved: LoongArch: Call fixup_exception() for unaligned accesses On LoongArch, atomic memory instructions (AM*) require a natural alignment and always raise an EXCCODE_ALE exception when given an…",
-     "new": true,
+     "new": false,
      "epss": 0.00306,
      "percentile": 0.24458
     },
@@ -2170,7 +2182,7 @@
      "score": null,
      "exploited": false,
      "summary": "In the Linux kernel, the following vulnerability has been resolved: LoongArch: BPF: Fix the offset of stptr.w and stptr.d stores When testing bpf selftests \"jit_insns\" and \"jit_insns_blinded\", the \"ldst_offsets\" subtest fails for word and doubleword stores:…",
-     "new": true,
+     "new": false,
      "epss": 0.00306,
      "percentile": 0.24455
     }
@@ -2487,6 +2499,15 @@
      "new": false
     },
     {
+     "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
+     "date": "2026-12-26T08:00:00Z",
+     "source": "eSecurity Planet",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Alpine 3.25.1 released",
      "url": "https://alpinelinux.org/posts/alpine-3.25.1-released/",
      "date": "2026-12-15T00:00:00Z",
@@ -2499,15 +2520,6 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2I2Mlh1dEVmQ1B1aXZaY2pVU0FXU1M1b0xzSDAzZnhnMGk1VmEwR0plTDNPT0J5T1hxdUV5dldrUUs0TDNKcm9KbmpOSjZULVVfdUplY3VUdjhNQ0JOUDEyOEZXQ0NTbzhNUjAyWHFYM0sxRXNCTkFWWEI4VHhKSng3STdPUWNOMW9JaE5uUnJXUmdFN3NNeg?oc=5"
       }
      ],
-     "new": false
-    },
-    {
-     "title": "Alpine Linux gives the all clear for AI-assisted code",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5",
-     "date": "2026-12-08T08:00:00Z",
-     "source": "The Register",
-     "summary": "",
-     "lang": "en",
      "new": false
     },
     {
@@ -2539,7 +2551,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -2655,6 +2667,16 @@
    "releases": [],
    "news": [
     {
+     "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
+     "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
+     "date": "2026-12-29T15:25:36Z",
+     "source": "Hackers-Arise",
+     "summary": "We showed how to add a Drone and UAV section to Kali Linux, install the relevant tools, and use MAVLink commands to mess with a drone simulator. The post Drone Hacking: Building Your Drone Hacking Toolkit first…",
+     "reference": true,
+     "ref_kind": "cyber",
+     "new": false
+    },
+    {
      "title": "Kali Linux 2026.4 Release (Security Updates & GNOME 51)",
      "url": "https://www.kali.org/blog/kali-linux-2026.4-release/",
      "date": "2026-12-24T00:00:00Z",
@@ -2756,7 +2778,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3370,7 +3392,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47595,
+    "stars": 47596,
     "pushed": "2026-12-31T04:38:32Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3434,7 +3456,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42124,
+    "stars": 42127,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3619,6 +3641,10 @@
        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS0NYQXVjd2hLdlM2VVllaWRNWTViTWZiUHdRMzRGS1UtVGFwSEFKd0l2RW5VQXhrbzNWQ2xZY1pxYWJzV1ZzZFZsYW1FSGNWYV9zRkpWZ2NZSWZuTUN5V0prTXZDSkwwSGN5cWFJR3BXSjMyb3RieUd4Qm5XSjQ4YVpUTmllMDdTTmVrUDA1S1JYWHVucU5DX09ZU2o1OEZ2ckdwYmlaMWhCWFRmUWJwelFVMA?oc=5"
       },
       {
+       "source": "OSnews",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12YjhxQWhrdXJIZ3F4eWc1Mi1xcGlyeVZhRU84bWU0YTV4S0Eta2s3U0VONkdRQmZLQlVyRUltN0ZPNVpLaE5INkpkQXdOV0xHMTJ1ZGJBMkFxYTBERW9KUEd2dmF4MDZjS1FMOEk3bHY?oc=5"
+      },
+      {
        "source": "Linuxiac",
        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBScnU0Yk5MT3NXdFdDem9FVlVMM0pyeHFmWnFHMWNaZjZWcHMwNnZIa192WkRFNk1aRTRxcVNuMm9MNDhBRkFnTjNzYTlXSEdjRkJzTzEtYmx5MW9kNEFtY1B1QWluZw?oc=5"
       },
@@ -3718,19 +3744,26 @@
   {
    "name": "Brave",
    "installed": "lastest",
-   "latest_version": "v1.104.42",
+   "latest_version": "v1.104.43",
    "version_status": "latest",
-   "effective_version": "v1.104.42",
+   "effective_version": "v1.104.43",
    "eol": null,
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
     "stars": 24662,
-    "pushed": "2026-12-31T12:03:58Z",
+    "pushed": "2026-12-31T12:33:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
    "releases": [
+    {
+     "version": "v1.104.43",
+     "tag": "v1.104.43",
+     "date": null,
+     "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.43",
+     "new": true
+    },
     {
      "version": "v1.104.42",
      "tag": "v1.104.42",
@@ -3744,27 +3777,20 @@
      "date": null,
      "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.41",
      "new": true
-    },
-    {
-     "version": "v1.104.40",
-     "tag": "v1.104.40",
-     "date": null,
-     "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.40",
-     "new": false
     }
    ],
    "news": [
     {
-     "title": "Millions of users are shifting from Chrome to Brave browser to protect their privacy",
-     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNLUZKN1RjTy00cmRIbExHWUFSS2R3M3h5VE9CSFQ5eHdtcGpBaXoxcEkwMGJPaVNfc1NidVc5OG9nUEhrZjhZbWlHYzRMTGlzQ3RUa1I1dllnTk5NN2pMYnlQeUpGVHVNUEVUYlF1eDM2aEsxWDV3Mmc1TGNlWWRDRGVuQTF0djJPLTI1eGZsM0xBUVVMZkZhQ2FCcjRKTU5LenN2eXplR0RGdTQ2eGxsWkxYaFFqSHVPZUZXcDY0S1U1THpHNUxhOS16SHhGT0VfeDlnWU5LU01wZWZSVDI4T19Za0lja0tyelRhbmVXZU5sY3JHVmJYWnFGQmNlZ1VaekJ0MW5XQUpnOS12MXBkUC1wUmhWWjhENHdHMFZCSkJNVFNoSjVWSERBRmV4d3VZNE1RekhyYzF1MTNlUkE?oc=5",
-     "date": "2026-12-23T05:46:38Z",
+     "title": "Bug resolution for leaking user browsing history in Brave Browser",
+     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOcjJ2TWxoT2k5b3YwUTdqaXJuMy1kRXRHb1lRcnd3TWFkQzJodFh4a3hsYzQ0anE5ZE9seE5sTi1LYkxXWW1SNW9KN2RIRnBCc2NzR2wzQzRVemI5ODBMQXFqUkw3ajNoUUNobVQwdERYaUdLRHF5b0R2T0JkcC1kZ29SY1ZWWGVDOHdudjNxdUMxUFRqczNPYy14RXk1Q2tMSVQ4ZVdWT05QX1hHcjNMRGowUzZnU1JDcGh1SXFrcjB5VUtsNno1N1c3LXZ5RHI3dXM0ZExMRlZPNVlvcFJtc3FaOHh3ZEN0SUdxckFqWHdUaXNpelhHUnU1bDFvZG1WMkpmVEt3SlQ3VUVpd3Q4TFpGdktFS2N0QS0yY08tVHE0WUY2am5VY3pYbWR4SDZQSWw1aXFfbTBpVFhsVndocURRU3hXbGxj?oc=5",
+     "date": "2026-12-23T08:00:00Z",
      "source": "TechPana",
      "summary": "",
      "lang": "en",
      "also": [
       {
        "source": "TechPana",
-       "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOcjJ2TWxoT2k5b3YwUTdqaXJuMy1kRXRHb1lRcnd3TWFkQzJodFh4a3hsYzQ0anE5ZE9seE5sTi1LYkxXWW1SNW9KN2RIRnBCc2NzR2wzQzRVemI5ODBMQXFqUkw3ajNoUUNobVQwdERYaUdLRHF5b0R2T0JkcC1kZ29SY1ZWWGVDOHdudjNxdUMxUFRqczNPYy14RXk1Q2tMSVQ4ZVdWT05QX1hHcjNMRGowUzZnU1JDcGh1SXFrcjB5VUtsNno1N1c3LXZ5RHI3dXM0ZExMRlZPNVlvcFJtc3FaOHh3ZEN0SUdxckFqWHdUaXNpelhHUnU1bDFvZG1WMkpmVEt3SlQ3VUVpd3Q4TFpGdktFS2N0QS0yY08tVHE0WUY2am5VY3pYbWR4SDZQSWw1aXFfbTBpVFhsVndocURRU3hXbGxj?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNLUZKN1RjTy00cmRIbExHWUFSS2R3M3h5VE9CSFQ5eHdtcGpBaXoxcEkwMGJPaVNfc1NidVc5OG9nUEhrZjhZbWlHYzRMTGlzQ3RUa1I1dllnTk5NN2pMYnlQeUpGVHVNUEVUYlF1eDM2aEsxWDV3Mmc1TGNlWWRDRGVuQTF0djJPLTI1eGZsM0xBUVVMZkZhQ2FCcjRKTU5LenN2eXplR0RGdTQ2eGxsWkxYaFFqSHVPZUZXcDY0S1U1THpHNUxhOS16SHhGT0VfeDlnWU5LU01wZWZSVDI4T19Za0lja0tyelRhbmVXZU5sY3JHVmJYWnFGQmNlZ1VaekJ0MW5XQUpnOS12MXBkUC1wUmhWWjhENHdHMFZCSkJNVFNoSjVWSERBRmV4d3VZNE1RekhyYzF1MTNlUkE?oc=5"
       },
       {
        "source": "TechPana",
@@ -3795,7 +3821,7 @@
        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VZ0VWZS1WbWJlU3BEa2F6dG53bHJHN2tsTUt1U21wdmdKTS03MS1vcE5Ud0FRTE00MWRCTjhxd2xsZEdkMHNCMV95bm54ZUNfYjZOdE1hUGFGX05KWlZsQnJIb1FaTnVZdVpTNzM0a1dWMWc?oc=5"
       }
      ],
-     "new": false
+     "new": true
     },
     {
      "title": "From chat to plan: Introducing Boards in Ask Brave",
@@ -3836,7 +3862,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 2,
+   "new_count": 4,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3951,7 +3977,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5187,
+    "stars": 5188,
     "pushed": "2026-12-28T17:33:56Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -4190,8 +4216,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 21,
-  "news": 92,
-  "new": 5,
+  "news": 93,
+  "new": 7,
   "releases_week": 2
  },
  "history": {
@@ -5437,6 +5463,8 @@
   "https://korben.info/frostwire-bittorrent-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal": "2026-12-31",
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHN4dTRvVjl0by1tYTNUeks5SmMwNmpFV0plOXh0VzRqU092OUVOd3JoSjczNHI2TlM3Tk43QjZSZ1R2aER0cjgzUnpKRkFoOWNMeGJhYUFEeHd3c1FZLXlGV2l0VWQxd3h3TkhpTkl5bmx1UEk4RFRKOTNfZnJmYWVub210blRFRERZRjJHenBiSWdkMDFsWW5QV3Q?oc=5": "2026-12-31",
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVlkU1VRZkVRVGFQOWs0Q3hwaTRwb1dhYjQ3TG5sN1gtS1NRMmRlYnZtamF6XzBnbmgwaUdKWHRRalhTUWZYa1pPakVqcEJhcVJwMUN2ZWRsTmpoR0VGTzAxM05HVkZpTjBDZ0prWUUwLUNDdzZMTHJJV3RQbTJZTmZnUnY1WnRXbjZHNURKdnk1Rks5Zk5jU05MazVBNGs1dVNmMzQxQml4YlcwdHFXTW1yZHFBNExKMXNwazZ3?oc=5": "2026-12-31",
-  "https://github.com/brave/brave-browser/releases/tag/v1.104.42": "2026-12-31"
+  "https://github.com/brave/brave-browser/releases/tag/v1.104.42": "2026-12-31",
+  "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOcjJ2TWxoT2k5b3YwUTdqaXJuMy1kRXRHb1lRcnd3TWFkQzJodFh4a3hsYzQ0anE5ZE9seE5sTi1LYkxXWW1SNW9KN2RIRnBCc2NzR2wzQzRVemI5ODBMQXFqUkw3ajNoUUNobVQwdERYaUdLRHF5b0R2T0JkcC1kZ29SY1ZWWGVDOHdudjNxdUMxUFRqczNPYy14RXk1Q2tMSVQ4ZVdWT05QX1hHcjNMRGowUzZnU1JDcGh1SXFrcjB5VUtsNno1N1c3LXZ5RHI3dXM0ZExMRlZPNVlvcFJtc3FaOHh3ZEN0SUdxckFqWHdUaXNpelhHUnU1bDFvZG1WMkpmVEt3SlQ3VUVpd3Q4TFpGdktFS2N0QS0yY08tVHE0WUY2am5VY3pYbWR4SDZQSWw1aXFfbTBpVFhsVndocURRU3hXbGxj?oc=5": "2026-12-31",
+  "https://github.com/brave/brave-browser/releases/tag/v1.104.43": "2026-12-31"
  }
 }
