@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:37:20Z",
+ "generated_at": "2026-12-31T14:07:17Z",
  "threats": {
   "posts": [
    {
@@ -413,6 +413,15 @@
   ],
   "news": [
    {
+    "title": "Cyberattaque de l’ANTS : 120 millions d’enregistrements revendiqués",
+    "url": "https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/",
+    "date": "2026-12-31T13:45:03Z",
+    "source": "Cyberattaque.org",
+    "summary": "Quelques heures après la confirmation d’une intrusion informatique au sein de France Titres (ANTS) par le ministre de... L’article Cyberattaque de l’ANTS : 120 millions d’enregistrements revendiqués est apparu en…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "La Banque Populaire alerte ses clients après une cyberattaque",
     "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/",
     "date": "2026-12-31T12:17:34Z",
@@ -535,15 +544,6 @@
     "date": "2026-12-30T17:05:47Z",
     "source": "Cyberattaque.org",
     "summary": "Lancée en 2022, « Décider pour Paris » est la plateforme numérique de participation citoyenne de la Ville... L’article Ville de Paris : plus de 6 400 comptes de sa plateforme citoyenne en fuite est apparu en premier…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Hacking: Setting Up a Deadman’s Switch on a VPS",
-    "url": "https://hackers-arise.com/hacking-setting-up-a-deadmans-switch-on-a-vps/",
-    "date": "2026-12-30T16:48:56Z",
-    "source": "Hackers-Arise",
-    "summary": "Setting up a switch that fires when you've been silent for too long. The post Hacking: Setting Up a Deadman’s Switch on a VPS first appeared on Hackers Arise .",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1095,7 +1095,7 @@
    "category": "IA locale",
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
-    "stars": 5544,
+    "stars": 5545,
     "pushed": "2026-12-23T15:01:58Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
@@ -1227,7 +1227,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192028,
+    "stars": 192027,
     "pushed": "2026-12-31T04:38:00Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1354,7 +1354,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157611,
+    "stars": 157610,
     "pushed": "2026-12-31T06:22:22Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1797,10 +1797,6 @@
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZFV6cFpKaTlyUFFIQ1Q4U3dmdWd2dUxTRzZoZTRGSWpWV0FDaEs4NDcwLXAzT2Zwdk4xbUhqdjBMXy1aQzgwZHRIUmYtWnVQNXRKd3JNSEt4QW1QZVozaVdZak5SN0lfTk9rbzEybzBmc0RoVUZVTzU5bjRuQW1YYlNsbEJZRnFBdmJGNzJmVkFqdHhBR0loaFhmeUdDVlhVSFRhQVdaOURTSFpEcUZWY1NUdnNFTEFTY3duSDMtOGlmeDNEdVV4M01tYw?oc=5"
       },
       {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd1Foay00MVF6UVU0OFlqcVNZU00xSkgwNTNSVjk1TUpuTU4yTWd5a3dnVFFoOGZhVk4tRGltNEcwWnJmNmNtYWNEMjNZTGFqZDNvSDhuZmIxaEFBWW1XeXM5djQ0cEc0RVlfeGg4bVhFY2hXZWZqVzJBQnZBRUNoNHZZbkQ1bWxFNGJEZkN5TTdYU1NqaDZxWjM3alNFejJPdG9KeE9fcV9Rdw?oc=5"
-      },
-      {
        "source": "LinkedIn",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzJTRzdQRGdTaEN4OWlPc1ZFb3F6am85OXRmTDRCcThHVUZDLUNVTjdvajhiWHU1Unp5bnBqYVRwTEtkWTVqU2pQTlJXUHZ2WUR6dEo3Z0QxcGhxeGYwbkVmY3NOYkVsd3lvemFuWlZBLVNQZHdiYndNTFpjbmNNM1RQRDdSSEV1YWJQYw?oc=5"
       },
@@ -2106,16 +2102,6 @@
      "new": false
     },
     {
-     "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
-     "url": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
-     "date": "2026-12-28T22:18:00Z",
-     "source": "IT-Connect",
-     "summary": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger. Le post Vim : un simple fichier texte peut exécuter des commandes à…",
-     "reference": true,
-     "ref_kind": "it",
-     "new": false
-    },
-    {
      "title": "Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzdJdW9zaVJLVGZ3YmFDOHJBZ2xORk5WX19iWTJjUWtNbU1USGxKRXpaclRIWTBkV05CenlGcm9jazhCOWZaZjd1eHVraWxiNVBYdHFEMVd1R0xiWTlBbU1hcEdacmdQVHlrRFpNYUt1SXNSVEVTUXJuZFVocVNYdnZMZnJEUGI0SVhrYl9rZTVCUFdvZXlIV3NFZjdrY0k?oc=5",
      "date": "2026-12-22T08:00:00Z",
@@ -2153,7 +2139,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -3289,7 +3275,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42132,
+    "stars": 42133,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3714,7 +3700,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7989,
-    "pushed": "2026-12-31T11:33:59Z",
+    "pushed": "2026-12-31T14:06:39Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3819,7 +3805,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5189,
+    "stars": 5190,
     "pushed": "2026-12-28T17:33:56Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -4058,7 +4044,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 21,
-  "news": 93,
+  "news": 92,
   "new": 8,
   "releases_week": 2
  },
