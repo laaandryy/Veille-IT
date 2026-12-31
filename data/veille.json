@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-31T22:07:11Z",
+ "generated_at": "2026-12-31T22:37:32Z",
  "threats": {
   "posts": [
+   {
+    "title": "Stryker",
+    "group": "whitearmor",
+    "date": "2026-12-31T23:16:24Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/stryker",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Lockton",
     "group": "whitearmor",
@@ -295,21 +305,11 @@
     "url": "https://www.ransomware.live/id/dGRrLmNvbUBCcmFpbkNpcGhlcg==",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "Wilshire Law Firm",
-    "group": "sub-rosa",
-    "date": "2026-12-31T05:15:31Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/sub-rosa",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 152,
+  "week_total": 153,
   "week_capped": true,
-  "sample": 152,
+  "sample": 153,
   "groups": [
    {
     "name": "n0n",
@@ -829,7 +829,7 @@
      "new": false
     }
    ],
-   "news_count": 10,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
@@ -869,8 +869,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24494,
-    "pushed": "2026-12-31T21:20:53Z",
+    "stars": 24495,
+    "pushed": "2026-12-31T22:21:10Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1218,7 +1218,7 @@
    "repo": "ollama/ollama",
    "repo_meta": {
     "stars": 192055,
-    "pushed": "2026-12-31T22:00:29Z",
+    "pushed": "2026-12-31T22:28:22Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1551,22 +1551,14 @@
       {
        "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2IwaXRkWVNiQTFreHRfVWt2bEpvd2RMb2JQaWZ3OFBsWXlIbnhRRkdFb1M5cy1YQWF6T09CUXVYbVA2Y3ROTGw3SjhKXzRxNWh0SUNzaUFZOE9sZUxCTk1yb2Z3TG02M2FoSGhQTTd0UVhTNVprdklJSnVEYUNBR1ZQbVVrOEU?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
-     "url": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
-     "date": "2026-12-28T10:00:00Z",
-     "source": "IT-Connect",
-     "summary": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du code depuis…",
-     "reference": true,
-     "ref_kind": "it",
-     "also": [
+      },
       {
-       "source": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5"
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQllSSXhEMXdnTDBxVVptUzUxZ2FmMkxrTGJRSjQySHNpX254RXVLT1ozekxlMmpyWHBlaFBfNGczeEpqSEhmZFVTeVZsR3M2ZnlPZTBKSzVlME91UFBuWGw2Z2xDeXRqZndrWnAwb0Zya0VHUmpObmRKdTU2S0l3QVJRVHNUaEYy?oc=5"
+      },
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVkp5TURrWmJsaGQxYmEyNEpHd1NqMnU1cGMwV1c2d3lzQkpGV2xJcnRjTWd5ZGItOFVRSnhKRVNlanI0VXhaQzk3NEdXQThIVWJFSlBEeGpabEllUVNxTHlGa3hwZmM1S1ZxRzVqMWVHMVdISnpBTU1QcG1YQ0JzOS1qamVWdTk1UV9V?oc=5"
       }
      ],
      "new": false
@@ -1609,7 +1601,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -1905,7 +1897,7 @@
      "new": false
     }
    ],
-   "news_count": 23,
+   "news_count": 24,
    "links": [
     {
      "label": "Site officiel",
@@ -2065,53 +2057,28 @@
      "source": "NeoTeo",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR0R1cnZqRGwzdWtXVjB4UjQ4RzR2anJLM0tQa2QybWZObWRTbDN6cF9maW9LWnRKeVdWN1pHSjlRZHd4a05VaGx1MlgzTVVTTkFzdXEwUjBoeFAybC1iLUpHakNHbUp3MER6X1AtY0tTYWt4VDljaWFud3cya3pXaFZR?oc=5"
-      }
-     ],
      "new": false
     },
     {
-     "title": "Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzdJdW9zaVJLVGZ3YmFDOHJBZ2xORk5WX19iWTJjUWtNbU1USGxKRXpaclRIWTBkV05CenlGcm9jazhCOWZaZjd1eHVraWxiNVBYdHFEMVd1R0xiWTlBbU1hcEdacmdQVHlrRFpNYUt1SXNSVEVTUXJuZFVocVNYdnZMZnJEUGI0SVhrYl9rZTVCUFdvZXlIV3NFZjdrY0k?oc=5",
-     "date": "2026-12-22T08:00:00Z",
-     "source": "9to5Linux",
+     "title": "Debian 14 prépare son gel pour le 15 mars 2027, tandis que Debian 16 s’appellera Gabby",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd01qNEgzbTFPSlJTd2sta1Z2cW8wcmVVOE4tWmV6STlQS0lBek91REIyLVFnb0dJOG9fOU5Ed0pGbWcwU01RUHBPYnlZQkMxYkZXdVNWZ1gtenZxYmxyWjEwZk1ETjFIS25SYzNSUW16Q0hSdXBCb2ZlXzlicDUwTW5iMkxCQQ?oc=5",
+     "date": "2026-12-17T07:10:16Z",
+     "source": "GoodTechInfo",
      "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX2tLVzhJQURzZUFKZ3RNYzNYbDUxdGF6a2ZKOEZVWEI3TGNaeHhZUmpQMGNiOTVwbFJ3dDhCVFJMSEwwUHlJOF8zWFVNbm5EalZBMW1XZldIemZnOG1iTm1DSlExMElCSEpSSmp4LTlMU0pvWE5mT3REcmNqWDRmNWtacEVXYW9ob25rWQ?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
-      }
-     ],
+     "lang": "fr",
      "new": false
     },
     {
-     "title": "Debian-Based BunsenLabs Carbon 2 Released with Out-of-the-Box Wayland Support",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdEx2UE16aEFaWVVwbURQZ1l2UF9ZUDRLeTgxWldCMTdIRHA5Rmh3b081dmR3dVVuRWNXVjRDNnd6OFg2ek5pbVdrT3ZQWEIxemlvelV0VnBjY3F5SXllSVc2U0NheWlVWThnY21hTHVmQXJibk5pTjVmdkpCRlYwOEN4bkJyRlE5Wl9rblI4d0s2bUdYeThSY2YteTFDcVZt?oc=5",
-     "date": "2026-12-17T08:00:00Z",
-     "source": "9to5Linux",
+     "title": "Herizon Linux, une distribution Debian avec chatbot local sur deux cœurs CPU, prometteuse mais imparfaite",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMThPZWhTdVdUTkR4OE5Ua0FhR3RFckE2bUMzTk4zOGpBanF6LXBDWFFpaGhaQnZxbmIyS3FDYjF1c20wWGZyZDdpMmhGLURtVFAyNWJwNWNQWnNCV2RScEdTZlJrc1FEUHdxUGNiZGItWEN0WTJ4NHhPVFliUlN0a2phT3h2ak9lWUdKSUJPT0lQd19QTklobE1VRzhjZUZjY1hlQXV3VG01NExzN0t0WDdLVkRYYzV6eEhaZzNDd2I5dkFubFFvRDVOdWtCdGtuZDk2MmdUQTZkdw?oc=5",
+     "date": "2026-12-16T20:32:15Z",
+     "source": "lefilia.fr",
      "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Debian 13 with GNOME runs on iPad Pro 2020 (A12Z) via tethered boot exploit",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXFZaEY3dG9jMkJEZ0swQ1Q0M1hScnNOZkVncDU1QVFHY2dXbE5lMDZYaWY4YklvWkFNTWx3ZnJER0tRNjk2MVFGak96b2dlbFFZeFFkWHd1VDNlazR5Z1ZUS0JCaHBCUVViNXN2aVlSSjVWdFZMb01xX1N3dkY3YUF4LU9pUjVCTG9VTzJTdWN6aktwTWdIRWJNRW9QaEkxcUkwMQ?oc=5",
-     "date": "2026-12-13T08:00:00Z",
-     "source": "news.lavx.hu",
-     "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2232,7 +2199,7 @@
      "new": false
     }
    ],
-   "news_count": 23,
+   "news_count": 22,
    "links": [
     {
      "label": "Site officiel",
@@ -2367,45 +2334,12 @@
    "releases": [],
    "news": [
     {
-     "title": "A Linux distro based on Arch Linux for retro gaming",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFBqaGxwRW9CYVBWaEJzQ1R3X1hXWkxLTmdfRHpianBVNmdIdDFYWlZ6dFpzVXV4cW1abEhPQzcycU1JZ21seE82Wko0NXY5cFB5TEdKWE1ubzdjVUxqNXhnWndmdzVJNzJKbUNpa0EwNlAySW9YVXdFZ3VpTTY0dlhmN09YRDFqZzk0T2YwVnJYbkE?oc=5",
-     "date": "2026-12-28T14:42:03Z",
-     "source": "Adafruit",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
      "url": "https://archlinux.org/news/gcc-libs-to-be-replaced-by-libgcc-libstdc-etc-by-next-gcc-release/",
      "date": "2026-12-24T19:10:55Z",
      "source": "archlinux.org",
      "summary": "Check your pacman -Qi gcc-libs \"Required By\" section. If there are still AUR packages depending on them please point their maintainer to this news item. gcc-libs has been replaced by: libasan libatomic libgfortran…",
      "official": true,
-     "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "Arch Linux AUR Will Reopen \"When It's Ready\"",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oYzQ3WmR3OXcwNmRxVUFpNlZUYjFvY1R3Q2MyMUhqeF9VaWt4ODQtS2NlQlRBRktRLXNGMjV0ZFRyeTRveVZLak9BWnJfYldVNUxZblQ5dEZwSUNpM3BSbVZwT1A2UQ?oc=5",
-     "date": "2026-12-22T08:00:00Z",
-     "source": "Phoronix",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkFHamtaR2VVV25lQ2RvaUFwNWRYNGhZRTM1SWw2NF9wU3N2amV0ZE16UVBLNFE3aHRfNk5FUHUwdE1Rd3UzY3RTS28zTUhoRzdaeTcwclVtdzJ2MXdjekNPSk1KZEE1VHU5UXNveFlFdURneUctWHNXVTFLUVZGVUFYQVlZMGZWM2lpNTRjODFfYjcyc0swd2FrODB3emdzSG9BTg?oc=5",
-     "date": "2026-12-22T08:00:00Z",
-     "source": "9to5Linux",
-     "summary": "",
-     "lang": "en",
      "new": false
     },
     {
@@ -2416,18 +2350,9 @@
      "summary": "Onboarding of new users to our GitLab has been slow over the past months, with many new accounts still stuck in the process. We are currently working on resolving this matter. The underlying problems are a tricky…",
      "official": true,
      "new": false
-    },
-    {
-     "title": "Shelly 3.4.3 Arch Linux Package Manager Expands Terminal Interface",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTJkSDQ0VmNReUVEQUJVcFlyMEl0Y2V1X2IwcTZQV19rU1RVX0xYSkh4WU82UUF6N19sdnZlNldmRzIyVXgyMTk2YzlYd0JzcFROX1lqVkxLN05ITUtuNFNDQUJkdFl0SWVSa0VqMWVSb1lfTFFYaVpIaW0tekN4Qk1wd25YdERReGNsMzRCbWJPdw?oc=5",
-     "date": "2026-12-07T08:00:00Z",
-     "source": "Linuxiac",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -2454,16 +2379,6 @@
    "repo_meta": null,
    "releases": [],
    "news": [
-    {
-     "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
-     "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
-     "date": "2026-12-29T15:25:36Z",
-     "source": "Hackers-Arise",
-     "summary": "We showed how to add a Drone and UAV section to Kali Linux, install the relevant tools, and use MAVLink commands to mess with a drone simulator. The post Drone Hacking: Building Your Drone Hacking Toolkit first…",
-     "reference": true,
-     "ref_kind": "cyber",
-     "new": false
-    },
     {
      "title": "Kali Linux 2026.4 Release (Security Updates & GNOME 51)",
      "url": "https://www.kali.org/blog/kali-linux-2026.4-release/",
@@ -2570,7 +2485,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -2777,7 +2692,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
@@ -2805,44 +2720,16 @@
    "releases": [],
    "news": [
     {
-     "title": "Microsoft Brings Dark Mode to Hyper-V Manager in Latest Windows 11 Preview",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNW9vbWVFYWc1aW43b0NUS0lSOGRXZGw5WDNENFNJZVZhWldlUkhSRDM0UTlNN3RoM09CeGctRlRXejRuWVZrcFIyb2ladVVoVmc2UlQ0ajRTSGFQS3BOaGJvWC11N041cWhHd3ktd2F4VmtqdWc?oc=5",
-     "date": "2026-12-28T08:54:30Z",
-     "source": "BigGo Finance",
+     "title": "Red Hat élargit la migration des VM à Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
+     "date": "2026-12-15T08:00:00Z",
+     "source": "Le Monde Informatique",
      "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Le Monde Informatique",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5"
-      },
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "AltaStor Releases Free V2V Converter for VMware and Microsoft Hyper-V",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTByNVhMSHR6cDdKWXhpV0RYTzc5RlhwVFJrRWR0RjFWQWFzWU9wX21TajJXNndUT0dMUGpXUHAwNEZ0aGFrUWNxekRIOHNEeFlISTNFS1dCb0VRRFVUWFdsamVBRW93M2w0VXFjUWtuMFlhbTNNYUxxSHIyUkhiNUdqZ1BHeFNzVFY2Z1hyM214SmFVakREQ1N3?oc=5",
-     "date": "2026-12-21T18:15:39Z",
-     "source": "VMblog",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNejRJUE9zRmIzYTNqZ3FvSkFBNWJ5dTVDX3VWVzE2YmI2bHdNN2dTT2VJVDFvQVRyOHBwSm8xY0prTGVMeUpsenVxOUx0SnhpeWZyRENFY1RTZURMUDE0bkdFd3k3YVNELXVXYjhvc2xpT1J3aFdJLWVXV2Z2Y0Z5RTY3WEJrbFF2MFlRdDM0X0RwelFvNTZ1a1JjN3laME1RMy1qZTJiMHpSWnBDM2ZEZWcyMGExc0JfLXVwVTF2ZThULTZfZzA0V0JRUUJ1MENDNHAwdjIyRUxJbVp2aF80TldkSQ?oc=5",
-     "date": "2026-12-09T18:03:08Z",
-     "source": "The Tennessean",
-     "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -2992,13 +2879,17 @@
      "new": false
     },
     {
-     "title": "Le créateur de WireGuard explore un protocole VPN résistant aux ordinateurs quantiques",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5",
-     "date": "2026-12-04T08:00:00Z",
-     "source": "Notebookcheck.fr",
+     "title": "WireGuard v2 : VPN et cryptographie post-quantique",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
+     "date": "2026-12-05T08:00:00Z",
+     "source": "KarloBag.eu",
      "summary": "",
      "lang": "fr",
      "also": [
+      {
+       "source": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVg2d3U2U2d1MFNKREVnaGZjYU9QYzlNQWw5dVJFVEdzYzljRVJTS1MtbVEzb0U4MmFUSW84M1YwZFBJTFhKUVBQdGVFQ0pQMTVZelFaajBVT0tkYVN5Z1pyQ3BCY1BIOEc3Q2xUYmhCQTNTRVpha0I5aHZLOHpta1Flc0ctU3Uxa0h3UnR5Yi1COExBaUJoR2dVRWx3NG03NTFjWm9jamtaX2lBOF9pREQ5OFNrU3lEM0YtaWlxZGZkVXo4cnVDZDlRcw?oc=5"
+      },
       {
        "source": "Notebookcheck",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHRSOXZGM2h2YVhYWmljeVVXUXppbWdjc29YUFBKMTZILVl0OWFNVEwxUVRUekxfSHpZRm9YeUM2WnZqVzhXb3VsWnYxSEcyYUxfMko5a3FEMTRlWUZXMDNYeExKeU5sdkN3bUdwQWlwT0VvOXZFcTZ0dGVUVWZwQzd4X2kwR202R280UkZiYmd2cmN3RExHTGFlMzdrUFFIRVV5Mw?oc=5"
@@ -3243,7 +3134,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42155,
+    "stars": 42156,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3391,15 +3282,6 @@
      "new": false
     },
     {
-     "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
-     "date": "2026-12-16T14:34:26Z",
-     "source": "Next.ink",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Rumors of Development Halt and Team Layoffs Swirl Around VirtualBox; Oracle Rushes Out 7.2.24 Release",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11SjczWWVjaGpRd0k1RFNXN0lrU21HWGhFSS1XNDI1anZYcUtUa29sM1F0aXhYUnl2cUE0U3FDY3BMbURha3J5OEJiVU5RYTgyWlh0NVZCcHBfUHZRMGYtWVZ2clg4RU1QQ0FoMHFoN2xNaVFPcVE?oc=5",
      "date": "2026-12-16T08:00:00Z",
@@ -3444,6 +3326,15 @@
        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16aTFkVXdTMENBekdzbzVSeE1XdlJ2ZTQ4RUxUMnVnVGpZZ2dwV0VSdjhoUmxjSWJTejlBNjh3N3dmZkRuUGJzVUpmYmNMYW40TXlkbWxFMFAzVEV0NGJKQTAtWEtwQjJ6Y0c3eg?oc=5"
       }
      ],
+     "new": false
+    },
+    {
+     "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
+     "date": "2026-12-16T08:00:00Z",
+     "source": "Next.ink",
+     "summary": "",
+     "lang": "fr",
      "new": false
     },
     {
@@ -3706,6 +3597,15 @@
    ],
    "news": [
     {
+     "title": "Alerte NSA : Mullvad soupçonne une faille dans les courbes elliptiques des VPN et HTTPS",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHN4dTRvVjl0by1tYTNUeks5SmMwNmpFV0plOXh0VzRqU092OUVOd3JoSjczNHI2TlM3Tk43QjZSZ1R2aER0cjgzUnpKRkFoOWNMeGJhYUFEeHd3c1FZLXlGV2l0VWQxd3h3TkhpTkl5bmx1UEk4RFRKOTNfZnJmYWVub210blRFRERZRjJHenBiSWdkMDFsWW5QV3Q?oc=5",
+     "date": "2026-12-08T08:00:00Z",
+     "source": "Head Topics",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "The new post-quantum guidance",
      "url": "https://www.mullvad.net/en/blog/2026/12/7/the-new-post-quantum-guidance/",
      "date": "2026-12-07T15:32:50Z",
@@ -3715,7 +3615,7 @@
      "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3726,7 +3626,7 @@
      "url": "https://github.com/mullvad/mullvadvpn-app"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3909,7 +3809,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -4006,8 +3906,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 21,
-  "news": 94,
-  "new": 10,
+  "news": 86,
+  "new": 11,
   "releases_week": 2
  },
  "history": {
