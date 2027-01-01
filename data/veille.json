@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:37:27Z",
+ "generated_at": "2027-01-01T09:07:10Z",
  "threats": {
   "posts": [
    {
@@ -51,6 +51,17 @@
     "url": "http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/r/2qaHSwjr77uKbVxH1Nn6SNfJr6lrTivRkRqF1YlAIJHNSdMU59EOlM7grQTCSKlh0nuNQGwKji2dq5gjTmRjNyMDFIbGdk",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Carrington Colleges Group",
+    "group": "osiris",
+    "date": "2027-01-01T04:39:12Z",
+    "country": "US",
+    "sector": "Education",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/Q2FycmluZ3RvbiBDb2xsZWdlcyBHcm91cEBvc2lyaXM=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Yingli Green Energy Spain, S.L.U",
@@ -295,16 +306,6 @@
     "url": "#Textil%20Firm%20-%20grabasa%5B.%5Dmx",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "icomuni.cat - ICOMUNICAT",
-    "group": "bluewhale",
-    "date": "2026-12-31T22:14:32Z",
-    "country": null,
-    "sector": null,
-    "url": "#icomuni%5B.%5Dcat%20-%20ICOMUNICAT",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 161,
@@ -333,7 +334,7 @@
    },
    {
     "name": "payload",
-    "count": 7
+    "count": 6
    },
    {
     "name": "booba team",
@@ -833,7 +834,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
@@ -1110,9 +1111,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "LM Studio launches Bionic agentic AI app for iPhone and iPad",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMzd6U1YyVXppR3VNYnZRY2FRVlVKTjhsZHVyVTJKYkY5ejRneVJ1WkFlMWQ1S1Q0eGtUaFd0cGtOQnNJdFJMcWc3dmpvX3NLNHo4ZzZTZzhnczNURGNDdzRpeFN3VnJqNFlYdnlFbE1oTFBrVjlQWHpZRG1VaGU1N19DZ1RScXgwMUhpTHFTblZoclE?oc=5",
+     "date": "2026-12-23T04:16:19Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1212,7 +1222,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192092,
+    "stars": 192093,
     "pushed": "2027-01-01T03:09:02Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1296,7 +1306,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 10,
    "links": [
     {
      "label": "Site officiel",
@@ -1325,7 +1335,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157622,
+    "stars": 157623,
     "pushed": "2027-01-01T00:25:03Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1848,10 +1858,6 @@
       },
       {
        "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNblNRRGRONTRzbFVqQTZXWWRSTnlDdUM5dUpPcmdVVUNQaDZrcldwX1pQTkhJN3hWazZWYzk3cENRalgwRmlEVGxCS2o4QWV2MFdLQVdveDBDbk1DbkhKWHNLemJXdkFIY3lEWjdXeXZ2a3Y4aWYwcWtod1FCejBNakRpS19KekRQbnM0REZVSncxbXZJYTQwSTg4M3FIWmxPbXBhMHAyblZDZjRDekg2RGZCSm5vQkd0WGJla3BsdnE2a1N3eUxvRDNZc3F5czAzMXNWdjFUN2poei1jeVlRTWxJVTdPRVJzenhSU0hEV0ZJZw?oc=5"
-      },
-      {
-       "source": "news.lavx.hu",
        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbFk0T05hbzl1TjJYSm9wLWMxUEJacGV6T1ZuWWNNeVpXOEdlNjlybzZ6d2hpbzhUS2JXcGtVa1NzXzNySWVTang5R2VhUTJnby1hQk5HQlhvZG1XMjFfV1A2Z0x0aWhvQXB2MnFKMXRYZm13N0h1bkJXMWVyWWRld1l5bUZBSy1sdjlqOEN4YTEtZEp0U01mWHZ5bENKblBNanQyT1VMNTlkdVMyZnRJVk5vbkZsQQ?oc=5"
       }
      ],
@@ -1886,7 +1892,7 @@
      "new": false
     }
    ],
-   "news_count": 23,
+   "news_count": 22,
    "links": [
     {
      "label": "Site officiel",
@@ -2199,6 +2205,10 @@
       {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0azRpbmRPSGdIT2h3RWhrQjVneWlXWlRtRHFlRnRxaVhGdEp1YUR6LTFuN2phVDRiMFNiaGYzUlpNZlYyc3Zld2VMMEdFSTBYU0VtMVh1SWE4UTh1amc?oc=5"
+      },
+      {
+       "source": "www.embedded.com",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZE9DbTNpMk80dDh3QnZ0ekxXLUROTGxNMmFqNUFNYkg2MkhuWlFaSVd1YXdxY2NZQk1TMnJUb1dxa0IzRlhvVGpFZWpQQzZwSTZURm5GWDRXZjlaaWNVbngySkRodmtOOGVSVFJIOXZRZkZBTGdMWlR4eUl1aFBpeDZVbw?oc=5"
       }
      ],
      "new": false
@@ -2223,7 +2233,7 @@
      "new": false
     }
    ],
-   "news_count": 24,
+   "news_count": 23,
    "links": [
     {
      "label": "Site officiel",
@@ -2446,6 +2456,16 @@
    "releases": [],
    "news": [
     {
+     "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
+     "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
+     "date": "2026-12-29T15:25:36Z",
+     "source": "Hackers-Arise",
+     "summary": "We showed how to add a Drone and UAV section to Kali Linux, install the relevant tools, and use MAVLink commands to mess with a drone simulator. The post Drone Hacking: Building Your Drone Hacking Toolkit first…",
+     "reference": true,
+     "ref_kind": "cyber",
+     "new": false
+    },
+    {
      "title": "Kali Linux 2026.4 Release (Security Updates & GNOME 51)",
      "url": "https://www.kali.org/blog/kali-linux-2026.4-release/",
      "date": "2026-12-24T00:00:00Z",
@@ -2547,7 +2567,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -3025,8 +3045,8 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27887,
-    "pushed": "2026-12-29T18:40:42Z",
+    "stars": 27888,
+    "pushed": "2027-01-01T08:56:50Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
    },
@@ -3079,7 +3099,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11899,
+    "stars": 11900,
     "pushed": "2026-12-31T17:01:06Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3216,7 +3236,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42186,
+    "stars": 42187,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3511,7 +3531,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24675,
+    "stars": 24676,
     "pushed": "2027-01-01T04:03:54Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3593,10 +3613,10 @@
      "new": false
     },
     {
-     "title": "Navigateur Brave : avis, fonctions, prix et limites",
+     "title": "Navigateur Brave : avis 2026, fonctions, prix et limites",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUk4wM1pYRUwtUk1mazNNaTMxeVlpejdQMUJHNnRhcTljWWdsX2xOMnR1UzVqOVlvU3hFdllpYUVOS2Q3NHg4enhtY3ZiVDhBUWwyQVAzdm4zNUhUMzVOVTBvSzgzc3lsTUdTWEV0bGQ?oc=5",
      "date": "2026-12-03T08:00:00Z",
-     "source": "LEPTIDIGITAL",
+     "source": "Leptidigital",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -3979,7 +3999,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 21,
-  "news": 92,
+  "news": 94,
   "new": 2,
   "releases_week": 2
  },
