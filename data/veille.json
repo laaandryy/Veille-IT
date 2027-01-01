@@ -1,7 +1,47 @@
 {
- "generated_at": "2027-01-01T09:37:10Z",
+ "generated_at": "2027-01-01T10:07:30Z",
  "threats": {
   "posts": [
+   {
+    "title": "Rogers",
+    "group": "blackledger",
+    "date": "2027-01-01T10:39:50Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/blackledger",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "CEVA Logistics",
+    "group": "blackledger",
+    "date": "2027-01-01T10:39:49Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/blackledger",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "Dachser",
+    "group": "blackledger",
+    "date": "2027-01-01T10:39:48Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/blackledger",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "EasyShip",
+    "group": "blackledger",
+    "date": "2027-01-01T10:39:47Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/blackledger",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Yingli Green Energy Spain, S.L.U",
     "group": "osiris2026",
@@ -266,51 +306,11 @@
     "url": "#OxydoMC%20-%20Minecraft%20Server",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Law Firm – malacas.pt",
-    "group": "bluewhale",
-    "date": "2026-12-31T22:14:36Z",
-    "country": null,
-    "sector": null,
-    "url": "#Law%20Firm%20%E2%80%93%20malacas%5B.%5Dpt",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Mainware Technologies - mainware.co.za",
-    "group": "bluewhale",
-    "date": "2026-12-31T22:14:35Z",
-    "country": null,
-    "sector": null,
-    "url": "#Mainware%20Technologies%20-%20mainware%5B.%5Dco%5B.%5Dza",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "MagnitTeam",
-    "group": "bluewhale",
-    "date": "2026-12-31T22:14:34Z",
-    "country": null,
-    "sector": null,
-    "url": "#MagnitTeam",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Textil Firm - grabasa.mx",
-    "group": "bluewhale",
-    "date": "2026-12-31T22:14:33Z",
-    "country": null,
-    "sector": null,
-    "url": "#Textil%20Firm%20-%20grabasa%5B.%5Dmx",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 161,
+  "week_total": 162,
   "week_capped": true,
-  "sample": 161,
+  "sample": 162,
   "groups": [
    {
     "name": "n0n",
@@ -337,12 +337,12 @@
     "count": 6
    },
    {
-    "name": "booba team",
+    "name": "booba project",
     "count": 6
    },
    {
-    "name": "booba project",
-    "count": 6
+    "name": "blackledger",
+    "count": 5
    }
   ],
   "france": [
@@ -1037,7 +1037,7 @@
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
     "stars": 957,
-    "pushed": "2027-01-01T09:33:00Z",
+    "pushed": "2027-01-01T09:44:01Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
    },
@@ -1213,7 +1213,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192096,
+    "stars": 192097,
     "pushed": "2027-01-01T03:09:02Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -2439,16 +2439,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
-     "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
-     "date": "2026-12-29T15:25:36Z",
-     "source": "Hackers-Arise",
-     "summary": "We showed how to add a Drone and UAV section to Kali Linux, install the relevant tools, and use MAVLink commands to mess with a drone simulator. The post Drone Hacking: Building Your Drone Hacking Toolkit first…",
-     "reference": true,
-     "ref_kind": "cyber",
-     "new": false
-    },
-    {
      "title": "Kali Linux 2026.4 Release (Security Updates & GNOME 51)",
      "url": "https://www.kali.org/blog/kali-linux-2026.4-release/",
      "date": "2026-12-24T00:00:00Z",
@@ -2550,7 +2540,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3155,7 +3145,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47618,
+    "stars": 47619,
     "pushed": "2027-01-01T04:35:27Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3219,7 +3209,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42189,
+    "stars": 42188,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3643,7 +3633,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7994,
+    "stars": 7995,
     "pushed": "2027-01-01T07:46:59Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3749,7 +3739,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5198,
+    "stars": 5199,
     "pushed": "2027-01-01T06:58:49Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
@@ -3825,6 +3815,15 @@
      "new": true
     },
     {
+     "title": "Les jeux les plus populaires et les plus rentables sur Steam en 2026",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNExfeXgxcTFiQ3dkRkh0M3dpVE1HN2IxT0FMNHJkNlE2OWtsTHgyTmotcGdPOUZqeFczMEp6RlhWbVdYXzBaSEtnRWNrb2RFRTM1Z3hxMXNrQjBWS3J0REhRUWdoMzFwZElicDI5Z0dtZnRfWmpuY2pJQUk0N3hwbFJPUQ?oc=5",
+     "date": "2026-12-30T17:03:05Z",
+     "source": "mobidevices.com",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "SteamOS 3.10.3 bêta corrige un défaut de rendu dans Minecraft",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1NlZTNWIwVjlpcG1hcm9XYVNjNFpha1Z5MWRtbXFoUTJXb1VCcHJ3QkJxMDY0OVpaa2JmaTByVE50TGpPcGRDbHZqSWNxYmphU2dGY2tZQXdkdWdJZ3BIOVpDZTg?oc=5",
      "date": "2026-12-30T09:44:49Z",
@@ -3874,25 +3873,16 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Alors que l’espoir d’avoir des nouvelles de Half-Life 3 s’amenuise, la collection The Orange Box est mise à jour dans le backend de Steam",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNWtRekFiSXFlaEFpR3hRNW1abkkydUQxZ0xFUnh6aG5ZYUh0VGpHaE1MX1hxdVFqblh0d0FfYjdMMFJONnA4N3M2THI3eVNWeWpHUE9KZjJJcEREbGdBU2wxN0VqYXRkYnV4blIwOThSUzBjSXhwVG0wVVFEMXo4U3RueFRudlctYk44VE02d3pfd29NaFhOOXJJNXpFdmNfVnRpYlRsQXp0eVdQczZVam9fZEdQM18xUFRCNENLQThqZE45dTRGZkgwbDBxWGlVbDhKQjJ3Uk5EQWVkRnViVklqUUZGemwxXzVWdU94RGJIaEZSYmdxRDh0YWlmM3BmbWV4dXFLYzhlR1paSkE?oc=5",
-     "date": "2026-12-10T08:00:00Z",
-     "source": "Notebookcheck.fr",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 19,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://store.steampowered.com/news/collection/steam"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [
     {
      "status": "cna",
@@ -3982,8 +3972,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 21,
-  "news": 93,
-  "new": 2,
+  "news": 92,
+  "new": 3,
   "releases_week": 2
  },
  "history": {
@@ -5244,6 +5234,7 @@
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUJzc0RtZGt2MWlyZUZhT1FkaXhCMTdFS2NjOGlXY01MUzNXb05xM2YxcmxzaHo3R3R5QURaZllLZ0p5UTJTdk1STjlIZ012blktN3Vxajh4bnl1UDEtdi1IZzZ2ZkhCQW9mNkRxU0Z6RnFKQkxqTk4zVTFORWd5WC1ZVlZWRjBMVEFYcVFrZC1PNVg5Znc?oc=5": "2026-12-31",
   "https://github.com/brave/brave-browser/releases/tag/v1.104.45": "2027-01-01",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IRHlLaXAtNjRkM3BiRlFYdGVISHZFa2ROM2dUaldMUXNqbjRNWlhGRHp3RnNBZFE0UGhnYWFOVk9oUlVzWnNMcGdFblU4UVpqeUt3Qk9kT19yUXo3?oc=5": "2027-01-01",
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZm5udXRqd0xJV3NXb2pwZExTZFQxb0NNbkZIa050aTRfcllRTVVUbEdISU1xR2NkMEltaXpQS1g1Mk8tZDVDNDF2VEtFWW42WVlDcUxlMzNRaW0zdVE1ajEzY2o4d19QRkh3YTBfVm5ZWjFLRDlocUJPOHh0QTN5YjMyNzFxd1BTa3FkWC1kc2Rydw?oc=5": "2027-01-01"
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZm5udXRqd0xJV3NXb2pwZExTZFQxb0NNbkZIa050aTRfcllRTVVUbEdISU1xR2NkMEltaXpQS1g1Mk8tZDVDNDF2VEtFWW42WVlDcUxlMzNRaW0zdVE1ajEzY2o4d19QRkh3YTBfVm5ZWjFLRDlocUJPOHh0QTN5YjMyNzFxd1BTa3FkWC1kc2Rydw?oc=5": "2027-01-01",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNExfeXgxcTFiQ3dkRkh0M3dpVE1HN2IxT0FMNHJkNlE2OWtsTHgyTmotcGdPOUZqeFczMEp6RlhWbVdYXzBaSEtnRWNrb2RFRTM1Z3hxMXNrQjBWS3J0REhRUWdoMzFwZElicDI5Z0dtZnRfWmpuY2pJQUk0N3hwbFJPUQ?oc=5": "2027-01-01"
  }
 }
