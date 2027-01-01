@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:07:09Z",
+ "generated_at": "2027-01-01T17:37:11Z",
  "threats": {
   "posts": [
    {
@@ -400,6 +400,24 @@
   ],
   "news": [
    {
+    "title": "Cyberattaque chez Accor : les réservations des clients du géant hôtelier exposées",
+    "url": "https://www.cyberattaque.org/cyberattaque-chez-accor-les-reservations-des-clients-du-geant-hotelier-exposees/",
+    "date": "2027-01-01T17:30:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le secteur hôtelier continue d’être durement touché par les cyberattaques. Accor, l’un des plus importants groupes hôteliers au... L’article Cyberattaque chez Accor : les réservations des clients du géant hôtelier…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "VINCI Autoroutes : des données de fournisseurs dérobées après une cyberattaque",
+    "url": "https://www.cyberattaque.org/vinci-autoroutes-des-donnees-de-fournisseurs-derobees-apres-une-cyberattaque/",
+    "date": "2027-01-01T17:15:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "Les conséquences de la cyberattaque contre le secteur de la facturation électronique continuent de s’étendre en France. VINCI... L’article VINCI Autoroutes : des données de fournisseurs dérobées après une cyberattaque…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Michelin confirme une cyberattaque et isole une partie de ses systèmes informatiques",
     "url": "https://www.cyberattaque.org/michelin-confirme-une-cyberattaque-et-isole-une-partie-de-ses-systemes-informatiques/",
     "date": "2027-01-01T16:58:40Z",
@@ -513,24 +531,6 @@
     "date": "2026-12-31T15:12:20Z",
     "source": "Cyberattaque.org",
     "summary": "Les cyberattaques et incidents de sécurité se multiplient dans le secteur du commerce français en cette fin d’année... L’article Galeries Lafayette : les historiques d’achats des clients en fuite est apparu en premier…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Alptis : des données de santé et bancaires dérobées après une cyberattaque",
-    "url": "https://www.cyberattaque.org/alptis-des-donnees-de-sante-et-bancaires-derobees-apres-une-cyberattaque/",
-    "date": "2026-12-31T15:00:00Z",
-    "source": "Cyberattaque.org",
-    "summary": "La fin d’année 2026 continue d’être marquée par une succession de cyberattaques visant des entreprises françaises. Selon les... L’article Alptis : des données de santé et bancaires dérobées après une cyberattaque est…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque de l’ANTS : 120 millions d’enregistrements revendiqués",
-    "url": "https://www.cyberattaque.org/cyberattaque-de-lants-120-millions-denregistrements-revendiques/",
-    "date": "2026-12-31T13:45:03Z",
-    "source": "Cyberattaque.org",
-    "summary": "Quelques heures après la confirmation d’une intrusion informatique au sein de France Titres (ANTS) par le ministre de... L’article Cyberattaque de l’ANTS : 120 millions d’enregistrements revendiqués est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -766,6 +766,12 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGhtdW5LTk5vT216NzFvYmRWQ3FoZkp2WTdQdXc5NUtxN2t4bE9HNHlZRDExNUhmZ3phMTBORXJLaG1WTklVc2cxXzJ4WDhqWTVlMk5Cb25TeDUtQmpGVGVZOVRkV094QXdiWjF6QmpDdklQVm9YQWswNlI3LUh3RzdmRQ?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -828,7 +834,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
@@ -869,7 +875,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24521,
-    "pushed": "2027-01-01T15:21:10Z",
+    "pushed": "2027-01-01T17:20:51Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1216,7 +1222,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192122,
+    "stars": 192126,
     "pushed": "2027-01-01T10:59:39Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -2609,7 +2615,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9616,
+    "stars": 9615,
     "pushed": "2026-12-25T06:30:10Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -2652,7 +2658,9 @@
    "new_count": 0,
    "cves": [],
    "cve_total": 0,
-   "cve_stale": true,
+   "cves_affecting": 0,
+   "cves_pending": 0,
+   "cves_cna": 0,
    "kev": []
   },
   {
@@ -2772,7 +2780,9 @@
    "new_count": 0,
    "cves": [],
    "cve_total": 0,
-   "cve_stale": true,
+   "cves_affecting": 0,
+   "cves_pending": 0,
+   "cves_cna": 0,
    "kev": []
   },
   {
@@ -2788,31 +2798,27 @@
    "releases": [],
    "news": [
     {
-     "title": "Microsoft Brings Dark Mode to Hyper-V Manager in Latest Windows 11 Preview",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNW9vbWVFYWc1aW43b0NUS0lSOGRXZGw5WDNENFNJZVZhWldlUkhSRDM0UTlNN3RoM09CeGctRlRXejRuWVZrcFIyb2ladVVoVmc2UlQ0ajRTSGFQS3BOaGJvWC11N041cWhHd3ktd2F4VmtqdWc?oc=5",
-     "date": "2026-12-28T08:54:30Z",
-     "source": "BigGo Finance",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Le Monde Informatique",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5"
-      },
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "AltaStor Releases Free V2V Converter for VMware and Microsoft Hyper-V",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTByNVhMSHR6cDdKWXhpV0RYTzc5RlhwVFJrRWR0RjFWQWFzWU9wX21TajJXNndUT0dMUGpXUHAwNEZ0aGFrUWNxekRIOHNEeFlISTNFS1dCb0VRRFVUWFdsamVBRW93M2w0VXFjUWtuMFlhbTNNYUxxSHIyUkhiNUdqZ1BHeFNzVFY2Z1hyM214SmFVakREQ1N3?oc=5",
      "date": "2026-12-21T18:15:39Z",
      "source": "VMblog",
      "summary": "",
      "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Red Hat élargit la migration des VM à Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
+     "date": "2026-12-15T08:00:00Z",
+     "source": "Le Monde Informatique",
+     "summary": "",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "The Register",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -3032,7 +3038,7 @@
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
     "stars": 27889,
-    "pushed": "2027-01-01T14:55:27Z",
+    "pushed": "2027-01-01T17:14:58Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
    },
@@ -3158,7 +3164,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47626,
+    "stars": 47627,
     "pushed": "2027-01-01T04:35:27Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3382,10 +3388,6 @@
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
       },
       {
-       "source": "TechSpot",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODREOXdRVTh1bjlyYllHRVVmRHp1UWc1WjFTd1JtdHBSQlMwcXUzd0tqb3hsdTRTWG91YWpLclJyWUFYTXEtbmZtM2tBaHZ0eGEtSkVabDhESnFqYVBhRnU2REx0elBObV94YWNnSjdHSTFpWU81TVJIQmpxOVRpOVNFZkt3OHJNQ3pMM3dJRTJoWXc?oc=5"
-      },
-      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xc0E4elNBc3QzZVpUakxGcktPRmlZNlpXeHhqZXQ2WTZHM1BnUUQ4TjVXUWh0NlRwU18tRzNBbG1vUm1NbnNFcGFOenoyTzUyVjRaNkdVRHlLNEV0cmtFN2NR?oc=5"
       },
@@ -3521,7 +3523,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24683,
+    "stars": 24682,
     "pushed": "2027-01-01T16:03:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3788,7 +3790,7 @@
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTlVLR0J0eVpXbHpVT0NsZFJOLUdQQ19HdFA3NmVYZ2NBY210c2taZkNFYWlOX3hTMkNSTUE3LVNYdTJfQkNGZVpiTklOZmc2OGZac1J4VWtIMjQ3bHVLU09wVVFxSGpGc0NYS2lkZDgyQ1ZwVzZJWENwR19jWGhCRkRjdlJhZGQtREhYQTVzQVFObjBXSkY2b1JMc1Z4aXBvbGU3UmRNM05hWmJXTUhRcDRVcEFSVmUzeU1aS3NFaWJzZWN3dHBGRVNhaWFCUVB2QVljRThtQ2Vzai1rT3Vnek1IaTRIVGVrZmpRZk9MUnctaVJtajVPSUVuUDF2cU5LRWhJOFlR?oc=5",
-     "date": "2026-12-19T03:44:03Z",
+     "date": "2026-12-18T08:00:00Z",
      "source": "USA Today",
      "summary": "",
      "lang": "en",
@@ -3892,7 +3894,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 19,
    "links": [
     {
      "label": "Site officiel",
