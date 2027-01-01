@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:08:09Z",
+ "generated_at": "2027-01-01T13:37:09Z",
  "threats": {
   "posts": [
    {
@@ -63,6 +63,28 @@
     "source": "RansomLook"
    },
    {
+    "title": "DFD Russell Medical",
+    "group": "incransom",
+    "date": "2027-01-01T09:31:16Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "dfdrussell.org",
+    "url": "https://www.ransomware.live/id/REZEIFJ1c3NlbGwgTWVkaWNhbEBpbmNyYW5zb20=",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "API Healthcare (Symplr)",
+    "group": "Wasp",
+    "date": "2027-01-01T09:20:57Z",
+    "country": "US",
+    "sector": "Healthcare",
+    "domain": "www.apihealthcare.com",
+    "url": "https://www.ransomware.live/id/QVBJIEhlYWx0aGNhcmUgKFN5bXBscilAV2FzcA==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
     "title": "Yingli Green Energy Spain, S.L.U",
     "group": "osiris2026",
     "date": "2027-01-01T08:58:55Z",
@@ -79,16 +101,6 @@
     "country": null,
     "sector": null,
     "url": "https://www.ransomlook.io/group/osiris2026",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "API Healthcare (Symplr)",
-    "group": "wasp",
-    "date": "2027-01-01T08:40:16Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/listing/06471fbbb5e9927b",
     "france": false,
     "source": "RansomLook"
    },
@@ -296,21 +308,11 @@
     "url": "#github%5Cshahnachiketdipak-coder",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Population Foundation of India (PFI) nrhmcommunityaction.org",
-    "group": "bluewhale",
-    "date": "2026-12-31T22:14:39Z",
-    "country": null,
-    "sector": null,
-    "url": "#Population%20Foundation%20of%20India%20%28PFI%29%20nrhmcommunityaction%5B.%5Dorg",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 162,
+  "week_total": 161,
   "week_capped": true,
-  "sample": 162,
+  "sample": 161,
   "groups": [
    {
     "name": "n0n",
@@ -333,15 +335,15 @@
     "count": 8
    },
    {
-    "name": "payload",
-    "count": 6
-   },
-   {
     "name": "booba project",
     "count": 6
    },
    {
     "name": "blackledger",
+    "count": 5
+   },
+   {
+    "name": "rhysida",
     "count": 5
    }
   ],
@@ -834,7 +836,7 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -875,7 +877,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24520,
-    "pushed": "2027-01-01T12:25:26Z",
+    "pushed": "2027-01-01T13:21:29Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1111,9 +1113,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "LM Studio launches Bionic agentic AI app for iPhone and iPad",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMzd6U1YyVXppR3VNYnZRY2FRVlVKTjhsZHVyVTJKYkY5ejRneVJ1WkFlMWQ1S1Q0eGtUaFd0cGtOQnNJdFJMcWc3dmpvX3NLNHo4ZzZTZzhnczNURGNDdzRpeFN3VnJqNFlYdnlFbE1oTFBrVjlQWHpZRG1VaGU1N19DZ1RScXgwMUhpTHFTblZoclE?oc=5",
+     "date": "2026-12-23T04:16:19Z",
+     "source": "news.lavx.hu",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1213,7 +1224,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192109,
+    "stars": 192115,
     "pushed": "2027-01-01T10:59:39Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1297,7 +1308,7 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -3079,7 +3090,7 @@
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
     "stars": 11901,
-    "pushed": "2026-12-31T17:01:06Z",
+    "pushed": "2027-01-01T13:19:40Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
    },
@@ -3215,7 +3226,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42197,
+    "stars": 42198,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3373,6 +3384,10 @@
       {
        "source": "dukagjini.com",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
+      },
+      {
+       "source": "TechSpot",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODREOXdRVTh1bjlyYllHRVVmRHp1UWc1WjFTd1JtdHBSQlMwcXUzd0tqb3hsdTRTWG91YWpLclJyWUFYTXEtbmZtM2tBaHZ0eGEtSkVabDhESnFqYVBhRnU2REx0elBObV94YWNnSjdHSTFpWU81TVJIQmpxOVRpOVNFZkt3OHJNQ3pMM3dJRTJoWXc?oc=5"
       },
       {
        "source": "Phoronix",
@@ -3745,8 +3760,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5200,
-    "pushed": "2027-01-01T12:47:27Z",
+    "stars": 5201,
+    "pushed": "2027-01-01T13:32:49Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The Most Private Anti-Detect Browser 🍩"
    },
@@ -3776,9 +3791,9 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQODR3b0gzOTcxZkhDRWpWLUV6My1wcXA0RTc0Ujg4R3E4Skl5c3RhV1hQRklWN3JuRDVOTUhKbGZlNTctTjRBTWdnNzNGbGpCRzlyZFJjQWdwQldwX0tUQ1V5RTNaaUQwWGRVLWs1SS1BcmxDZlJpd2xQWFR3SmhIbF9ValNJSURWc3NSTGN3bXk1QUhET2xUalNIWURDN2JTY0gwcDVpMFVSSk5xTU82QXFMaWUwQWl5N2pLUXZNMmVXbHJQeExqcWJPMWVHczl2elVzQkt3Q3V6NkJIb2RsQlhJUmhweHRtb19lajVOMDIwYnZvdmNQWnpyN0kta1JDeTVuZUdEZkRwZUFiZlZweGdjWUNWUjQ?oc=5",
-     "date": "2026-12-28T01:06:26Z",
-     "source": "StreetInsider",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTlVLR0J0eVpXbHpVT0NsZFJOLUdQQ19HdFA3NmVYZ2NBY210c2taZkNFYWlOX3hTMkNSTUE3LVNYdTJfQkNGZVpiTklOZmc2OGZac1J4VWtIMjQ3bHVLU09wVVFxSGpGc0NYS2lkZDgyQ1ZwVzZJWENwR19jWGhCRkRjdlJhZGQtREhYQTVzQVFObjBXSkY2b1JMc1Z4aXBvbGU3UmRNM05hWmJXTUhRcDRVcEFSVmUzeU1aS3NFaWJzZWN3dHBGRVNhaWFCUVB2QVljRThtQ2Vzai1rT3Vnek1IaTRIVGVrZmpRZk9MUnctaVJtajVPSUVuUDF2cU5LRWhJOFlR?oc=5",
+     "date": "2026-12-19T03:44:03Z",
+     "source": "USA Today",
      "summary": "",
      "lang": "en",
      "new": false
@@ -3978,7 +3993,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 21,
-  "news": 93,
+  "news": 94,
   "new": 6,
   "releases_week": 2
  },
