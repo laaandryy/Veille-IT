@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:07:10Z",
+ "generated_at": "2027-01-01T09:37:10Z",
  "threats": {
   "posts": [
    {
@@ -834,7 +834,7 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -875,7 +875,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24512,
-    "pushed": "2027-01-01T08:23:51Z",
+    "pushed": "2027-01-01T09:22:47Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1037,7 +1037,7 @@
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
     "stars": 957,
-    "pushed": "2026-12-31T20:30:34Z",
+    "pushed": "2027-01-01T09:33:00Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
    },
@@ -1111,18 +1111,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "LM Studio launches Bionic agentic AI app for iPhone and iPad",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMzd6U1YyVXppR3VNYnZRY2FRVlVKTjhsZHVyVTJKYkY5ejRneVJ1WkFlMWQ1S1Q0eGtUaFd0cGtOQnNJdFJMcWc3dmpvX3NLNHo4ZzZTZzhnczNURGNDdzRpeFN3VnJqNFlYdnlFbE1oTFBrVjlQWHpZRG1VaGU1N19DZ1RScXgwMUhpTHFTblZoclE?oc=5",
-     "date": "2026-12-23T04:16:19Z",
-     "source": "news.lavx.hu",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -1222,7 +1213,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192093,
+    "stars": 192096,
     "pushed": "2027-01-01T03:09:02Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1542,10 +1533,6 @@
       {
        "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2IwaXRkWVNiQTFreHRfVWt2bEpvd2RMb2JQaWZ3OFBsWXlIbnhRRkdFb1M5cy1YQWF6T09CUXVYbVA2Y3ROTGw3SjhKXzRxNWh0SUNzaUFZOE9sZUxCTk1yb2Z3TG02M2FoSGhQTTd0UVhTNVprdklJSnVEYUNBR1ZQbVVrOEU?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQllSSXhEMXdnTDBxVVptUzUxZ2FmMkxrTGJRSjQySHNpX254RXVLT1ozekxlMmpyWHBlaFBfNGczeEpqSEhmZFVTeVZsR3M2ZnlPZTBKSzVlME91UFBuWGw2Z2xDeXRqZndrWnAwb0Zya0VHUmpObmRKdTU2S0l3QVJRVHNUaEYy?oc=5"
       },
       {
        "source": "Linformatique.org",
@@ -2123,7 +2110,7 @@
      "score": 6.8,
      "exploited": false,
      "summary": "dpkg-www-installer in the Debian dpkg-www package 2.64 through 2.66 passes the Install-host value of an application/dpkg-www-installer file to ssh without preventing it from being read as an option. A remote attacker can run arbitrary commands as a user who…",
-     "new": true,
+     "new": false,
      "epss": 0.00441,
      "percentile": 0.39604
     }
@@ -2205,10 +2192,6 @@
       {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0azRpbmRPSGdIT2h3RWhrQjVneWlXWlRtRHFlRnRxaVhGdEp1YUR6LTFuN2phVDRiMFNiaGYzUlpNZlYyc3Zld2VMMEdFSTBYU0VtMVh1SWE4UTh1amc?oc=5"
-      },
-      {
-       "source": "www.embedded.com",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZE9DbTNpMk80dDh3QnZ0ekxXLUROTGxNMmFqNUFNYkg2MkhuWlFaSVd1YXdxY2NZQk1TMnJUb1dxa0IzRlhvVGpFZWpQQzZwSTZURm5GWDRXZjlaaWNVbngySkRodmtOOGVSVFJIOXZRZkZBTGdMWlR4eUl1aFBpeDZVbw?oc=5"
       }
      ],
      "new": false
@@ -3045,7 +3028,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27888,
+    "stars": 27887,
     "pushed": "2027-01-01T08:56:50Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3236,7 +3219,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42187,
+    "stars": 42189,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3613,10 +3596,10 @@
      "new": false
     },
     {
-     "title": "Navigateur Brave : avis 2026, fonctions, prix et limites",
+     "title": "Navigateur Brave : avis, fonctions, prix et limites",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUk4wM1pYRUwtUk1mazNNaTMxeVlpejdQMUJHNnRhcTljWWdsX2xOMnR1UzVqOVlvU3hFdllpYUVOS2Q3NHg4enhtY3ZiVDhBUWwyQVAzdm4zNUhUMzVOVTBvSzgzc3lsTUdTWEV0bGQ?oc=5",
      "date": "2026-12-03T08:00:00Z",
-     "source": "Leptidigital",
+     "source": "LEPTIDIGITAL",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -3999,7 +3982,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 21,
-  "news": 94,
+  "news": 93,
   "new": 2,
   "releases_week": 2
  },
