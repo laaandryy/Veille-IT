@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:37:08Z",
+ "generated_at": "2027-01-01T00:07:10Z",
  "threats": {
   "posts": [
    {
@@ -244,14 +244,13 @@
    },
    {
     "title": "medsimple.com",
-    "group": "Kodot",
-    "date": "2026-12-31T16:53:41Z",
-    "country": "BR",
-    "sector": "Education",
-    "domain": "medsimple.com",
-    "url": "https://www.ransomware.live/id/bWVkc2ltcGxlLmNvbUBLb2RvdA==",
+    "group": "kodot",
+    "date": "2026-12-31T18:14:49Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/blog/efcc06636b8343665024cac5fca80b93a04e96c5a54ccf8c4fbe7f3c1986c5c6",
     "france": false,
-    "source": "ransomware.live"
+    "source": "RansomLook"
    },
    {
     "title": "Thrustmaster",
@@ -265,25 +264,23 @@
    },
    {
     "title": "WorkWell",
-    "group": "Spirals",
-    "date": "2026-12-31T13:03:16Z",
+    "group": "spirals",
+    "date": "2026-12-31T13:16:10Z",
     "country": null,
-    "sector": "Healthcare",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/V29ya1dlbGxAU3BpcmFscw==",
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/spirals",
     "france": false,
-    "source": "ransomware.live"
+    "source": "RansomLook"
    },
    {
     "title": "profileproducts.com.au",
     "group": "m3rx",
-    "date": "2026-12-31T12:39:01Z",
-    "country": "AU",
-    "sector": "Retail & E-Commerce",
-    "domain": "profileproducts.com.au",
-    "url": "https://www.ransomware.live/id/cHJvZmlsZXByb2R1Y3RzLmNvbS5hdUBtM3J4",
+    "date": "2026-12-31T13:16:03Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/m3rx",
     "france": false,
-    "source": "ransomware.live"
+    "source": "RansomLook"
    },
    {
     "title": "tdk.com",
@@ -296,39 +293,34 @@
     "source": "RansomLook"
    },
    {
-    "title": "tdk.com",
-    "group": "BrainCipher",
-    "date": "2026-12-31T08:21:19Z",
-    "country": "JP",
-    "sector": "Manufacturing",
-    "domain": "tdk.com",
-    "url": "https://www.ransomware.live/id/dGRrLmNvbUBCcmFpbkNpcGhlcg==",
+    "title": "Wilshire Law Firm",
+    "group": "sub-rosa",
+    "date": "2026-12-31T05:15:31Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/sub-rosa",
     "france": false,
-    "source": "ransomware.live"
+    "source": "RansomLook"
    }
   ],
-  "week_total": 153,
+  "week_total": 100,
   "week_capped": true,
-  "sample": 153,
+  "sample": 100,
   "groups": [
-   {
-    "name": "n0n",
-    "count": 18
-   },
    {
     "name": "bluewhale",
     "count": 17
-   },
-   {
-    "name": "red john",
-    "count": 16
    },
    {
     "name": "qilin",
     "count": 11
    },
    {
-    "name": "payload",
+    "name": "red john",
+    "count": 10
+   },
+   {
+    "name": "n0n",
     "count": 7
    },
    {
@@ -336,68 +328,42 @@
     "count": 6
    },
    {
-    "name": "booba project",
-    "count": 6
-   },
-   {
-    "name": "wasp",
+    "name": "rhysida",
     "count": 5
-   }
-  ],
-  "france": [
-   {
-    "title": "Sanofi",
-    "group": "Red John",
-    "date": "2026-12-30T09:58:48Z",
-    "country": "FR",
-    "sector": "Healthcare",
-    "domain": "sanofi.com",
-    "url": "https://www.ransomware.live/id/U2Fub2ZpQFJlZCBKb2hu",
-    "france": true,
-    "source": "ransomware.live"
    },
    {
-    "title": "PLOMBIER.IN",
-    "group": "Alduin",
-    "date": "2026-12-29T16:50:17Z",
-    "country": "FR",
-    "sector": "Professional Services",
-    "domain": "PLOMBIER.IN",
-    "url": "https://www.ransomware.live/id/UExPTUJJRVIuSU5AQWxkdWlu",
-    "france": true,
-    "source": "ransomware.live"
+    "name": "kodot",
+    "count": 4
    },
    {
-    "title": "Company #435",
-    "group": "N0n",
-    "date": "2026-12-29T07:26:20Z",
-    "country": "FR",
-    "sector": "Technology",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDM1QE4wbg==",
-    "france": true,
-    "source": "ransomware.live"
+    "name": "whitearmor",
+    "count": 3
    }
   ],
-  "france_sectors": [
-   [
-    "Healthcare",
-    1
-   ],
-   [
-    "Professional Services",
-    1
-   ],
-   [
-    "Technology",
-    1
-   ]
-  ],
+  "france": [],
+  "france_sectors": [],
   "sources": [
-   "RansomLook",
-   "ransomware.live"
+   "RansomLook"
   ],
   "news": [
+   {
+    "title": "Datadog, géant de la surveillance informatique, frappé par une cyberattaque",
+    "url": "https://www.cyberattaque.org/datadog-geant-de-la-surveillance-informatique-frappe-par-une-cyberattaque/",
+    "date": "2027-01-01T00:04:19Z",
+    "source": "Cyberattaque.org",
+    "summary": "Le géant américain de la surveillance et de la sécurité des infrastructures cloud Datadog confirme avoir été victime... L’article Datadog, géant de la surveillance informatique, frappé par une cyberattaque est apparu…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
+    "title": "Cyberattaque de Plaud : des enregistrements audio et des conversations confidentielles compromis",
+    "url": "https://www.cyberattaque.org/cyberattaque-de-plaud-des-enregistrements-audio-et-des-conversations-confidentielles-compromis/",
+    "date": "2026-12-31T23:48:10Z",
+    "source": "Cyberattaque.org",
+    "summary": "Spécialisée dans les enregistreurs audio intelligents capables de transcrire et de résumer des conversations grâce à l’intelligence artificielle,... L’article Cyberattaque de Plaud : des enregistrements audio et des…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
    {
     "title": "Le hacker 0xRuby pirate Bourges pour provoquer le ministre de l’Intérieur",
     "url": "https://www.cyberattaque.org/le-hacker-0xruby-pirate-bourges-pour-provoquer-le-ministre-de-linterieur/",
@@ -512,24 +478,6 @@
     "date": "2026-12-31T05:18:42Z",
     "source": "Cyberattaque.org",
     "summary": "Le géant de la livraison de fleurs Interflora se retrouve dans le viseur d’un pirate informatique. Ce mercredi... L’article Interflora : 2,5 millions de clients revendiqués par un hacker est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Linktree alerte ses utilisateurs 5 mois après sa cyberattaque",
-    "url": "https://www.cyberattaque.org/linktree-alerte-ses-utilisateurs-5-mois-apres-sa-cyberattaque/",
-    "date": "2026-12-31T05:01:49Z",
-    "source": "Cyberattaque.org",
-    "summary": "Utilisée par plus de 70 millions de personnes dans le monde, notamment des influenceurs, des artistes et des... L’article Linktree alerte ses utilisateurs 5 mois après sa cyberattaque est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "La NSA dévoile les algorithmes cryptographiques menacés par l’IA",
-    "url": "https://www.cyberattaque.org/la-nsa-devoile-les-algorithmes-cryptographiques-menaces-par-lia/",
-    "date": "2026-12-31T04:23:44Z",
-    "source": "Cyberattaque.org",
-    "summary": "Les inquiétudes que nous relayons depuis plusieurs semaines autour des capacités cryptographiques de l’intelligence artificielle se précisent. Ce... L’article La NSA dévoile les algorithmes cryptographiques menacés par…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -759,15 +707,6 @@
    "releases": [],
    "news": [
     {
-     "title": "La PlayStation 4 gagne le 120 Hz et Discord via homebrew",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbmRydVFSb3c3SlRZcjcweHo2WUs0djlXZ19sVzhBeXZZLTZKczlNRDhTa1d1TTRDb01FTU9EaGRiaEg1U1RTa3YzbHRka3dkV3J3ZTFWZFEwekJvYjNUdUJKWWM1WFQyc3ZyX0RNS0lZWjRGMl9tcHJHUGQ1VnR0bzIwY1BjRnVyek9KcWZkN2RZcF92MEpKN3NXcTQzMF9YNHFwX214alFidTRTNS0yNzl3RFpwMEZyTGRtM01MVQ?oc=5",
-     "date": "2026-12-27T18:11:23Z",
-     "source": "KarloBag.eu",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Utiliser les spoilers, timestamps et serveurs Discord sur PC",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5",
      "date": "2026-12-20T10:29:09Z",
@@ -793,6 +732,10 @@
       {
        "source": "Instant Gaming News",
        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWWxUSjJaRnpWbXNMTG1Hc3ZyV2xWdHZUV3dyTmJ2THRfcFV6Z3dlUjV5cWRZbktrV0FfTEZ1OXVHd1RmN0U2aENXRHlIbmM1ZHhneUFtYy1DeWgzbVZzU0FKcHFSNG1PeFlFdGZ6RzRiNzY4T29hRVpJTTliRkpFbnlKcUVLRGFLNEFVY0hta3dncHdnMGhTM1FkRmZuMGxlUV9RWHVYYW5wVTg3QlltZWxKUTRMRXJPRzJJTnJrU2xORF9Edkg3Y3JBb2NEZFBXWm5fa2tTcW1KaHhVV25US3I2UQ?oc=5"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVY1TFJ6Y0thYXR4eklySDFjQ253SklxNDBzZTdyZUJHQWQwZlVMdUdvbS1waWsyS1RidkFnWTRHWXhVVzZXWEdkWlFaRGNmQWdueW90bWhxZTllM0tYR2l5TTgyYjRoUG43bi1LRGhleXFhT0hlaURDdU4zUEpsWUt5ZF93aFc0ME9kVjdWOUdGSUhrSXFjYmdObjRpYXhmaTBXYTlMLWJQaWFocldFRzVDQlNKRmw2aEpyQXF1dw?oc=5"
       },
       {
        "source": "fr.qz.com",
@@ -827,9 +770,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Sondage Discord : comment en faire un sur PC et mobile",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3V0MwLU1xa2R3c09VRE1YLXBud1lMVEw0ZEw2aC1aRGpaTVNGakJQVU9JaHZFejkwelRCLVVZQ3ZyRW1iMHBzOGU2ek9qQkktUERVYmpvTmZZMHc3UWlGLXM0Tk1kN3pXZ2RieVMzODJUQVdtNG9pSFR6clo?oc=5",
+     "date": "2026-12-06T08:00:00Z",
+     "source": "Leptidigital",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 10,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
@@ -915,7 +867,7 @@
        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVlkU1VRZkVRVGFQOWs0Q3hwaTRwb1dhYjQ3TG5sN1gtS1NRMmRlYnZtamF6XzBnbmgwaUdKWHRRalhTUWZYa1pPakVqcEJhcVJwMUN2ZWRsTmpoR0VGTzAxM05HVkZpTjBDZ0prWUUwLUNDdzZMTHJJV3RQbTJZTmZnUnY1WnRXbjZHNURKdnk1Rks5Zk5jU05MazVBNGs1dVNmMzQxQml4YlcwdHFXTW1yZHFBNExKMXNwazZ3?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "State of Obsidian 2026",
@@ -984,7 +936,7 @@
      "url": null
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -1217,8 +1169,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192062,
-    "pushed": "2026-12-31T23:24:34Z",
+    "stars": 192063,
+    "pushed": "2027-01-01T00:04:38Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1262,7 +1214,7 @@
      "source": "SitePoint",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "Connecter SearXNG en JSON à Open WebUI, Ollama, n8n et MCP",
@@ -1283,35 +1235,21 @@
      "new": false
     },
     {
+     "title": "Importer des recettes sur Mealie depuis URL, photo ou Ollama",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWg5VkxfRlE1M2FvSVhYUXYtLXFMUm95N25JQTN2ZkprbEQ0TDFBNGpVOGxvY0VRamFSOHRZUzNtQ2Yyak1YZFp6TXpBcXVSODNycnVtVlVza1JMQ2lzbkhKQVZhVVVDMlVlMFB6OF9XSlpEWTMtNk1KR1d2UDFnVQ?oc=5",
+     "date": "2026-12-25T20:47:02Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "MolmoWeb 2 débarque sur Ollama, l'agent de navigation ouvert en quatre tailles",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
      "date": "2026-12-18T08:00:00Z",
      "source": "Pasquale Pillitteri",
      "summary": "",
      "lang": "fr",
-     "new": false
-    },
-    {
-     "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5",
-     "date": "2026-12-10T08:00:00Z",
-     "source": "KDnuggets",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "news.lavx.hu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlNIMG9RekZCUEhBdTRCWnd3c0RFVzRhWlMtbGl6ZTZIc0lUWVR2TUxndnRUOFA0UE85SGY1V0x4emVIQUphd2RZak1JRmYybC1xZkNiZy1HdzVNbndCdkU2Znk1RXVhOThrR3hSYzR4QWk5eTlnX0ZiV1Zya1hMVG9NbDcwelE2R1N4MTU2djMtZllyd3RSV0I5bjA1eFBJbDhKcnpxaDZkaDM5TVJ5RXJYblFWVDlBNUJSR1VfWQ?oc=5"
-      },
-      {
-       "source": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5"
-      },
-      {
-       "source": "HackerNoon",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHdJUTNNQzkyQ3BhSVdKekJMQmF1bG5uTTE3c2NqLVpUdkk4M0hNQi1BTWhvM0dOMDlBWEdkdUpZVEg3QTFiZXFnQUZHY05nSVNnMmVhUVRDeTdVbUFmY2cxeFVKUEtRdS1UVERtcVpTN0JSQmJJbGdreDFHaWZTMnZrTW1MVzF1YWplOVk2YkRNZE1ZcjFmU3lTNEFacVczU3pxcWx3?oc=5"
-      }
-     ],
      "new": false
     }
    ],
@@ -1326,7 +1264,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1344,8 +1282,8 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157620,
-    "pushed": "2026-12-31T20:53:51Z",
+    "stars": 157621,
+    "pushed": "2026-12-31T23:52:30Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -2063,7 +2001,7 @@
      "source": "9to5Linux",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "FrostWire - Une IA aux commandes du client BitTorrent",
@@ -2073,7 +2011,7 @@
      "summary": "FrostWire sort un client BitTorrent en ligne de commande, avec un guide pour agents IA. Des idées d'usage, un essai avec Debian et la consigne à ne pas oublier.",
      "reference": true,
      "ref_kind": "it",
-     "new": true
+     "new": false
     },
     {
      "title": "Faille Linux ConfusedTCP : paquets Debian concernés",
@@ -2126,7 +2064,7 @@
      "url": "https://www.debian.org/News/"
     }
    ],
-   "new_count": 2,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -2295,15 +2233,6 @@
      "new": false
     },
     {
-     "title": "Alpine Linux SSH Flaw: Long Passwords Can Bypass Authentication",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWRBU0thMm9fa1o1MUhKMHdZakRvMF9JQTJSWXlVdmVKZFBjMmlHRVZMRjVSWC0zTldBQTJZblFpSE5YeXE1MTFGQU1uMm12djlka2tlVWpYclpOUEswejJEUFNpMlFfX1dUUUZaQ3FQMExOYlNjT0xSTmFCZy1VSGkyV1F4dmM1Rk9vbzZrM0pnb2dyV051MEloSnljUQ?oc=5",
-     "date": "2026-12-26T08:00:00Z",
-     "source": "eSecurity Planet",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Alpine 3.25.1 released",
      "url": "https://alpinelinux.org/posts/alpine-3.25.1-released/",
      "date": "2026-12-15T00:00:00Z",
@@ -2316,6 +2245,15 @@
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2I2Mlh1dEVmQ1B1aXZaY2pVU0FXU1M1b0xzSDAzZnhnMGk1VmEwR0plTDNPT0J5T1hxdUV5dldrUUs0TDNKcm9KbmpOSjZULVVfdUplY3VUdjhNQ0JOUDEyOEZXQ0NTbzhNUjAyWHFYM0sxRXNCTkFWWEI4VHhKSng3STdPUWNOMW9JaE5uUnJXUmdFN3NNeg?oc=5"
       }
      ],
+     "new": false
+    },
+    {
+     "title": "Alpine Linux gives the all clear for AI-assisted code",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmpkaDhTa3U4UFVicC05UEx4LVY0eXJOVUozRndncjNRZWNDdE96WkJIa1NjeG1oTUNHMWp2T3hDRWwtQ3dQS2tTbERVel9NdVp3T3VrOUphaUhqMHRhTFBwR2Y1T1ZWejBYd0c1NWl5WDdiU29JQTU1NTlvZjVmTFNOak9HZV9Hb2pEZ1pmSnFxamVKOXRwakFaeGU0NXc4clNQbjhzajU4ZXRvandkREdFdw?oc=5",
+     "date": "2026-12-08T08:00:00Z",
+     "source": "The Register",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -2347,7 +2285,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2715,7 +2653,7 @@
      "source": "NewsBreak: Local News & Alerts",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
@@ -2785,14 +2723,14 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.proxmox.com/en/about/company-details/press-releases"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3255,7 +3193,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42156,
+    "stars": 42159,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3403,15 +3341,6 @@
      "new": false
     },
     {
-     "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
-     "date": "2026-12-16T14:34:26Z",
-     "source": "Next.ink",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Rumors of Development Halt and Team Layoffs Swirl Around VirtualBox; Oracle Rushes Out 7.2.24 Release",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11SjczWWVjaGpRd0k1RFNXN0lrU21HWGhFSS1XNDI1anZYcUtUa29sM1F0aXhYUnl2cUE0U3FDY3BMbURha3J5OEJiVU5RYTgyWlh0NVZCcHBfUHZRMGYtWVZ2clg4RU1QQ0FoMHFoN2xNaVFPcVE?oc=5",
      "date": "2026-12-16T08:00:00Z",
@@ -3459,13 +3388,22 @@
      "new": false
     },
     {
+     "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
+     "date": "2026-12-16T08:00:00Z",
+     "source": "Next.ink",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "VirtualBox - The end is near?",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVWTR3QXpoTkdHQjR5OUpVeEFmQUlWbUFvQl90X3FhZXkyNTRObGcyVGtheVhCRHdzbEllblJaaWZEZUx3cmJHZVNWblJydUtqc0p4OHNNblBkRGlyMks5aHdyM2FqRXNLMTVj?oc=5",
      "date": "2026-12-16T07:30:00Z",
      "source": "Korben",
      "summary": "",
      "lang": "en",
-     "new": true
+     "new": false
     },
     {
      "title": "VirtualBox : bientôt la fin du célèbre logiciel de virtualisation ?",
@@ -3484,7 +3422,7 @@
      "url": "https://www.virtualbox.org/wiki/Changelog"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -3552,39 +3490,39 @@
   {
    "name": "Brave",
    "installed": "lastest",
-   "latest_version": "v1.104.44",
+   "latest_version": "v1.104.45",
    "version_status": "latest",
-   "effective_version": "v1.104.44",
+   "effective_version": "v1.104.45",
    "eol": null,
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24669,
-    "pushed": "2026-12-31T16:03:57Z",
+    "stars": 24670,
+    "pushed": "2027-01-01T00:03:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
    },
    "releases": [
     {
+     "version": "v1.104.45",
+     "tag": "v1.104.45",
+     "date": null,
+     "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.45",
+     "new": true
+    },
+    {
      "version": "v1.104.44",
      "tag": "v1.104.44",
      "date": null,
      "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.44",
-     "new": true
+     "new": false
     },
     {
      "version": "v1.104.43",
      "tag": "v1.104.43",
      "date": null,
      "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.43",
-     "new": true
-    },
-    {
-     "version": "v1.104.42",
-     "tag": "v1.104.42",
-     "date": null,
-     "url": "https://github.com/brave/brave-browser/releases/tag/v1.104.42",
-     "new": true
+     "new": false
     }
    ],
    "news": [
@@ -3629,7 +3567,7 @@
        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VZ0VWZS1WbWJlU3BEa2F6dG53bHJHN2tsTUt1U21wdmdKTS03MS1vcE5Ud0FRTE00MWRCTjhxd2xsZEdkMHNCMV95bm54ZUNfYjZOdE1hUGFGX05KWlZsQnJIb1FaTnVZdVpTNzM0a1dWMWc?oc=5"
       }
      ],
-     "new": true
+     "new": false
     },
     {
      "title": "From chat to plan: Introducing Boards in Ask Brave",
@@ -3670,7 +3608,7 @@
      "url": "https://github.com/brave/brave-browser"
     }
    ],
-   "new_count": 4,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -3688,7 +3626,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7991,
+    "stars": 7992,
     "pushed": "2026-12-31T22:03:02Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3724,7 +3662,7 @@
      "source": "Head Topics",
      "summary": "",
      "lang": "fr",
-     "new": true
+     "new": false
     },
     {
      "title": "The new post-quantum guidance",
@@ -3747,7 +3685,7 @@
      "url": "https://github.com/mullvad/mullvadvpn-app"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -3805,7 +3743,7 @@
      "tag": "v0.39.0",
      "date": "2026-12-31T18:21:36Z",
      "url": "https://github.com/donutbrowser/donutbrowser/releases/tag/v0.39.0",
-     "new": true
+     "new": false
     },
     {
      "version": "Donut Browser v0.38.0",
@@ -3840,7 +3778,7 @@
      "url": "https://github.com/donutbrowser/donutbrowser"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -4028,7 +3966,7 @@
   "exploited": 2,
   "cves_critical": 21,
   "news": 95,
-  "new": 12,
+  "new": 1,
   "releases_week": 2
  },
  "history": {
@@ -5286,6 +5224,7 @@
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV1g0SzJQVjgxVWQ5ZWc2NmgwZkVZRXdmS0JrUTN1MHJqTmxwcWVscnAzOFNFWVY1NU41ZUQwRjVITjk1LTBoc0ZpdDlDSjYxQU01VG5Ud0ZkU0ZyRVFReUU4ZHBDS2hxQlAzbExHNTUwNG5RdmVITVA1Y2VqQWh5eGVGb3B6Z1ZBNV9oT0JFX0U2ekFUOTJQLXR0aVc4Sm1UVW5RYXhIMUVOSmJscW1XSFAwMlR1N0N3YjlqeU5iQUFJQkZwTTNZ?oc=5": "2026-12-31",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOWd2QU9KVHhnOHctQjltamRpVzBPSFlnSHFWaUhkQjFlSm1jRVI4Wmc4cDVRellkMEhhbEZ1WkJQam9MLVc2bW5la2RhSUVYZ01TYTNqcUpfNno1cm5uZlB0ZmZhOGZNSEJyUWRENXJkVVdTSU1KYmpUOXdwRXRzOGVfSzZmTjlKQ0xTbVVCM1o3TVU?oc=5": "2026-12-31",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVWTR3QXpoTkdHQjR5OUpVeEFmQUlWbUFvQl90X3FhZXkyNTRObGcyVGtheVhCRHdzbEllblJaaWZEZUx3cmJHZVNWblJydUtqc0p4OHNNblBkRGlyMks5aHdyM2FqRXNLMTVj?oc=5": "2026-12-31",
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUJzc0RtZGt2MWlyZUZhT1FkaXhCMTdFS2NjOGlXY01MUzNXb05xM2YxcmxzaHo3R3R5QURaZllLZ0p5UTJTdk1STjlIZ012blktN3Vxajh4bnl1UDEtdi1IZzZ2ZkhCQW9mNkRxU0Z6RnFKQkxqTk4zVTFORWd5WC1ZVlZWRjBMVEFYcVFrZC1PNVg5Znc?oc=5": "2026-12-31"
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUJzc0RtZGt2MWlyZUZhT1FkaXhCMTdFS2NjOGlXY01MUzNXb05xM2YxcmxzaHo3R3R5QURaZllLZ0p5UTJTdk1STjlIZ012blktN3Vxajh4bnl1UDEtdi1IZzZ2ZkhCQW9mNkRxU0Z6RnFKQkxqTk4zVTFORWd5WC1ZVlZWRjBMVEFYcVFrZC1PNVg5Znc?oc=5": "2026-12-31",
+  "https://github.com/brave/brave-browser/releases/tag/v1.104.45": "2027-01-01"
  }
 }
