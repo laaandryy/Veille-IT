@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:37:09Z",
+ "generated_at": "2027-01-01T17:07:09Z",
  "threats": {
   "posts": [
    {
@@ -400,6 +400,15 @@
   ],
   "news": [
    {
+    "title": "Michelin confirme une cyberattaque et isole une partie de ses systèmes informatiques",
+    "url": "https://www.cyberattaque.org/michelin-confirme-une-cyberattaque-et-isole-une-partie-de-ses-systemes-informatiques/",
+    "date": "2027-01-01T16:58:40Z",
+    "source": "Cyberattaque.org",
+    "summary": "L’année 2027 commence sous tension pour Michelin. Ce vendredi 1er janvier, le géant français du pneumatique a annoncé... L’article Michelin confirme une cyberattaque et isole une partie de ses systèmes informatiques…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Clementine.fr : une possible cyberattaque inquiète les clients du cabinet comptable",
     "url": "https://www.cyberattaque.org/clementine-fr-une-possible-cyberattaque-inquiete-les-clients-du-cabinet-comptable/",
     "date": "2027-01-01T15:00:32Z",
@@ -522,15 +531,6 @@
     "date": "2026-12-31T13:45:03Z",
     "source": "Cyberattaque.org",
     "summary": "Quelques heures après la confirmation d’une intrusion informatique au sein de France Titres (ANTS) par le ministre de... L’article Cyberattaque de l’ANTS : 120 millions d’enregistrements revendiqués est apparu en…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "La Banque Populaire alerte ses clients après une cyberattaque",
-    "url": "https://www.cyberattaque.org/la-banque-populaire-alerte-ses-clients-apres-une-cyberattaque/",
-    "date": "2026-12-31T12:17:34Z",
-    "source": "Cyberattaque.org",
-    "summary": "L’incident de sécurité survenu chez iPaidThat touche désormais les deux principaux réseaux bancaires du groupe BPCE. Après la... L’article La Banque Populaire alerte ses clients après une cyberattaque est apparu en…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -766,12 +766,6 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGhtdW5LTk5vT216NzFvYmRWQ3FoZkp2WTdQdXc5NUtxN2t4bE9HNHlZRDExNUhmZ3phMTBORXJLaG1WTklVc2cxXzJ4WDhqWTVlMk5Cb25TeDUtQmpGVGVZOVRkV094QXdiWjF6QmpDdklQVm9YQWswNlI3LUh3RzdmRQ?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -834,7 +828,7 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -2121,7 +2115,9 @@
     }
    ],
    "cve_total": 1,
-   "cve_stale": true,
+   "cves_affecting": 0,
+   "cves_pending": 0,
+   "cves_cna": 1,
    "kev": []
   },
   {
@@ -2233,7 +2229,9 @@
    "new_count": 0,
    "cves": [],
    "cve_total": 0,
-   "cve_stale": true,
+   "cves_affecting": 0,
+   "cves_pending": 0,
+   "cves_cna": 0,
    "kev": []
   },
   {
@@ -2611,7 +2609,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9615,
+    "stars": 9616,
     "pushed": "2026-12-25T06:30:10Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -2654,9 +2652,7 @@
    "new_count": 0,
    "cves": [],
    "cve_total": 0,
-   "cves_affecting": 0,
-   "cves_pending": 0,
-   "cves_cna": 0,
+   "cve_stale": true,
    "kev": []
   },
   {
@@ -2776,9 +2772,7 @@
    "new_count": 0,
    "cves": [],
    "cve_total": 0,
-   "cves_affecting": 0,
-   "cves_pending": 0,
-   "cves_cna": 0,
+   "cve_stale": true,
    "kev": []
   },
   {
@@ -3228,7 +3222,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42210,
+    "stars": 42212,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3386,6 +3380,10 @@
       {
        "source": "dukagjini.com",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
+      },
+      {
+       "source": "TechSpot",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODREOXdRVTh1bjlyYllHRVVmRHp1UWc1WjFTd1JtdHBSQlMwcXUzd0tqb3hsdTRTWG91YWpLclJyWUFYTXEtbmZtM2tBaHZ0eGEtSkVabDhESnFqYVBhRnU2REx0elBObV94YWNnSjdHSTFpWU81TVJIQmpxOVRpOVNFZkt3OHJNQ3pMM3dJRTJoWXc?oc=5"
       },
       {
        "source": "Phoronix",
@@ -3758,8 +3756,8 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5203,
-    "pushed": "2027-01-01T15:49:12Z",
+    "stars": 5204,
+    "pushed": "2027-01-01T16:45:27Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The most private anti-detect browser for macOS, Windows and Linux. Open source, no account, no telemetry. Each profile has its own fingerprint, cookies and proxy or VPN."
    },
@@ -3894,7 +3892,7 @@
      "new": false
     }
    ],
-   "news_count": 19,
+   "news_count": 18,
    "links": [
     {
      "label": "Site officiel",
