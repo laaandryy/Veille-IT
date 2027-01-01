@@ -1,7 +1,27 @@
 {
- "generated_at": "2027-01-01T19:07:16Z",
+ "generated_at": "2027-01-01T19:37:09Z",
  "threats": {
   "posts": [
+   {
+    "title": "rupp.edu.kh",
+    "group": "kodot",
+    "date": "2027-01-01T20:17:27Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/blog/11ac6b8c40ceefc19fdefe1df6e614ab9f8ba80dd5f38c78ec6bc90f22668cdc",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "*****.gouv.fr",
+    "group": "kodot",
+    "date": "2027-01-01T20:17:26Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/blog/4821b80070a6e4cec911a0f632e4702e30d7342375f19a0ad50809abd1ebc631",
+    "france": true,
+    "source": "RansomLook"
+   },
    {
     "title": "AXA Sigorta",
     "group": "wasp",
@@ -285,31 +305,11 @@
     "url": "https://www.ransomlook.io/group/blackledger",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "Dachser",
-    "group": "blackledger",
-    "date": "2027-01-01T10:39:48Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/blackledger",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "EasyShip",
-    "group": "blackledger",
-    "date": "2027-01-01T10:39:47Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/blackledger",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 174,
+  "week_total": 175,
   "week_capped": true,
-  "sample": 174,
+  "sample": 175,
   "groups": [
    {
     "name": "n0n",
@@ -336,15 +336,25 @@
     "count": 9
    },
    {
-    "name": "booba project",
+    "name": "kodot",
     "count": 6
    },
    {
-    "name": "lockbit5",
-    "count": 5
+    "name": "booba project",
+    "count": 6
    }
   ],
   "france": [
+   {
+    "title": "*****.gouv.fr",
+    "group": "kodot",
+    "date": "2027-01-01T20:17:26Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/blog/4821b80070a6e4cec911a0f632e4702e30d7342375f19a0ad50809abd1ebc631",
+    "france": true,
+    "source": "RansomLook"
+   },
    {
     "title": "Sanofi",
     "group": "Red John",
@@ -765,6 +775,12 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGhtdW5LTk5vT216NzFvYmRWQ3FoZkp2WTdQdXc5NUtxN2t4bE9HNHlZRDExNUhmZ3phMTBORXJLaG1WTklVc2cxXzJ4WDhqWTVlMk5Cb25TeDUtQmpGVGVZOVRkV094QXdiWjF6QmpDdklQVm9YQWswNlI3LUh3RzdmRQ?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -868,7 +884,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24522,
-    "pushed": "2027-01-01T18:22:25Z",
+    "pushed": "2027-01-01T19:21:02Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1029,8 +1045,8 @@
    "category": "Outils",
    "repo": "Regncreative/PulseDiagnostics",
    "repo_meta": {
-    "stars": 958,
-    "pushed": "2027-01-01T18:53:25Z",
+    "stars": 959,
+    "pushed": "2027-01-01T19:35:55Z",
     "url": "https://github.com/Regncreative/PulseDiagnostics",
     "description": "Read-only Windows diagnostics: the Event Log in plain language, blue screens explained. Offline and open source."
    },
@@ -1206,7 +1222,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192137,
+    "stars": 192139,
     "pushed": "2027-01-01T10:59:39Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1290,7 +1306,7 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -1492,51 +1508,13 @@
    ],
    "news": [
     {
-     "title": "Installer Dozzle en Docker Compose, mode Agent 7007 et Swarm",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkhCbnUwbzJVU0tndFZ2YXExT2s5VDVNTGtKd0lLanJueWVGTmVpNjdsZTRydXZZWWs0OHdnaGVwLU9XcElYXzdkSmJwTG0zU3lNLXdyUFdjc1RkWUlNRVh3aVd4UG1MeXQyNDBIN2s3RHZFR1RsdEVFMTFkdG9NeVp1X1UxUQ?oc=5",
-     "date": "2026-12-30T18:17:47Z",
+     "title": "Configurer Forgejo Actions, un runner Docker et le registre OCI",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlBGRTJEV2pKR0hEUFN5UUl4OWdyWGhlbXV6bDdHZl9OUmFGa3pkY1M0dDhRM2M2RGFXWXJlbkEzblNhYVR6anNuMU1pU3VzSzQ5UGgwVHQ3WmpFSWpiamVRUWdDQTBCUTMxZzEzM3BObXhVbDBpVFYtN1JDMFk1LS1Ec0VmSWRYcWhNMQ?oc=5",
+     "date": "2027-01-01T19:22:53Z",
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMVZEUUhsS1pnNG51MGpRS3dSV0RFdkNIdGZTWlo3NGhEc0pseVVpdmVCWE5UZm5NRGhnWnNUMjV2djFmSFRPOFN3N0d0MFZKZXN2TEd6dk5ITGtVa1BnbXBrczVidzI5QXJKVTZsQlNiUXdMYjYzajhfYjZZTnRNYkxmLW8zYy1fWFFVN3hB?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdjF5Z1Y3b3BxOENmaDJMcnd2UHp4QXlHd2ZmYkJnN09udm9VQ3pDMDh1a0xnR0MyQ0M2X3E3TTNZWHctY0RBNzJmS21LWG1XR1JJTWd2QzNtaUtHTmJJYTFlTzd6OVB0bDB0MXJ4ckFYdjZQQXdlaTBscHlka3NOdkVZVERObUk?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTVBWM1g3cjNsQmhaakxoemJkYmduSFJjSE5MeGZaME1XcnNqMEtyR0JZZjYzeThhRi1QeVRPVnlyVmpHdXJMTlFSdUZ0Z09OaFlZUWUydnZJM01HM0FZN3RtekNSdDEyS044RzEyNFltdFFyaHlQTHF5R1pDcUZPQlBfQzlPWkFNUU1V?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOXJsdzVNWURfaE5XRTVMVk1hUU42aGJZTEh2LWVwVHFUWXQzcDFrQ2xnM1gteUN0bVBidUc3eGQ4MExSd2pYNlN2WUg1SnFDMF9lS0lBTWljdTBpNVZXRndKUjJqSnY2VU5aNnpueDI3a3cxUFp1bUhKckYtUHBuaU9vMDBzZ3FUbDlCRg?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdTR0Y2lXdEVQZTNTUEFKSmlxeFJkWUQxOFJDNlV3MEhsMXFmS09menotbFlSSi04T2RsaW05RG1PRExsWERXdUkybDBqZTVrcFBUb0t6X2ZES3pHOE1ZcXQxY3FMOHlfc0luNkZzZ0o3c0RWNDdqRF9JM2M5ajltLVI2OVpPVjBZTzRMLQ?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2IwaXRkWVNiQTFreHRfVWt2bEpvd2RMb2JQaWZ3OFBsWXlIbnhRRkdFb1M5cy1YQWF6T09CUXVYbVA2Y3ROTGw3SjhKXzRxNWh0SUNzaUFZOE9sZUxCTk1yb2Z3TG02M2FoSGhQTTd0UVhTNVprdklJSnVEYUNBR1ZQbVVrOEU?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQllSSXhEMXdnTDBxVVptUzUxZ2FmMkxrTGJRSjQySHNpX254RXVLT1ozekxlMmpyWHBlaFBfNGczeEpqSEhmZFVTeVZsR3M2ZnlPZTBKSzVlME91UFBuWGw2Z2xDeXRqZndrWnAwb0Zya0VHUmpObmRKdTU2S0l3QVJRVHNUaEYy?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdU9rTmM5QWR2Y1NpSTN1OTkxNWJEQ0RWYjVuX0JTcHkzU1BoRFpwQng1eW5iaXNFUy1vcGJ4UVItSFREOFFnVHVKcHEyRF9nVWdrQTRKWTNrMktLdy1qa2U1WC1GemtuUG5WeW9FN19iQ2VwM2JndnBXVGs1bTRNd1dzeDV1RE5kZVE?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUNqOTlMc3RYSGdOSURYS0N0MXpnUGdlY2FLRmxFdVNKeUV4ampndjdMX19iZV8xcjUwVmRNYmFDaGxNaTVhT0hyaUU1ZFRlZ0xCdkN4Z2otZDRMbzhLVWo0RkIwUzZWVU5FcWpxNXRJanpLZUJQRE1faGVRakFjWW9CQ2Ntdmh3V194Tll4Qnl4X0FETkE?oc=5"
-      }
-     ],
-     "new": false
+     "new": true
     },
     {
      "title": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
@@ -1592,7 +1570,7 @@
      "new": false
     }
    ],
-   "news_count": 12,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -1603,7 +1581,7 @@
      "url": "https://github.com/moby/moby"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "pending",
@@ -2021,6 +1999,15 @@
      "new": true
     },
     {
+     "title": "Debian - Volunteer-built Linux operating system",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE91Y2hndTlybGlVcDQzS2VZOGJhZ3FIU2RybFFDNmxNQ0FiNlItMk02by11eWNfZUE0S0FSRVUwbw?oc=5",
+     "date": "2027-01-01T06:12:35Z",
+     "source": "yespress.io",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUJzc0RtZGt2MWlyZUZhT1FkaXhCMTdFS2NjOGlXY01MUzNXb05xM2YxcmxzaHo3R3R5QURaZllLZ0p5UTJTdk1STjlIZ012blktN3Vxajh4bnl1UDEtdi1IZzZ2ZkhCQW9mNkRxU0Z6RnFKQkxqTk4zVTFORWd5WC1ZVlZWRjBMVEFYcVFrZC1PNVg5Znc?oc=5",
      "date": "2026-12-31T22:59:07Z",
@@ -2059,35 +2046,16 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzdJdW9zaVJLVGZ3YmFDOHJBZ2xORk5WX19iWTJjUWtNbU1USGxKRXpaclRIWTBkV05CenlGcm9jazhCOWZaZjd1eHVraWxiNVBYdHFEMVd1R0xiWTlBbU1hcEdacmdQVHlrRFpNYUt1SXNSVEVTUXJuZFVocVNYdnZMZnJEUGI0SVhrYl9rZTVCUFdvZXlIV3NFZjdrY0k?oc=5",
-     "date": "2026-12-22T08:00:00Z",
-     "source": "9to5Linux",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX2tLVzhJQURzZUFKZ3RNYzNYbDUxdGF6a2ZKOEZVWEI3TGNaeHhZUmpQMGNiOTVwbFJ3dDhCVFJMSEwwUHlJOF8zWFVNbm5EalZBMW1XZldIemZnOG1iTm1DSlExMElCSEpSSmp4LTlMU0pvWE5mT3REcmNqWDRmNWtacEVXYW9ob25rWQ?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
-      }
-     ],
-     "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.debian.org/News/"
     }
    ],
-   "new_count": 1,
+   "new_count": 2,
    "cves": [
     {
      "status": "cna",
@@ -2734,9 +2702,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Proxmox VE fixes five critical security vulnerabilities",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5",
+     "date": "2026-12-23T09:20:16Z",
+     "source": "KarloBag.eu",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -3130,7 +3107,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47627,
+    "stars": 47628,
     "pushed": "2027-01-01T04:35:27Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3194,7 +3171,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42219,
+    "stars": 42221,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3969,8 +3946,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 91,
-  "new": 8,
+  "news": 92,
+  "new": 10,
   "releases_week": 2
  },
  "history": {
@@ -5241,6 +5218,7 @@
   "https://github.com/brave/brave-browser/releases/tag/v1.104.48": "2027-01-01",
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWl9kZW0wMmZzendfcGVTOWVaT25jSWt0R3d3OHZYa190RTl5eWJ6TDBXRFpveFg1YkZockJtQS1BMWFfb3l1b2V5U0NtdERUYmJPUC1tZEZRN2hDT2xVQVNLZDZYMkxjV0h2bUtwcm5PaWVtQ2ZDQV9jV3kxNF96bHJtemxyQVRTbXFWdUtfMlNJbGxpTm5CQTVNbkN6MmZ2YlE?oc=5": "2027-01-01",
   "https://news.google.com/rss/articles/CBMiP0FVX3lxTE91Y2hndTlybGlVcDQzS2VZOGJhZ3FIU2RybFFDNmxNQ0FiNlItMk02by11eWNfZUE0S0FSRVUwbw?oc=5": "2027-01-01",
-  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYkdrZWdndDVqVTk1amE3SzlyNnI1QXluNm5PSHlBcWRWU1FaenVTODVxWFIwOEtvc2l1MkZmV0wyOWxVSFhTYWtWLUZ0NHEzbTZLeHhIZjBIaWdFWVh3bXZqcnJKaUNBVUNPNkswQnoxTVhSYjRCVGRZN2hhQXNnZE0tQWFCOGRUcUJtMDNPOHBqOEZnZmNJRXNidw?oc=5": "2027-01-01"
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYkdrZWdndDVqVTk1amE3SzlyNnI1QXluNm5PSHlBcWRWU1FaenVTODVxWFIwOEtvc2l1MkZmV0wyOWxVSFhTYWtWLUZ0NHEzbTZLeHhIZjBIaWdFWVh3bXZqcnJKaUNBVUNPNkswQnoxTVhSYjRCVGRZN2hhQXNnZE0tQWFCOGRUcUJtMDNPOHBqOEZnZmNJRXNidw?oc=5": "2027-01-01",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlBGRTJEV2pKR0hEUFN5UUl4OWdyWGhlbXV6bDdHZl9OUmFGa3pkY1M0dDhRM2M2RGFXWXJlbkEzblNhYVR6anNuMU1pU3VzSzQ5UGgwVHQ3WmpFSWpiamVRUWdDQTBCUTMxZzEzM3BObXhVbDBpVFYtN1JDMFk1LS1Ec0VmSWRYcWhNMQ?oc=5": "2027-01-01"
  }
 }
