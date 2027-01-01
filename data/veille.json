@@ -1,7 +1,17 @@
 {
- "generated_at": "2027-01-01T17:37:11Z",
+ "generated_at": "2027-01-01T18:07:09Z",
  "threats": {
   "posts": [
+   {
+    "title": "AXA Sigorta",
+    "group": "wasp",
+    "date": "2027-01-01T18:40:23Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/listing/495b51ed7457bab7",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "islandsmilesdental.com",
     "group": "lockbit5",
@@ -295,22 +305,11 @@
     "url": "https://www.ransomlook.io/group/blackledger",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "DFD Russell Medical",
-    "group": "incransom",
-    "date": "2027-01-01T09:31:16Z",
-    "country": "US",
-    "sector": "Healthcare",
-    "domain": "dfdrussell.org",
-    "url": "https://www.ransomware.live/id/REZEIFJ1c3NlbGwgTWVkaWNhbEBpbmNyYW5zb20=",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 173,
+  "week_total": 174,
   "week_capped": true,
-  "sample": 173,
+  "sample": 174,
   "groups": [
    {
     "name": "n0n",
@@ -334,7 +333,7 @@
    },
    {
     "name": "wasp",
-    "count": 8
+    "count": 9
    },
    {
     "name": "booba project",
@@ -766,12 +765,6 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGhtdW5LTk5vT216NzFvYmRWQ3FoZkp2WTdQdXc5NUtxN2t4bE9HNHlZRDExNUhmZ3phMTBORXJLaG1WTklVc2cxXzJ4WDhqWTVlMk5Cb25TeDUtQmpGVGVZOVRkV094QXdiWjF6QmpDdklQVm9YQWswNlI3LUh3RzdmRQ?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -1222,7 +1215,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192126,
+    "stars": 192130,
     "pushed": "2027-01-01T10:59:39Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1335,7 +1328,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157625,
+    "stars": 157626,
     "pushed": "2027-01-01T00:25:03Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1526,10 +1519,6 @@
       {
        "source": "Linformatique.org",
        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTVBWM1g3cjNsQmhaakxoemJkYmduSFJjSE5MeGZaME1XcnNqMEtyR0JZZjYzeThhRi1QeVRPVnlyVmpHdXJMTlFSdUZ0Z09OaFlZUWUydnZJM01HM0FZN3RtekNSdDEyS044RzEyNFltdFFyaHlQTHF5R1pDcUZPQlBfQzlPWkFNUU1V?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUU1LSVlJblBGc2Jacmhpb0JERDF5MzYzMURHVTdqR29zWjVyN1otN2Q1RTN5ZUNNVDFSWFl0VjlNOVpLTEg2aXFoRGZGTm1HN0Vjd0VlNzFtUFZQWTZDeU11S1RzRTcxRGEwMllxMEV0djM5dkR1V0xQU21ZNERlSzR6dGVWMFk?oc=5"
       },
       {
        "source": "Linformatique.org",
@@ -2047,15 +2036,6 @@
      "new": true
     },
     {
-     "title": "Debian - Volunteer-built Linux operating system",
-     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE91Y2hndTlybGlVcDQzS2VZOGJhZ3FIU2RybFFDNmxNQ0FiNlItMk02by11eWNfZUE0S0FSRVUwbw?oc=5",
-     "date": "2027-01-01T06:12:35Z",
-     "source": "yespress.io",
-     "summary": "",
-     "lang": "en",
-     "new": true
-    },
-    {
      "title": "Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUJzc0RtZGt2MWlyZUZhT1FkaXhCMTdFS2NjOGlXY01MUzNXb05xM2YxcmxzaHo3R3R5QURaZllLZ0p5UTJTdk1STjlIZ012blktN3Vxajh4bnl1UDEtdi1IZzZ2ZkhCQW9mNkRxU0Z6RnFKQkxqTk4zVTFORWd5WC1ZVlZWRjBMVEFYcVFrZC1PNVg5Znc?oc=5",
      "date": "2026-12-31T22:59:07Z",
@@ -2094,16 +2074,35 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzdJdW9zaVJLVGZ3YmFDOHJBZ2xORk5WX19iWTJjUWtNbU1USGxKRXpaclRIWTBkV05CenlGcm9jazhCOWZaZjd1eHVraWxiNVBYdHFEMVd1R0xiWTlBbU1hcEdacmdQVHlrRFpNYUt1SXNSVEVTUXJuZFVocVNYdnZMZnJEUGI0SVhrYl9rZTVCUFdvZXlIV3NFZjdrY0k?oc=5",
+     "date": "2026-12-22T08:00:00Z",
+     "source": "9to5Linux",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX2tLVzhJQURzZUFKZ3RNYzNYbDUxdGF6a2ZKOEZVWEI3TGNaeHhZUmpQMGNiOTVwbFJ3dDhCVFJMSEwwUHlJOF8zWFVNbm5EalZBMW1XZldIemZnOG1iTm1DSlExMElCSEpSSmp4LTlMU0pvWE5mT3REcmNqWDRmNWtacEVXYW9ob25rWQ?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
+      }
+     ],
+     "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://www.debian.org/News/"
     }
    ],
-   "new_count": 2,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -2615,7 +2614,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9615,
+    "stars": 9616,
     "pushed": "2026-12-25T06:30:10Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -2798,27 +2797,31 @@
    "releases": [],
    "news": [
     {
+     "title": "Microsoft Brings Dark Mode to Hyper-V Manager in Latest Windows 11 Preview",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNW9vbWVFYWc1aW43b0NUS0lSOGRXZGw5WDNENFNJZVZhWldlUkhSRDM0UTlNN3RoM09CeGctRlRXejRuWVZrcFIyb2ladVVoVmc2UlQ0ajRTSGFQS3BOaGJvWC11N041cWhHd3ktd2F4VmtqdWc?oc=5",
+     "date": "2026-12-28T08:54:30Z",
+     "source": "BigGo Finance",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Le Monde Informatique",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5"
+      },
+      {
+       "source": "The Register",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "AltaStor Releases Free V2V Converter for VMware and Microsoft Hyper-V",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTByNVhMSHR6cDdKWXhpV0RYTzc5RlhwVFJrRWR0RjFWQWFzWU9wX21TajJXNndUT0dMUGpXUHAwNEZ0aGFrUWNxekRIOHNEeFlISTNFS1dCb0VRRFVUWFdsamVBRW93M2w0VXFjUWtuMFlhbTNNYUxxSHIyUkhiNUdqZ1BHeFNzVFY2Z1hyM214SmFVakREQ1N3?oc=5",
      "date": "2026-12-21T18:15:39Z",
      "source": "VMblog",
      "summary": "",
      "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Red Hat élargit la migration des VM à Hyper-V",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "Le Monde Informatique",
-     "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -3228,7 +3231,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42212,
+    "stars": 42214,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3386,6 +3389,10 @@
       {
        "source": "dukagjini.com",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
+      },
+      {
+       "source": "TechSpot",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODREOXdRVTh1bjlyYllHRVVmRHp1UWc1WjFTd1JtdHBSQlMwcXUzd0tqb3hsdTRTWG91YWpLclJyWUFYTXEtbmZtM2tBaHZ0eGEtSkVabDhESnFqYVBhRnU2REx0elBObV94YWNnSjdHSTFpWU81TVJIQmpxOVRpOVNFZkt3OHJNQ3pMM3dJRTJoWXc?oc=5"
       },
       {
        "source": "Phoronix",
@@ -3653,7 +3660,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7996,
-    "pushed": "2027-01-01T07:46:59Z",
+    "pushed": "2027-01-01T17:51:29Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3992,7 +3999,7 @@
   "exploited": 2,
   "cves_critical": 21,
   "news": 94,
-  "new": 8,
+  "new": 7,
   "releases_week": 2
  },
  "history": {
