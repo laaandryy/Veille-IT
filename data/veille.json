@@ -1,7 +1,17 @@
 {
- "generated_at": "2027-01-01T07:07:10Z",
+ "generated_at": "2027-01-01T07:37:10Z",
  "threats": {
   "posts": [
+   {
+    "title": "DFD Russell Medical",
+    "group": "inc ransom",
+    "date": "2027-01-01T08:14:58Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/?id=5f06ef52-9dfa-481d-9178-2cde9fe7f950",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "FPM Heat Treating",
     "group": "anubis",
@@ -11,6 +21,17 @@
     "url": "http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/r/2qaHSwjr77uKbVxH1Nn6SNfJr6lrTivRkRqF1YlAIJHNSdMU59EOlM7grQTCSKlh0nuNQGwKji2dq5gjTmRjNyMDFIbGdk",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Yingli Green Energy Spain, S.L.U",
+    "group": "osiris",
+    "date": "2027-01-01T03:10:10Z",
+    "country": "ES",
+    "sector": "Energy & Utilities",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/WWluZ2xpIEdyZWVuIEVuZXJneSBTcGFpbiwgUy5MLlVAb3Npcmlz",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Carter Ledyard & Milburn",
@@ -285,32 +306,11 @@
     "url": "https://www.ransomlook.io/group/blackledger",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "ShopWeDo",
-    "group": "blackledger",
-    "date": "2026-12-31T20:13:10Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/blackledger",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "medsimple.com",
-    "group": "Kodot",
-    "date": "2026-12-31T16:53:41Z",
-    "country": "BR",
-    "sector": "Education",
-    "domain": "medsimple.com",
-    "url": "https://www.ransomware.live/id/bWVkc2ltcGxlLmNvbUBLb2RvdA==",
-    "france": false,
-    "source": "ransomware.live"
    }
   ],
-  "week_total": 157,
+  "week_total": 158,
   "week_capped": true,
-  "sample": 157,
+  "sample": 158,
   "groups": [
    {
     "name": "n0n",
@@ -760,15 +760,6 @@
    "releases": [],
    "news": [
     {
-     "title": "La PlayStation 4 gagne le 120 Hz et Discord via homebrew",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbmRydVFSb3c3SlRZcjcweHo2WUs0djlXZ19sVzhBeXZZLTZKczlNRDhTa1d1TTRDb01FTU9EaGRiaEg1U1RTa3YzbHRka3dkV3J3ZTFWZFEwekJvYjNUdUJKWWM1WFQyc3ZyX0RNS0lZWjRGMl9tcHJHUGQ1VnR0bzIwY1BjRnVyek9KcWZkN2RZcF92MEpKN3NXcTQzMF9YNHFwX214alFidTRTNS0yNzl3RFpwMEZyTGRtM01MVQ?oc=5",
-     "date": "2026-12-27T18:11:23Z",
-     "source": "KarloBag.eu",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Utiliser les spoilers, timestamps et serveurs Discord sur PC",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5",
      "date": "2026-12-20T10:29:09Z",
@@ -832,6 +823,15 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Sondage Discord : comment en faire un sur PC et mobile",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3V0MwLU1xa2R3c09VRE1YLXBud1lMVEw0ZEw2aC1aRGpaTVNGakJQVU9JaHZFejkwelRCLVVZQ3ZyRW1iMHBzOGU2ek9qQkktUERVYmpvTmZZMHc3UWlGLXM0Tk1kN3pXZ2RieVMzODJUQVdtNG9pSFR6clo?oc=5",
+     "date": "2026-12-06T08:00:00Z",
+     "source": "Leptidigital",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
    "news_count": 9,
@@ -874,8 +874,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24511,
-    "pushed": "2027-01-01T06:30:37Z",
+    "stars": 24512,
+    "pushed": "2027-01-01T07:22:03Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1213,7 +1213,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192083,
+    "stars": 192084,
     "pushed": "2027-01-01T03:09:02Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -2184,6 +2184,10 @@
       {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0azRpbmRPSGdIT2h3RWhrQjVneWlXWlRtRHFlRnRxaVhGdEp1YUR6LTFuN2phVDRiMFNiaGYzUlpNZlYyc3Zld2VMMEdFSTBYU0VtMVh1SWE4UTh1amc?oc=5"
+      },
+      {
+       "source": "www.embedded.com",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZE9DbTNpMk80dDh3QnZ0ekxXLUROTGxNMmFqNUFNYkg2MkhuWlFaSVd1YXdxY2NZQk1TMnJUb1dxa0IzRlhvVGpFZWpQQzZwSTZURm5GWDRXZjlaaWNVbngySkRodmtOOGVSVFJIOXZRZkZBTGdMWlR4eUl1aFBpeDZVbw?oc=5"
       }
      ],
      "new": false
@@ -2749,7 +2753,7 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -3155,7 +3159,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47613,
+    "stars": 47615,
     "pushed": "2027-01-01T04:35:27Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3183,8 +3187,18 @@
      "new": false
     }
    ],
-   "news": [],
-   "news_count": 1,
+   "news": [
+    {
+     "title": "Comparer Tailscale à ZeroTier, NetBird, Headscale et Cloudflare",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzJacF9qamM1MWgzZllOWW14cFlyQVhBMm84bXp3TFhqeWJ4YjU4c3lONlFaY1JmVkJ5aHRTeHF4Zm51cXh2TW5EdXF6TXRXamZDaWl3MERUS3pveGRBdDkxZzR5LVotMWR2VWV2MzRpdk44U1UySTRkSnl2S1NhTWhlYnNJTFJiUW1HQkE0Rlg?oc=5",
+     "date": "2026-12-24T15:11:01Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    }
+   ],
+   "news_count": 2,
    "links": [
     {
      "label": "GitHub",
@@ -3209,7 +3223,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42179,
+    "stars": 42182,
     "pushed": "2026-12-28T15:01:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3586,10 +3600,10 @@
      "new": false
     },
     {
-     "title": "Navigateur Brave : avis, fonctions, prix et limites",
+     "title": "Navigateur Brave : avis 2026, fonctions, prix et limites",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mUk4wM1pYRUwtUk1mazNNaTMxeVlpejdQMUJHNnRhcTljWWdsX2xOMnR1UzVqOVlvU3hFdllpYUVOS2Q3NHg4enhtY3ZiVDhBUWwyQVAzdm4zNUhUMzVOVTBvSzgzc3lsTUdTWEV0bGQ?oc=5",
      "date": "2026-12-03T08:00:00Z",
-     "source": "LEPTIDIGITAL",
+     "source": "Leptidigital",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -3972,7 +3986,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 21,
-  "news": 92,
+  "news": 93,
   "new": 2,
   "releases_week": 2
  },
