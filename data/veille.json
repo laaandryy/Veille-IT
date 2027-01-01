@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:37:09Z",
+ "generated_at": "2027-01-01T23:07:31Z",
  "threats": {
   "posts": [
    {
@@ -64,13 +64,14 @@
    },
    {
     "title": "AXA Sigorta",
-    "group": "wasp",
-    "date": "2027-01-01T18:40:23Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/listing/495b51ed7457bab7",
+    "group": "Wasp",
+    "date": "2027-01-01T18:53:54Z",
+    "country": "TR",
+    "sector": "Financial Services",
+    "domain": "www.axasigorta.com.tr",
+    "url": "https://www.ransomware.live/id/QVhBIFNpZ29ydGFAV2FzcA==",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "B9822EE71B488F56",
@@ -317,9 +318,9 @@
     "source": "ransomware.live"
    }
   ],
-  "week_total": 163,
+  "week_total": 162,
   "week_capped": true,
-  "sample": 163,
+  "sample": 162,
   "groups": [
    {
     "name": "n0n",
@@ -339,7 +340,7 @@
    },
    {
     "name": "qilin",
-    "count": 10
+    "count": 9
    },
    {
     "name": "wasp",
@@ -1232,7 +1233,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192148,
+    "stars": 192150,
     "pushed": "2027-01-01T21:07:00Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1345,7 +1346,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157627,
+    "stars": 157628,
     "pushed": "2027-01-01T20:54:26Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -2331,18 +2332,12 @@
      "new": false
     },
     {
-     "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
-     "url": "https://archlinux.org/news/gcc-libs-to-be-replaced-by-libgcc-libstdc-etc-by-next-gcc-release/",
-     "date": "2026-12-24T19:10:55Z",
-     "source": "archlinux.org",
-     "summary": "Check your pacman -Qi gcc-libs \"Required By\" section. If there are still AUR packages depending on them please point their maintainer to this news item. gcc-libs has been replaced by: libasan libatomic libgfortran…",
-     "official": true,
-     "also": [
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5"
-      }
-     ],
+     "title": "Arch Linux to Drop gcc-libs With the Next GCC Release",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5",
+     "date": "2026-12-24T19:31:13Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -2362,18 +2357,9 @@
      "summary": "",
      "lang": "en",
      "new": false
-    },
-    {
-     "title": "Delays in onboarding",
-     "url": "https://archlinux.org/news/delays-in-onboarding/",
-     "date": "2026-12-08T15:42:33Z",
-     "source": "archlinux.org",
-     "summary": "Onboarding of new users to our GitLab has been slow over the past months, with many new accounts still stuck in the process. We are currently working on resolving this matter. The underlying problems are a tricky…",
-     "official": true,
-     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2400,16 +2386,6 @@
    "repo_meta": null,
    "releases": [],
    "news": [
-    {
-     "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
-     "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
-     "date": "2026-12-29T15:25:36Z",
-     "source": "Hackers-Arise",
-     "summary": "We showed how to add a Drone and UAV section to Kali Linux, install the relevant tools, and use MAVLink commands to mess with a drone simulator. The post Drone Hacking: Building Your Drone Hacking Toolkit first…",
-     "reference": true,
-     "ref_kind": "cyber",
-     "new": false
-    },
     {
      "title": "Kali Linux 2026.4 Release (Security Updates & GNOME 51)",
      "url": "https://www.kali.org/blog/kali-linux-2026.4-release/",
@@ -2512,7 +2488,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3072,8 +3048,24 @@
      "new": false
     }
    ],
-   "news": [],
-   "news_count": 0,
+   "news": [
+    {
+     "title": "Pi-hole 7.0 passe en bêta avec DNS chiffré, gestion en cluster et recherches accélérées",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbVFORzNtMURKS0hhWEk2eWVsMk1CTXpSSUk5NVJsVWZSUW9HTE0wUmNtbUZEZkVsNXI0VElUQTBDVG9ld1EtUkxUdmZ4OV9uREFnZ2dYRGlkVnN6bVZOcVRqMWR4QmFSSXJzNmdCZUx1MkkyVTg2Z3VfbVdqcHpJMExiSFdwTWJGbGdneW83YXRWRi15TDF2RTlLWWJvQWZvOS1MbFFGVzN0ZGlXXzF2OGtCS0xkX0NWRDY3NTdGYw?oc=5",
+     "date": "2027-01-01T22:38:41Z",
+     "source": "KarloBag.eu",
+     "summary": "",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRGFhc1FtUWxSZUhXbl9sV21pVDMyd3cxcGZDQVAzVjRqellQQlR6QWRIZndKZElkQ2hVOVItaEpXaDBmbE1LbklZeUYta2R3WlRBTTlhTDl2LXBRcDloaGZFMnRZYTFTbEY4UV90Y2JPNHRBbVNURDF5QkJNQ1lLdkFDMVhLVktBVG1LNzY0SE9wdEVZVmFkd3AzUE5uSWlPTmlMMUllUzJoUmZxbXl5OHVQZVNRVHVreW04cnNB?oc=5"
+      }
+     ],
+     "new": true
+    }
+   ],
+   "news_count": 1,
    "links": [
     {
      "label": "Site officiel",
@@ -3084,7 +3076,7 @@
      "url": "https://github.com/pi-hole/docker-pi-hole"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3181,7 +3173,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42229,
+    "stars": 42231,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3606,7 +3598,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7999,
-    "pushed": "2027-01-01T17:51:29Z",
+    "pushed": "2027-01-01T22:54:25Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3949,8 +3941,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 92,
-  "new": 10,
+  "news": 91,
+  "new": 11,
   "releases_week": 2
  },
  "history": {
@@ -5223,6 +5215,7 @@
   "https://news.google.com/rss/articles/CBMiP0FVX3lxTE91Y2hndTlybGlVcDQzS2VZOGJhZ3FIU2RybFFDNmxNQ0FiNlItMk02by11eWNfZUE0S0FSRVUwbw?oc=5": "2027-01-01",
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYkdrZWdndDVqVTk1amE3SzlyNnI1QXluNm5PSHlBcWRWU1FaenVTODVxWFIwOEtvc2l1MkZmV0wyOWxVSFhTYWtWLUZ0NHEzbTZLeHhIZjBIaWdFWVh3bXZqcnJKaUNBVUNPNkswQnoxTVhSYjRCVGRZN2hhQXNnZE0tQWFCOGRUcUJtMDNPOHBqOEZnZmNJRXNidw?oc=5": "2027-01-01",
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlBGRTJEV2pKR0hEUFN5UUl4OWdyWGhlbXV6bDdHZl9OUmFGa3pkY1M0dDhRM2M2RGFXWXJlbkEzblNhYVR6anNuMU1pU3VzSzQ5UGgwVHQ3WmpFSWpiamVRUWdDQTBCUTMxZzEzM3BObXhVbDBpVFYtN1JDMFk1LS1Ec0VmSWRYcWhNMQ?oc=5": "2027-01-01",
-  "https://news.google.com/rss/articles/CBMiakFVX3lxTFByem1BYlBwazFJTnN1Tm9Jc2FBVzZnVFRtc3RsWlF1ZGFUR3JEbUFFdzJKNlRiWnY2Umh4V1l2TUNyeEVQbktmT3VtVmU2XzhQTkFJd2gyckpJYk5pQ0VuQklLQWlPZjFtekE?oc=5": "2027-01-01"
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTFByem1BYlBwazFJTnN1Tm9Jc2FBVzZnVFRtc3RsWlF1ZGFUR3JEbUFFdzJKNlRiWnY2Umh4V1l2TUNyeEVQbktmT3VtVmU2XzhQTkFJd2gyckpJYk5pQ0VuQklLQWlPZjFtekE?oc=5": "2027-01-01",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbVFORzNtMURKS0hhWEk2eWVsMk1CTXpSSUk5NVJsVWZSUW9HTE0wUmNtbUZEZkVsNXI0VElUQTBDVG9ld1EtUkxUdmZ4OV9uREFnZ2dYRGlkVnN6bVZOcVRqMWR4QmFSSXJzNmdCZUx1MkkyVTg2Z3VfbVdqcHpJMExiSFdwTWJGbGdneW83YXRWRi15TDF2RTlLWWJvQWZvOS1MbFFGVzN0ZGlXXzF2OGtCS0xkX0NWRDY3NTdGYw?oc=5": "2027-01-01"
  }
 }
