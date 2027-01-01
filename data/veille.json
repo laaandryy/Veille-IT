@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:37:11Z",
+ "generated_at": "2027-01-01T21:07:31Z",
  "threats": {
   "posts": [
    {
@@ -413,6 +413,15 @@
   ],
   "news": [
    {
+    "title": "Sellsy confirme une cyberattaque et suspend sa plateforme pendant quatre jours",
+    "url": "https://www.cyberattaque.org/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quatre-jours/",
+    "date": "2027-01-01T20:45:00Z",
+    "source": "Cyberattaque.org",
+    "summary": "L’année 2027 commence sous tension pour le secteur de la facturation électronique. Sellsy, éditeur français de logiciels de... L’article Sellsy confirme une cyberattaque et suspend sa plateforme pendant quatre jours…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Cyberattaque du ministère du Logement : 13,3 millions de personnes revendiquées",
     "url": "https://www.cyberattaque.org/cyberattaque-du-ministere-du-logement-133-millions-de-personnes-revendiquees/",
     "date": "2027-01-01T19:45:00Z",
@@ -535,15 +544,6 @@
     "date": "2026-12-31T15:29:18Z",
     "source": "Cyberattaque.org",
     "summary": "Une semaine après la suspension de nombreux services en ligne de Suez à la suite d’une cyberattaque, le... L’article Cyberattaque de Suez : les utilisateurs de « Tout Sur Mon Eau » alertés d’un risque de fuite de…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Fitness Park victime d’une nouvelle cyberattaque : les habitudes des adhérents exposées",
-    "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/",
-    "date": "2026-12-31T15:16:09Z",
-    "source": "Cyberattaque.org",
-    "summary": "Au lendemain de l’annonce d’une cyberattaque chez Keepcool, c’est au tour d’un autre géant français du fitness d’alerter... L’article Fitness Park victime d’une nouvelle cyberattaque : les habitudes des adhérents…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -1226,8 +1226,8 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192141,
-    "pushed": "2027-01-01T10:59:39Z",
+    "stars": 192143,
+    "pushed": "2027-01-01T21:07:00Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
    },
@@ -1340,7 +1340,7 @@
    "repo": "langflow-ai/langflow",
    "repo_meta": {
     "stars": 157627,
-    "pushed": "2027-01-01T19:41:21Z",
+    "pushed": "2027-01-01T20:54:26Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
    },
@@ -2736,6 +2736,15 @@
    "releases": [],
    "news": [
     {
+     "title": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByem1BYlBwazFJTnN1Tm9Jc2FBVzZnVFRtc3RsWlF1ZGFUR3JEbUFFdzJKNlRiWnY2Umh4V1l2TUNyeEVQbktmT3VtVmU2XzhQTkFJd2gyckpJYk5pQ0VuQklLQWlPZjFtekE?oc=5",
+     "date": "2027-01-01T20:48:00Z",
+     "source": "Phoronix",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "Microsoft Brings Dark Mode to Hyper-V Manager in Latest Windows 11 Preview",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNW9vbWVFYWc1aW43b0NUS0lSOGRXZGw5WDNENFNJZVZhWldlUkhSRDM0UTlNN3RoM09CeGctRlRXejRuWVZrcFIyb2ladVVoVmc2UlQ0ajRTSGFQS3BOaGJvWC11N041cWhHd3ktd2F4VmtqdWc?oc=5",
      "date": "2026-12-28T08:54:30Z",
@@ -2773,14 +2782,14 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://learn.microsoft.com/virtualization/"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "confirmed",
@@ -3106,7 +3115,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47630,
+    "stars": 47632,
     "pushed": "2027-01-01T04:35:27Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3170,7 +3179,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42223,
+    "stars": 42225,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3324,6 +3333,10 @@
       {
        "source": "dukagjini.com",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
+      },
+      {
+       "source": "TechSpot",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODREOXdRVTh1bjlyYllHRVVmRHp1UWc1WjFTd1JtdHBSQlMwcXUzd0tqb3hsdTRTWG91YWpLclJyWUFYTXEtbmZtM2tBaHZ0eGEtSkVabDhESnFqYVBhRnU2REx0elBObV94YWNnSjdHSTFpWU81TVJIQmpxOVRpOVNFZkt3OHJNQ3pMM3dJRTJoWXc?oc=5"
       },
       {
        "source": "Phoronix",
@@ -3696,7 +3709,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5205,
+    "stars": 5206,
     "pushed": "2027-01-01T20:33:45Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The most private anti-detect browser for macOS, Windows and Linux. Open source, no account, no telemetry. Each profile has its own fingerprint, cookies and proxy or VPN."
@@ -3720,9 +3733,9 @@
    "news": [
     {
      "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQODR3b0gzOTcxZkhDRWpWLUV6My1wcXA0RTc0Ujg4R3E4Skl5c3RhV1hQRklWN3JuRDVOTUhKbGZlNTctTjRBTWdnNzNGbGpCRzlyZFJjQWdwQldwX0tUQ1V5RTNaaUQwWGRVLWs1SS1BcmxDZlJpd2xQWFR3SmhIbF9ValNJSURWc3NSTGN3bXk1QUhET2xUalNIWURDN2JTY0gwcDVpMFVSSk5xTU82QXFMaWUwQWl5N2pLUXZNMmVXbHJQeExqcWJPMWVHczl2elVzQkt3Q3V6NkJIb2RsQlhJUmhweHRtb19lajVOMDIwYnZvdmNQWnpyN0kta1JDeTVuZUdEZkRwZUFiZlZweGdjWUNWUjQ?oc=5",
-     "date": "2026-12-28T01:06:26Z",
-     "source": "StreetInsider",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTlVLR0J0eVpXbHpVT0NsZFJOLUdQQ19HdFA3NmVYZ2NBY210c2taZkNFYWlOX3hTMkNSTUE3LVNYdTJfQkNGZVpiTklOZmc2OGZac1J4VWtIMjQ3bHVLU09wVVFxSGpGc0NYS2lkZDgyQ1ZwVzZJWENwR19jWGhCRkRjdlJhZGQtREhYQTVzQVFObjBXSkY2b1JMc1Z4aXBvbGU3UmRNM05hWmJXTUhRcDRVcEFSVmUzeU1aS3NFaWJzZWN3dHBGRVNhaWFCUVB2QVljRThtQ2Vzai1rT3Vnek1IaTRIVGVrZmpRZk9MUnctaVJtajVPSUVuUDF2cU5LRWhJOFlR?oc=5",
+     "date": "2026-12-18T08:00:00Z",
+     "source": "USA Today",
      "summary": "",
      "lang": "en",
      "new": false
@@ -3825,7 +3838,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -3934,8 +3947,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 90,
-  "new": 9,
+  "news": 91,
+  "new": 10,
   "releases_week": 2
  },
  "history": {
@@ -5207,6 +5220,7 @@
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWl9kZW0wMmZzendfcGVTOWVaT25jSWt0R3d3OHZYa190RTl5eWJ6TDBXRFpveFg1YkZockJtQS1BMWFfb3l1b2V5U0NtdERUYmJPUC1tZEZRN2hDT2xVQVNLZDZYMkxjV0h2bUtwcm5PaWVtQ2ZDQV9jV3kxNF96bHJtemxyQVRTbXFWdUtfMlNJbGxpTm5CQTVNbkN6MmZ2YlE?oc=5": "2027-01-01",
   "https://news.google.com/rss/articles/CBMiP0FVX3lxTE91Y2hndTlybGlVcDQzS2VZOGJhZ3FIU2RybFFDNmxNQ0FiNlItMk02by11eWNfZUE0S0FSRVUwbw?oc=5": "2027-01-01",
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYkdrZWdndDVqVTk1amE3SzlyNnI1QXluNm5PSHlBcWRWU1FaenVTODVxWFIwOEtvc2l1MkZmV0wyOWxVSFhTYWtWLUZ0NHEzbTZLeHhIZjBIaWdFWVh3bXZqcnJKaUNBVUNPNkswQnoxTVhSYjRCVGRZN2hhQXNnZE0tQWFCOGRUcUJtMDNPOHBqOEZnZmNJRXNidw?oc=5": "2027-01-01",
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlBGRTJEV2pKR0hEUFN5UUl4OWdyWGhlbXV6bDdHZl9OUmFGa3pkY1M0dDhRM2M2RGFXWXJlbkEzblNhYVR6anNuMU1pU3VzSzQ5UGgwVHQ3WmpFSWpiamVRUWdDQTBCUTMxZzEzM3BObXhVbDBpVFYtN1JDMFk1LS1Ec0VmSWRYcWhNMQ?oc=5": "2027-01-01"
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlBGRTJEV2pKR0hEUFN5UUl4OWdyWGhlbXV6bDdHZl9OUmFGa3pkY1M0dDhRM2M2RGFXWXJlbkEzblNhYVR6anNuMU1pU3VzSzQ5UGgwVHQ3WmpFSWpiamVRUWdDQTBCUTMxZzEzM3BObXhVbDBpVFYtN1JDMFk1LS1Ec0VmSWRYcWhNMQ?oc=5": "2027-01-01",
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTFByem1BYlBwazFJTnN1Tm9Jc2FBVzZnVFRtc3RsWlF1ZGFUR3JEbUFFdzJKNlRiWnY2Umh4V1l2TUNyeEVQbktmT3VtVmU2XzhQTkFJd2gyckpJYk5pQ0VuQklLQWlPZjFtekE?oc=5": "2027-01-01"
  }
 }
