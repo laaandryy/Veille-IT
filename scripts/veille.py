@@ -2,7 +2,11 @@
 from __future__ import annotations
 
 import csv
+import gzip
 import html
+import http.client
+import math
+import threading
 import json
 import os
 import re
@@ -10,6 +14,7 @@ import sys
 from fnmatch import fnmatch
 import unicodedata
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -36,16 +41,75 @@ CVE_WINDOW_DAYS = 30
 MAX_CVES = 5
 UA = "veille-bot/1.0 (+https://github.com/laaandryy/Veille)"
 TIMEOUT = 20
+FETCH_RETRIES = 2
+RETRY_STATUS = {408, 425, 429, 500, 502, 503, 504}
+MAX_RETRY_WAIT = 30
 
 
 def log(msg: str) -> None:
     print(msg, file=sys.stderr, flush=True)
 
 
-def fetch(url: str, headers: dict | None = None) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-        return resp.read()
+def _retry_wait(retry_after: str | None, attempt: int) -> float:
+    if retry_after:
+        try:
+            return min(MAX_RETRY_WAIT, max(1.0, float(retry_after)))
+        except ValueError:
+            d = parse_date(retry_after)
+            if d:
+                return min(MAX_RETRY_WAIT, max(1.0, (d - datetime.now(timezone.utc)).total_seconds()))
+    return min(MAX_RETRY_WAIT, 2.0 * (attempt + 1))
+
+
+def fetch(url: str, headers: dict | None = None, retries: int = FETCH_RETRIES) -> bytes:
+    hdrs = {"User-Agent": UA, "Accept-Encoding": "gzip", **(headers or {})}
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(url, headers=hdrs)
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+                body = resp.read()
+                if (resp.headers.get("Content-Encoding") or "").lower() == "gzip":
+                    body = gzip.decompress(body)
+                return body
+        except urllib.error.HTTPError as e:
+            if e.code not in RETRY_STATUS or attempt >= retries:
+                raise
+            wait = _retry_wait(e.headers.get("Retry-After") if e.headers else None, attempt)
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException, OSError):
+            if attempt >= retries:
+                raise
+            wait = _retry_wait(None, attempt)
+        time.sleep(wait)
+    raise RuntimeError(f"échec de récupération : {url}")
+
+
+class Health:
+
+    def __init__(self):
+        self.lock = threading.Lock()
+        self.entries: dict[str, dict] = {}
+
+    def record(self, kind: str, name: str, ok: bool, items: int = 0, error: str | None = None,
+               fallback: bool = False) -> None:
+        with self.lock:
+            e = self.entries.setdefault(f"{kind}:{name}", {"kind": kind, "name": name, "ok": 0, "errors": 0,
+                                                            "items": 0, "last_error": None, "fallback": False})
+            e["ok" if ok else "errors"] += 1
+            e["items"] += items
+            if error:
+                e["last_error"] = clean_text(error, 160)
+            e["fallback"] = e["fallback"] or fallback
+
+    def summary(self) -> dict:
+        with self.lock:
+            entries = sorted(self.entries.values(), key=lambda e: (e["kind"], e["name"].lower()))
+        failing = [e for e in entries if e["errors"] and not e["ok"]]
+        return {"checked": len(entries), "failing": len(failing),
+                "degraded": sum(1 for e in entries if e["errors"] and e["ok"]),
+                "sources": entries}
+
+
+HEALTH = Health()
 
 
 def parse_date(value: str | None) -> datetime | None:
@@ -134,80 +198,291 @@ def norm(s: str) -> str:
     return " " + re.sub(r"[^a-z0-9.+]+", " ", s).strip() + " "
 
 
+TRACKING_PARAM_RE = re.compile(
+    r"^(utm_\w*|fbclid|gclid|dclid|msclkid|mc_cid|mc_eid|igshid|yclid|_hsenc|_hsmi|mkt_tok|ref|ref_src|"
+    r"referrer|source|cmpid|xtor|at_\w+|oc|ncid|ocid|spm|share|sharing|from|rss|feed|guccounter)$", re.I)
+
+
+def clean_url(url: str) -> str:
+    try:
+        p = urllib.parse.urlsplit((url or "").strip())
+    except ValueError:
+        return url
+    if not p.netloc:
+        return url
+    query = [(k, v) for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True)
+             if not TRACKING_PARAM_RE.match(k)]
+    return urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, urllib.parse.urlencode(query), ""))
+
+
+def url_key(url: str) -> str:
+    try:
+        p = urllib.parse.urlsplit(clean_url(url))
+    except ValueError:
+        return url or ""
+    if not p.netloc:
+        return url or ""
+    host = p.netloc.lower().split("@")[-1].split(":")[0].removeprefix("www.")
+    path = re.sub(r"/(amp|amp\.html|index\.html?)$", "", p.path) or "/"
+    path = path.rstrip("/") or "/"
+    query = "&".join(sorted(p.query.split("&"))) if p.query else ""
+    return f"{host}{path}" + (f"?{query}" if query else "")
+
+
+def source_key(name: str | None) -> str:
+    s = (name or "").strip().lower().removeprefix("www.")
+    if re.fullmatch(r"[\w-]+(\.[\w-]+)*\.[a-z]{2,}", s):
+        s = s.rsplit(".", 1)[0]
+    return tech_key(s)
+
+
+def title_key(title: str) -> str:
+    return re.sub(r"\W+", "", re.sub(r"\s+[-–|]\s+[^-–|]{2,40}$", "", title or "").lower())[:80]
+
+
+class TermMatcher:
+
+    def __init__(self, terms: list[str]):
+        self.terms = [t for t in (norm(x).strip() for x in terms) if t]
+        parts = []
+        for t in self.terms:
+            tail = r"(?:s|x)?(?= )" if t[-1].isalnum() else ""
+            parts.append(r"(?<= )" + re.escape(t) + tail)
+        self.re = re.compile("|".join(parts)) if parts else None
+        self.strong = [t for t in self.terms if " " in t or "." in t or "+" in t]
+
+    def search(self, text: str) -> bool:
+        return bool(self.re and self.re.search(norm(text)))
+
+    def count(self, text: str) -> int:
+        return len(self.re.findall(norm(text))) if self.re else 0
+
+    def strong_in(self, text: str) -> bool:
+        txt = norm(text)
+        return any(f" {t}" in txt for t in self.strong)
+
+    def __bool__(self) -> bool:
+        return bool(self.terms)
+
+
+def context_re(words: list[str] | None) -> re.Pattern | None:
+    words = [norm(w).strip() for w in words or [] if norm(w).strip()]
+    return re.compile("|".join(r"(?<= )" + re.escape(w) for w in words)) if words else None
+
+
 class NewsFilter:
 
     def __init__(self, cfg: dict):
         self.title_re = re.compile("|".join(cfg.get("titres_exclus", [])) or r"(?!x)x", re.I)
         self.sources = [norm(x) for x in cfg.get("sources_exclues", [])]
+        self.lock = threading.Lock()
         self.dropped = 0
+        self.reasons: dict[str, int] = {}
 
-    def ok(self, item: dict, terms: list[str]) -> bool:
+    def source_banned(self, item: dict) -> bool:
+        src = norm(item.get("source") or "") + norm(urllib.parse.urlparse(item["url"]).netloc)
+        return any(b in src for b in self.sources)
+
+    def ok(self, item: dict, matcher: TermMatcher, context: re.Pattern | None = None,
+           extra: re.Pattern | None = None) -> bool:
         title = item["title"]
         if self.title_re.search(title):
-            return self._drop()
-        src = norm(item.get("source") or "") + norm(urllib.parse.urlparse(item["url"]).netloc)
-        if any(b in src for b in self.sources):
-            return self._drop()
-        if not item.get("official") and terms and not any(t in norm(title) for t in terms):
-            return self._drop()
+            return self.drop("titre exclu")
+        if extra and extra.search(title):
+            return self.drop("exclusion propre à la technologie")
+        if self.source_banned(item):
+            return self.drop("source exclue")
+        if item.get("official"):
+            return True
+        text = f"{title} {item.get('summary') or ''}"
+        in_title = matcher.search(title) if matcher else True
+        if not in_title and (not item.get("reference") or not matcher.search(text)):
+            return self.drop("technologie absente")
+        if context and not matcher.strong_in(title) and not context.search(norm(text)):
+            return self.drop("hors contexte")
+        item["in_title"] = in_title
         return True
 
-    def _drop(self) -> bool:
-        self.dropped += 1
+    def drop(self, reason: str) -> bool:
+        self.drop_many(reason, 1)
         return False
+
+    def drop_many(self, reason: str, count: int) -> None:
+        if count <= 0:
+            return
+        with self.lock:
+            self.dropped += count
+            self.reasons[reason] = self.reasons.get(reason, 0) + count
 
 
 NEWS_FILTER: NewsFilter | None = None
 NEWS_FILTER_CFG: dict = {}
 REFERENCE_ITEMS: list[dict] = []
 
-SIGNAL_RE = re.compile(
-    r"\b(cve-\d{4}|faille|vuln\w*|patch\w*|correctif|mise à jour|update[sd]?|release[sd]?|version|"
-    r"sortie|disponible|available|security|sécurité|exploit\w*|zero[- ]day|0day|ransomware|rançongiciel|"
-    r"fin de support|end of life|eol|lts|deprecat\w*|breach|fuite|alerte|advisory|bulletin)\b", re.I)
+REFERENCE_CACHE_MAX = 60
 
 
-def fetch_references(refs: list[dict]) -> list[dict]:
+def fetch_references(refs: list[dict], cache: dict | None = None) -> tuple[list[dict], dict]:
     out = []
     cutoff = NOW - timedelta(days=NEWS_WINDOW_DAYS)
     seen: set[str] = set()
+    cache = cache or {}
+    new_cache: dict[str, list[dict]] = {}
     for ref in refs:
-        got = 0
+        got, fresh, error = [], 0, None
         for page in range(1, int(ref.get("pages", 1)) + 1):
             url = ref["url"] if page == 1 else f"{ref['url']}{'&' if '?' in ref['url'] else '?'}paged={page}"
             try:
                 items = parse_feed(fetch(url), ref["name"])
             except Exception as e:
                 log(f"  ! référence {ref['name']} ({url}): {e}")
+                if page == 1:
+                    error = str(e)
                 break
             for i in items:
                 d = parse_date(i["date"])
-                if (d and d < cutoff) or i["url"] in seen:
+                k = url_key(i["url"])
+                if (d and d < cutoff) or k in seen:
                     continue
-                seen.add(i["url"])
-                i.update(source=ref["name"], reference=True, ref_kind=ref.get("kind", "it"))
-                out.append(i)
-                got += 1
+                seen.add(k)
+                i.update(url=clean_url(i["url"]), source=ref["name"], reference=True, ref_kind=ref.get("kind", "it"))
+                got.append(i)
+                fresh += 1
             if not items:
                 break
-        log(f"  référence {ref['name']} : {got} articles")
-    return out
+        fallback = False
+        if error and cache.get(ref["name"]):
+            for i in cache[ref["name"]]:
+                d = parse_date(i.get("date"))
+                k = url_key(i["url"])
+                if (d and d < cutoff) or k in seen:
+                    continue
+                seen.add(k)
+                got.append(dict(i))
+            fallback = bool(got)
+            log(f"  référence {ref['name']} : injoignable, {len(got)} articles repris du passage précédent")
+        else:
+            log(f"  référence {ref['name']} : {fresh} articles")
+        HEALTH.record("référence", ref["name"], error is None, len(got), error, fallback)
+        out += got
+        new_cache[ref["name"]] = sorted(got, key=lambda x: x["date"] or "", reverse=True)[:REFERENCE_CACHE_MAX]
+    return out, new_cache
+
+
+TUTORIAL_RE = re.compile(
+    r"\b(comment (?:installer|configurer|faire|connaître|utiliser|activer|désactiver|savoir)|how to|tuto\w*|"
+    r"guide (?:pas à pas|complet|ultime|du débutant)|step[- ]by[- ]step|beginner'?s guide|pas à pas)\b", re.I)
+SEC_RE = re.compile(
+    r"\b(cve-\d{4}|faille\w*|vuln\w*|exploit\w*|zero[- ]?day|0[- ]?day|ransomware|rançongiciel\w*|breach\w*|"
+    r"fuite\w*|compromi\w*|malware|maliciel|backdoor|porte dérobée|piratage|piraté\w*|hack(?:ed|ers?)|"
+    r"cyberattaque\w*|attaque\w*|attacks?|advisory|bulletin|alerte|correctif de sécurité|security (?:update|patch|fix)|"
+    r"mise à jour de sécurité|rce|élévation de privilèges|privilege escalation|injection)\b", re.I)
+EOL_RE = re.compile(
+    r"\b(fin de (?:support|vie)|end[- ]of[- ](?:life|support)|eol|deprecat\w*|obsolète\w*|abandon\w*|"
+    r"discontinu\w*|retir\w+|sunset\w*)\b", re.I)
+REL_RE = re.compile(
+    r"\b(releases?d?|sortie|sort|disponible|available|launch\w*|lance\w*|mise à jour|update[sd]?|upgrade\w*|"
+    r"nouveaut\w*|changelog|lts|version \d[\w.]*|v?\d+\.\d+(?:\.\d+)*)\b", re.I)
+CLICKBAIT_RE = re.compile(
+    r"(\?\s*$|\b(you need to know|ce qu'il faut savoir|tout savoir|everything (?:we know|you need)|should you|"
+    r"faut-il|must[- ]have|incroyable|amazing|shocking|won't believe|game[- ]changer|révolution\w*|"
+    r"secret\w*|astuces?|tips?|tricks?|hacks? (?:for|pour))\b)", re.I)
+
+RELEVANCE_DEFAULTS = {
+    "seuil": 25,
+    "officiel": 30,
+    "reference": 15,
+    "source_fiable": 10,
+    "source_faible": -10,
+    "titre": 25,
+    "resume_seul": -5,
+    "securite": 20,
+    "fin_de_vie": 15,
+    "version": 12,
+    "signaux_max": 25,
+    "recent_3j": 10,
+    "recent_10j": 5,
+    "racoleur": -10,
+    "tutoriel": -10,
+    "titre_court": -5,
+    "par_source_en_plus": 5,
+    "couverture_max": 15,
+}
+
+
+class Relevance:
+
+    def __init__(self, cfg: dict | None = None):
+        cfg = cfg or {}
+        self.w = {**RELEVANCE_DEFAULTS, **{k: v for k, v in (cfg.get("poids") or {}).items() if k in RELEVANCE_DEFAULTS}}
+        if "seuil" in cfg:
+            self.w["seuil"] = cfg["seuil"]
+        self.trusted = {source_key(x) for x in cfg.get("sources_fiables", [])}
+        self.weak = {source_key(x) for x in cfg.get("sources_faibles", [])}
+
+    def _src(self, n: dict) -> set[str]:
+        host = urllib.parse.urlparse(n.get("url") or "").netloc
+        return {source_key(n.get("source")), source_key(host)} - {""}
+
+    def base(self, n: dict) -> tuple[int, list[str]]:
+        w, why, sc = self.w, [], 0
+        if n.get("official"):
+            sc += w["officiel"]; why.append("source officielle")
+        elif n.get("reference"):
+            sc += w["reference"]; why.append("site de référence")
+        srcs = self._src(n)
+        if n.get("official") or n.get("reference"):
+            pass
+        elif srcs & self.trusted:
+            sc += w["source_fiable"]; why.append("média reconnu")
+        elif srcs & self.weak:
+            sc += w["source_faible"]; why.append("source peu fiable")
+        if n.get("official") or n.get("in_title", True):
+            sc += w["titre"]
+        else:
+            sc += w["resume_seul"]; why.append("cité seulement dans le résumé")
+        title = n["title"]
+        text = f"{title} {n.get('summary') or ''}"
+        signals = 0
+        if SEC_RE.search(text):
+            signals += w["securite"]; why.append("sécurité")
+        if EOL_RE.search(title):
+            signals += w["fin_de_vie"]; why.append("fin de vie")
+        if REL_RE.search(title):
+            signals += w["version"]; why.append("version")
+        sc += min(signals, w["signaux_max"])
+        d = parse_date(n.get("date"))
+        if d and NOW - d < timedelta(days=3):
+            sc += w["recent_3j"]
+        elif d and NOW - d < timedelta(days=10):
+            sc += w["recent_10j"]
+        if CLICKBAIT_RE.search(title):
+            sc += w["racoleur"]; why.append("titre racoleur")
+        if TUTORIAL_RE.search(title):
+            sc += w["tutoriel"]; why.append("tutoriel")
+        if len(re.findall(r"\w+", title)) < 4:
+            sc += w["titre_court"]
+        return sc, why
+
+    def score(self, n: dict) -> int:
+        sc, why = self.base(n)
+        others = {source_key(a.get("source")) for a in n.get("also", [])} - {source_key(n.get("source")), ""}
+        if others:
+            sc += min(self.w["couverture_max"], self.w["par_source_en_plus"] * len(others))
+            why.append(f"{len(others) + 1} sources")
+        n["relevance"] = max(0, min(100, sc))
+        n["relevance_why"] = why
+        return n["relevance"]
+
+    def keep(self, n: dict) -> bool:
+        return bool(n.get("official")) or n.get("relevance", 0) >= self.w["seuil"]
+
+
+RELEVANCE = Relevance()
 
 
 def score_news(n: dict) -> int:
-    sc = 0
-    if n.get("official"):
-        sc += 4
-    if n.get("reference"):
-        sc += 3
-    if SIGNAL_RE.search(n["title"]):
-        sc += 2
-    d = parse_date(n.get("date"))
-    if d and NOW - d < timedelta(days=3):
-        sc += 2
-    elif d and NOW - d < timedelta(days=10):
-        sc += 1
-    return sc
+    return n["relevance"] if "relevance" in n else RELEVANCE.base(n)[0]
 
 
 _GENERIC = set("""
@@ -217,6 +492,7 @@ the an and or of to in on at for by with from into over your our its is are be h
 new now just more this that these those you we it will not all out up
 nouvea nouvel nouvelle mise jour update updated releas sortie dispon availa versio securi linux
 patch fix fixes corrig correc faille vulner flaw secu critiq critic alert warnin avis
+apres after avant before deja already encore still selon according
 """.split())
 _NUM_RE = re.compile(r"\b(?:cve-\d{4}-\d+|\d+(?:\.\d+)+|\d{3,})\b", re.I)
 
@@ -227,53 +503,84 @@ def _story(n: dict, ignore: set[str]) -> dict:
     nums = {x.lower() for x in _NUM_RE.findall(txt) if not re.fullmatch(r"(19|20)\d\d", x)}
     words = {w[:6] for w in re.findall(r"[a-z][a-z0-9+]{2,}", txt)}
     words -= ignore
-    return {"nums": nums, "all": words, "key": words - _GENERIC, "date": parse_date(n.get("date"))}
+    grams = {txt[i:i + 4] for i in range(len(txt) - 3)}
+    return {"nums": nums, "all": words, "key": words - _GENERIC, "grams": grams, "lang": n.get("lang"),
+            "date": parse_date(n.get("date")), "source": source_key(n.get("source"))}
 
 
-def same_story(a: dict, b: dict) -> bool:
+def _idf(fps: list[dict]) -> dict[str, float]:
+    df: dict[str, int] = {}
+    for f in fps:
+        for w in f["key"]:
+            df[w] = df.get(w, 0) + 1
+    n = len(fps) or 1
+    return {w: math.log(1 + n / c) for w, c in df.items()}
+
+
+def story_similarity(a: dict, b: dict, idf: dict[str, float] | None = None) -> float:
     gap = abs(a["date"] - b["date"]) if a["date"] and b["date"] else timedelta(days=3)
+    if gap > timedelta(days=21):
+        return 0.0
+    same_source = bool(a["source"]) and a["source"] == b["source"]
+    if same_source and a["lang"] == b["lang"]:
+        return 0.0
     cves_a = {x for x in a["nums"] if x.startswith("cve")}
     cves_b = {x for x in b["nums"] if x.startswith("cve")}
     if cves_a and cves_b:
-        return bool(cves_a & cves_b)
-    if a["nums"] & b["nums"]:
-        return gap <= timedelta(days=7)
-    if a["nums"] and b["nums"]:
-        return False
-    common = len(a["key"] & b["key"])
-    union = a["all"] | b["all"]
-    jaccard = len(a["all"] & b["all"]) / len(union) if union else 0
-    return (common >= 3 and gap <= timedelta(days=21)) or (common >= 2 and gap <= timedelta(days=14)) or (jaccard >= 0.4 and gap <= timedelta(days=7)) \
-        or (common == 1 and gap <= timedelta(days=2) and len(next(iter(a["key"] & b["key"]))) >= 4)
+        return 1.0 if cves_a & cves_b else 0.0
+    vers_a, vers_b = a["nums"] - cves_a, b["nums"] - cves_b
+    if vers_a & vers_b and gap <= timedelta(days=7):
+        return 0.9
+    if vers_a and vers_b:
+        return 0.0
+    idf = idf or {}
+    common, union = a["key"] & b["key"], a["key"] | b["key"]
+    weight = sum(idf.get(w, 1.0) for w in common)
+    total = sum(idf.get(w, 1.0) for w in union) or 1.0
+    words = weight / total
+    grams_union = a["grams"] | b["grams"]
+    chars = len(a["grams"] & b["grams"]) / len(grams_union) if grams_union else 0.0
+    sim = max(words, chars)
+    if len(common) >= 3 and gap <= timedelta(days=14):
+        sim = max(sim, 0.6)
+    if same_source and len(common) >= 2 and gap <= timedelta(days=2):
+        sim = max(sim, 0.6)
+    if gap > timedelta(days=7):
+        sim *= 0.7
+    return sim
+
+
+SAME_STORY_THRESHOLD = 0.45
+
+
+def same_story(a: dict, b: dict, idf: dict[str, float] | None = None) -> bool:
+    return story_similarity(a, b, idf) >= SAME_STORY_THRESHOLD
 
 
 def group_stories(items: list[dict], ignore_terms: list[str]) -> list[dict]:
     ignore = {w[:6] for t in ignore_terms for w in norm(t).split()}
     ranked = sorted(items, key=lambda x: (score_news(x), x["date"] or ""), reverse=True)
     fps = [_story(n, ignore) for n in ranked]
-    parent = list(range(len(ranked)))
-
-    def root(i: int) -> int:
-        while parent[i] != i:
-            parent[i] = parent[parent[i]]
-            i = parent[i]
-        return i
-
-    for i in range(len(ranked)):
-        for j in range(i):
-            if ranked[i].get("official") and ranked[j].get("official"):
-                continue
-            if same_story(fps[i], fps[j]):
-                a, b = root(i), root(j)
-                parent[max(a, b)] = min(a, b)
-    heads: dict[int, dict] = {}
+    idf = _idf(fps)
+    clusters: list[tuple[int, dict]] = []
     for i, n in enumerate(ranked):
-        r = root(i)
-        if r == i:
-            heads[i] = n
+        best, best_sim = None, 0.0
+        for head_idx, head in clusters:
+            if n.get("official") and head.get("official"):
+                continue
+            sim = story_similarity(fps[i], fps[head_idx], idf)
+            if sim > best_sim:
+                best, best_sim = head, sim
+        if best is not None and best_sim >= SAME_STORY_THRESHOLD:
+            also = best.setdefault("also", [])
+            if all(url_key(a["url"]) != url_key(n["url"]) for a in also):
+                also.append({"source": n.get("source"), "url": n["url"]})
+            for extra in n.get("also", []):
+                if all(url_key(a["url"]) != url_key(extra["url"]) for a in also):
+                    also.append(extra)
         else:
-            heads[r].setdefault("also", []).append({"source": n.get("source"), "url": n["url"]})
-    return list(heads.values())
+            clusters.append((i, n))
+    return [head for _, head in clusters]
 
 
 FR_RE = re.compile(r"(\.fr\b|\bfrance\b|\bfrench\b)", re.I)
@@ -432,9 +739,37 @@ def kernel_releases() -> list[dict]:
     return out[:MAX_RELEASES]
 
 
+_XML_CTRL_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
+_XML_ENTITY_RE = re.compile(r"&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)([a-zA-Z][a-zA-Z0-9]*;)?")
+
+
+def _xml_root(data: bytes) -> ET.Element:
+    data = data.lstrip(b"\xef\xbb\xbf \t\r\n")
+    try:
+        return ET.fromstring(data)
+    except ET.ParseError:
+        pass
+    head = data[:200].decode("ascii", "ignore")
+    m = re.search(r"encoding=[\"']([\w.-]+)", head)
+    try:
+        text = data.decode(m.group(1) if m else "utf-8", errors="replace")
+    except LookupError:
+        text = data.decode("utf-8", errors="replace")
+    text = re.sub(r"^\s*<\?xml[^>]*\?>", "", text)
+    start = text.find("<")
+    text = _XML_CTRL_RE.sub("", text[start:] if start > 0 else text)
+
+    def entity(mo: re.Match) -> str:
+        if mo.group(1):
+            ch = html.unescape("&" + mo.group(1))
+            return ch if not ch.startswith("&") else "&amp;" + mo.group(1)
+        return "&amp;"
+    return ET.fromstring(_XML_ENTITY_RE.sub(entity, text))
+
+
 def parse_feed(xml_bytes: bytes, source_label: str | None = None) -> list[dict]:
     items = []
-    root = ET.fromstring(xml_bytes)
+    root = _xml_root(xml_bytes)
     ns_atom = "{http://www.w3.org/2005/Atom}"
     for it in root.iter():
         tag = it.tag.split("}")[-1]
@@ -457,8 +792,12 @@ def parse_feed(xml_bytes: bytes, source_label: str | None = None) -> list[dict]:
                 if l.get("rel", "alternate") == "alternate":
                     link = l.get("href")
                     break
-        date_el = get("pubDate", "published", "updated", "date")
-        desc_el = get("description", "summary", "content")
+        if not link:
+            guid = get("guid", "id")
+            if guid is not None and (guid.text or "").strip().startswith("http"):
+                link = guid.text.strip()
+        date_el = get("pubDate", "published", "updated", "date", "issued", "modified")
+        desc_el = get("description", "summary", "content", "encoded")
         src_el = get("source")
         source = (src_el.text.strip() if src_el is not None and src_el.text else None) or source_label
         if title and source and tag == "item" and title.endswith(f" - {source}"):
@@ -475,24 +814,30 @@ def parse_feed(xml_bytes: bytes, source_label: str | None = None) -> list[dict]:
     return items
 
 
-def official_feed(url: str) -> list[dict]:
+def official_feed(url: str) -> list[dict] | None:
+    host = urllib.parse.urlparse(url).netloc.removeprefix("www.")
     try:
-        host = urllib.parse.urlparse(url).netloc.removeprefix("www.")
-        return [dict(i, official=True) for i in parse_feed(fetch(url), host)]
+        items = [dict(i, official=True, url=clean_url(i["url"])) for i in parse_feed(fetch(url), host)]
     except Exception as e:
         log(f"  ! flux {url}: {e}")
-        return []
+        HEALTH.record("flux officiel", url, False, error=str(e))
+        return None
+    HEALTH.record("flux officiel", url, True, len(items))
+    return items
 
 
-def google_news(query: str, lang: str, negative: str = "") -> list[dict]:
+def google_news(query: str, lang: str, negative: str = "") -> list[dict] | None:
     params = {"fr": "hl=fr&gl=FR&ceid=FR:fr", "en": "hl=en-US&gl=US&ceid=US:en"}[lang]
     q = " ".join(x for x in (query, negative, "when:30d") if x)
     url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q)}&{params}"
     try:
-        return [dict(i, lang=lang) for i in parse_feed(fetch(url))]
+        items = [dict(i, lang=lang, url=clean_url(i["url"])) for i in parse_feed(fetch(url))]
     except Exception as e:
         log(f"  ! news {lang} '{query}': {e}")
-        return []
+        HEALTH.record("Google Actualités", lang, False, error=str(e))
+        return None
+    HEALTH.record("Google Actualités", lang, True, len(items))
+    return items
 
 
 def eol_cycles(product: str) -> list[dict]:
@@ -615,7 +960,7 @@ def nvd_cves(keyword: str, patterns: list[str] | None = None, installed: str = "
     data = None
     for attempt in range(3):
         try:
-            data = json.loads(fetch(url, headers))
+            data = json.loads(fetch(url, headers, retries=0))
             break
         except Exception as e:
             log(f"  ! nvd '{keyword}' (essai {attempt + 1}): {e}")
@@ -758,14 +1103,13 @@ def fetch_kev() -> list[dict]:
     return out
 
 
-def kev_for(kev: list[dict], terms: list[str]) -> list[dict]:
+def kev_for(kev: list[dict], matcher: TermMatcher) -> list[dict]:
     limit = (NOW - timedelta(days=KEV_WINDOW_DAYS)).strftime("%Y-%m-%d")
     out = []
     for k in kev:
         if (k["added"] or "") < limit:
             break
-        text = norm(f"{k['vendor']} {k['product']} {k['name']} {k['summary']}")
-        if any(t in text for t in terms):
+        if matcher.search(f"{k['vendor']} {k['product']} {k['name']} {k['summary']}"):
             out.append(k)
     return out
 
@@ -793,8 +1137,7 @@ def enrich_exploitation(results: list[dict], kev: list[dict], sources: dict, thr
     kev_ids = {k["id"] for k in kev}
     for r in results:
         cfg = sources.get(tech_key(r["name"]), {})
-        terms = [" " + norm(t).strip() for t in cfg.get("match", [r["name"]])]
-        r["kev"] = kev_for(kev, terms)[:5]
+        r["kev"] = kev_for(kev, TermMatcher(cfg.get("match", [r["name"]])))[:5]
         for c in r["cves"]:
             if c["id"] in kev_ids:
                 c["exploited"] = True
@@ -861,38 +1204,53 @@ def collect(tech: dict, cfg: dict) -> dict:
 
     query = cfg.get("query") or f'"{name}"'
     news: list[dict] = []
+    failed: set[str] = set()
     for f in cfg.get("feeds", []):
-        news += official_feed(f)
+        got = official_feed(f)
+        if got is None:
+            failed.add("official")
+        news += got or []
     negative = " ".join(f"-{w}" for w in NEWS_FILTER_CFG.get("mots_exclus_recherche", []))
-    news += google_news(query, "fr", negative)
-    news += google_news(query, "en", negative)
-    terms = [" " + norm(t).strip() for t in cfg.get("match", [name])]
+    for lang in ("fr", "en"):
+        got = google_news(query, lang, negative)
+        if got is None:
+            failed.add("news")
+        news += got or []
+    matcher = TermMatcher(cfg.get("match", [name]))
     extra = re.compile("|".join(cfg["exclure"]), re.I) if cfg.get("exclure") else None
-    news = [n for n in news if NEWS_FILTER.ok(n, terms) and not (extra and extra.search(n["title"]))]
+    context = context_re(cfg.get("contexte"))
+    news = [n for n in news if NEWS_FILTER.ok(n, matcher, context, extra)]
     for n in REFERENCE_ITEMS:
-        text = norm(n["title"] + " " + n.get("summary", ""))
-        if any(t in text for t in terms) and not NEWS_FILTER.title_re.search(n["title"]) \
-                and not (extra and extra.search(n["title"])):
-            news.append(dict(n))
+        n = dict(n)
+        if NEWS_FILTER.ok(n, matcher, context, extra):
+            news.append(n)
 
     cutoff = NOW - timedelta(days=NEWS_WINDOW_DAYS)
     seen_urls, seen_titles, kept = set(), set(), []
-    for n in sorted(news, key=lambda x: x["date"] or "", reverse=True):
+    for n in sorted(news, key=lambda x: (bool(x.get("official")), bool(x.get("reference")), x["date"] or ""),
+                    reverse=True):
         d = parse_date(n["date"])
         if d and d < cutoff:
             continue
-        key_t = re.sub(r"\W+", "", n["title"].lower())[:80]
-        if n["url"] in seen_urls or key_t in seen_titles:
+        if d and d > NOW + timedelta(days=1):
+            n["date"] = iso(NOW)
+        key_u, key_t = url_key(n["url"]), title_key(n["title"])
+        if key_u in seen_urls or key_t in seen_titles:
             continue
-        seen_urls.add(n["url"]); seen_titles.add(key_t)
+        seen_urls.add(key_u); seen_titles.add(key_t)
+        RELEVANCE.score(n)
         kept.append(n)
     kept = group_stories(kept, cfg.get("match", []) + [name])
-    kept.sort(key=lambda x: (score_news(x), x["date"] or ""), reverse=True)
+    for n in kept:
+        RELEVANCE.score(n)
+    relevant = [n for n in kept if RELEVANCE.keep(n)]
+    NEWS_FILTER.drop_many("pertinence insuffisante", len(kept) - len(relevant))
+    relevant.sort(key=lambda x: (x["relevance"], x["date"] or ""), reverse=True)
     per_source: dict[str, int] = {}
     per_day: set[tuple] = set()
     final = []
-    for n in kept:
-        src = norm(n.get("source") or "").strip()
+    for n in relevant:
+        src = source_key(n.get("source"))
         day = (src, (n.get("date") or "")[:10])
         if not n.get("official") and (per_source.get(src, 0) >= 2 or day in per_day):
             continue
@@ -901,6 +1259,8 @@ def collect(tech: dict, cfg: dict) -> dict:
         final.append(n)
         if len(final) >= MAX_NEWS:
             break
+    for n in final:
+        n.pop("in_title", None)
     final.sort(key=lambda x: x["date"] or "", reverse=True)
 
     seen_rel, uniq = set(), []
@@ -989,15 +1349,13 @@ def collect(tech: dict, cfg: dict) -> dict:
         "repo_meta": repo_meta,
         "releases": releases,
         "news": final,
-        "news_count": len(kept),
+        "news_count": len(relevant),
+        "news_failed": sorted(failed),
         "links": links,
     }
 
 
 def dedupe_across(results: list[dict], sources: dict) -> None:
-    def title_key(t: str) -> str:
-        return re.sub(r"\W+", "", re.sub(r"\s+[-–|]\s+[^-–|]{2,40}$", "", t).lower())[:80]
-
     def where(r: dict, title: str) -> int:
         cfg = sources.get(tech_key(r["name"]), {})
         t = norm(title)
@@ -1006,15 +1364,36 @@ def dedupe_across(results: list[dict], sources: dict) -> None:
     owners: dict[str, list[dict]] = {}
     for r in results:
         for n in r["news"]:
-            for k in {n["url"], title_key(n["title"])} | {a["url"] for a in n.get("also", [])}:
+            for k in {url_key(n["url"]), title_key(n["title"])} | {url_key(a["url"]) for a in n.get("also", [])}:
                 owners.setdefault(k, [])
                 if r not in owners[k]:
                     owners[k].append(r)
     removed = 0
+    stories = [(r, n, _story(n, set())) for r in results for n in r["news"] if not n.get("official")]
+    idf = _idf([f for _, _, f in stories])
+    dropped_ids: set[int] = set()
+    for i, (ra, na, fa) in enumerate(stories):
+        if id(na) in dropped_ids:
+            continue
+        for rb, nb, fb in stories[i + 1:]:
+            if rb is ra or id(nb) in dropped_ids:
+                continue
+            if (where(rb, na["title"]) >= 0 or where(ra, nb["title"]) >= 0) and story_similarity(fa, fb, idf) >= 0.7:
+                loser = nb if (where(ra, na["title"]), na.get("relevance", 0)) >= \
+                    (where(rb, nb["title"]), nb.get("relevance", 0)) else na
+                winner = na if loser is nb else nb
+                winner.setdefault("also", []).append({"source": loser.get("source"), "url": loser["url"]})
+                dropped_ids.add(id(loser))
+                if loser is na:
+                    break
+    for r in results:
+        before = len(r["news"])
+        r["news"] = [n for n in r["news"] if id(n) not in dropped_ids]
+        removed += before - len(r["news"])
     for r in results:
         keep = []
         for n in r["news"]:
-            keys = {n["url"], title_key(n["title"])} | {a["url"] for a in n.get("also", [])}
+            keys = {url_key(n["url"]), title_key(n["title"])} | {url_key(a["url"]) for a in n.get("also", [])}
             rivals = list({id(o): o for k in keys for o in owners.get(k, [])}.values())
             if len(rivals) > 1:
                 best = max(rivals, key=lambda o: (where(o, n["title"]), -len(o["news"]), -results.index(o)))
@@ -1045,15 +1424,61 @@ def dedupe_across(results: list[dict], sources: dict) -> None:
     log(f"Doublons entre technologies écartés : {removed}")
 
 
+def threat_news(items: list[dict], limit: int = 15) -> list[dict]:
+    cyber = [dict(i, in_title=True) for i in items if i.get("ref_kind") == "cyber"]
+    for n in cyber:
+        RELEVANCE.score(n)
+    grouped = group_stories(cyber, [])
+    for n in grouped:
+        n.pop("in_title", None)
+    return sorted(grouped, key=lambda x: x["date"] or "", reverse=True)[:limit]
+
+
+def reuse_previous_news(results: list[dict], previous: dict) -> None:
+    prev = {r["name"]: r.get("news", []) for r in previous.get("results", [])}
+    cutoff = NOW - timedelta(days=NEWS_WINDOW_DAYS)
+    for r in results:
+        failed = set(r.pop("news_failed", []))
+        if not failed:
+            continue
+        have = {url_key(n["url"]) for n in r["news"]} | {title_key(n["title"]) for n in r["news"]}
+        back = []
+        for n in prev.get(r["name"], []):
+            kind = "official" if n.get("official") else "reference" if n.get("reference") else "news"
+            d = parse_date(n.get("date"))
+            if kind not in failed or (d and d < cutoff) or url_key(n["url"]) in have or title_key(n["title"]) in have:
+                continue
+            back.append(dict(n, new=False))
+        if not back:
+            continue
+        merged = sorted(r["news"] + back, key=lambda x: (bool(x.get("official")), x.get("relevance", 0),
+                                                          x["date"] or ""), reverse=True)[:MAX_NEWS]
+        r["news"] = sorted(merged, key=lambda x: x["date"] or "", reverse=True)
+        reused = sum(1 for n in r["news"] if n in back)
+        if reused:
+            r["news_stale"] = True
+            log(f"  {r['name']} : source(s) injoignable(s), {reused} article(s) repris du passage précédent")
+
+
 def mark_new(results: list[dict], history: dict) -> dict:
     today = NOW.strftime("%Y-%m-%d")
     first_run = not history
+    for k in [k for k in history if k.startswith(("http://", "https://"))]:
+        d = history.pop(k)
+        nk = url_key(k)
+        history[nk] = min(d, history.get(nk, d))
     for r in results:
-        for item in r["news"] + r["releases"]:
+        for is_news, item in [(True, n) for n in r["news"]] + [(False, x) for x in r["releases"]]:
             url = item.get("url")
             if not url:
                 continue
-            first = history.setdefault(url, today)
+            keys = {url_key(url)} | {url_key(a["url"]) for a in item.get("also", []) if a.get("url")}
+            if is_news:
+                keys.add("t:" + title_key(item["title"]))
+            known = [history[k] for k in keys if k in history]
+            first = min(known) if known else today
+            for k in keys:
+                history.setdefault(k, first)
             item["new"] = (first == today) and not first_run
             if first_run:
                 d = parse_date(item.get("date"))
@@ -1070,26 +1495,29 @@ def render(payload: dict) -> str:
 
 
 def main() -> int:
-    global NEWS_FILTER, NEWS_FILTER_CFG
+    global NEWS_FILTER, NEWS_FILTER_CFG, RELEVANCE
     techs = read_technologies()
     sources, NEWS_FILTER_CFG = load_sources()
     NEWS_FILTER = NewsFilter(NEWS_FILTER_CFG)
     raw_sources = json.loads(SOURCES_PATH.read_text(encoding="utf-8"))
-    REFERENCE_ITEMS.extend(fetch_references(raw_sources.get("_references", [])))
-    threats = fetch_ransomware(raw_sources.get("_ransomware", {}))
-    threats["news"] = sorted([i for i in REFERENCE_ITEMS if i.get("ref_kind") == "cyber"],
-                             key=lambda x: x["date"] or "", reverse=True)[:15]
-    log(f"{len(techs)} technologies à suivre")
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        results = list(pool.map(lambda t: collect(t, sources.get(tech_key(t["name"]), {})), techs))
-
+    RELEVANCE = Relevance(raw_sources.get("_pertinence", {}))
     previous = {}
     if DATA_PATH.exists():
         try:
             previous = json.loads(DATA_PATH.read_text(encoding="utf-8"))
         except json.JSONDecodeError:
             previous = {}
-    log(f"Filtre actualités : {NEWS_FILTER.dropped} articles écartés")
+    refs, ref_cache = fetch_references(raw_sources.get("_references", []),
+                                       (previous.get("cache") or {}).get("references"))
+    REFERENCE_ITEMS.extend(refs)
+    threats = fetch_ransomware(raw_sources.get("_ransomware", {}))
+    threats["news"] = threat_news(REFERENCE_ITEMS)
+    log(f"{len(techs)} technologies à suivre")
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        results = list(pool.map(lambda t: collect(t, sources.get(tech_key(t["name"]), {})), techs))
+    reuse_previous_news(results, previous)
+    detail = ", ".join(f"{k} {v}" for k, v in sorted(NEWS_FILTER.reasons.items(), key=lambda kv: -kv[1]))
+    log(f"Filtre actualités : {NEWS_FILTER.dropped} articles écartés" + (f" ({detail})" if detail else ""))
     history = mark_new(results, previous.get("history", {}))
     collect_cves(results, sources, previous)
     enrich_exploitation(results, fetch_kev(), sources, threats)
@@ -1100,8 +1528,14 @@ def main() -> int:
         log("Aucune donnée collectée (réseau ?) : on conserve la version précédente.")
         return 1
 
+    health = HEALTH.summary()
+    for e in health["sources"]:
+        if e["errors"]:
+            log(f"  source en échec : {e['kind']} {e['name']} ({e['errors']} erreur(s), {e['last_error']})")
+    log(f"Santé des sources : {health['checked']} suivies, {health['failing']} en échec, {health['degraded']} instables")
     payload = {
         "generated_at": iso(NOW),
+        "health": {k: v for k, v in health.items() if k != "sources"},
         "threats": threats,
         "results": results,
         "stats": {
@@ -1122,7 +1556,8 @@ def main() -> int:
         },
     }
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
-    for path, text in ((DATA_PATH, json.dumps({**payload, "history": history}, ensure_ascii=False, indent=1)),
+    stored = {**payload, "health": health, "history": history, "cache": {"references": ref_cache}}
+    for path, text in ((DATA_PATH, json.dumps(stored, ensure_ascii=False, indent=1)),
                        (OUT_PATH, render(payload)),
                        (VERSION_PATH, json.dumps({"generated_at": payload["generated_at"]}))):
         tmp = path.with_name(path.name + ".tmp")
