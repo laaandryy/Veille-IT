@@ -1,7 +1,18 @@
 {
- "generated_at": "2027-01-02T14:37:09Z",
+ "generated_at": "2027-01-02T15:07:11Z",
  "threats": {
   "posts": [
+   {
+    "title": "Movement Mortgage",
+    "group": "thegentlemen",
+    "date": "2027-01-02T10:42:44Z",
+    "country": "US",
+    "sector": "Financial Services",
+    "domain": "movement.com",
+    "url": "https://www.ransomware.live/id/TW92ZW1lbnQgTW9ydGdhZ2VAdGhlZ2VudGxlbWVu",
+    "france": false,
+    "source": "ransomware.live"
+   },
    {
     "title": "ne***al",
     "group": "Redpipe",
@@ -316,16 +327,6 @@
     "url": "https://www.ransomware.live/id/VCoqQFBhcmFkb3g=",
     "france": false,
     "source": "ransomware.live"
-   },
-   {
-    "title": "4633517D196712BB",
-    "group": "redpipe",
-    "date": "2027-01-01T15:29:32Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/case/aac6ffb7-5531-10cd-a234-03c6bfd0bed8",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
   "week_total": 154,
@@ -345,10 +346,6 @@
     "count": 14
    },
    {
-    "name": "red john",
-    "count": 6
-   },
-   {
     "name": "booba project",
     "count": 6
    },
@@ -362,6 +359,10 @@
    },
    {
     "name": "wasp",
+    "count": 5
+   },
+   {
+    "name": "lockbit5",
     "count": 5
    }
   ],
@@ -773,6 +774,12 @@
      "source": "Instant Gaming News",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -875,7 +882,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24541,
+    "stars": 24543,
     "pushed": "2027-01-02T14:21:08Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -957,12 +964,6 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaTIyRlR2clV0VDROMHJ0WWVxemlHdk1nV0paMl83NjZBQUxiSVhLNGZLby1iOHBnNVd6M1hrMzRENXI2WEFCS0VEQXp0Q19rdUplVnhIZ2JSS3NUdFBQQVVxTExWVEc5QjNGNldJbkdSNW9GVWVfUGJLNlZwcjNKV1piVzI2c21BcWc?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -1214,7 +1215,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192220,
+    "stars": 192222,
     "pushed": "2027-01-02T06:26:38Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1253,6 +1254,24 @@
      "new": false
     },
     {
+     "title": "Connecter SearXNG en JSON à Open WebUI, Ollama, n8n et MCP",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTklHb2liUmhjZTZIbHpkRmZvQTZyZW8xaUN1aVpBckNZY0hldVhwd3ViTjJsc3c0MHNGbVFCNXBfM3pZZjVwUE5sVm1RWXBMZ1pCMVRlbWFmb3VJR3Z5c2YtSTd1TDl0dnF4bnJ3NmdscDlyS3VPdDZTRTJWeWlFZ0hLQUl4QQ?oc=5",
+     "date": "2026-12-28T21:03:44Z",
+     "source": "linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "The Complete Developer's Guide to Running LLMs Locally: From Ollama to Production",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aUHlBQzdPNTdFVzRHeFctUUhFX1Z1S3RJcTNfb1UxRlJ1dnh3ZjZSUEl4dHpjQlotR1dRckFnVGJ0VWx3RjBpT1laWXl0cTQ5eDJ4cXRpZlJEWVUxbDlzMkhR?oc=5",
+     "date": "2026-12-27T21:51:29Z",
+     "source": "SitePoint",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "Importer des recettes sur Mealie depuis URL, photo ou Ollama",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWg5VkxfRlE1M2FvSVhYUXYtLXFMUm95N25JQTN2ZkprbEQ0TDFBNGpVOGxvY0VRamFSOHRZUzNtQ2Yyak1YZFp6TXpBcXVSODNycnVtVlVza1JMQ2lzbkhKQVZhVVVDMlVlMFB6OF9XSlpEWTMtNk1KR1d2UDFnVQ?oc=5",
      "date": "2026-12-25T20:47:02Z",
@@ -1284,18 +1303,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "LLM local sur MacBook Pro : installer Ollama pas à pas",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5",
-     "date": "2026-12-07T08:00:00Z",
-     "source": "NeoTeo",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1306,7 +1316,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1487,42 +1497,12 @@
    ],
    "news": [
     {
-     "title": "Installer NetBox en Docker Compose avec PostgreSQL et Valkey",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVDRjNl9rN29ybnJUdzFWS1pzZ1RtSkl5RTM5bll2VEpTOEM0ZnpuTV85dnRLM2pnbmZ5UzNCeElFdDYyUnMybE5pNFNHN0lENDlLc29HaWtXUXpwd0I3QXRIWnJ3RzVNajVVeF9vUzlaa2tGSEl1RGFDOVBFYmJOZm54eXNQVnM?oc=5",
-     "date": "2027-01-02T09:25:00Z",
-     "source": "Linformatique.org",
+     "title": "Docker seemed intimidating until I used this visual dashboard to manage my self-hosted apps",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYllVYWRLeHdHTUhJYTY2ZVAzRV9sdkpKSG4xd2xURWowc3N0VnRKY0o0WjhtS0I4Ung3YWV0T1N1azc2bjJQUGI5ZUp4Q3MzR2pQck9tZ3EwMmhzeVppZ1E0NXRHQzhQbVBveENhSU05SHk3Mm9GUlFtajZrNzNFTk1CVmlxWDhQU2E4ZGo1MS0tVmpOc3ZyUVZubXRNOEFLM0RLbzYzLTBJbXRrNW0tWHFSVnFhazhFVnc?oc=5",
+     "date": "2027-01-02T15:00:21Z",
+     "source": "How-To Geek",
      "summary": "",
-     "lang": "fr",
-     "also": [
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkhCbnUwbzJVU0tndFZ2YXExT2s5VDVNTGtKd0lLanJueWVGTmVpNjdsZTRydXZZWWs0OHdnaGVwLU9XcElYXzdkSmJwTG0zU3lNLXdyUFdjc1RkWUlNRVh3aVd4UG1MeXQyNDBIN2s3RHZFR1RsdEVFMTFkdG9NeVp1X1UxUQ?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMVZEUUhsS1pnNG51MGpRS3dSV0RFdkNIdGZTWlo3NGhEc0pseVVpdmVCWE5UZm5NRGhnWnNUMjV2djFmSFRPOFN3N0d0MFZKZXN2TEd6dk5ITGtVa1BnbXBrczVidzI5QXJKVTZsQlNiUXdMYjYzajhfYjZZTnRNYkxmLW8zYy1fWFFVN3hB?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdjF5Z1Y3b3BxOENmaDJMcnd2UHp4QXlHd2ZmYkJnN09udm9VQ3pDMDh1a0xnR0MyQ0M2X3E3TTNZWHctY0RBNzJmS21LWG1XR1JJTWd2QzNtaUtHTmJJYTFlTzd6OVB0bDB0MXJ4ckFYdjZQQXdlaTBscHlka3NOdkVZVERObUk?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTVBWM1g3cjNsQmhaakxoemJkYmduSFJjSE5MeGZaME1XcnNqMEtyR0JZZjYzeThhRi1QeVRPVnlyVmpHdXJMTlFSdUZ0Z09OaFlZUWUydnZJM01HM0FZN3RtekNSdDEyS044RzEyNFltdFFyaHlQTHF5R1pDcUZPQlBfQzlPWkFNUU1V?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOXJsdzVNWURfaE5XRTVMVk1hUU42aGJZTEh2LWVwVHFUWXQzcDFrQ2xnM1gteUN0bVBidUc3eGQ4MExSd2pYNlN2WUg1SnFDMF9lS0lBTWljdTBpNVZXRndKUjJqSnY2VU5aNnpueDI3a3cxUFp1bUhKckYtUHBuaU9vMDBzZ3FUbDlCRg?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdTR0Y2lXdEVQZTNTUEFKSmlxeFJkWUQxOFJDNlV3MEhsMXFmS09menotbFlSSi04T2RsaW05RG1PRExsWERXdUkybDBqZTVrcFBUb0t6X2ZES3pHOE1ZcXQxY3FMOHlfc0luNkZzZ0o3c0RWNDdqRF9JM2M5ajltLVI2OVpPVjBZTzRMLQ?oc=5"
-      },
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2IwaXRkWVNiQTFreHRfVWt2bEpvd2RMb2JQaWZ3OFBsWXlIbnhRRkdFb1M5cy1YQWF6T09CUXVYbVA2Y3ROTGw3SjhKXzRxNWh0SUNzaUFZOE9sZUxCTk1yb2Z3TG02M2FoSGhQTTd0UVhTNVprdklJSnVEYUNBR1ZQbVVrOEU?oc=5"
-      }
-     ],
+     "lang": "en",
      "new": true
     },
     {
@@ -1569,7 +1549,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2098,16 +2078,6 @@
      "new": false
     },
     {
-     "title": "Une seule appli pour virer toutes vos applis sous Ubuntu / ZorinOS",
-     "url": "https://korben.info/desinstalleur-linux-ubuntu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-     "date": "2026-12-23T14:53:42Z",
-     "source": "Korben",
-     "summary": "Florian, un lecteur, a développé un désinstalleur en français pour Ubuntu qui réunit APT, Snap, Flatpak, AppImage et Pipx. Attention à ce que chaque mode efface.",
-     "reference": true,
-     "ref_kind": "it",
-     "new": false
-    },
-    {
      "title": "Ubuntu for robotics demo part 2: how to manage robot fleets and updates on Ubuntu",
      "url": "https://ubuntu.com//blog/ubuntu-for-robotics-demo-part-2-how-to-manage-robot-fleets-and-updates-on-ubuntu",
      "date": "2026-12-17T07:57:26Z",
@@ -2140,6 +2110,15 @@
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZE9DbTNpMk80dDh3QnZ0ekxXLUROTGxNMmFqNUFNYkg2MkhuWlFaSVd1YXdxY2NZQk1TMnJUb1dxa0IzRlhvVGpFZWpQQzZwSTZURm5GWDRXZjlaaWNVbngySkRodmtOOGVSVFJIOXZRZkZBTGdMWlR4eUl1aFBpeDZVbw?oc=5"
       }
      ],
+     "new": false
+    },
+    {
+     "title": "Introducing Ubuntu images optimized for Google Cloud Accelerator-optimized machine family, powered by NVIDIA GPUs",
+     "url": "https://ubuntu.com//blog/introducing-ubuntu-images-optimized-for-google-cloud-accelerator-optimized-machine-family-powered-by-nvidia-gpus",
+     "date": "2026-12-16T16:45:26Z",
+     "source": "ubuntu.com",
+     "summary": "New optimized Ubuntu images for next-generation Google Cloud GPU infrastructure. The combination of Ubuntu Accelerator-optimized OS and Google Cloud Accelerator-optimized VMs delivers breakthrough computing power and…",
+     "official": true,
      "new": false
     },
     {
@@ -2442,15 +2421,6 @@
      "new": false
     },
     {
-     "title": "Kali Linux 2021.1 released with initial support for ARM Macs, several new tools",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa285WGp2eGNZRzFQNk1SUnR1T1hRc3NqbTcxcHhkb0NuMEpNbktaUUkwbU5qekNsV3E0ZU1ndUdEMVdkb1YzYWNSMmJnR2tpMjh5anlBYjdDN1hRc19tYWVWTllhLXlkVjFfbFFhZ0xiUFF6SF91R0pWUzBReGVjWlN5SnJKVG1HaW1NR3hxUmNMNThZaEpCT0R3cnpnR0xkNjJBV0tCdmVNREtueFRBb3QxTzdQMG1iMFpwZXZBb2o3WF9TMHR4VDdyaDkyNk4y?oc=5",
-     "date": "2026-12-20T09:27:56Z",
-     "source": "HT Tech",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
      "date": "2026-12-06T08:00:00Z",
@@ -2460,7 +2430,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -2651,7 +2621,7 @@
     {
      "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVNfaGV4Rk81ZEJ1QmVkdGY1cE1JdDBUQXVCdVNSSElNZDhjdFFkQi1mZ29LZUkzQ25aQlN5dHhhc1JhcVppeVRSZEgzV0VYdHR0a1gwT2NpNmpxcEpnSzVDUU00eVJrZ25MSDZLVU1pcXdHT3dqSE05VGdMLVpaQllaZHE2bjFURjF5c2JHdFluSGRHd09WaENCLUpnNjJya0d5U0prX1J5QQ?oc=5",
-     "date": "2026-12-18T08:00:00Z",
+     "date": "2026-12-18T18:47:45Z",
      "source": "Le Mag IT",
      "summary": "",
      "lang": "fr",
@@ -3111,6 +3081,10 @@
       {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaktCTG9GMnUtZXJ0dHIxMU5BMDFRbFhScWM4YTVWRWtMYk1fRk9oUmtDOHgxZ3BOQzdNR0gxalhraU9jbzdIbHJSRVNOQUc3NnBpYXBhejcwTUdFbTJjOE4ydElRR09pTjAxbmd0VWRUNEQwdTc5SWRITVJqUzVzcU5nMjBFcVlLYWowajBoR00xYWoyRTBBUmZneDFEOEE?oc=5"
+      },
+      {
+       "source": "Korben",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0dDhjWGN6RlRxbDhibzlrM1JUTTA3dTVCb0l2cnlUbU05eVZSSEZ2bTN1S0NpczJyMDFORzJWUjRzVVBORFNVRjBFU21YM0o3Z0hTZ21QdXBORmpLVmJla0sxdkZzNkRQV2NHbG1RT0ZwQVB1SFNGNA?oc=5"
       }
      ],
      "new": false
@@ -3141,7 +3115,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42288,
+    "stars": 42293,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3734,12 +3708,18 @@
      "new": false
     },
     {
-     "title": "Les jeux les plus populaires et les plus rentables sur Steam en 2026",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNExfeXgxcTFiQ3dkRkh0M3dpVE1HN2IxT0FMNHJkNlE2OWtsTHgyTmotcGdPOUZqeFczMEp6RlhWbVdYXzBaSEtnRWNrb2RFRTM1Z3hxMXNrQjBWS3J0REhRUWdoMzFwZElicDI5Z0dtZnRfWmpuY2pJQUk0N3hwbFJPUQ?oc=5",
-     "date": "2026-12-30T17:03:05Z",
-     "source": "mobidevices.com",
+     "title": "Steam : près de 400 jeux en 2 jours, 65 % déclarent l'IA",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IRHlLaXAtNjRkM3BiRlFYdGVISHZFa2ROM2dUaldMUXNqbjRNWlhGRHp3RnNBZFE0UGhnYWFOVk9oUlVzWnNMcGdFblU4UVpqeUt3Qk9kT19yUXo3?oc=5",
+     "date": "2026-12-31T09:06:21Z",
+     "source": "pro-gamer.fr",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "mobidevices.com",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNExfeXgxcTFiQ3dkRkh0M3dpVE1HN2IxT0FMNHJkNlE2OWtsTHgyTmotcGdPOUZqeFczMEp6RlhWbVdYXzBaSEtnRWNrb2RFRTM1Z3hxMXNrQjBWS3J0REhRUWdoMzFwZElicDI5Z0dtZnRfWmpuY2pJQUk0N3hwbFJPUQ?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -3897,7 +3877,7 @@
   "exploited": 2,
   "cves_critical": 22,
   "news": 88,
-  "new": 4,
+  "new": 5,
   "releases_week": 2
  },
  "history": {
@@ -5178,6 +5158,7 @@
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aUHlBQzdPNTdFVzRHeFctUUhFX1Z1S3RJcTNfb1UxRlJ1dnh3ZjZSUEl4dHpjQlotR1dRckFnVGJ0VWx3RjBpT1laWXl0cTQ5eDJ4cXRpZlJEWVUxbDlzMkhR?oc=5": "2027-01-02",
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVDRjNl9rN29ybnJUdzFWS1pzZ1RtSkl5RTM5bll2VEpTOEM0ZnpuTV85dnRLM2pnbmZ5UzNCeElFdDYyUnMybE5pNFNHN0lENDlLc29HaWtXUXpwd0I3QXRIWnJ3RzVNajVVeF9vUzlaa2tGSEl1RGFDOVBFYmJOZm54eXNQVnM?oc=5": "2027-01-02",
   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeWt0S1JUQjlaZzRQMDdqNUpuWjZmdGY1cHFGUy1FeUZuWFk3WWdrQnhJeElnOTJmajhyTFNYdnhtYzA1WVEtOGFUOThPakgtNmdRUVZSaE90LWZuRERnZmJMdU02bWd5OEdaQUh1OHNFNldqVHI1dW1VWktJTGgtR3E3cEpCWlNWNlBIZmxsYm52MEJ3bXFVZktyRzlXcUhUcmtRRU43U2J5MW8yM3ptWWVfTEFNTEVPVk50QUZFZ2FVTmFZbzVFMDU1ZmZDZXZIR1VvUjJQSDZKV1Q2NzBnWjkxRQ?oc=5": "2027-01-02",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQmF5RjE0c0I1Ul81cUFrOTVYd0lsU1Z1N2dQSHhUTGhSd3NieWIwRE5keVpKeHNNZS1JX0Q1YnpFZzNuRGcybHVPOHY4T1NLY1Q2Y0NYTGtKWlZkWVIyTjhtcWgtWlVUeklLMy14ODBVNnNsWkZNelhjNGRwZTh0MkpMNks2cnI1azFzaW12T2xQUDNYYWNVRFFvR3Vrak5aeDYtdnpB?oc=5": "2027-01-02"
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQmF5RjE0c0I1Ul81cUFrOTVYd0lsU1Z1N2dQSHhUTGhSd3NieWIwRE5keVpKeHNNZS1JX0Q1YnpFZzNuRGcybHVPOHY4T1NLY1Q2Y0NYTGtKWlZkWVIyTjhtcWgtWlVUeklLMy14ODBVNnNsWkZNelhjNGRwZTh0MkpMNks2cnI1azFzaW12T2xQUDNYYWNVRFFvR3Vrak5aeDYtdnpB?oc=5": "2027-01-02",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYllVYWRLeHdHTUhJYTY2ZVAzRV9sdkpKSG4xd2xURWowc3N0VnRKY0o0WjhtS0I4Ung3YWV0T1N1azc2bjJQUGI5ZUp4Q3MzR2pQck9tZ3EwMmhzeVppZ1E0NXRHQzhQbVBveENhSU05SHk3Mm9GUlFtajZrNzNFTk1CVmlxWDhQU2E4ZGo1MS0tVmpOc3ZyUVZubXRNOEFLM0RLbzYzLTBJbXRrNW0tWHFSVnFhazhFVnc?oc=5": "2027-01-02"
  }
 }
