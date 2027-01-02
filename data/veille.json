@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T10:07:10Z",
+ "generated_at": "2027-01-02T10:37:08Z",
  "threats": {
   "posts": [
    {
@@ -773,6 +773,15 @@
      "new": false
     },
     {
+     "title": "Choisir entre Discord gratuit, Nitro Basic et Nitro complet",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLVp1d0l1dnZDS25EclpvUzFYU25BZUVDQ1dneFFJRUVlRmprcG42ZmRzblFweUhGakZVQ3VLTElfNkFIVGd3czQwRC1xQzFpUE91RWhoM2lfN1BybUpjZDdPV1hZMGxSV0szcEV5OE5fUTJMSU5hQzRPb0tscGx2TnJYSjFIRWc?oc=5",
+     "date": "2026-12-20T09:09:09Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
      "date": "2026-12-14T08:00:00Z",
@@ -821,25 +830,16 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Sondage Discord : comment en faire un sur PC et mobile",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3V0MwLU1xa2R3c09VRE1YLXBud1lMVEw0ZEw2aC1aRGpaTVNGakJQVU9JaHZFejkwelRCLVVZQ3ZyRW1iMHBzOGU2ek9qQkktUERVYmpvTmZZMHc3UWlGLXM0Tk1kN3pXZ2RieVMzODJUQVdtNG9pSFR6clo?oc=5",
-     "date": "2026-12-06T08:00:00Z",
-     "source": "Leptidigital",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -872,8 +872,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24533,
-    "pushed": "2027-01-02T09:21:02Z",
+    "stars": 24534,
+    "pushed": "2027-01-02T10:20:52Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1211,7 +1211,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192199,
+    "stars": 192202,
     "pushed": "2027-01-02T06:26:38Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1277,15 +1277,6 @@
      "new": true
     },
     {
-     "title": "AI tool updates, Dec 25 PM: Ollama v0.40.26",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wOWxxd2J4cG1ncmU0VWVCREtXSFJTTWo5clEtbVp0SmpNTzdHSUtETTFYNVNSWUd1MHlpNDBnaTY2TDc5YjQ0bXoycEV5dlhFb2ppUEQ4T1lYQTVUM016U3JBU3lRZmlqcjMwLTZEOHZfSFh1RFNYbFBMOWc?oc=5",
-     "date": "2026-12-26T12:06:00Z",
-     "source": "OpenTools",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Importer des recettes sur Mealie depuis URL, photo ou Ollama",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWg5VkxfRlE1M2FvSVhYUXYtLXFMUm95N25JQTN2ZkprbEQ0TDFBNGpVOGxvY0VRamFSOHRZUzNtQ2Yyak1YZFp6TXpBcXVSODNycnVtVlVza1JMQ2lzbkhKQVZhVVVDMlVlMFB6OF9XSlpEWTMtNk1KR1d2UDFnVQ?oc=5",
      "date": "2026-12-25T20:47:02Z",
@@ -1293,9 +1284,18 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "MolmoWeb 2 débarque sur Ollama, l'agent de navigation ouvert en quatre tailles",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
+     "date": "2026-12-18T08:00:00Z",
+     "source": "Pasquale Pillitteri",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
@@ -1457,7 +1457,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72587,
+    "stars": 72588,
     "pushed": "2026-12-28T09:45:09Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1837,77 +1837,77 @@
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-161700",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161700",
-     "date": "2026-12-29T16:20:15Z",
+     "id": "CVE-2026-161750",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161750",
+     "date": "2026-12-30T14:21:02Z",
      "severity": null,
      "score": null,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: ptp: vmclock: keep the device state until the last file is closed vmclock_probe() allocates struct vmclock_state with devm_kzalloc_obj() and maps the shared page with devm_memremap(), so…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: io_uring/rsrc: fix accounting for cloned buffers with huge pages Compound pages in registered buffers are accounted per ring, tracked in ctx->hpage_acct and charged when a ring takes its…",
      "new": false,
-     "epss": 0.00274,
-     "percentile": 0.20318
+     "epss": 0.00327,
+     "percentile": 0.27034
     },
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-161701",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161701",
-     "date": "2026-12-29T16:20:15Z",
+     "id": "CVE-2026-161748",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161748",
+     "date": "2026-12-29T16:20:21Z",
      "severity": null,
      "score": null,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: xsk: set network header on skb at generic transmit When constructing an skb in the XSK generic transmit path, neither xsk_build_skb() nor xsk_build_skb_zerocopy() calls…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: bpf, sockmap: Don't let an SK_PASS verdict cover the next message tcp_bpf_send_verdict() keeps the verdict of the sk_msg prog in psock->eval and runs the prog only when eval is __SK_NONE.…",
      "new": false,
-     "epss": 0.00304,
-     "percentile": 0.24247
+     "epss": 0.00283,
+     "percentile": 0.21576
     },
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-161702",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161702",
-     "date": "2026-12-29T16:20:15Z",
+     "id": "CVE-2026-161749",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161749",
+     "date": "2026-12-29T16:20:21Z",
      "severity": null,
      "score": null,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: lib/buildid: Check FMODE_READ before __kernel_read() freader_fetch() hits the WARN_ON_ONCE() in __kernel_read() if a sleepable program reads a file dynptr whose file is not open for reading.…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: tcp: clamp RTT samples in tcp_rtt_estimator() tcp_rtt_estimator() keeps its state in u32 fields, in microseconds. srtt_us holds 8 times the smoothed RTT, so it wraps at an RTT of 536.9 s.…",
      "new": false,
-     "epss": 0.00296,
-     "percentile": 0.23152
+     "epss": 0.00273,
+     "percentile": 0.20107
     },
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-161703",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161703",
-     "date": "2026-12-29T16:20:15Z",
+     "id": "CVE-2026-161740",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161740",
+     "date": "2026-12-29T16:20:20Z",
      "severity": null,
      "score": null,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: gpio: ep93xx: skip IRQ state update before resource request The GPIO sysfs export path calls gpiod_to_irq() from gpio_is_visible() while creating the exported line's sysfs attributes.…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: ALSA: hda/realtek: Fix incorrect fixup definitions in alc269 Fix two incorrect fixup definitions in alc269_fixups[]. The pin configuration table is missing a zero-initialized terminating…",
      "new": false,
-     "epss": 0.00274,
-     "percentile": 0.20317
+     "epss": 0.00283,
+     "percentile": 0.21574
     },
     {
      "status": "cna",
      "affects": null,
-     "id": "CVE-2026-161704",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161704",
-     "date": "2026-12-29T16:20:15Z",
+     "id": "CVE-2026-161741",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161741",
+     "date": "2026-12-29T16:20:20Z",
      "severity": null,
      "score": null,
      "exploited": false,
-     "summary": "In the Linux kernel, the following vulnerability has been resolved: tipc: require a NUL-terminated media name TIPC_NLA_MEDIA_NAME is an NLA_STRING, which may lack a NUL terminator, but tipc_nl_media_get() and __tipc_nl_media_set() pass it to…",
+     "summary": "In the Linux kernel, the following vulnerability has been resolved: s390/sclp_ocf: Fix calculation GDS values length Fix length calculation for HMC-network and CPC names in OCF event data by excluding the GDS subvector header size. This prevents a potential…",
      "new": false,
-     "epss": 0.00304,
-     "percentile": 0.24245
+     "epss": 0.00283,
+     "percentile": 0.21575
     }
    ],
-   "cve_total": 2000,
+   "cve_total": 1593,
    "cves_affecting": 0,
-   "cves_pending": 1850,
+   "cves_pending": 1443,
    "cves_cna": 150,
    "kev": [
     {
@@ -2162,7 +2162,7 @@
      "new": false
     }
    ],
-   "news_count": 22,
+   "news_count": 23,
    "links": [
     {
      "label": "Site officiel",
@@ -2652,18 +2652,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
-     "date": "2026-12-07T08:00:00Z",
-     "source": "SecurityBrief UK",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -3066,7 +3057,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47649,
+    "stars": 47648,
     "pushed": "2027-01-02T04:30:01Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3107,12 +3098,25 @@
       {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaktCTG9GMnUtZXJ0dHIxMU5BMDFRbFhScWM4YTVWRWtMYk1fRk9oUmtDOHgxZ3BOQzdNR0gxalhraU9jbzdIbHJSRVNOQUc3NnBpYXBhejcwTUdFbTJjOE4ydElRR09pTjAxbmd0VWRUNEQwdTc5SWRITVJqUzVzcU5nMjBFcVlLYWowajBoR00xYWoyRTBBUmZneDFEOEE?oc=5"
+      },
+      {
+       "source": "Korben",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0dDhjWGN6RlRxbDhibzlrM1JUTTA3dTVCb0l2cnlUbU05eVZSSEZ2bTN1S0NpczJyMDFORzJWUjRzVVBORFNVRjBFU21YM0o3Z0hTZ21QdXBORmpLVmJla0sxdkZzNkRQV2NHbG1RT0ZwQVB1SFNGNA?oc=5"
       }
      ],
      "new": false
+    },
+    {
+     "title": "Comparer Tailscale à ZeroTier, NetBird, Headscale et Cloudflare",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzJacF9qamM1MWgzZllOWW14cFlyQVhBMm84bXp3TFhqeWJ4YjU4c3lONlFaY1JmVkJ5aHRTeHF4Zm51cXh2TW5EdXF6TXRXamZDaWl3MERUS3pveGRBdDkxZzR5LVotMWR2VWV2MzRpdk44U1UySTRkSnl2S1NhTWhlYnNJTFJiUW1HQkE0Rlg?oc=5",
+     "date": "2026-12-24T15:11:01Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "GitHub",
@@ -3137,7 +3141,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42271,
+    "stars": 42273,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3435,7 +3439,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24691,
+    "stars": 24692,
     "pushed": "2027-01-01T16:03:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3547,7 +3551,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 8000,
-    "pushed": "2027-01-02T07:14:46Z",
+    "pushed": "2027-01-02T10:27:52Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3712,15 +3716,6 @@
    "releases": [],
    "news": [
     {
-     "title": "Steam Frame : date de sortie et commande aux États-Unis",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZm5udXRqd0xJV3NXb2pwZExTZFQxb0NNbkZIa050aTRfcllRTVVUbEdISU1xR2NkMEltaXpQS1g1Mk8tZDVDNDF2VEtFWW42WVlDcUxlMzNRaW0zdVE1ajEzY2o4d19QRkh3YTBfVm5ZWjFLRDlocUJPOHh0QTN5YjMyNzFxd1BTa3FkWC1kc2Rydw?oc=5",
-     "date": "2027-01-01T00:24:23Z",
-     "source": "NeoTeo",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Steam : près de 400 jeux en 2 jours, 65 % déclarent l'IA",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IRHlLaXAtNjRkM3BiRlFYdGVISHZFa2ROM2dUaldMUXNqbjRNWlhGRHp3RnNBZFE0UGhnYWFOVk9oUlVzWnNMcGdFblU4UVpqeUt3Qk9kT19yUXo3?oc=5",
      "date": "2026-12-31T09:06:21Z",
@@ -3733,6 +3728,15 @@
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNExfeXgxcTFiQ3dkRkh0M3dpVE1HN2IxT0FMNHJkNlE2OWtsTHgyTmotcGdPOUZqeFczMEp6RlhWbVdYXzBaSEtnRWNrb2RFRTM1Z3hxMXNrQjBWS3J0REhRUWdoMzFwZElicDI5Z0dtZnRfWmpuY2pJQUk0N3hwbFJPUQ?oc=5"
       }
      ],
+     "new": false
+    },
+    {
+     "title": "SteamOS 3.10.3 bêta corrige un défaut de rendu dans Minecraft",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1NlZTNWIwVjlpcG1hcm9XYVNjNFpha1Z5MWRtbXFoUTJXb1VCcHJ3QkJxMDY0OVpaa2JmaTByVE50TGpPcGRDbHZqSWNxYmphU2dGY2tZQXdkdWdJZ3BIOVpDZTg?oc=5",
+     "date": "2026-12-30T09:44:49Z",
+     "source": "jeu.video",
+     "summary": "",
+     "lang": "fr",
      "new": false
     },
     {
@@ -3787,7 +3791,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 13,
    "links": [
     {
      "label": "Site officiel",
@@ -3897,7 +3901,7 @@
   "exploited": 2,
   "cves_critical": 22,
   "news": 88,
-  "new": 3,
+  "new": 4,
   "releases_week": 2
  },
  "history": {
