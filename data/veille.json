@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T09:37:27Z",
+ "generated_at": "2027-01-02T10:07:10Z",
  "threats": {
   "posts": [
    {
@@ -404,6 +404,15 @@
   ],
   "news": [
    {
+    "title": "Meilisearch : des clés donnant un accès total aux projets clients dérobées",
+    "url": "https://www.cyberattaque.org/meilisearch-des-cles-donnant-un-acces-total-aux-projets-clients-derobees/",
+    "date": "2027-01-02T09:55:37Z",
+    "source": "Cyberattaque.org",
+    "summary": "Meilisearch, entreprise française spécialisée dans les technologies de recherche pour les sites internet et les applications, confirme avoir... L’article Meilisearch : des clés donnant un accès total aux projets…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Alby piraté : des utilisateurs signalent des vols de bitcoins",
     "url": "https://www.cyberattaque.org/alby-pirate-des-utilisateurs-signalent-des-vols-de-bitcoins/",
     "date": "2027-01-02T07:48:03Z",
@@ -526,15 +535,6 @@
     "date": "2026-12-31T23:48:10Z",
     "source": "Cyberattaque.org",
     "summary": "Spécialisée dans les enregistreurs audio intelligents capables de transcrire et de résumer des conversations grâce à l’intelligence artificielle,... L’article Cyberattaque de Plaud : des enregistrements audio et des…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Le hacker 0xRuby pirate Bourges pour provoquer le ministre de l’Intérieur",
-    "url": "https://www.cyberattaque.org/le-hacker-0xruby-pirate-bourges-pour-provoquer-le-ministre-de-linterieur/",
-    "date": "2026-12-31T23:35:13Z",
-    "source": "Cyberattaque.org",
-    "summary": "L’année 2027 débute avec une nouvelle revendication de cyberattaque visant une collectivité française. Le hacker 0xRuby, déjà à... L’article Le hacker 0xRuby pirate Bourges pour provoquer le ministre de l’Intérieur est…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -770,12 +770,6 @@
      "source": "Instant Gaming News",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -878,7 +872,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24532,
+    "stars": 24533,
     "pushed": "2027-01-02T09:21:02Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -960,6 +954,12 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaTIyRlR2clV0VDROMHJ0WWVxemlHdk1nV0paMl83NjZBQUxiSVhLNGZLby1iOHBnNVd6M1hrMzRENXI2WEFCS0VEQXp0Q19rdUplVnhIZ2JSS3NUdFBQQVVxTExWVEc5QjNGNldJbkdSNW9GVWVfUGJLNlZwcjNKV1piVzI2c21BcWc?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -1211,7 +1211,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192194,
+    "stars": 192199,
     "pushed": "2027-01-02T06:26:38Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1277,6 +1277,15 @@
      "new": true
     },
     {
+     "title": "AI tool updates, Dec 25 PM: Ollama v0.40.26",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wOWxxd2J4cG1ncmU0VWVCREtXSFJTTWo5clEtbVp0SmpNTzdHSUtETTFYNVNSWUd1MHlpNDBnaTY2TDc5YjQ0bXoycEV5dlhFb2ppUEQ4T1lYQTVUM016U3JBU3lRZmlqcjMwLTZEOHZfSFh1RFNYbFBMOWc?oc=5",
+     "date": "2026-12-26T12:06:00Z",
+     "source": "OpenTools",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Importer des recettes sur Mealie depuis URL, photo ou Ollama",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWg5VkxfRlE1M2FvSVhYUXYtLXFMUm95N25JQTN2ZkprbEQ0TDFBNGpVOGxvY0VRamFSOHRZUzNtQ2Yyak1YZFp6TXpBcXVSODNycnVtVlVza1JMQ2lzbkhKQVZhVVVDMlVlMFB6OF9XSlpEWTMtNk1KR1d2UDFnVQ?oc=5",
      "date": "2026-12-25T20:47:02Z",
@@ -1284,18 +1293,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "MolmoWeb 2 débarque sur Ollama, l'agent de navigation ouvert en quatre tailles",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmRnNXlsSEpodm54NlVGeW82TmFyRUJtaVhWc1R4VFVFWlB2cWRWN0hPWkpmMU5yZmFrR1dkYUpmVER5UUc0UWlMWm4zSmtaQldrNDAtSVBhZjZGQWNsaGZzSTVFV2tpX2ppdW9sam5VRmlYTmItRlVzeFpJOFplWjB3dTFocm1QNGkwdDRn?oc=5",
-     "date": "2026-12-18T08:00:00Z",
-     "source": "Pasquale Pillitteri",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 9,
    "links": [
     {
      "label": "Site officiel",
@@ -1324,7 +1324,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157633,
+    "stars": 157632,
     "pushed": "2027-01-02T01:05:12Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1490,7 +1490,7 @@
      "title": "Installer NetBox en Docker Compose avec PostgreSQL et Valkey",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVDRjNl9rN29ybnJUdzFWS1pzZ1RtSkl5RTM5bll2VEpTOEM0ZnpuTV85dnRLM2pnbmZ5UzNCeElFdDYyUnMybE5pNFNHN0lENDlLc29HaWtXUXpwd0I3QXRIWnJ3RzVNajVVeF9vUzlaa2tGSEl1RGFDOVBFYmJOZm54eXNQVnM?oc=5",
      "date": "2027-01-02T09:25:00Z",
-     "source": "www.linformatique.org",
+     "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
      "also": [
@@ -1825,7 +1825,7 @@
      "new": false
     }
    ],
-   "news_count": 23,
+   "news_count": 24,
    "links": [
     {
      "label": "Site officiel",
@@ -2162,7 +2162,7 @@
      "new": false
     }
    ],
-   "news_count": 23,
+   "news_count": 22,
    "links": [
     {
      "label": "Site officiel",
@@ -2288,12 +2288,18 @@
      "new": false
     },
     {
-     "title": "Arch Linux to Drop gcc-libs With the Next GCC Release",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5",
-     "date": "2026-12-24T19:31:13Z",
-     "source": "Linuxiac",
-     "summary": "",
-     "lang": "en",
+     "title": "gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release",
+     "url": "https://archlinux.org/news/gcc-libs-to-be-replaced-by-libgcc-libstdc-etc-by-next-gcc-release/",
+     "date": "2026-12-24T19:10:55Z",
+     "source": "archlinux.org",
+     "summary": "Check your pacman -Qi gcc-libs \"Required By\" section. If there are still AUR packages depending on them please point their maintainer to this news item. gcc-libs has been replaced by: libasan libatomic libgfortran…",
+     "official": true,
+     "also": [
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTnd1YVJiTUVvNmhkRmhoY0JQVWxvd3Eza0JLQjBVcjItc2kySHRJSkJxQW5JRWF6YWtUQWdIYm1jWDhIZkNieHdsOTBhRVY3VnZuMDQtMGRyczNlNldZSEdhWjRra1I2Q2dxT2xuSWR2YTJ3MUNZX2REaUNGQTRwUg?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -2313,9 +2319,18 @@
      "summary": "",
      "lang": "en",
      "new": false
+    },
+    {
+     "title": "Delays in onboarding",
+     "url": "https://archlinux.org/news/delays-in-onboarding/",
+     "date": "2026-12-08T15:42:33Z",
+     "source": "archlinux.org",
+     "summary": "Onboarding of new users to our GitLab has been slow over the past months, with many new accounts still stuck in the process. We are currently working on resolving this matter. The underlying problems are a tricky…",
+     "official": true,
+     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -2342,6 +2357,16 @@
    "repo_meta": null,
    "releases": [],
    "news": [
+    {
+     "title": "Drone Hacking: Building Your Drone Hacking Toolkit",
+     "url": "https://hackers-arise.com/drone-hacking-building-your-drone-hacking-toolkit/",
+     "date": "2026-12-29T15:25:36Z",
+     "source": "Hackers-Arise",
+     "summary": "We showed how to add a Drone and UAV section to Kali Linux, install the relevant tools, and use MAVLink commands to mess with a drone simulator. The post Drone Hacking: Building Your Drone Hacking Toolkit first…",
+     "reference": true,
+     "ref_kind": "cyber",
+     "new": false
+    },
     {
      "title": "Kali Linux 2026.4 Release (Security Updates & GNOME 51)",
      "url": "https://www.kali.org/blog/kali-linux-2026.4-release/",
@@ -2440,7 +2465,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -2629,15 +2654,6 @@
      "new": false
     },
     {
-     "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVNfaGV4Rk81ZEJ1QmVkdGY1cE1JdDBUQXVCdVNSSElNZDhjdFFkQi1mZ29LZUkzQ25aQlN5dHhhc1JhcVppeVRSZEgzV0VYdHR0a1gwT2NpNmpxcEpnSzVDUU00eVJrZ25MSDZLVU1pcXdHT3dqSE05VGdMLVpaQllaZHE2bjFURjF5c2JHdFluSGRHd09WaENCLUpnNjJya0d5U0prX1J5QQ?oc=5",
-     "date": "2026-12-18T18:47:45Z",
-     "source": "Le Mag IT",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
      "date": "2026-12-07T08:00:00Z",
@@ -2647,7 +2663,7 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2962,7 +2978,7 @@
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
     "stars": 11905,
-    "pushed": "2027-01-01T18:14:36Z",
+    "pushed": "2027-01-02T10:01:54Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
    },
@@ -3091,10 +3107,6 @@
       {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaktCTG9GMnUtZXJ0dHIxMU5BMDFRbFhScWM4YTVWRWtMYk1fRk9oUmtDOHgxZ3BOQzdNR0gxalhraU9jbzdIbHJSRVNOQUc3NnBpYXBhejcwTUdFbTJjOE4ydElRR09pTjAxbmd0VWRUNEQwdTc5SWRITVJqUzVzcU5nMjBFcVlLYWowajBoR00xYWoyRTBBUmZneDFEOEE?oc=5"
-      },
-      {
-       "source": "Korben",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0dDhjWGN6RlRxbDhibzlrM1JUTTA3dTVCb0l2cnlUbU05eVZSSEZ2bTN1S0NpczJyMDFORzJWUjRzVVBORFNVRjBFU21YM0o3Z0hTZ21QdXBORmpLVmJla0sxdkZzNkRQV2NHbG1RT0ZwQVB1SFNGNA?oc=5"
       }
      ],
      "new": false
@@ -3125,7 +3137,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42270,
+    "stars": 42271,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3219,7 +3231,7 @@
      "new": false
     }
    ],
-   "news_count": 19,
+   "news_count": 18,
    "links": [
     {
      "label": "Site officiel",
@@ -3640,7 +3652,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
-    "stars": 5207,
+    "stars": 5209,
     "pushed": "2027-01-02T04:49:59Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The most private anti-detect browser for macOS, Windows and Linux. Open source, no account, no telemetry. Each profile has its own fingerprint, cookies and proxy or VPN."
@@ -3724,15 +3736,6 @@
      "new": false
     },
     {
-     "title": "SteamOS 3.10.3 bêta corrige un défaut de rendu dans Minecraft",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1NlZTNWIwVjlpcG1hcm9XYVNjNFpha1Z5MWRtbXFoUTJXb1VCcHJ3QkJxMDY0OVpaa2JmaTByVE50TGpPcGRDbHZqSWNxYmphU2dGY2tZQXdkdWdJZ3BIOVpDZTg?oc=5",
-     "date": "2026-12-30T09:44:49Z",
-     "source": "jeu.video",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "Steamgrator - Dark Souls III PC tourne sur une Switch 2 débridée",
      "url": "https://korben.info/steamgrator-switch-2-steam.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
      "date": "2026-12-27T11:00:00Z",
@@ -3772,6 +3775,15 @@
      "source": "Notebookcheck.fr",
      "summary": "",
      "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Steam gamers issued warning over major exploit that can leave your PC vulnerable",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckgwSnJsOUowREY4bnNJUFFfRDNmMXlJQ0xqeml0OFNiZWVUSVJSTm1pNjVrNVVXaWdMeEZRc1VyaEtaREZYWngxVHZ1ZzZzNVVIemFDVUtTcEpXQW1HeXlsNmtxMmVvTllKdklzZ3FmcTl4VlFLZ1otS1NMWnliSHpfaXZRaFJ3UGZhWjA5RG5KdXU3Umc?oc=5",
+     "date": "2026-12-06T08:00:00Z",
+     "source": "GAMINGbible",
+     "summary": "",
+     "lang": "en",
      "new": false
     }
    ],
@@ -3884,7 +3896,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 87,
+  "news": 88,
   "new": 3,
   "releases_week": 2
  },
