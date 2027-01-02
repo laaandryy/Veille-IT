@@ -1,16 +1,17 @@
 {
- "generated_at": "2027-01-02T13:07:08Z",
+ "generated_at": "2027-01-02T13:37:07Z",
  "threats": {
   "posts": [
    {
     "title": "ne***al",
-    "group": "redpipe",
-    "date": "2027-01-02T10:17:23Z",
+    "group": "Redpipe",
+    "date": "2027-01-02T09:24:20Z",
     "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/case/ff28c948-578e-dc1b-9ad1-47bd9600f161",
+    "sector": "Not Found",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/bmUqKiphbEBSZWRwaXBl",
     "france": false,
-    "source": "RansomLook"
+    "source": "ransomware.live"
    },
    {
     "title": "MarineMax.com & Boatyard.com | PII exposure",
@@ -327,9 +328,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 155,
+  "week_total": 154,
   "week_capped": true,
-  "sample": 155,
+  "sample": 154,
   "groups": [
    {
     "name": "n0n",
@@ -345,7 +346,7 @@
    },
    {
     "name": "red john",
-    "count": 7
+    "count": 6
    },
    {
     "name": "booba project",
@@ -770,6 +771,12 @@
      "source": "Instant Gaming News",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -872,7 +879,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24541,
+    "stars": 24540,
     "pushed": "2027-01-02T12:23:38Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -902,49 +909,12 @@
    ],
    "news": [
     {
-     "title": "Obsidian offers official skills for AI agents working with notes",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yc3NIeWhseDZHeHFoVjlfYnFZem9ibmo2WTJYRGF5T3cxSUIyMUY4N083M1A4M2dlcDNFazBXb1g3YjFDRG9YNExuYUEydTV1WkNla2x1OERLV1hCMzlmdkdFeDh1cjVocGM1eGVLcWJidnUweFE?oc=5",
-     "date": "2026-12-31T17:45:39Z",
-     "source": "Online Tech Tips",
+     "title": "Obsidian prépare l'édition collaborative des notes en 2027",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDNsWDEzWEp6TktIOTlXaEJjY0R4Tl93NzdacU0ySVZQUUhMb20wNGktMG92OGIzanVKY2NuM1BVM2lqLUx0VzRLUFVIV2xnX0FZOWtSYWhZaUw3SS1BRVZIb1NLRUgxdkt4Q25FQzgwREZGdDBNdm85aXdtb3ZWcFBZTXpNWDVoR3NNWXR0RUM4VTMxWUdUNVEtOEZkdkNNV0FTWmx4cnlYcHgwUktyU3FaTFhsZGRPWndQOWhtdw?oc=5",
+     "date": "2026-12-31T07:18:47Z",
+     "source": "KarloBag.eu",
      "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDNsWDEzWEp6TktIOTlXaEJjY0R4Tl93NzdacU0ySVZQUUhMb20wNGktMG92OGIzanVKY2NuM1BVM2lqLUx0VzRLUFVIV2xnX0FZOWtSYWhZaUw3SS1BRVZIb1NLRUgxdkt4Q25FQzgwREZGdDBNdm85aXdtb3ZWcFBZTXpNWDVoR3NNWXR0RUM4VTMxWUdUNVEtOEZkdkNNV0FTWmx4cnlYcHgwUktyU3FaTFhsZGRPWndQOWhtdw?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVlkU1VRZkVRVGFQOWs0Q3hwaTRwb1dhYjQ3TG5sN1gtS1NRMmRlYnZtamF6XzBnbmgwaUdKWHRRalhTUWZYa1pPakVqcEJhcVJwMUN2ZWRsTmpoR0VGTzAxM05HVkZpTjBDZ0prWUUwLUNDdzZMTHJJV3RQbTJZTmZnUnY1WnRXbjZHNURKdnk1Rks5Zk5jU05MazVBNGs1dVNmMzQxQml4YlcwdHFXTW1yZHFBNExKMXNwazZ3?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
-     "title": "State of Obsidian 2026",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbElVWXp3VG44dTNfOHBJOGtGVEpYbVB4VEtqekxZMFVVelZwUHA2cGZfWlpFRDUzZFUyWUNUMG1sbkJxaFBWRW54SzFiakFUeDNkNlEwTzNxcThuOFpNc2Z5ZFdEMVE?oc=5",
-     "date": "2026-12-29T21:30:59Z",
-     "source": "App Developer Magazine",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Pairing Obsidian with Claude has done more to fix my notes than months of tinkering",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW1PN0FEY2NoclA2VEl6VGRmUE1ZanBib21kZHhEZFdnVXlzeE5qYVlubnlXd1phU3BJclYzS0gwenZPZ083WG1vUzNpNDhySWpPOTNUOHU0YndoaGZMOFN1cUo1LVBCTVRmLTh5SGxTTVZud1lSbkxuclZqR0lQU2NwY0QxbnZCd3ZKZUU5TTRfZnBNRkRhaE5MN2lDc1RQUE1NZXkxRU5IeTJIbDAtR3QwQU1NRHVCcWZDd3RoTThQWW5XZ3YyOU1kS2FGUFpFZXl6Tl9NTXFvLTNLUFE?oc=5",
-     "date": "2026-12-28T01:19:41Z",
-     "source": "NewsBreak: Local News & Alerts",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Obsidian survey finds 41% use AI with vaults, but satisfaction trails",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnlGbHoyQ2FiaXRaanVYWl9MT084X3E4bkZyV19YNm02YnVYSzViV1NYY2U3cVhNXy13X216elpnOF9NS05XQldNelRLamdTZXF5Y1dKYnhlQkt3RlVmNEw5blh6ZG01UzlIVkxSd21EUWgtcnFCa1VwTDFMT3liekZlVjVYN2RHeXhKLU8wdVFiZw?oc=5",
-     "date": "2026-12-27T09:39:56Z",
-     "source": "MLQ.ai",
-     "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "new": false
     },
     {
@@ -955,18 +925,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Obsidian, Notion or OneNote? I used all 3 for a month, and one clear winner stayed",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUFVGRUtjdTJLMzdUX05nWVZ6LXJMN1I2TWRERVVyZlRJckpyWWFSeW5ZclhGTnJ1eDZpX1VJbjlxbjJ0QktYZHF0LWpELUpYcWE2RXhkY3Z3R1JnMHRIcTNMMHNqdk9YdmJLcklmMnMxNUN3ZkdpcldPNlBoRXA1TEJwa3RkSEg2eEp5NktqMXk1dW53eEd0eEpvWUtFenI1?oc=5",
-     "date": "2026-12-17T08:00:00Z",
-     "source": "How-To Geek",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -1090,12 +1051,18 @@
    "releases": [],
    "news": [
     {
-     "title": "LM Studio, le guide de l'IA en local sur Windows, Mac et Linux",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSWphZkZGVEI0X2lrbjN5cVMtLW11UkRUVm9MeThNNlA1SUhsXzJ5LTFZaERfODB0UjFROWc0XzNaU3BNWWhWaXUwSXl0NEJUUXNHeDVLMDdKVzdIVGxLb2ozNEhHSzA3Q2dkZHYzenFqQ05YdTZCTjVEYXRyNnFUdzBMQmRwQQ?oc=5",
-     "date": "2026-12-29T17:10:15Z",
+     "title": "LM Studio guide to running AI locally on Windows, Mac and Linux",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDM0QzQ5bHhmOXE1NFVwc1lUM0dnaGVqUDBYYVVXVHpwUk1mT2hnYUQtaDl6cTFWdXpJOVF4c0dXaVZqc2N1bnJRdmRMWk5fMTBvVWJQX2Z4cEhwSUQ3S2tNcEhQa2RTcWNkODdVNFhPd1pLbHRBd250NlRUV3dsUTlIQUtCbG9ROTN0SnJzdDRncnJ5d2xj?oc=5",
+     "date": "2026-12-29T17:11:57Z",
      "source": "Pasquale Pillitteri",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
+     "also": [
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSWphZkZGVEI0X2lrbjN5cVMtLW11UkRUVm9MeThNNlA1SUhsXzJ5LTFZaERfODB0UjFROWc0XzNaU3BNWWhWaXUwSXl0NEJUUXNHeDVLMDdKVzdIVGxLb2ozNEhHSzA3Q2dkZHYzenFqQ05YdTZCTjVEYXRyNnFUdzBMQmRwQQ?oc=5"
+      }
+     ],
      "new": false
     }
    ],
@@ -1199,7 +1166,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192211,
+    "stars": 192214,
     "pushed": "2027-01-02T06:26:38Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1303,9 +1270,7 @@
    "new_count": 0,
    "cves": [],
    "cve_total": 0,
-   "cves_affecting": 0,
-   "cves_pending": 0,
-   "cves_cna": 0,
+   "cve_stale": true,
    "kev": []
   },
   {
@@ -1716,6 +1681,10 @@
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdU1rUFNvZkYtWEdOeDhqYXlCejRVdGticHAwVkpSU1FxSnNJTU1QR21XU3g5bkFmaWRmaUFnSHBBV2M0VjNlUklvU2VYOXZydGFJYktnbkt3VE1RZXBOcHdxdTN6bTlZVDB6N3B0UGxoY3VmbVBJMkVEZGZ0WEFCQUtzVXdBdjhRWGlYeUtWMFF0NWZP?oc=5"
       },
       {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTnZSSXFZQWZrN3RPa0pxcUtCNEVXT2hENDRETlp1cTR4V3M4ZDdtdHZlUkhSeUx3RlV3N2pKcllQNlU4LUYycWVCdmhIS0xWbDFka3VwX0xQNWctbzVZdmJnSUliSFJYbjB6Q1dOdWV4ZEV0MDNENXpwMkk0YWVhRHJ2MzNuWUd6OU1CTmFWVVExTWVL?oc=5"
+      },
+      {
        "source": "LinkedIn",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzJTRzdQRGdTaEN4OWlPc1ZFb3F6am85OXRmTDRCcThHVUZDLUNVTjdvajhiWHU1Unp5bnBqYVRwTEtkWTVqU2pQTlJXUHZ2WUR6dEo3Z0QxcGhxeGYwbkVmY3NOYkVsd3lvemFuWlZBLVNQZHdiYndNTFpjbmNNM1RQRDdSSEV1YWJQYw?oc=5"
       },
@@ -1815,7 +1784,7 @@
      "new": false
     }
    ],
-   "news_count": 19,
+   "news_count": 25,
    "links": [
     {
      "label": "Site officiel",
@@ -2301,15 +2270,6 @@
      "new": false
     },
     {
-     "title": "Shelly 3.4.4 Graphical Package Manager for Arch Linux Brings a New Look and Feel",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkFHamtaR2VVV25lQ2RvaUFwNWRYNGhZRTM1SWw2NF9wU3N2amV0ZE16UVBLNFE3aHRfNk5FUHUwdE1Rd3UzY3RTS28zTUhoRzdaeTcwclVtdzJ2MXdjekNPSk1KZEE1VHU5UXNveFlFdURneUctWHNXVTFLUVZGVUFYQVlZMGZWM2lpNTRjODFfYjcyc0swd2FrODB3emdzSG9BTg?oc=5",
-     "date": "2026-12-22T08:00:00Z",
-     "source": "9to5Linux",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Delays in onboarding",
      "url": "https://archlinux.org/news/delays-in-onboarding/",
      "date": "2026-12-08T15:42:33Z",
@@ -2317,9 +2277,18 @@
      "summary": "Onboarding of new users to our GitLab has been slow over the past months, with many new accounts still stuck in the process. We are currently working on resolving this matter. The underlying problems are a tricky…",
      "official": true,
      "new": false
+    },
+    {
+     "title": "Shelly 3.4.3 Arch Linux Package Manager Expands Terminal Interface",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTJkSDQ0VmNReUVEQUJVcFlyMEl0Y2V1X2IwcTZQV19rU1RVX0xYSkh4WU82UUF6N19sdnZlNldmRzIyVXgyMTk2YzlYd0JzcFROX1lqVkxLN05ITUtuNFNDQUJkdFl0SWVSa0VqMWVSb1lfTFFYaVpIaW0tekN4Qk1wd25YdERReGNsMzRCbWJPdw?oc=5",
+     "date": "2026-12-07T08:00:00Z",
+     "source": "Linuxiac",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2405,10 +2374,6 @@
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeThPSXhDREJwZzM4Nl9XamRSZFRDWmNRSHl1VmxNUlRMWHhMRktBS2ZCamRlV0NKUV9EYVpyNjdZYktTM3F2TTJaS1dnOXRORmRkT0w0c1BDUmtQRzNvck5NV1hVMHAyX0hRazVwUkVkeURpSXFWbENGa2pkblk3YTd6MmhUUkY5TmtXSTdZek9kQ1FiaVQtZHhLX29IQ0EtSW5rek9oSEtySU8zd0xpWnI5ajhyOHpuSUJFSHpOWQ?oc=5"
       },
       {
-       "source": "NewsBytes",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQmVwNm4td2VSdVBYbzFEOXVRQndqVWQwbUUxSzRhMGJBakRWLVBTX3dxaF9XYWNqa2lfSHNlZ2dKQXZteVRQdk1oNGR1RExQUGcwWTBmZ2Itcmx6S3pEQ1hnZnpKZEVHaUNoZ1plaXgyREcyY2tPMHV6T0lKbThma21qaVhtcTZySVliMGtOM3o3bHR5LTFDejJQM1pudjFESkhuUjJlX3VkVENQ?oc=5"
-      },
-      {
        "source": "LinkedIn",
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjdmekw5XzBxMi1pdnZ0MnIteF9Bd0lQcHRNbWdQQXlCUER2WjRCeFBuVmU0TUFrdWZKZzV5TjlwYmRXMnFNNXc0bFJ0d043bk9LM1Q4RDJHTVRDX05aNGxmWFdidE5UbjB0X3l3VzdFcHFqSUxoMk5OTVpxdEdKSXRWZzM3QUh5dHJrdUln?oc=5"
       },
@@ -2436,6 +2401,15 @@
      "new": false
     },
     {
+     "title": "Kali Linux 2021.1 released with initial support for ARM Macs, several new tools",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa285WGp2eGNZRzFQNk1SUnR1T1hRc3NqbTcxcHhkb0NuMEpNbktaUUkwbU5qekNsV3E0ZU1ndUdEMVdkb1YzYWNSMmJnR2tpMjh5anlBYjdDN1hRc19tYWVWTllhLXlkVjFfbFFhZ0xiUFF6SF91R0pWUzBReGVjWlN5SnJKVG1HaW1NR3hxUmNMNThZaEpCT0R3cnpnR0xkNjJBV0tCdmVNREtueFRBb3QxTzdQMG1iMFpwZXZBb2o3WF9TMHR4VDdyaDkyNk4y?oc=5",
+     "date": "2026-12-20T09:27:56Z",
+     "source": "HT Tech",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
      "date": "2026-12-06T08:00:00Z",
@@ -2445,7 +2419,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 4,
    "links": [
     {
      "label": "Site officiel",
@@ -2863,15 +2837,6 @@
      "new": false
     },
     {
-     "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "WireGuard v2 : VPN et cryptographie post-quantique",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
      "date": "2026-12-05T08:00:00Z",
@@ -2887,7 +2852,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -2912,7 +2877,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27890,
+    "stars": 27889,
     "pushed": "2027-01-02T08:43:09Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -2967,7 +2932,7 @@
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
     "stars": 11905,
-    "pushed": "2027-01-02T12:36:21Z",
+    "pushed": "2027-01-02T13:33:47Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
    },
@@ -3055,7 +3020,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47654,
+    "stars": 47653,
     "pushed": "2027-01-02T04:30:01Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3126,7 +3091,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42282,
+    "stars": 42285,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3327,7 +3292,7 @@
      "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
      "date": "2026-12-16T08:00:00Z",
-     "source": "next.ink",
+     "source": "Next.ink",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -3452,8 +3417,61 @@
      "new": false
     }
    ],
-   "news": [],
-   "news_count": 0,
+   "news": [
+    {
+     "title": "Bug resolution for leaking user browsing history in Brave Browser",
+     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOcjJ2TWxoT2k5b3YwUTdqaXJuMy1kRXRHb1lRcnd3TWFkQzJodFh4a3hsYzQ0anE5ZE9seE5sTi1LYkxXWW1SNW9KN2RIRnBCc2NzR2wzQzRVemI5ODBMQXFqUkw3ajNoUUNobVQwdERYaUdLRHF5b0R2T0JkcC1kZ29SY1ZWWGVDOHdudjNxdUMxUFRqczNPYy14RXk1Q2tMSVQ4ZVdWT05QX1hHcjNMRGowUzZnU1JDcGh1SXFrcjB5VUtsNno1N1c3LXZ5RHI3dXM0ZExMRlZPNVlvcFJtc3FaOHh3ZEN0SUdxckFqWHdUaXNpelhHUnU1bDFvZG1WMkpmVEt3SlQ3VUVpd3Q4TFpGdktFS2N0QS0yY08tVHE0WUY2am5VY3pYbWR4SDZQSWw1aXFfbTBpVFhsVndocURRU3hXbGxj?oc=5",
+     "date": "2026-12-23T08:00:00Z",
+     "source": "TechPana",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "TechPana",
+       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQQURkSUljMVJpb2dRdFlWS2pGM0pNZGsxa0xTSExldTJlakc5VXBhcnAydkw2eEtzZFFWM3FRVWlQTXprbVlFSTZOaDI1eVlONnJzMG1Bc2J1bVBoaXk3b0JBanBicmN5Q3ZzZTE4MzNRNFZUVmlyZ3pRdEFiank0VzZhWUZCUGxLNkVVS2xUVnNiWTFRWVJCUjkwSWxHMXFXVTljV1ZvMWV1Y1gxSXlzR0c3bHduU2VySFIzc0M4WUlNb2ZPRjMzOHZPRWhyQlVMQ2ppbHA4RC1ZbUR2QjVkYndBMDBncXRVRHJ0ckZBWGZEQlNEMndlMnVUdGFxbnN3YUhfUUZGNm56MEVtYmdjai15ZV9SWS1zSnlVbmFBUWhrSGR3WFlnWnF5R0pEaXM1RlR6elBXTmwtaGR1RkE?oc=5"
+      },
+      {
+       "source": "TechPana",
+       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOMXo0VGlYc2ticnczUFlzN0xBYWFhbTQ3aFZvNHk4V0VlTFRYMXNRRGJCNW1jQkpjSXU1SmZvaFNaMVg3Q19QNF8zUDFVM2Y1cm5TSTlIX3FXc3RVNVR0NExZRjlKT0VVNGQ5Ml9qRnVqNVdYamhBSW8zVzQyMEFvcU55b2IwbmpEOW51d3RyeS1GcjdpZHVpbWxZM3JBQjFXSVlReWtrZ0xqaWJTRTVsdHZHZC0yQjZPMWVINUVCYURmazQwMXduLVBjSktIQWVGbHB0d2ItRVJSXzA5ckVoQVlaYURQQlJhNmdiUmxaY0pna3UwUDJiQUFPSkxoYUducTZaMG04VDZTSEJULXFYUy1XVm1pQWJvbzBIYlRSQ3diRHloMXF2cDk3NGFCeVlUOXVtOEpzV1Z6RXkxM3pJ?oc=5"
+      },
+      {
+       "source": "TechPana",
+       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQThIeDI3WUxjNHJlbzFrQk5oV1FJRGRJMXlsa1EyejZ3M0dpQlVQYlpWNEhzWmVsRWpLbWJpT0xxSmZkMk5Ha1lMaUFkeHA1UEFCNkpCS2tPYVRNQ2loU2s0cFdMbVBmU042bWVwMFVBQXpJR2RQU3JTUjZJYmI5clpjVTFfSWJWclhPVHJRSGVsd1BYMG5SX3ZJbUpCRXY2UFBjMnRmWU90cHR0d2g3emZQZGhaZkRfZU83Qmg2VnRtMXFINDVHMVRVTXBQbzZWVUR1T3E4Si1KMXFvbklaeGJLYW9Lc2Q3WTVFcWxiMG5iQUFXTjN6VHRpVlM0UmJZVmRzM2pYWGd1elhvdVZzQkZKUWJ1MkhwRnYyYTM2endkSU9lN25EMUNLM3l3cW5wdVNqZ2Qwa1BFWm5PYWc?oc=5"
+      },
+      {
+       "source": "TechPana",
+       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNdUNSSjFFMktKOUNheld5ZDQ5SGE1SFBRaDRKYjdTQzZpdHFWMkRoSlNOd1doaEE5b1J0MUpTSEl0ckhhMlg0TUwxZHl3QXhING5oYVVKSlhGczN4dGI3NHJuR09XRjdoUnhiZktHSnU1YTlWTVRKV24tRUdTNFFfRWxNanp6dUtzQzBvZE1lZTdERkdJWHZYdkJ2QWhXSmZwWTRKbGg2UzFpTFJWV1NFWTRBM1BMNGZTNnhVWTNhNHBZODRBRm84YnJkU0lfTmdLX1RlV3JtWHZRdDgtWWYzRmJkOWFFcTdwQUtzcmVfdnZpTV9vVHppWFhXcDJQRE4tVDNNRTFCcm0zTEVaWWl4d1RBRzQ3Mm1HdUFjYW5RZnIyeXU2WEJ4Q0FnaXNTSzF0VTdhZmdVUDhSQjRENEE?oc=5"
+      },
+      {
+       "source": "TechPana",
+       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNLUZKN1RjTy00cmRIbExHWUFSS2R3M3h5VE9CSFQ5eHdtcGpBaXoxcEkwMGJPaVNfc1NidVc5OG9nUEhrZjhZbWlHYzRMTGlzQ3RUa1I1dllnTk5NN2pMYnlQeUpGVHVNUEVUYlF1eDM2aEsxWDV3Mmc1TGNlWWRDRGVuQTF0djJPLTI1eGZsM0xBUVVMZkZhQ2FCcjRKTU5LenN2eXplR0RGdTQ2eGxsWkxYaFFqSHVPZUZXcDY0S1U1THpHNUxhOS16SHhGT0VfeDlnWU5LU01wZWZSVDI4T19Za0lja0tyelRhbmVXZU5sY3JHVmJYWnFGQmNlZ1VaekJ0MW5XQUpnOS12MXBkUC1wUmhWWjhENHdHMFZCSkJNVFNoSjVWSERBRmV4d3VZNE1RekhyYzF1MTNlUkE?oc=5"
+      },
+      {
+       "source": "TechPana",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVktVWnotczhIVFNyMS1xaXNLUFhpaF9EODR5QWtBUTdTSF9QMlRtNFdmVkxzWUhHRE9MMndDMXA2cUFQU2Y5S0NmUUhlQjJ2TVlRcVpFdVE4SzlIU2k3Z2NIbTBIc1RNQkhWSzJPc0RicXl2bVg2QXNIZUw4Nk1SSGlJM052aGVXV09yaW8zcTVHenJKU3hVUEpTUW4?oc=5"
+      },
+      {
+       "source": "TechPana",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0JveXVJNjlNUVo2YVBrOENpT1RPcGRnVHU3RUFuVnJpejA4aUN5WVJZY3JhOGZFaHhiLVJYVG1jQlM3MG1Db29id2pKTXMyblJOTmk0VWNqVFJYeWFLT0pGZ0JUUW9JRUZEX0lzTHVMQ1puMHBkSHJ2RU1UVUVMbkc1OEdJYjR6V01BamJRTGJ4TlVzVlAwYXgyZkd2d3BPT2NZQnZB?oc=5"
+      },
+      {
+       "source": "TheDesk.net",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VZ0VWZS1WbWJlU3BEa2F6dG53bHJHN2tsTUt1U21wdmdKTS03MS1vcE5Ud0FRTE00MWRCTjhxd2xsZEdkMHNCMV95bm54ZUNfYjZOdE1hUGFGX05KWlZsQnJIb1FaTnVZdVpTNzM0a1dWMWc?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
+     "title": "From chat to plan: Introducing Boards in Ask Brave",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wc2MxSGd1MWVNV2xYbnBtTnR0ZllOeVRzNjVnNllFV25RX1ZTcVgwdnVhTndVTmdsaFIxU2hScG5OS3c4MXVEblJFRVk4ay1VLWc?oc=5",
+     "date": "2026-12-17T08:00:00Z",
+     "source": "Brave",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    }
+   ],
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3482,7 +3500,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 8000,
+    "stars": 7999,
     "pushed": "2027-01-02T12:32:02Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3648,6 +3666,15 @@
    "releases": [],
    "news": [
     {
+     "title": "Configurer Steam Play et Proton sous Linux : un guide pratique",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQmF5RjE0c0I1Ul81cUFrOTVYd0lsU1Z1N2dQSHhUTGhSd3NieWIwRE5keVpKeHNNZS1JX0Q1YnpFZzNuRGcybHVPOHY4T1NLY1Q2Y0NYTGtKWlZkWVIyTjhtcWgtWlVUeklLMy14ODBVNnNsWkZNelhjNGRwZTh0MkpMNks2cnI1azFzaW12T2xQUDNYYWNVRFFvR3Vrak5aeDYtdnpB?oc=5",
+     "date": "2027-01-01T06:30:01Z",
+     "source": "Desde Linux",
+     "summary": "",
+     "lang": "fr",
+     "new": true
+    },
+    {
      "title": "Steam Frame : date de sortie et commande aux États-Unis",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZm5udXRqd0xJV3NXb2pwZExTZFQxb0NNbkZIa050aTRfcllRTVVUbEdISU1xR2NkMEltaXpQS1g1Mk8tZDVDNDF2VEtFWW42WVlDcUxlMzNRaW0zdVE1ajEzY2o4d19QRkh3YTBfVm5ZWjFLRDlocUJPOHh0QTN5YjMyNzFxd1BTa3FkWC1kc2Rydw?oc=5",
      "date": "2027-01-01T00:24:23Z",
@@ -3712,15 +3739,6 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Steam gamers issued warning over major exploit that can leave your PC vulnerable",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckgwSnJsOUowREY4bnNJUFFfRDNmMXlJQ0xqeml0OFNiZWVUSVJSTm1pNjVrNVVXaWdMeEZRc1VyaEtaREZYWngxVHZ1ZzZzNVVIemFDVUtTcEpXQW1HeXlsNmtxMmVvTllKdklzZ3FmcTl4VlFLZ1otS1NMWnliSHpfaXZRaFJ3UGZhWjA5RG5KdXU3Umc?oc=5",
-     "date": "2026-12-06T08:00:00Z",
-     "source": "GAMINGbible",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
    "news_count": 14,
@@ -3730,7 +3748,7 @@
      "url": "https://store.steampowered.com/news/collection/steam"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [
     {
      "status": "cna",
@@ -3775,7 +3793,7 @@
    "category": "Réseau & sécurité",
    "repo": "apache/guacamole-server",
    "repo_meta": {
-    "stars": 4097,
+    "stars": 4098,
     "pushed": "2026-12-31T15:07:17Z",
     "url": "https://github.com/apache/guacamole-server",
     "description": "The Apache Guacamole proxy daemon (guacd), C API (libguac), and protocol support."
@@ -3818,7 +3836,9 @@
    "new_count": 0,
    "cves": [],
    "cve_total": 0,
-   "cve_stale": true,
+   "cves_affecting": 0,
+   "cves_pending": 0,
+   "cves_cna": 0,
    "kev": []
   }
  ],
@@ -3830,8 +3850,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 86,
-  "new": 3,
+  "news": 84,
+  "new": 4,
   "releases_week": 2
  },
  "history": {
@@ -5111,6 +5131,7 @@
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLVp1d0l1dnZDS25EclpvUzFYU25BZUVDQ1dneFFJRUVlRmprcG42ZmRzblFweUhGakZVQ3VLTElfNkFIVGd3czQwRC1xQzFpUE91RWhoM2lfN1BybUpjZDdPV1hZMGxSV0szcEV5OE5fUTJMSU5hQzRPb0tscGx2TnJYSjFIRWc?oc=5": "2027-01-02",
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aUHlBQzdPNTdFVzRHeFctUUhFX1Z1S3RJcTNfb1UxRlJ1dnh3ZjZSUEl4dHpjQlotR1dRckFnVGJ0VWx3RjBpT1laWXl0cTQ5eDJ4cXRpZlJEWVUxbDlzMkhR?oc=5": "2027-01-02",
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVDRjNl9rN29ybnJUdzFWS1pzZ1RtSkl5RTM5bll2VEpTOEM0ZnpuTV85dnRLM2pnbmZ5UzNCeElFdDYyUnMybE5pNFNHN0lENDlLc29HaWtXUXpwd0I3QXRIWnJ3RzVNajVVeF9vUzlaa2tGSEl1RGFDOVBFYmJOZm54eXNQVnM?oc=5": "2027-01-02",
-  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeWt0S1JUQjlaZzRQMDdqNUpuWjZmdGY1cHFGUy1FeUZuWFk3WWdrQnhJeElnOTJmajhyTFNYdnhtYzA1WVEtOGFUOThPakgtNmdRUVZSaE90LWZuRERnZmJMdU02bWd5OEdaQUh1OHNFNldqVHI1dW1VWktJTGgtR3E3cEpCWlNWNlBIZmxsYm52MEJ3bXFVZktyRzlXcUhUcmtRRU43U2J5MW8yM3ptWWVfTEFNTEVPVk50QUZFZ2FVTmFZbzVFMDU1ZmZDZXZIR1VvUjJQSDZKV1Q2NzBnWjkxRQ?oc=5": "2027-01-02"
+  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeWt0S1JUQjlaZzRQMDdqNUpuWjZmdGY1cHFGUy1FeUZuWFk3WWdrQnhJeElnOTJmajhyTFNYdnhtYzA1WVEtOGFUOThPakgtNmdRUVZSaE90LWZuRERnZmJMdU02bWd5OEdaQUh1OHNFNldqVHI1dW1VWktJTGgtR3E3cEpCWlNWNlBIZmxsYm52MEJ3bXFVZktyRzlXcUhUcmtRRU43U2J5MW8yM3ptWWVfTEFNTEVPVk50QUZFZ2FVTmFZbzVFMDU1ZmZDZXZIR1VvUjJQSDZKV1Q2NzBnWjkxRQ?oc=5": "2027-01-02",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQmF5RjE0c0I1Ul81cUFrOTVYd0lsU1Z1N2dQSHhUTGhSd3NieWIwRE5keVpKeHNNZS1JX0Q1YnpFZzNuRGcybHVPOHY4T1NLY1Q2Y0NYTGtKWlZkWVIyTjhtcWgtWlVUeklLMy14ODBVNnNsWkZNelhjNGRwZTh0MkpMNks2cnI1azFzaW12T2xQUDNYYWNVRFFvR3Vrak5aeDYtdnpB?oc=5": "2027-01-02"
  }
 }
