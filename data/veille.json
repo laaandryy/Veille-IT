@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T16:07:13Z",
+ "generated_at": "2027-01-02T16:37:09Z",
  "threats": {
   "posts": [
    {
@@ -11,6 +11,17 @@
     "url": "http://shibaitobajtr6yctvrijfitnugfulkmprrqbmu2ysk3zyzx2ufe3yqd.onion/?company=8db61c06-3bb7-42e2-bc7a-ac340ca60b46",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "FPM Heat Treating",
+    "group": "anubis",
+    "date": "2027-01-02T12:10:01Z",
+    "country": "US",
+    "sector": "Manufacturing",
+    "domain": "fpmht.com",
+    "url": "https://www.ransomware.live/id/RlBNIEhlYXQgVHJlYXRpbmdAYW51Ymlz",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Experto Electrical Installations",
@@ -214,17 +225,6 @@
     "sector": "Financial Services",
     "domain": "www.axasigorta.com.tr",
     "url": "https://www.ransomware.live/id/QVhBIFNpZ29ydGFAV2FzcA==",
-    "france": false,
-    "source": "ransomware.live"
-   },
-   {
-    "title": "B9822EE71B488F56",
-    "group": "Redpipe",
-    "date": "2027-01-01T17:39:55Z",
-    "country": "RU",
-    "sector": "Not Found",
-    "domain": "",
-    "url": "https://www.ransomware.live/id/Qjk4MjJFRTcxQjQ4OEY1NkBSZWRwaXBl",
     "france": false,
     "source": "ransomware.live"
    },
@@ -776,15 +776,6 @@
      "new": false
     },
     {
-     "title": "Choisir entre Discord gratuit, Nitro Basic et Nitro complet",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLVp1d0l1dnZDS25EclpvUzFYU25BZUVDQ1dneFFJRUVlRmprcG42ZmRzblFweUhGakZVQ3VLTElfNkFIVGd3czQwRC1xQzFpUE91RWhoM2lfN1BybUpjZDdPV1hZMGxSV0szcEV5OE5fUTJMSU5hQzRPb0tscGx2TnJYSjFIRWc?oc=5",
-     "date": "2026-12-20T09:09:09Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": true
-    },
-    {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
      "date": "2026-12-14T08:00:00Z",
@@ -835,14 +826,14 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -875,8 +866,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24543,
-    "pushed": "2027-01-02T15:20:40Z",
+    "stars": 24544,
+    "pushed": "2027-01-02T16:21:30Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1208,7 +1199,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192229,
+    "stars": 192233,
     "pushed": "2027-01-02T06:26:38Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1256,6 +1247,15 @@
      "new": false
     },
     {
+     "title": "The Complete Developer's Guide to Running LLMs Locally: From Ollama to Production",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aUHlBQzdPNTdFVzRHeFctUUhFX1Z1S3RJcTNfb1UxRlJ1dnh3ZjZSUEl4dHpjQlotR1dRckFnVGJ0VWx3RjBpT1laWXl0cTQ5eDJ4cXRpZlJEWVUxbDlzMkhR?oc=5",
+     "date": "2026-12-27T21:51:29Z",
+     "source": "SitePoint",
+     "summary": "",
+     "lang": "en",
+     "new": true
+    },
+    {
      "title": "Importer des recettes sur Mealie depuis URL, photo ou Ollama",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbWg5VkxfRlE1M2FvSVhYUXYtLXFMUm95N25JQTN2ZkprbEQ0TDFBNGpVOGxvY0VRamFSOHRZUzNtQ2Yyak1YZFp6TXpBcXVSODNycnVtVlVza1JMQ2lzbkhKQVZhVVVDMlVlMFB6OF9XSlpEWTMtNk1KR1d2UDFnVQ?oc=5",
      "date": "2026-12-25T20:47:02Z",
@@ -1287,18 +1287,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "LLM local sur MacBook Pro : installer Ollama pas à pas",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1Aza2VkcGgzVmo4aTIxeWFWMDhqd1FHR2c3N28yLTJOa29TZzZtY213MmtwVUVhVTIzZWk4X2NFZzdvRmFIQ2w1aEZvN1k0bG4xWVhoM0FyOUs5V2g0blBHNk1xbm5UYUl1TUJQeFh2djBCbTc3YTZTRldud3lTRDZKZUhFWG1US3d0eTBaUS1IZw?oc=5",
-     "date": "2026-12-07T08:00:00Z",
-     "source": "NeoTeo",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1309,7 +1300,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 0,
+   "new_count": 1,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1327,7 +1318,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157635,
+    "stars": 157634,
     "pushed": "2027-01-02T01:05:12Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1798,7 +1789,7 @@
      "new": false
     }
    ],
-   "news_count": 24,
+   "news_count": 23,
    "links": [
     {
      "label": "Site officiel",
@@ -2414,15 +2405,6 @@
      "new": false
     },
     {
-     "title": "Kali Linux 2021.1 released with initial support for ARM Macs, several new tools",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa285WGp2eGNZRzFQNk1SUnR1T1hRc3NqbTcxcHhkb0NuMEpNbktaUUkwbU5qekNsV3E0ZU1ndUdEMVdkb1YzYWNSMmJnR2tpMjh5anlBYjdDN1hRc19tYWVWTllhLXlkVjFfbFFhZ0xiUFF6SF91R0pWUzBReGVjWlN5SnJKVG1HaW1NR3hxUmNMNThZaEpCT0R3cnpnR0xkNjJBV0tCdmVNREtueFRBb3QxTzdQMG1iMFpwZXZBb2o3WF9TMHR4VDdyaDkyNk4y?oc=5",
-     "date": "2026-12-20T09:27:56Z",
-     "source": "HT Tech",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Installer Kali Linux et le préparer aux tests d'intrusion",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFdqbEZSNGtMT2diaFNJSjZMdkEzY3lkVEMzUl9KTkR4N2lzUWtLR2k4R0d5SGtwQWVfVDJQV19YaHIwSTU4ZGdzNzNsQ0YxWEIzajlZN0V3aDA0WXI4YVJ4VUdyNEx0Tmd4WUY1U3laS3BIbENTNllUR2Rna0k0bnFqTzdaaTQ?oc=5",
      "date": "2026-12-06T08:00:00Z",
@@ -2432,7 +2414,7 @@
      "new": false
     }
    ],
-   "news_count": 4,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -2623,7 +2605,7 @@
     {
      "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVNfaGV4Rk81ZEJ1QmVkdGY1cE1JdDBUQXVCdVNSSElNZDhjdFFkQi1mZ29LZUkzQ25aQlN5dHhhc1JhcVppeVRSZEgzV0VYdHR0a1gwT2NpNmpxcEpnSzVDUU00eVJrZ25MSDZLVU1pcXdHT3dqSE05VGdMLVpaQllaZHE2bjFURjF5c2JHdFluSGRHd09WaENCLUpnNjJya0d5U0prX1J5QQ?oc=5",
-     "date": "2026-12-18T08:00:00Z",
+     "date": "2026-12-18T18:47:45Z",
      "source": "Le Mag IT",
      "summary": "",
      "lang": "fr",
@@ -2899,7 +2881,7 @@
    "category": "Réseau & sécurité",
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
-    "stars": 27889,
+    "stars": 27890,
     "pushed": "2027-01-02T08:43:09Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
@@ -3042,7 +3024,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47658,
+    "stars": 47660,
     "pushed": "2027-01-02T04:30:01Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3086,9 +3068,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Comparer Tailscale à ZeroTier, NetBird, Headscale et Cloudflare",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzJacF9qamM1MWgzZllOWW14cFlyQVhBMm84bXp3TFhqeWJ4YjU4c3lONlFaY1JmVkJ5aHRTeHF4Zm51cXh2TW5EdXF6TXRXamZDaWl3MERUS3pveGRBdDkxZzR5LVotMWR2VWV2MzRpdk44U1UySTRkSnl2S1NhTWhlYnNJTFJiUW1HQkE0Rlg?oc=5",
+     "date": "2026-12-24T15:11:01Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "GitHub",
@@ -3113,7 +3104,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42301,
+    "stars": 42304,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3207,7 +3198,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 20,
    "links": [
     {
      "label": "Site officiel",
@@ -3314,7 +3305,7 @@
      "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
      "date": "2026-12-16T08:00:00Z",
-     "source": "Next.ink",
+     "source": "next.ink",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -3523,7 +3514,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7999,
-    "pushed": "2027-01-02T13:56:34Z",
+    "pushed": "2027-01-02T16:17:13Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3874,7 +3865,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 89,
+  "news": 88,
   "new": 5,
   "releases_week": 2
  },
