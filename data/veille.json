@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T10:37:08Z",
+ "generated_at": "2027-01-02T11:07:09Z",
  "threats": {
   "posts": [
    {
@@ -770,16 +770,13 @@
      "source": "Instant Gaming News",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5"
+      }
+     ],
      "new": false
-    },
-    {
-     "title": "Choisir entre Discord gratuit, Nitro Basic et Nitro complet",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLVp1d0l1dnZDS25EclpvUzFYU25BZUVDQ1dneFFJRUVlRmprcG42ZmRzblFweUhGakZVQ3VLTElfNkFIVGd3czQwRC1xQzFpUE91RWhoM2lfN1BybUpjZDdPV1hZMGxSV0szcEV5OE5fUTJMSU5hQzRPb0tscGx2TnJYSjFIRWc?oc=5",
-     "date": "2026-12-20T09:09:09Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": true
     },
     {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
@@ -830,16 +827,25 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Sondage Discord : comment en faire un sur PC et mobile",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3V0MwLU1xa2R3c09VRE1YLXBud1lMVEw0ZEw2aC1aRGpaTVNGakJQVU9JaHZFejkwelRCLVVZQ3ZyRW1iMHBzOGU2ek9qQkktUERVYmpvTmZZMHc3UWlGLXM0Tk1kN3pXZ2RieVMzODJUQVdtNG9pSFR6clo?oc=5",
+     "date": "2026-12-06T08:00:00Z",
+     "source": "Leptidigital",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -872,7 +878,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24534,
+    "stars": 24535,
     "pushed": "2027-01-02T10:20:52Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -1088,7 +1094,7 @@
    "category": "IA locale",
    "repo": "lmstudio-ai/lms",
    "repo_meta": {
-    "stars": 5548,
+    "stars": 5549,
     "pushed": "2026-12-23T15:01:58Z",
     "url": "https://github.com/lmstudio-ai/lms",
     "description": "LM Studio CLI"
@@ -1211,7 +1217,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192202,
+    "stars": 192205,
     "pushed": "2027-01-02T06:26:38Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1262,19 +1268,10 @@
      "title": "Connecter SearXNG en JSON à Open WebUI, Ollama, n8n et MCP",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTklHb2liUmhjZTZIbHpkRmZvQTZyZW8xaUN1aVpBckNZY0hldVhwd3ViTjJsc3c0MHNGbVFCNXBfM3pZZjVwUE5sVm1RWXBMZ1pCMVRlbWFmb3VJR3Z5c2YtSTd1TDl0dnF4bnJ3NmdscDlyS3VPdDZTRTJWeWlFZ0hLQUl4QQ?oc=5",
      "date": "2026-12-28T21:03:44Z",
-     "source": "Linformatique.org",
+     "source": "linformatique.org",
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "The Complete Developer's Guide to Running LLMs Locally: From Ollama to Production",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aUHlBQzdPNTdFVzRHeFctUUhFX1Z1S3RJcTNfb1UxRlJ1dnh3ZjZSUEl4dHpjQlotR1dRckFnVGJ0VWx3RjBpT1laWXl0cTQ5eDJ4cXRpZlJEWVUxbDlzMkhR?oc=5",
-     "date": "2026-12-27T21:51:29Z",
-     "source": "SitePoint",
-     "summary": "",
-     "lang": "en",
-     "new": true
     },
     {
      "title": "Importer des recettes sur Mealie depuis URL, photo ou Ollama",
@@ -1293,9 +1290,24 @@
      "summary": "",
      "lang": "fr",
      "new": false
+    },
+    {
+     "title": "Ollama explains local AI mechanics and open-weight model deployment",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRW9qT202Y3ZGTFRCTUp4Y0hPdVdvTmlMX2xCU251SHZCWFRDNUhQUnA4akVrVENTN19SODJwMWlBcm5iaEMtbzZWWmlKMC13OHB4N3VSZ25uZjZ6TWVsVGdIaDAtYnA2ejJKY2dmQ2MxcWFBRTBwc29nX3NKMkNCUHA1UzJra0hrTkhPWnA4Nngwc3pCUDNPd2NCMWh3ZWktTEU2OU96RXXSAa4BQVVfeXFMTVUyNTBpZ3dyU0JLb2JOZkpkUS1tclVFeDlPalVZakEtaWk2aE1ZMHZZQkNuRDZ1R0ZRWTlwMk8yU3dYckpaX2JmRGxlazg2VFg0bEN1ZEtmb0ZSLUx0WHFVcFpiRHd1b3ppNzh4TUhwbnJUQ25PSDZLenRxUUE1V2dJeVhyRE9qcHVGQmhmV0ZxVmtfOEh5LWpHZ25nLTZuREhaVE1rT1NnOXdzWFFn?oc=5",
+     "date": "2026-12-12T08:00:00Z",
+     "source": "TechGig",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "KDnuggets",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVNOZ2NEMzdyOTRYcG0tMWIxOVgyLWk1OU5hWkpiSE81VFMtMFU3ZkpHVFdieVp4ZGk4Nk9TaDVxbTZQa0lXYUh5bFZuaTB1c25LeFhGM3RHYVhRTVNNUkl3cUphQzM2MEJrbmVpQnBWdW9yWFZZRWJDN1dLYXgwcXByRWtTbG4zUFZaWFo5b3NadVdVdEFWZ1lidGtFVTA?oc=5"
+      }
+     ],
+     "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -1306,7 +1318,7 @@
      "url": "https://github.com/ollama/ollama"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [],
    "cve_total": 0,
    "cves_affecting": 0,
@@ -1457,7 +1469,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72588,
+    "stars": 72589,
     "pushed": "2026-12-28T09:45:09Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1825,7 +1837,7 @@
      "new": false
     }
    ],
-   "news_count": 24,
+   "news_count": 23,
    "links": [
     {
      "label": "Site officiel",
@@ -2652,9 +2664,27 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVNfaGV4Rk81ZEJ1QmVkdGY1cE1JdDBUQXVCdVNSSElNZDhjdFFkQi1mZ29LZUkzQ25aQlN5dHhhc1JhcVppeVRSZEgzV0VYdHR0a1gwT2NpNmpxcEpnSzVDUU00eVJrZ25MSDZLVU1pcXdHT3dqSE05VGdMLVpaQllaZHE2bjFURjF5c2JHdFluSGRHd09WaENCLUpnNjJya0d5U0prX1J5QQ?oc=5",
+     "date": "2026-12-18T08:00:00Z",
+     "source": "Le Mag IT",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
+     "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
+     "date": "2026-12-07T08:00:00Z",
+     "source": "SecurityBrief UK",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -3057,7 +3087,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47648,
+    "stars": 47649,
     "pushed": "2027-01-02T04:30:01Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3098,25 +3128,12 @@
       {
        "source": "How-To Geek",
        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaktCTG9GMnUtZXJ0dHIxMU5BMDFRbFhScWM4YTVWRWtMYk1fRk9oUmtDOHgxZ3BOQzdNR0gxalhraU9jbzdIbHJSRVNOQUc3NnBpYXBhejcwTUdFbTJjOE4ydElRR09pTjAxbmd0VWRUNEQwdTc5SWRITVJqUzVzcU5nMjBFcVlLYWowajBoR00xYWoyRTBBUmZneDFEOEE?oc=5"
-      },
-      {
-       "source": "Korben",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0dDhjWGN6RlRxbDhibzlrM1JUTTA3dTVCb0l2cnlUbU05eVZSSEZ2bTN1S0NpczJyMDFORzJWUjRzVVBORFNVRjBFU21YM0o3Z0hTZ21QdXBORmpLVmJla0sxdkZzNkRQV2NHbG1RT0ZwQVB1SFNGNA?oc=5"
       }
      ],
      "new": false
-    },
-    {
-     "title": "Comparer Tailscale à ZeroTier, NetBird, Headscale et Cloudflare",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzJacF9qamM1MWgzZllOWW14cFlyQVhBMm84bXp3TFhqeWJ4YjU4c3lONlFaY1JmVkJ5aHRTeHF4Zm51cXh2TW5EdXF6TXRXamZDaWl3MERUS3pveGRBdDkxZzR5LVotMWR2VWV2MzRpdk44U1UySTRkSnl2S1NhTWhlYnNJTFJiUW1HQkE0Rlg?oc=5",
-     "date": "2026-12-24T15:11:01Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 1,
    "links": [
     {
      "label": "GitHub",
@@ -3141,7 +3158,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42273,
+    "stars": 42275,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3657,7 +3674,7 @@
    "repo": "donutbrowser/donutbrowser",
    "repo_meta": {
     "stars": 5209,
-    "pushed": "2027-01-02T04:49:59Z",
+    "pushed": "2027-01-02T11:02:01Z",
     "url": "https://github.com/donutbrowser/donutbrowser",
     "description": "The most private anti-detect browser for macOS, Windows and Linux. Open source, no account, no telemetry. Each profile has its own fingerprint, cookies and proxy or VPN."
    },
@@ -3900,8 +3917,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 88,
-  "new": 4,
+  "news": 89,
+  "new": 2,
   "releases_week": 2
  },
  "history": {
