@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T03:37:09Z",
+ "generated_at": "2027-01-02T04:07:10Z",
  "threats": {
   "posts": [
    {
@@ -762,13 +762,13 @@
    "releases": [],
    "news": [
     {
-     "title": "Choisir entre Discord gratuit, Nitro Basic et Nitro complet",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLVp1d0l1dnZDS25EclpvUzFYU25BZUVDQ1dneFFJRUVlRmprcG42ZmRzblFweUhGakZVQ3VLTElfNkFIVGd3czQwRC1xQzFpUE91RWhoM2lfN1BybUpjZDdPV1hZMGxSV0szcEV5OE5fUTJMSU5hQzRPb0tscGx2TnJYSjFIRWc?oc=5",
-     "date": "2026-12-20T09:09:09Z",
+     "title": "Utiliser les spoilers, timestamps et serveurs Discord sur PC",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5",
+     "date": "2026-12-20T10:29:09Z",
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
-     "new": true
+     "new": false
     },
     {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
@@ -830,14 +830,14 @@
      "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 8,
    "links": [
     {
      "label": "Site officiel",
      "url": "https://discord.com/blog"
     }
    ],
-   "new_count": 1,
+   "new_count": 0,
    "cves": [
     {
      "status": "cna",
@@ -870,7 +870,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24527,
+    "stars": 24528,
     "pushed": "2027-01-02T03:22:14Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -952,12 +952,6 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaTIyRlR2clV0VDROMHJ0WWVxemlHdk1nV0paMl83NjZBQUxiSVhLNGZLby1iOHBnNVd6M1hrMzRENXI2WEFCS0VEQXp0Q19rdUplVnhIZ2JSS3NUdFBQQVVxTExWVEc5QjNGNldJbkdSNW9GVWVfUGJLNlZwcjNKV1piVzI2c21BcWc?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -1071,9 +1065,7 @@
    "new_count": 0,
    "cves": [],
    "cve_total": 0,
-   "cves_affecting": 0,
-   "cves_pending": 0,
-   "cves_cna": 0,
+   "cve_stale": true,
    "kev": []
   },
   {
@@ -1803,7 +1795,7 @@
      "new": false
     }
    ],
-   "news_count": 23,
+   "news_count": 24,
    "links": [
     {
      "label": "Site officiel",
@@ -1962,15 +1954,6 @@
      "new": false
     },
     {
-     "title": "Debian - Volunteer-built Linux operating system",
-     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE91Y2hndTlybGlVcDQzS2VZOGJhZ3FIU2RybFFDNmxNQ0FiNlItMk02by11eWNfZUE0S0FSRVUwbw?oc=5",
-     "date": "2027-01-01T06:12:35Z",
-     "source": "yespress.io",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
      "title": "Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUJzc0RtZGt2MWlyZUZhT1FkaXhCMTdFS2NjOGlXY01MUzNXb05xM2YxcmxzaHo3R3R5QURaZllLZ0p5UTJTdk1STjlIZ012blktN3Vxajh4bnl1UDEtdi1IZzZ2ZkhCQW9mNkRxU0Z6RnFKQkxqTk4zVTFORWd5WC1ZVlZWRjBMVEFYcVFrZC1PNVg5Znc?oc=5",
      "date": "2026-12-31T22:59:07Z",
@@ -2009,9 +1992,32 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzdJdW9zaVJLVGZ3YmFDOHJBZ2xORk5WX19iWTJjUWtNbU1USGxKRXpaclRIWTBkV05CenlGcm9jazhCOWZaZjd1eHVraWxiNVBYdHFEMVd1R0xiWTlBbU1hcEdacmdQVHlrRFpNYUt1SXNSVEVTUXJuZFVocVNYdnZMZnJEUGI0SVhrYl9rZTVCUFdvZXlIV3NFZjdrY0k?oc=5",
+     "date": "2026-12-22T08:00:00Z",
+     "source": "9to5Linux",
+     "summary": "",
+     "lang": "en",
+     "also": [
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUcxZXJuVkFreTZ4TzhOV0ZWTVI0VmVaSzlaUXNUeUVHY2dEaFc0Ny1pdGNueTU5bkNabFUyc210dXZqNTM1N3FRZ3J3ZUtuMkUyY1RjMlItQ2hSZ3ZZTkdxT0hKbFVnQXI1R0ZCVXVKNm1JTEc4bkJVTUc0Yl94R3V3TnhpWlV3bjRKVUxnbWV1aUJWNUwzVFQtbG53UQ?oc=5"
+      },
+      {
+       "source": "Linuxiac",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX2tLVzhJQURzZUFKZ3RNYzNYbDUxdGF6a2ZKOEZVWEI3TGNaeHhZUmpQMGNiOTVwbFJ3dDhCVFJMSEwwUHlJOF8zWFVNbm5EalZBMW1XZldIemZnOG1iTm1DSlExMElCSEpSSmp4LTlMU0pvWE5mT3REcmNqWDRmNWtacEVXYW9ob25rWQ?oc=5"
+      },
+      {
+       "source": "9to5Linux",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
+      }
+     ],
+     "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -2140,7 +2146,7 @@
      "new": false
     }
    ],
-   "news_count": 23,
+   "news_count": 22,
    "links": [
     {
      "label": "Site officiel",
@@ -2641,12 +2647,12 @@
      "new": false
     },
     {
-     "title": "Proxmox VE fixes five critical security vulnerabilities",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5",
-     "date": "2026-12-23T09:20:16Z",
-     "source": "KarloBag.eu",
+     "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVNfaGV4Rk81ZEJ1QmVkdGY1cE1JdDBUQXVCdVNSSElNZDhjdFFkQi1mZ29LZUkzQ25aQlN5dHhhc1JhcVppeVRSZEgzV0VYdHR0a1gwT2NpNmpxcEpnSzVDUU00eVJrZ25MSDZLVU1pcXdHT3dqSE05VGdMLVpaQllaZHE2bjFURjF5c2JHdFluSGRHd09WaENCLUpnNjJya0d5U0prX1J5QQ?oc=5",
+     "date": "2026-12-18T18:47:45Z",
+     "source": "Le Mag IT",
      "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "new": false
     },
     {
@@ -2721,9 +2727,9 @@
     },
     {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZW5PT1U1Qmo5S2JIQWpvSE5VMGlrT2NDQ01hNzNUaG9mRHVJN0lxSkdVNXNJakVsVzlUZDN5d25iNEFyVDQzSDA4RW9sQmlXdzE2a2xGOTlGdWMtQk1ZWGFIRWVLTEtKbVk3Ml9hcllYdmFZTFVxdXl3aGdUR0Z5cHFuZE90MVg1UlRta0hhRWdoOHFrN1QtOE9KQURFQ2NoNkVLYnlsUFNvSm8zN0REMVd1c3hHTFR2TzRjbDhQOVFmLTRZS2FfTnU1Y2FDYnhYNlc1Tk9tTkdCOVhZd0F1dmpad0FEZkk?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUDlrd0YyMWNBRmpoN1BrUFpFemFpQmtFV1hYbHhPdFpXR29yZXhLUTdmSWw2WDhZbHBNWnZKQ0U2OHJmRGlZVFJnVXc4SGhFcnpPNi1jWjdzV0ZfWXplMTRkYnBiLU5meVBlaEYyclpJNlRzZU1nVzdDYURJY25Kc0pUS3FzMmt6REFwUTdKWU9pWWZRR1lsendMYnF4a2NTd2d2c2xiclVPSmVQdVk3UmZOTlQ3OXZycjZUbG9tbUJKTVlxcHpQZnNEYW16UU90QUttQWhvMER3NzNl?oc=5",
      "date": "2026-12-09T08:00:00Z",
-     "source": "Press & Sun-Bulletin",
+     "source": "Detroit Free Press",
      "summary": "",
      "lang": "en",
      "new": true
@@ -3122,9 +3128,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Comparer Tailscale à ZeroTier, NetBird, Headscale et Cloudflare",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzJacF9qamM1MWgzZllOWW14cFlyQVhBMm84bXp3TFhqeWJ4YjU4c3lONlFaY1JmVkJ5aHRTeHF4Zm51cXh2TW5EdXF6TXRXamZDaWl3MERUS3pveGRBdDkxZzR5LVotMWR2VWV2MzRpdk44U1UySTRkSnl2S1NhTWhlYnNJTFJiUW1HQkE0Rlg?oc=5",
+     "date": "2026-12-24T15:11:01Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "GitHub",
@@ -3149,7 +3164,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42251,
+    "stars": 42253,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3239,7 +3254,7 @@
      "new": false
     }
    ],
-   "news_count": 17,
+   "news_count": 18,
    "links": [
     {
      "label": "Site officiel",
@@ -3346,7 +3361,7 @@
      "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
      "date": "2026-12-16T08:00:00Z",
-     "source": "next.ink",
+     "source": "Next.ink",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -3443,7 +3458,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24686,
+    "stars": 24687,
     "pushed": "2027-01-01T16:03:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3486,15 +3501,15 @@
       },
       {
        "source": "TechPana",
-       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOMXo0VGlYc2ticnczUFlzN0xBYWFhbTQ3aFZvNHk4V0VlTFRYMXNRRGJCNW1jQkpjSXU1SmZvaFNaMVg3Q19QNF8zUDFVM2Y1cm5TSTlIX3FXc3RVNVR0NExZRjlKT0VVNGQ5Ml9qRnVqNVdYamhBSW8zVzQyMEFvcU55b2IwbmpEOW51d3RyeS1GcjdpZHVpbWxZM3JBQjFXSVlReWtrZ0xqaWJTRTVsdHZHZC0yQjZPMWVINUVCYURmazQwMXduLVBjSktIQWVGbHB0d2ItRVJSXzA5ckVoQVlaYURQQlJhNmdiUmxaY0pna3UwUDJiQUFPSkxoYUducTZaMG04VDZTSEJULXFYUy1XVm1pQWJvbzBIYlRSQ3diRHloMXF2cDk3NGFCeVlUOXVtOEpzV1Z6RXkxM3pJ?oc=5"
-      },
-      {
-       "source": "TechPana",
        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQThIeDI3WUxjNHJlbzFrQk5oV1FJRGRJMXlsa1EyejZ3M0dpQlVQYlpWNEhzWmVsRWpLbWJpT0xxSmZkMk5Ha1lMaUFkeHA1UEFCNkpCS2tPYVRNQ2loU2s0cFdMbVBmU042bWVwMFVBQXpJR2RQU3JTUjZJYmI5clpjVTFfSWJWclhPVHJRSGVsd1BYMG5SX3ZJbUpCRXY2UFBjMnRmWU90cHR0d2g3emZQZGhaZkRfZU83Qmg2VnRtMXFINDVHMVRVTXBQbzZWVUR1T3E4Si1KMXFvbklaeGJLYW9Lc2Q3WTVFcWxiMG5iQUFXTjN6VHRpVlM0UmJZVmRzM2pYWGd1elhvdVZzQkZKUWJ1MkhwRnYyYTM2endkSU9lN25EMUNLM3l3cW5wdVNqZ2Qwa1BFWm5PYWc?oc=5"
       },
       {
        "source": "TechPana",
        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNdUNSSjFFMktKOUNheld5ZDQ5SGE1SFBRaDRKYjdTQzZpdHFWMkRoSlNOd1doaEE5b1J0MUpTSEl0ckhhMlg0TUwxZHl3QXhING5oYVVKSlhGczN4dGI3NHJuR09XRjdoUnhiZktHSnU1YTlWTVRKV24tRUdTNFFfRWxNanp6dUtzQzBvZE1lZTdERkdJWHZYdkJ2QWhXSmZwWTRKbGg2UzFpTFJWV1NFWTRBM1BMNGZTNnhVWTNhNHBZODRBRm84YnJkU0lfTmdLX1RlV3JtWHZRdDgtWWYzRmJkOWFFcTdwQUtzcmVfdnZpTV9vVHppWFhXcDJQRE4tVDNNRTFCcm0zTEVaWWl4d1RBRzQ3Mm1HdUFjYW5RZnIyeXU2WEJ4Q0FnaXNTSzF0VTdhZmdVUDhSQjRENEE?oc=5"
+      },
+      {
+       "source": "TechPana",
+       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOMXo0VGlYc2ticnczUFlzN0xBYWFhbTQ3aFZvNHk4V0VlTFRYMXNRRGJCNW1jQkpjSXU1SmZvaFNaMVg3Q19QNF8zUDFVM2Y1cm5TSTlIX3FXc3RVNVR0NExZRjlKT0VVNGQ5Ml9qRnVqNVdYamhBSW8zVzQyMEFvcU55b2IwbmpEOW51d3RyeS1GcjdpZHVpbWxZM3JBQjFXSVlReWtrZ0xqaWJTRTVsdHZHZC0yQjZPMWVINUVCYURmazQwMXduLVBjSktIQWVGbHB0d2ItRVJSXzA5ckVoQVlaYURQQlJhNmdiUmxaY0pna3UwUDJiQUFPSkxoYUducTZaMG04VDZTSEJULXFYUy1XVm1pQWJvbzBIYlRSQ3diRHloMXF2cDk3NGFCeVlUOXVtOEpzV1Z6RXkxM3pJ?oc=5"
       },
       {
        "source": "TechPana",
@@ -3572,7 +3587,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
-    "stars": 7999,
+    "stars": 8000,
     "pushed": "2027-01-02T03:15:59Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
@@ -3916,8 +3931,8 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 92,
-  "new": 2,
+  "news": 93,
+  "new": 1,
   "releases_week": 2
  },
  "history": {
