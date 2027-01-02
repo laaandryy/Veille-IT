@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T05:37:08Z",
+ "generated_at": "2027-01-02T06:07:08Z",
  "threats": {
   "posts": [
    {
@@ -13,16 +13,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "GreenFi",
-    "group": "cuckleaks",
-    "date": "2027-01-02T03:17:57Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/cuckleaks",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "Movement Mortgage",
     "group": "the gentlemen",
     "date": "2027-01-02T02:00:49Z",
@@ -31,6 +21,17 @@
     "url": "https://www.ransomlook.io/group/the%20gentlemen",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "GreenFi",
+    "group": "CuckLeaks",
+    "date": "2027-01-02T01:51:03Z",
+    "country": "US",
+    "sector": "Financial Services",
+    "domain": "",
+    "url": "https://www.ransomware.live/id/R3JlZW5GaUBDdWNrTGVha3M=",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "Burgess Yachts",
@@ -325,9 +326,9 @@
     "source": "RansomLook"
    }
   ],
-  "week_total": 155,
+  "week_total": 154,
   "week_capped": true,
-  "sample": 155,
+  "sample": 154,
   "groups": [
    {
     "name": "n0n",
@@ -343,7 +344,7 @@
    },
    {
     "name": "red john",
-    "count": 9
+    "count": 8
    },
    {
     "name": "booba project",
@@ -762,6 +763,15 @@
    "releases": [],
    "news": [
     {
+     "title": "Utiliser les spoilers, timestamps et serveurs Discord sur PC",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5",
+     "date": "2026-12-20T10:29:09Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "Discord Phoenix : la version native en Rust est en test chez les abonnés Nitro",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnBsQ3VMQzAyalpkRmdFNzY5ZjdtZ2l6TUhxWkJmOHdQWUIxMTB6Vl9ORVZBek1JSFctODVSa2gyWGtDbUhtRVpwc0xmNXJCdDVfaVIzbE5iWmN6UmRxYjc1MmdEdk4zQXc3OTBoMnhqNlI4S19FTFlITzYtWnNySVF4bHktSWR3MG51Qk5sbDNjMVRJMG9zS1RrOTVkdFVwZlY0a3poUU5zN1Bf?oc=5",
      "date": "2026-12-14T08:00:00Z",
@@ -819,18 +829,9 @@
      "summary": "",
      "lang": "fr",
      "new": false
-    },
-    {
-     "title": "Présentation des nouvelles fonctionnalités sociales et intégration de Discord sur MTG Arena",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFFxZXd3aUlJSEYyV1pyRWFaRUJfXzY1UGNVN0NzRkdBZ2p1WS1xUk1PNEE2V3JKZUZmcUV2ZGdhcWc3SnhPeGtCZ0pJOXZNdU9QRWUwak5FdkdzNUZ6NjNWZC1XTjZ3c3dZSHZYbDZRZUdpSDNIRkRycGFlT0NfMnJIdThlWVpXdkE?oc=5",
-     "date": "2026-12-03T08:00:00Z",
-     "source": "Magic: The Gathering",
-     "summary": "",
-     "lang": "fr",
-     "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -906,16 +907,15 @@
      "source": "Online Tech Tips",
      "summary": "",
      "lang": "en",
-     "also": [
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDNsWDEzWEp6TktIOTlXaEJjY0R4Tl93NzdacU0ySVZQUUhMb20wNGktMG92OGIzanVKY2NuM1BVM2lqLUx0VzRLUFVIV2xnX0FZOWtSYWhZaUw3SS1BRVZIb1NLRUgxdkt4Q25FQzgwREZGdDBNdm85aXdtb3ZWcFBZTXpNWDVoR3NNWXR0RUM4VTMxWUdUNVEtOEZkdkNNV0FTWmx4cnlYcHgwUktyU3FaTFhsZGRPWndQOWhtdw?oc=5"
-      },
-      {
-       "source": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVlkU1VRZkVRVGFQOWs0Q3hwaTRwb1dhYjQ3TG5sN1gtS1NRMmRlYnZtamF6XzBnbmgwaUdKWHRRalhTUWZYa1pPakVqcEJhcVJwMUN2ZWRsTmpoR0VGTzAxM05HVkZpTjBDZ0prWUUwLUNDdzZMTHJJV3RQbTJZTmZnUnY1WnRXbjZHNURKdnk1Rks5Zk5jU05MazVBNGs1dVNmMzQxQml4YlcwdHFXTW1yZHFBNExKMXNwazZ3?oc=5"
-      }
-     ],
+     "new": false
+    },
+    {
+     "title": "Obsidian plans collaborative note editing for 2027, bringing shared workspaces closer to its users worldwide",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVlkU1VRZkVRVGFQOWs0Q3hwaTRwb1dhYjQ3TG5sN1gtS1NRMmRlYnZtamF6XzBnbmgwaUdKWHRRalhTUWZYa1pPakVqcEJhcVJwMUN2ZWRsTmpoR0VGTzAxM05HVkZpTjBDZ0prWUUwLUNDdzZMTHJJV3RQbTJZTmZnUnY1WnRXbjZHNURKdnk1Rks5Zk5jU05MazVBNGs1dVNmMzQxQml4YlcwdHFXTW1yZHFBNExKMXNwazZ3?oc=5",
+     "date": "2026-12-31T07:18:47Z",
+     "source": "KarloBag.eu",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -943,15 +943,6 @@
      "source": "MLQ.ai",
      "summary": "",
      "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Synchroniser Obsidian gratuitement sur PC, Mac, Android et iPhone",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORTlfdDR4djJBaHZJOGhpbWpZTnBJd0tDN21XSVlfY0dlczBHZGYzN3J1eFRwMUtFRnZuUllkZUJSUjdWdUtTV2JFT0N2RXZNbnl4NzJDajlOQnozcEVmZmdHdm1OV05ORlhpY0FGNzNXTTNReWZUbm9laTFPNVk3NERNS2VkS2pmQ19URWxR?oc=5",
-     "date": "2026-12-22T07:36:03Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
      "new": false
     },
     {
@@ -1203,7 +1194,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192180,
+    "stars": 192182,
     "pushed": "2027-01-02T02:51:11Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1316,7 +1307,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157630,
+    "stars": 157632,
     "pushed": "2027-01-02T01:05:12Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -2130,7 +2121,7 @@
      "new": false
     }
    ],
-   "news_count": 22,
+   "news_count": 23,
    "links": [
     {
      "label": "Site officiel",
@@ -2494,7 +2485,7 @@
    "category": "Outils",
    "repo": "git-for-windows/git",
    "repo_meta": {
-    "stars": 9618,
+    "stars": 9619,
     "pushed": "2026-12-25T06:30:10Z",
     "url": "https://github.com/git-for-windows/git",
     "description": "A fork of Git containing Windows-specific patches."
@@ -2899,7 +2890,7 @@
    "repo": "wg-easy/wg-easy",
    "repo_meta": {
     "stars": 27890,
-    "pushed": "2027-01-01T17:14:58Z",
+    "pushed": "2027-01-02T05:53:09Z",
     "url": "https://github.com/wg-easy/wg-easy",
     "description": "The easiest way to run WireGuard VPN + Web-based Admin UI."
    },
@@ -3125,7 +3116,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42256,
+    "stars": 42257,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3280,10 +3271,6 @@
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
       },
       {
-       "source": "TechSpot",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODREOXdRVTh1bjlyYllHRVVmRHp1UWc1WjFTd1JtdHBSQlMwcXUzd0tqb3hsdTRTWG91YWpLclJyWUFYTXEtbmZtM2tBaHZ0eGEtSkVabDhESnFqYVBhRnU2REx0elBObV94YWNnSjdHSTFpWU81TVJIQmpxOVRpOVNFZkt3OHJNQ3pMM3dJRTJoWXc?oc=5"
-      },
-      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xc0E4elNBc3QzZVpUakxGcktPRmlZNlpXeHhqZXQ2WTZHM1BnUUQ4TjVXUWh0NlRwU18tRzNBbG1vUm1NbnNFcGFOenoyTzUyVjRaNkdVRHlLNEV0cmtFN2NR?oc=5"
       },
@@ -3322,7 +3309,7 @@
      "title": "Nouvelle mouture pour VirtualBox, mais un avenir incertain",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVmpHQmhJYV9WUVJlQV9peWFoZnRtWkZ0blVLaXJ0MW85cXdLam50U2tNdmowNkk2cjUzTllITkliZzVVWHRWT3RJMWpZQkw0LU44LUNmYVpoMGJueGdxZElnWjhxYjN0VkFrUkFPZGIwZDBQUTVqYmtVOG45OG80djRFel9zWloxaVdxQ1ZsZjlRLTg?oc=5",
      "date": "2026-12-16T08:00:00Z",
-     "source": "next.ink",
+     "source": "Next.ink",
      "summary": "",
      "lang": "fr",
      "new": false
@@ -3549,7 +3536,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 8000,
-    "pushed": "2027-01-02T03:15:59Z",
+    "pushed": "2027-01-02T06:06:26Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
