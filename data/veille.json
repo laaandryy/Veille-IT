@@ -1,7 +1,17 @@
 {
- "generated_at": "2027-01-02T07:07:12Z",
+ "generated_at": "2027-01-02T07:37:12Z",
  "threats": {
   "posts": [
+   {
+    "title": "MarineMax.com & Boatyard.com | PII exposure",
+    "group": "h4x0r laab",
+    "date": "2027-01-02T08:17:20Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/h4x0r%20laab",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Clayton Homes",
     "group": "whitearmor",
@@ -314,21 +324,11 @@
     "url": "https://www.ransomlook.io/case/5aee6f8e-2a16-5124-ba5b-6212bd86bca9",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "A3D8FD4BC8938BA6",
-    "group": "redpipe",
-    "date": "2027-01-01T15:29:30Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/case/95f4a3fb-7f30-167d-de26-33946c5fcd4c",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 154,
+  "week_total": 155,
   "week_capped": true,
-  "sample": 154,
+  "sample": 155,
   "groups": [
    {
     "name": "n0n",
@@ -403,6 +403,15 @@
   ],
   "news": [
    {
+    "title": "Basecamp et HEY victimes d’une cyberattaque : une clé d’accès laissée publique pendant plus d’un an",
+    "url": "https://www.cyberattaque.org/basecamp-et-hey-victimes-dune-cyberattaque-une-cle-dacces-laissee-publique-pendant-plus-dun-an/",
+    "date": "2027-01-02T07:32:07Z",
+    "source": "Cyberattaque.org",
+    "summary": "L’éditeur américain 37signals, à l’origine de la plateforme de gestion de projets Basecamp et du service de messagerie... L’article Basecamp et HEY victimes d’une cyberattaque : une clé d’accès laissée publique pendant…",
+    "reference": true,
+    "ref_kind": "cyber"
+   },
+   {
     "title": "Sellsy confirme une cyberattaque et suspend sa plateforme pendant quatre jours",
     "url": "https://www.cyberattaque.org/sellsy-confirme-une-cyberattaque-et-suspend-sa-plateforme-pendant-quatre-jours/",
     "date": "2027-01-01T20:45:00Z",
@@ -448,11 +457,11 @@
     "ref_kind": "cyber"
    },
    {
-    "title": "Clementine.fr : une possible cyberattaque inquiète les clients du cabinet comptable",
+    "title": "Clementine.fr piraté : le site du cabinet comptable détourné pour du phishing",
     "url": "https://www.cyberattaque.org/clementine-fr-une-possible-cyberattaque-inquiete-les-clients-du-cabinet-comptable/",
     "date": "2027-01-01T15:00:32Z",
     "source": "Cyberattaque.org",
-    "summary": "Enquete Cyberattaque.org. L’année 2027 commence sous tension pour le secteur de la facturation électronique. Cyberattaque.org s’est procuré une... L’article Clementine.fr : une possible cyberattaque inquiète les…",
+    "summary": "Enquête Cyberattaque.org. Les soupçons de cyberattaque se renforcent autour du cabinet d’expertise comptable Clementine.fr. Après la découverte d’un... L’article Clementine.fr piraté : le site du cabinet comptable…",
     "reference": true,
     "ref_kind": "cyber"
    },
@@ -525,15 +534,6 @@
     "date": "2026-12-31T15:34:02Z",
     "source": "Cyberattaque.org",
     "summary": "Les données personnelles de jeunes sapeurs-pompiers de la Marne et de leurs familles ont été diffusées sur un... L’article Marne : les données personnelles de jeunes sapeurs-pompiers en fuite est apparu en premier sur…",
-    "reference": true,
-    "ref_kind": "cyber"
-   },
-   {
-    "title": "Cyberattaque de Suez : les utilisateurs de « Tout Sur Mon Eau » alertés d’un risque de fuite de données",
-    "url": "https://www.cyberattaque.org/cyberattaque-de-suez-les-utilisateurs-de-tout-sur-mon-eau-alertes-dun-risque-de-fuite-de-donnees/",
-    "date": "2026-12-31T15:29:18Z",
-    "source": "Cyberattaque.org",
-    "summary": "Une semaine après la suspension de nombreux services en ligne de Suez à la suite d’une cyberattaque, le... L’article Cyberattaque de Suez : les utilisateurs de « Tout Sur Mon Eau » alertés d’un risque de fuite de…",
     "reference": true,
     "ref_kind": "cyber"
    }
@@ -831,7 +831,7 @@
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -872,7 +872,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24530,
-    "pushed": "2027-01-02T06:27:07Z",
+    "pushed": "2027-01-02T07:21:39Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1204,7 +1204,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192187,
+    "stars": 192188,
     "pushed": "2027-01-02T06:26:38Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1784,7 +1784,7 @@
      "new": false
     }
    ],
-   "news_count": 23,
+   "news_count": 22,
    "links": [
     {
      "label": "Site officiel",
@@ -2121,7 +2121,7 @@
      "new": false
     }
    ],
-   "news_count": 22,
+   "news_count": 23,
    "links": [
     {
      "label": "Site officiel",
@@ -2622,25 +2622,16 @@
      "new": false
     },
     {
-     "title": "Proxmox VE fixes five critical security vulnerabilities",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5",
-     "date": "2026-12-23T09:20:16Z",
-     "source": "KarloBag.eu",
+     "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVNfaGV4Rk81ZEJ1QmVkdGY1cE1JdDBUQXVCdVNSSElNZDhjdFFkQi1mZ29LZUkzQ25aQlN5dHhhc1JhcVppeVRSZEgzV0VYdHR0a1gwT2NpNmpxcEpnSzVDUU00eVJrZ25MSDZLVU1pcXdHT3dqSE05VGdMLVpaQllaZHE2bjFURjF5c2JHdFluSGRHd09WaENCLUpnNjJya0d5U0prX1J5QQ?oc=5",
+     "date": "2026-12-18T18:47:45Z",
+     "source": "Le Mag IT",
      "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
-     "date": "2026-12-07T08:00:00Z",
-     "source": "SecurityBrief UK",
-     "summary": "",
-     "lang": "en",
+     "lang": "fr",
      "new": false
     }
    ],
-   "news_count": 8,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -2851,15 +2842,6 @@
      "new": false
     },
     {
-     "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "WireGuard v2 : VPN et cryptographie post-quantique",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
      "date": "2026-12-05T08:00:00Z",
@@ -2891,7 +2873,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -2970,7 +2952,7 @@
    "category": "Réseau & sécurité",
    "repo": "pi-hole/docker-pi-hole",
    "repo_meta": {
-    "stars": 11904,
+    "stars": 11905,
     "pushed": "2027-01-01T18:14:36Z",
     "url": "https://github.com/pi-hole/docker-pi-hole",
     "description": "The official Pi-hole Docker image from pi-hole.net"
@@ -3107,9 +3089,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Comparer Tailscale à ZeroTier, NetBird, Headscale et Cloudflare",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzJacF9qamM1MWgzZllOWW14cFlyQVhBMm84bXp3TFhqeWJ4YjU4c3lONlFaY1JmVkJ5aHRTeHF4Zm51cXh2TW5EdXF6TXRXamZDaWl3MERUS3pveGRBdDkxZzR5LVotMWR2VWV2MzRpdk44U1UySTRkSnl2S1NhTWhlYnNJTFJiUW1HQkE0Rlg?oc=5",
+     "date": "2026-12-24T15:11:01Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "GitHub",
@@ -3134,7 +3125,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42260,
+    "stars": 42261,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3224,7 +3215,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 19,
    "links": [
     {
      "label": "Site officiel",
@@ -3287,10 +3278,6 @@
       {
        "source": "dukagjini.com",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
-      },
-      {
-       "source": "TechSpot",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODREOXdRVTh1bjlyYllHRVVmRHp1UWc1WjFTd1JtdHBSQlMwcXUzd0tqb3hsdTRTWG91YWpLclJyWUFYTXEtbmZtM2tBaHZ0eGEtSkVabDhESnFqYVBhRnU2REx0elBObV94YWNnSjdHSTFpWU81TVJIQmpxOVRpOVNFZkt3OHJNQ3pMM3dJRTJoWXc?oc=5"
       },
       {
        "source": "Phoronix",
@@ -3558,7 +3545,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 8000,
-    "pushed": "2027-01-02T06:06:26Z",
+    "pushed": "2027-01-02T07:14:46Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3901,7 +3888,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 91,
+  "news": 90,
   "new": 1,
   "releases_week": 2
  },
