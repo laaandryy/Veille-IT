@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:07:09Z",
+ "generated_at": "2027-01-02T08:37:10Z",
  "threats": {
   "posts": [
    {
@@ -878,8 +878,8 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24530,
-    "pushed": "2027-01-02T07:21:39Z",
+    "stars": 24531,
+    "pushed": "2027-01-02T08:21:53Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1211,7 +1211,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192190,
+    "stars": 192191,
     "pushed": "2027-01-02T06:26:38Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1463,7 +1463,7 @@
    "category": "Conteneurs",
    "repo": "moby/moby",
    "repo_meta": {
-    "stars": 72585,
+    "stars": 72586,
     "pushed": "2026-12-28T09:45:09Z",
     "url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems"
@@ -1545,7 +1545,7 @@
      "new": false
     }
    ],
-   "news_count": 9,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -1686,12 +1686,20 @@
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11bW5YOGk0TFVCVzJkdzBQNDVtM1RMMEpwQlVNYnBhY0d3azlXam14Q0cyeGdudWcyVFkzM0pTUzg0YS1RM3Q5TzhQemtYekpQb1otNUViWGdMZ0t0bUllVWU5Mmc2STk4?oc=5"
       },
       {
+       "source": "SC Media",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcTNmZllWd0pJMnZ1N01UT2Q5Y1VJUlRsNWg5WmlvNGN1UHdaR0JzVklGRXN0a0F0MWl0RmxTNmlNd0tTVE5lemlWNzNyTHFQWXpOMmlISFpWdFVGMzBQc2U2NU8zVGkxem9kY0ZkY1VBYzI5ak02WENfLWliRUtHelRPSHJYUHJaMmpjXw?oc=5"
+      },
+      {
        "source": "Windows Forum",
        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd3JWS1hLME4wWFo2eFZtWTN4Z0NHZnRfVEVrS1hEUlM3TkxwT0pPcXZlUzQ3eTBhNC16WnpnOW05RS1Kblk4Zmd0b1BzXzhPa3Q2WWJ0SkJyamJsVlUtanpoUm1HZFJueHFjVWRibXB0cTVCMlk4OElSQmljbXZRMmhpLUVsai1WQm1mQ1NuRzZBeDhRM1RodEhsSm5MSmFSamg1Y0tBSHl6UkpWWGJsMUV1Sk9zV2E0WGNQZ3hwcDNXR1k?oc=5"
       },
       {
        "source": "Meteora Web",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdU1rUFNvZkYtWEdOeDhqYXlCejRVdGticHAwVkpSU1FxSnNJTU1QR21XU3g5bkFmaWRmaUFnSHBBV2M0VjNlUklvU2VYOXZydGFJYktnbkt3VE1RZXBOcHdxdTN6bTlZVDB6N3B0UGxoY3VmbVBJMkVEZGZ0WEFCQUtzVXdBdjhRWGlYeUtWMFF0NWZP?oc=5"
+      },
+      {
+       "source": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTnZSSXFZQWZrN3RPa0pxcUtCNEVXT2hENDRETlp1cTR4V3M4ZDdtdHZlUkhSeUx3RlV3N2pKcllQNlU4LUYycWVCdmhIS0xWbDFka3VwX0xQNWctbzVZdmJnSUliSFJYbjB6Q1dOdWV4ZEV0MDNENXpwMkk0YWVhRHJ2MzNuWUd6OU1CTmFWVVExTWVL?oc=5"
       },
       {
        "source": "LinkedIn",
@@ -1793,7 +1801,7 @@
      "new": false
     }
    ],
-   "news_count": 19,
+   "news_count": 23,
    "links": [
     {
      "label": "Site officiel",
@@ -1873,8 +1881,10 @@
      "percentile": 0.24245
     }
    ],
-   "cve_total": 5,
-   "cve_stale": true,
+   "cve_total": 2000,
+   "cves_affecting": 0,
+   "cves_pending": 1850,
+   "cves_cna": 150,
    "kev": [
     {
      "id": "CVE-2026-52910",
@@ -2526,7 +2536,9 @@
    "new_count": 0,
    "cves": [],
    "cve_total": 0,
-   "cve_stale": true,
+   "cves_affecting": 0,
+   "cves_pending": 0,
+   "cves_cna": 0,
    "kev": []
   },
   {
@@ -2616,9 +2628,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
+     "date": "2026-12-07T08:00:00Z",
+     "source": "SecurityBrief UK",
+     "summary": "",
+     "lang": "en",
+     "new": false
     }
    ],
-   "news_count": 5,
+   "news_count": 6,
    "links": [
     {
      "label": "Site officiel",
@@ -3096,7 +3117,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42264,
+    "stars": 42265,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3190,7 +3211,7 @@
      "new": false
     }
    ],
-   "news_count": 19,
+   "news_count": 18,
    "links": [
     {
      "label": "Site officiel",
@@ -3394,7 +3415,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24689,
+    "stars": 24690,
     "pushed": "2027-01-01T16:03:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3680,12 +3701,18 @@
      "new": false
     },
     {
-     "title": "Les jeux les plus populaires et les plus rentables sur Steam en 2026",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNExfeXgxcTFiQ3dkRkh0M3dpVE1HN2IxT0FMNHJkNlE2OWtsTHgyTmotcGdPOUZqeFczMEp6RlhWbVdYXzBaSEtnRWNrb2RFRTM1Z3hxMXNrQjBWS3J0REhRUWdoMzFwZElicDI5Z0dtZnRfWmpuY2pJQUk0N3hwbFJPUQ?oc=5",
-     "date": "2026-12-30T17:03:05Z",
-     "source": "mobidevices.com",
+     "title": "Steam : près de 400 jeux en 2 jours, 65 % déclarent l'IA",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IRHlLaXAtNjRkM3BiRlFYdGVISHZFa2ROM2dUaldMUXNqbjRNWlhGRHp3RnNBZFE0UGhnYWFOVk9oUlVzWnNMcGdFblU4UVpqeUt3Qk9kT19yUXo3?oc=5",
+     "date": "2026-12-31T09:06:21Z",
+     "source": "pro-gamer.fr",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "mobidevices.com",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNExfeXgxcTFiQ3dkRkh0M3dpVE1HN2IxT0FMNHJkNlE2OWtsTHgyTmotcGdPOUZqeFczMEp6RlhWbVdYXzBaSEtnRWNrb2RFRTM1Z3hxMXNrQjBWS3J0REhRUWdoMzFwZElicDI5Z0dtZnRfWmpuY2pJQUk0N3hwbFJPUQ?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -3849,7 +3876,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 87,
+  "news": 88,
   "new": 1,
   "releases_week": 2
  },
