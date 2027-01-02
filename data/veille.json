@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T05:07:10Z",
+ "generated_at": "2027-01-02T05:37:08Z",
  "threats": {
   "posts": [
    {
@@ -871,7 +871,7 @@
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
     "stars": 24530,
-    "pushed": "2027-01-02T04:22:08Z",
+    "pushed": "2027-01-02T05:21:20Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
    },
@@ -1203,7 +1203,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192179,
+    "stars": 192180,
     "pushed": "2027-01-02T02:51:11Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1316,7 +1316,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157631,
+    "stars": 157630,
     "pushed": "2027-01-02T01:05:12Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -2130,7 +2130,7 @@
      "new": false
     }
    ],
-   "news_count": 24,
+   "news_count": 22,
    "links": [
     {
      "label": "Site officiel",
@@ -2629,27 +2629,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Proxmox VE fixes five critical security vulnerabilities",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5",
-     "date": "2026-12-23T09:20:16Z",
-     "source": "KarloBag.eu",
-     "summary": "",
-     "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Nakivo 11.3 adds Proxmox migration & ransomware checks",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25SUkltYzRjRllMQUg1RFE5cWx6ZUh2UEhSZVhUSG9uQ3VFSkhJbVhsaEp0SmhjcDdRTEdMcTdQaXp0LXlIT3c2d0w2bEZoSExJNVo2ZmtoQUZHSk1CcU93VVc0S0ZxY2ZiOEJrMjNRMmVsRWdJQ2FDSUlnWHRoSTNDcWZUektDWGFQM2VoOA?oc=5",
-     "date": "2026-12-07T08:00:00Z",
-     "source": "SecurityBrief UK",
-     "summary": "",
-     "lang": "en",
-     "new": false
     }
    ],
-   "news_count": 7,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -2860,15 +2842,6 @@
      "new": false
     },
     {
-     "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
-     "date": "2026-12-15T08:00:00Z",
-     "source": "Linformatique.org",
-     "summary": "",
-     "lang": "fr",
-     "new": false
-    },
-    {
      "title": "WireGuard v2 : VPN et cryptographie post-quantique",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
      "date": "2026-12-05T08:00:00Z",
@@ -2900,7 +2873,7 @@
      "new": false
     }
    ],
-   "news_count": 3,
+   "news_count": 2,
    "links": [
     {
      "label": "Site officiel",
@@ -3116,9 +3089,18 @@
       }
      ],
      "new": false
+    },
+    {
+     "title": "Comparer Tailscale à ZeroTier, NetBird, Headscale et Cloudflare",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzJacF9qamM1MWgzZllOWW14cFlyQVhBMm84bXp3TFhqeWJ4YjU4c3lONlFaY1JmVkJ5aHRTeHF4Zm51cXh2TW5EdXF6TXRXamZDaWl3MERUS3pveGRBdDkxZzR5LVotMWR2VWV2MzRpdk44U1UySTRkSnl2S1NhTWhlYnNJTFJiUW1HQkE0Rlg?oc=5",
+     "date": "2026-12-24T15:11:01Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
     }
    ],
-   "news_count": 1,
+   "news_count": 2,
    "links": [
     {
      "label": "GitHub",
@@ -3143,7 +3125,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42254,
+    "stars": 42256,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3233,7 +3215,7 @@
      "new": false
     }
    ],
-   "news_count": 18,
+   "news_count": 19,
    "links": [
     {
      "label": "Site officiel",
@@ -3296,6 +3278,10 @@
       {
        "source": "dukagjini.com",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
+      },
+      {
+       "source": "TechSpot",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODREOXdRVTh1bjlyYllHRVVmRHp1UWc1WjFTd1JtdHBSQlMwcXUzd0tqb3hsdTRTWG91YWpLclJyWUFYTXEtbmZtM2tBaHZ0eGEtSkVabDhESnFqYVBhRnU2REx0elBObV94YWNnSjdHSTFpWU81TVJIQmpxOVRpOVNFZkt3OHJNQ3pMM3dJRTJoWXc?oc=5"
       },
       {
        "source": "Phoronix",
@@ -3433,7 +3419,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24688,
+    "stars": 24689,
     "pushed": "2027-01-01T16:03:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3476,15 +3462,15 @@
       },
       {
        "source": "TechPana",
-       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQThIeDI3WUxjNHJlbzFrQk5oV1FJRGRJMXlsa1EyejZ3M0dpQlVQYlpWNEhzWmVsRWpLbWJpT0xxSmZkMk5Ha1lMaUFkeHA1UEFCNkpCS2tPYVRNQ2loU2s0cFdMbVBmU042bWVwMFVBQXpJR2RQU3JTUjZJYmI5clpjVTFfSWJWclhPVHJRSGVsd1BYMG5SX3ZJbUpCRXY2UFBjMnRmWU90cHR0d2g3emZQZGhaZkRfZU83Qmg2VnRtMXFINDVHMVRVTXBQbzZWVUR1T3E4Si1KMXFvbklaeGJLYW9Lc2Q3WTVFcWxiMG5iQUFXTjN6VHRpVlM0UmJZVmRzM2pYWGd1elhvdVZzQkZKUWJ1MkhwRnYyYTM2endkSU9lN25EMUNLM3l3cW5wdVNqZ2Qwa1BFWm5PYWc?oc=5"
-      },
-      {
-       "source": "TechPana",
        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNdUNSSjFFMktKOUNheld5ZDQ5SGE1SFBRaDRKYjdTQzZpdHFWMkRoSlNOd1doaEE5b1J0MUpTSEl0ckhhMlg0TUwxZHl3QXhING5oYVVKSlhGczN4dGI3NHJuR09XRjdoUnhiZktHSnU1YTlWTVRKV24tRUdTNFFfRWxNanp6dUtzQzBvZE1lZTdERkdJWHZYdkJ2QWhXSmZwWTRKbGg2UzFpTFJWV1NFWTRBM1BMNGZTNnhVWTNhNHBZODRBRm84YnJkU0lfTmdLX1RlV3JtWHZRdDgtWWYzRmJkOWFFcTdwQUtzcmVfdnZpTV9vVHppWFhXcDJQRE4tVDNNRTFCcm0zTEVaWWl4d1RBRzQ3Mm1HdUFjYW5RZnIyeXU2WEJ4Q0FnaXNTSzF0VTdhZmdVUDhSQjRENEE?oc=5"
       },
       {
        "source": "TechPana",
        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOMXo0VGlYc2ticnczUFlzN0xBYWFhbTQ3aFZvNHk4V0VlTFRYMXNRRGJCNW1jQkpjSXU1SmZvaFNaMVg3Q19QNF8zUDFVM2Y1cm5TSTlIX3FXc3RVNVR0NExZRjlKT0VVNGQ5Ml9qRnVqNVdYamhBSW8zVzQyMEFvcU55b2IwbmpEOW51d3RyeS1GcjdpZHVpbWxZM3JBQjFXSVlReWtrZ0xqaWJTRTVsdHZHZC0yQjZPMWVINUVCYURmazQwMXduLVBjSktIQWVGbHB0d2ItRVJSXzA5ckVoQVlaYURQQlJhNmdiUmxaY0pna3UwUDJiQUFPSkxoYUducTZaMG04VDZTSEJULXFYUy1XVm1pQWJvbzBIYlRSQ3diRHloMXF2cDk3NGFCeVlUOXVtOEpzV1Z6RXkxM3pJ?oc=5"
+      },
+      {
+       "source": "TechPana",
+       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQThIeDI3WUxjNHJlbzFrQk5oV1FJRGRJMXlsa1EyejZ3M0dpQlVQYlpWNEhzWmVsRWpLbWJpT0xxSmZkMk5Ha1lMaUFkeHA1UEFCNkpCS2tPYVRNQ2loU2s0cFdMbVBmU042bWVwMFVBQXpJR2RQU3JTUjZJYmI5clpjVTFfSWJWclhPVHJRSGVsd1BYMG5SX3ZJbUpCRXY2UFBjMnRmWU90cHR0d2g3emZQZGhaZkRfZU83Qmg2VnRtMXFINDVHMVRVTXBQbzZWVUR1T3E4Si1KMXFvbklaeGJLYW9Lc2Q3WTVFcWxiMG5iQUFXTjN6VHRpVlM0UmJZVmRzM2pYWGd1elhvdVZzQkZKUWJ1MkhwRnYyYTM2endkSU9lN25EMUNLM3l3cW5wdVNqZ2Qwa1BFWm5PYWc?oc=5"
       },
       {
        "source": "TechPana",
@@ -3689,8 +3675,18 @@
      "new": false
     }
    ],
-   "news": [],
-   "news_count": 0,
+   "news": [
+    {
+     "title": "Donut Browser Announces Free, Open-Source Anti-Detect Browser for Multi-Account Management, With Every Profile Stored Locally",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTlVLR0J0eVpXbHpVT0NsZFJOLUdQQ19HdFA3NmVYZ2NBY210c2taZkNFYWlOX3hTMkNSTUE3LVNYdTJfQkNGZVpiTklOZmc2OGZac1J4VWtIMjQ3bHVLU09wVVFxSGpGc0NYS2lkZDgyQ1ZwVzZJWENwR19jWGhCRkRjdlJhZGQtREhYQTVzQVFObjBXSkY2b1JMc1Z4aXBvbGU3UmRNM05hWmJXTUhRcDRVcEFSVmUzeU1aS3NFaWJzZWN3dHBGRVNhaWFCUVB2QVljRThtQ2Vzai1rT3Vnek1IaTRIVGVrZmpRZk9MUnctaVJtajVPSUVuUDF2cU5LRWhJOFlR?oc=5",
+     "date": "2026-12-18T08:00:00Z",
+     "source": "USA Today",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    }
+   ],
+   "news_count": 1,
    "links": [
     {
      "label": "GitHub",
@@ -3787,7 +3783,7 @@
      "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 17,
    "links": [
     {
      "label": "Site officiel",
@@ -3896,7 +3892,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 91,
+  "news": 90,
   "new": 1,
   "releases_week": 2
  },
