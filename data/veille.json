@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T13:37:07Z",
+ "generated_at": "2027-01-02T14:07:09Z",
  "threats": {
   "posts": [
    {
@@ -771,12 +771,6 @@
      "source": "Instant Gaming News",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "Linformatique.org",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkEwYmpUbWZIX0phS3Ezd1k2RXRVUzM5SFVMMzIyLTFuRzJoRXdVQ0F3a05sUWI5OEJ4Wm5HUm1ld2ZseE5lTHpERkRfcHhHanF0UUVrZmNKM2JhUjRQQ2tKRVlFakRVQTAyUnBTQmctSnhmWi1IMTBUbzduYUNlRWdwa25TUQ?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -864,9 +858,7 @@
     }
    ],
    "cve_total": 1,
-   "cves_affecting": 0,
-   "cves_pending": 0,
-   "cves_cna": 1,
+   "cve_stale": true,
    "kev": []
   },
   {
@@ -879,7 +871,7 @@
    "category": "Productivité",
    "repo": "obsidianmd/obsidian-releases",
    "repo_meta": {
-    "stars": 24540,
+    "stars": 24541,
     "pushed": "2027-01-02T12:23:38Z",
     "url": "https://github.com/obsidianmd/obsidian-releases",
     "description": "Community plugins list, theme list, and releases of Obsidian."
@@ -909,12 +901,49 @@
    ],
    "news": [
     {
-     "title": "Obsidian prépare l'édition collaborative des notes en 2027",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDNsWDEzWEp6TktIOTlXaEJjY0R4Tl93NzdacU0ySVZQUUhMb20wNGktMG92OGIzanVKY2NuM1BVM2lqLUx0VzRLUFVIV2xnX0FZOWtSYWhZaUw3SS1BRVZIb1NLRUgxdkt4Q25FQzgwREZGdDBNdm85aXdtb3ZWcFBZTXpNWDVoR3NNWXR0RUM4VTMxWUdUNVEtOEZkdkNNV0FTWmx4cnlYcHgwUktyU3FaTFhsZGRPWndQOWhtdw?oc=5",
-     "date": "2026-12-31T07:18:47Z",
-     "source": "KarloBag.eu",
+     "title": "Obsidian offers official skills for AI agents working with notes",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yc3NIeWhseDZHeHFoVjlfYnFZem9ibmo2WTJYRGF5T3cxSUIyMUY4N083M1A4M2dlcDNFazBXb1g3YjFDRG9YNExuYUEydTV1WkNla2x1OERLV1hCMzlmdkdFeDh1cjVocGM1eGVLcWJidnUweFE?oc=5",
+     "date": "2026-12-31T17:45:39Z",
+     "source": "Online Tech Tips",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
+     "also": [
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDNsWDEzWEp6TktIOTlXaEJjY0R4Tl93NzdacU0ySVZQUUhMb20wNGktMG92OGIzanVKY2NuM1BVM2lqLUx0VzRLUFVIV2xnX0FZOWtSYWhZaUw3SS1BRVZIb1NLRUgxdkt4Q25FQzgwREZGdDBNdm85aXdtb3ZWcFBZTXpNWDVoR3NNWXR0RUM4VTMxWUdUNVEtOEZkdkNNV0FTWmx4cnlYcHgwUktyU3FaTFhsZGRPWndQOWhtdw?oc=5"
+      },
+      {
+       "source": "KarloBag.eu",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVlkU1VRZkVRVGFQOWs0Q3hwaTRwb1dhYjQ3TG5sN1gtS1NRMmRlYnZtamF6XzBnbmgwaUdKWHRRalhTUWZYa1pPakVqcEJhcVJwMUN2ZWRsTmpoR0VGTzAxM05HVkZpTjBDZ0prWUUwLUNDdzZMTHJJV3RQbTJZTmZnUnY1WnRXbjZHNURKdnk1Rks5Zk5jU05MazVBNGs1dVNmMzQxQml4YlcwdHFXTW1yZHFBNExKMXNwazZ3?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
+     "title": "State of Obsidian 2026",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbElVWXp3VG44dTNfOHBJOGtGVEpYbVB4VEtqekxZMFVVelZwUHA2cGZfWlpFRDUzZFUyWUNUMG1sbkJxaFBWRW54SzFiakFUeDNkNlEwTzNxcThuOFpNc2Z5ZFdEMVE?oc=5",
+     "date": "2026-12-29T21:30:59Z",
+     "source": "App Developer Magazine",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Pairing Obsidian with Claude has done more to fix my notes than months of tinkering",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW1PN0FEY2NoclA2VEl6VGRmUE1ZanBib21kZHhEZFdnVXlzeE5qYVlubnlXd1phU3BJclYzS0gwenZPZ083WG1vUzNpNDhySWpPOTNUOHU0YndoaGZMOFN1cUo1LVBCTVRmLTh5SGxTTVZud1lSbkxuclZqR0lQU2NwY0QxbnZCd3ZKZUU5TTRfZnBNRkRhaE5MN2lDc1RQUE1NZXkxRU5IeTJIbDAtR3QwQU1NRHVCcWZDd3RoTThQWW5XZ3YyOU1kS2FGUFpFZXl6Tl9NTXFvLTNLUFE?oc=5",
+     "date": "2026-12-28T01:19:41Z",
+     "source": "NewsBreak: Local News & Alerts",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
+     "title": "Obsidian survey finds 41% use AI with vaults, but satisfaction trails",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnlGbHoyQ2FiaXRaanVYWl9MT084X3E4bkZyV19YNm02YnVYSzViV1NYY2U3cVhNXy13X216elpnOF9NS05XQldNelRLamdTZXF5Y1dKYnhlQkt3RlVmNEw5blh6ZG01UzlIVkxSd21EUWgtcnFCa1VwTDFMT3liekZlVjVYN2RHeXhKLU8wdVFiZw?oc=5",
+     "date": "2026-12-27T09:39:56Z",
+     "source": "MLQ.ai",
+     "summary": "",
+     "lang": "en",
      "new": false
     },
     {
@@ -924,10 +953,25 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaTIyRlR2clV0VDROMHJ0WWVxemlHdk1nV0paMl83NjZBQUxiSVhLNGZLby1iOHBnNVd6M1hrMzRENXI2WEFCS0VEQXp0Q19rdUplVnhIZ2JSS3NUdFBQQVVxTExWVEc5QjNGNldJbkdSNW9GVWVfUGJLNlZwcjNKV1piVzI2c21BcWc?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
+     "title": "Obsidian, Notion or OneNote? I used all 3 for a month, and one clear winner stayed",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUFVGRUtjdTJLMzdUX05nWVZ6LXJMN1I2TWRERVVyZlRJckpyWWFSeW5ZclhGTnJ1eDZpX1VJbjlxbjJ0QktYZHF0LWpELUpYcWE2RXhkY3Z3R1JnMHRIcTNMMHNqdk9YdmJLcklmMnMxNUN3ZkdpcldPNlBoRXA1TEJwa3RkSEg2eEp5NktqMXk1dW53eEd0eEpvWUtFenI1?oc=5",
+     "date": "2026-12-17T08:00:00Z",
+     "source": "How-To Geek",
+     "summary": "",
+     "lang": "en",
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 7,
    "links": [
     {
      "label": "Site officiel",
@@ -974,9 +1018,7 @@
     }
    ],
    "cve_total": 2,
-   "cves_affecting": 0,
-   "cves_pending": 0,
-   "cves_cna": 2,
+   "cve_stale": true,
    "kev": []
   },
   {
@@ -1166,7 +1208,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192214,
+    "stars": 192217,
     "pushed": "2027-01-02T06:26:38Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1202,15 +1244,6 @@
      "source": "SitePoint",
      "summary": "",
      "lang": "en",
-     "new": false
-    },
-    {
-     "title": "Connecter SearXNG en JSON à Open WebUI, Ollama, n8n et MCP",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTklHb2liUmhjZTZIbHpkRmZvQTZyZW8xaUN1aVpBckNZY0hldVhwd3ViTjJsc3c0MHNGbVFCNXBfM3pZZjVwUE5sVm1RWXBMZ1pCMVRlbWFmb3VJR3Z5c2YtSTd1TDl0dnF4bnJ3NmdscDlyS3VPdDZTRTJWeWlFZ0hLQUl4QQ?oc=5",
-     "date": "2026-12-28T21:03:44Z",
-     "source": "linformatique.org",
-     "summary": "",
-     "lang": "fr",
      "new": false
     },
     {
@@ -1256,7 +1289,7 @@
      "new": false
     }
    ],
-   "news_count": 6,
+   "news_count": 5,
    "links": [
     {
      "label": "Site officiel",
@@ -1270,7 +1303,9 @@
    "new_count": 0,
    "cves": [],
    "cve_total": 0,
-   "cve_stale": true,
+   "cves_affecting": 0,
+   "cves_pending": 0,
+   "cves_cna": 0,
    "kev": []
   },
   {
@@ -1283,7 +1318,7 @@
    "category": "IA locale",
    "repo": "langflow-ai/langflow",
    "repo_meta": {
-    "stars": 157633,
+    "stars": 157635,
     "pushed": "2027-01-02T01:05:12Z",
     "url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
@@ -1784,7 +1819,7 @@
      "new": false
     }
    ],
-   "news_count": 25,
+   "news_count": 23,
    "links": [
     {
      "label": "Site officiel",
@@ -2544,7 +2579,7 @@
      "version": "9.3",
      "tag": "9.3",
      "date": "2026-11-25T00:00:00Z",
-     "url": "https://pve.proxmox.com/wiki/Roadmap#Proxmox_VE_9.3",
+     "url": "https://endoflife.date/proxmox-ve",
      "new": false
     }
    ],
@@ -2837,6 +2872,15 @@
      "new": false
     },
     {
+     "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
+     "date": "2026-12-15T08:00:00Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "WireGuard v2 : VPN et cryptographie post-quantique",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
      "date": "2026-12-05T08:00:00Z",
@@ -2852,7 +2896,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3020,7 +3064,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47653,
+    "stars": 47654,
     "pushed": "2027-01-02T04:30:01Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3091,7 +3135,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42285,
+    "stars": 42286,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3185,7 +3229,7 @@
      "new": false
     }
    ],
-   "news_count": 19,
+   "news_count": 18,
    "links": [
     {
      "label": "Site officiel",
@@ -3389,7 +3433,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24692,
+    "stars": 24694,
     "pushed": "2027-01-01T16:03:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3501,7 +3545,7 @@
    "repo": "mullvad/mullvadvpn-app",
    "repo_meta": {
     "stars": 7999,
-    "pushed": "2027-01-02T12:32:02Z",
+    "pushed": "2027-01-02T13:56:34Z",
     "url": "https://github.com/mullvad/mullvadvpn-app",
     "description": "The Mullvad VPN client app for desktop and mobile"
    },
@@ -3684,18 +3728,12 @@
      "new": false
     },
     {
-     "title": "Steam : près de 400 jeux en 2 jours, 65 % déclarent l'IA",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IRHlLaXAtNjRkM3BiRlFYdGVISHZFa2ROM2dUaldMUXNqbjRNWlhGRHp3RnNBZFE0UGhnYWFOVk9oUlVzWnNMcGdFblU4UVpqeUt3Qk9kT19yUXo3?oc=5",
-     "date": "2026-12-31T09:06:21Z",
-     "source": "pro-gamer.fr",
+     "title": "Les jeux les plus populaires et les plus rentables sur Steam en 2026",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNExfeXgxcTFiQ3dkRkh0M3dpVE1HN2IxT0FMNHJkNlE2OWtsTHgyTmotcGdPOUZqeFczMEp6RlhWbVdYXzBaSEtnRWNrb2RFRTM1Z3hxMXNrQjBWS3J0REhRUWdoMzFwZElicDI5Z0dtZnRfWmpuY2pJQUk0N3hwbFJPUQ?oc=5",
+     "date": "2026-12-30T17:03:05Z",
+     "source": "mobidevices.com",
      "summary": "",
      "lang": "fr",
-     "also": [
-      {
-       "source": "mobidevices.com",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNExfeXgxcTFiQ3dkRkh0M3dpVE1HN2IxT0FMNHJkNlE2OWtsTHgyTmotcGdPOUZqeFczMEp6RlhWbVdYXzBaSEtnRWNrb2RFRTM1Z3hxMXNrQjBWS3J0REhRUWdoMzFwZElicDI5Z0dtZnRfWmpuY2pJQUk0N3hwbFJPUQ?oc=5"
-      }
-     ],
      "new": false
     },
     {
@@ -3741,7 +3779,7 @@
      "new": false
     }
    ],
-   "news_count": 14,
+   "news_count": 15,
    "links": [
     {
      "label": "Site officiel",
@@ -3850,7 +3888,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 84,
+  "news": 88,
   "new": 4,
   "releases_week": 2
  },
