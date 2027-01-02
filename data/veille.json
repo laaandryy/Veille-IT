@@ -1,7 +1,27 @@
 {
- "generated_at": "2027-01-02T02:07:09Z",
+ "generated_at": "2027-01-02T02:37:11Z",
  "threats": {
   "posts": [
+   {
+    "title": "Clayton Homes",
+    "group": "whitearmor",
+    "date": "2027-01-02T03:18:25Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/post/clayton-homes",
+    "france": false,
+    "source": "RansomLook"
+   },
+   {
+    "title": "GreenFi",
+    "group": "cuckleaks",
+    "date": "2027-01-02T03:17:57Z",
+    "country": null,
+    "sector": null,
+    "url": "https://www.ransomlook.io/group/cuckleaks",
+    "france": false,
+    "source": "RansomLook"
+   },
    {
     "title": "Movement Mortgage",
     "group": "the gentlemen",
@@ -33,26 +53,6 @@
     "source": "RansomLook"
    },
    {
-    "title": "Y.CO (moodboard PII + gated inventory exposure)",
-    "group": "h4x0r laab",
-    "date": "2027-01-02T00:18:00Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/h4x0r%20laab",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "Sanlorenzoyacht.com (Appdealer customer records + Staff)",
-    "group": "h4x0r laab",
-    "date": "2027-01-02T00:17:59Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/group/h4x0r%20laab",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
     "title": "ISOGROUPE",
     "group": "payload",
     "date": "2027-01-01T23:18:10Z",
@@ -71,6 +71,28 @@
     "url": "https://www.ransomlook.io/post/y7hi7zds",
     "france": false,
     "source": "RansomLook"
+   },
+   {
+    "title": "Y.CO (moodboard PII + gated inventory exposure)",
+    "group": "h4x0r LAaB",
+    "date": "2027-01-01T22:06:23Z",
+    "country": "MC",
+    "sector": "Hospitality",
+    "domain": "y.co",
+    "url": "https://www.ransomware.live/id/WS5DTyAobW9vZGJvYXJkIFBJSSArIGdhdGVkIGludmVudG9yeSBleHBvc3VyZSlAaDR4MHIgTEFhQg==",
+    "france": false,
+    "source": "ransomware.live"
+   },
+   {
+    "title": "Sanlorenzoyacht.com (Appdealer customer records + Staff)",
+    "group": "h4x0r LAaB",
+    "date": "2027-01-01T22:06:03Z",
+    "country": "IT",
+    "sector": "Hospitality",
+    "domain": "sanlorenzoyacht.com",
+    "url": "https://www.ransomware.live/id/U2FubG9yZW56b3lhY2h0LmNvbSAoQXBwZGVhbGVyIGN1c3RvbWVyIHJlY29yZHMgKyBTdGFmZilAaDR4MHIgTEFhQg==",
+    "france": false,
+    "source": "ransomware.live"
    },
    {
     "title": "rupp.edu.kh",
@@ -299,31 +321,11 @@
     "url": "https://www.ransomlook.io/case/95f4a3fb-7f30-167d-de26-33946c5fcd4c",
     "france": false,
     "source": "RansomLook"
-   },
-   {
-    "title": "E4342E54E11C9AA7",
-    "group": "redpipe",
-    "date": "2027-01-01T15:29:29Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/case/d5ebba42-83b1-f71e-ad96-e165a3a86776",
-    "france": false,
-    "source": "RansomLook"
-   },
-   {
-    "title": "mi***ru",
-    "group": "redpipe",
-    "date": "2027-01-01T15:29:28Z",
-    "country": null,
-    "sector": null,
-    "url": "https://www.ransomlook.io/case/51f45d1b-22c7-2271-6211-55d5e6e6f356",
-    "france": false,
-    "source": "RansomLook"
    }
   ],
-  "week_total": 158,
+  "week_total": 157,
   "week_capped": true,
-  "sample": 158,
+  "sample": 157,
   "groups": [
    {
     "name": "n0n",
@@ -339,22 +341,22 @@
    },
    {
     "name": "red john",
-    "count": 12
-   },
-   {
-    "name": "wasp",
-    "count": 6
-   },
-   {
-    "name": "qilin",
-    "count": 6
+    "count": 11
    },
    {
     "name": "booba project",
     "count": 6
    },
    {
+    "name": "whitearmor",
+    "count": 5
+   },
+   {
     "name": "payload",
+    "count": 5
+   },
+   {
+    "name": "wasp",
     "count": 5
    }
   ],
@@ -963,6 +965,12 @@
      "source": "Linformatique.org",
      "summary": "",
      "lang": "fr",
+     "also": [
+      {
+       "source": "Linformatique.org",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaTIyRlR2clV0VDROMHJ0WWVxemlHdk1nV0paMl83NjZBQUxiSVhLNGZLby1iOHBnNVd6M1hrMzRENXI2WEFCS0VEQXp0Q19rdUplVnhIZ2JSS3NUdFBQQVVxTExWVEc5QjNGNldJbkdSNW9GVWVfUGJLNlZwcjNKV1piVzI2c21BcWc?oc=5"
+      }
+     ],
      "new": false
     },
     {
@@ -1214,7 +1222,7 @@
    "category": "IA locale",
    "repo": "ollama/ollama",
    "repo_meta": {
-    "stars": 192161,
+    "stars": 192166,
     "pushed": "2027-01-01T21:07:00Z",
     "url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
@@ -1520,14 +1528,6 @@
       {
        "source": "Pasquale Pillitteri",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW1iNmQ4N2xFYzVHcHM0dDVCdDJDWjlVb1FBYmQwWEhjZDlUdkljdXNJZjlPa0JfWmdyY2syUXRQVHY1MTFhLVc0SG04cG9rR1BuWFlUZE4xZXJPRUMxejJISFJJd3hHdG0xc09WNWN4RGd0UWxPRzl4Q0RrejE0MzJnSWNSQ2ZZZUtza2d6X2JEbHU5?oc=5"
-      },
-      {
-       "source": "The Hacker News",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UbWRYQW1oZ1J4Zy00NmNqR0VMck5rRkx3QXdoOWtLc3h5eG9idU14UExhOGVXZVJqalg5MzFVZXlzcmxpRVFQcWFucWMzcVNPQnFaZW44NUlROFVIaDlCR01lM0QtYmk3YWdHeDdiQ0xrWVJLTGxmNW04WEFBM2M?oc=5"
-      },
-      {
-       "source": "Cloud Security Alliance (CSA)",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS182ZlhBNEtXSHZkSzRxbzNGdUsxbU1YUTJGeFBwakw1alV5M0FkdTRod0kwQlhMeUx6VTIyaWNxODJiWWFjd1g3eGd5UTJlemV0eUEteFlxRl9fQTgyYWpDVnBzUXBadHZLSTBFWDcta1hOU1R4cXc0OGdQRk9LV0x5YnJ4ajJJTzc0TWFhaS1FYzZWeTREUjhfYnJLMG1MLXZSbUozMHZYRnoxWWc?oc=5"
       }
      ],
      "new": false
@@ -1560,7 +1560,7 @@
      "new": false
     }
    ],
-   "news_count": 16,
+   "news_count": 14,
    "links": [
     {
      "label": "Site officiel",
@@ -1816,7 +1816,7 @@
      "new": false
     }
    ],
-   "news_count": 24,
+   "news_count": 23,
    "links": [
     {
      "label": "Site officiel",
@@ -1975,6 +1975,15 @@
      "new": false
     },
     {
+     "title": "Debian - Volunteer-built Linux operating system",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE91Y2hndTlybGlVcDQzS2VZOGJhZ3FIU2RybFFDNmxNQ0FiNlItMk02by11eWNfZUE0S0FSRVUwbw?oc=5",
+     "date": "2027-01-01T06:12:35Z",
+     "source": "yespress.io",
+     "summary": "",
+     "lang": "en",
+     "new": false
+    },
+    {
      "title": "Neptune 9.2 Distro Is Now Available for Download Based on Debian 13.8",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUJzc0RtZGt2MWlyZUZhT1FkaXhCMTdFS2NjOGlXY01MUzNXb05xM2YxcmxzaHo3R3R5QURaZllLZ0p5UTJTdk1STjlIZ012blktN3Vxajh4bnl1UDEtdi1IZzZ2ZkhCQW9mNkRxU0Z6RnFKQkxqTk4zVTFORWd5WC1ZVlZWRjBMVEFYcVFrZC1PNVg5Znc?oc=5",
      "date": "2026-12-31T22:59:07Z",
@@ -2013,32 +2022,9 @@
       }
      ],
      "new": false
-    },
-    {
-     "title": "Debian-Based Finnix 252 Linux Distro for Sysadmins Is Out with Linux 7.3 LTS",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzdJdW9zaVJLVGZ3YmFDOHJBZ2xORk5WX19iWTJjUWtNbU1USGxKRXpaclRIWTBkV05CenlGcm9jazhCOWZaZjd1eHVraWxiNVBYdHFEMVd1R0xiWTlBbU1hcEdacmdQVHlrRFpNYUt1SXNSVEVTUXJuZFVocVNYdnZMZnJEUGI0SVhrYl9rZTVCUFdvZXlIV3NFZjdrY0k?oc=5",
-     "date": "2026-12-22T08:00:00Z",
-     "source": "9to5Linux",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUcxZXJuVkFreTZ4TzhOV0ZWTVI0VmVaSzlaUXNUeUVHY2dEaFc0Ny1pdGNueTU5bkNabFUyc210dXZqNTM1N3FRZ3J3ZUtuMkUyY1RjMlItQ2hSZ3ZZTkdxT0hKbFVnQXI1R0ZCVXVKNm1JTEc4bkJVTUc0Yl94R3V3TnhpWlV3bjRKVUxnbWV1aUJWNUwzVFQtbG53UQ?oc=5"
-      },
-      {
-       "source": "Linuxiac",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX2tLVzhJQURzZUFKZ3RNYzNYbDUxdGF6a2ZKOEZVWEI3TGNaeHhZUmpQMGNiOTVwbFJ3dDhCVFJMSEwwUHlJOF8zWFVNbm5EalZBMW1XZldIemZnOG1iTm1DSlExMElCSEpSSmp4LTlMU0pvWE5mT3REcmNqWDRmNWtacEVXYW9ob25rWQ?oc=5"
-      },
-      {
-       "source": "9to5Linux",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlVzZ0VtMmNnM1hNYXZ1NXQzOEZTQlRDYmRPNDNqbXl6TGI2UmRyS3BodVB3WEVsdWU1bkdPNUc2SW03d2JpdjJ1bWJ0TlYwRDVLd0t3LW5pNnVjSnAwVFc3ZHV1bHlkSUZsRlpOQmN6cEdVWk5KZnptSU1VSDJSdG1SYnlyZHJqYTRGUWNLeVp2eVNyNjFQQUdn?oc=5"
-      }
-     ],
-     "new": false
     }
    ],
-   "news_count": 15,
+   "news_count": 16,
    "links": [
     {
      "label": "Site officiel",
@@ -2668,12 +2654,12 @@
      "new": false
     },
     {
-     "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUVNfaGV4Rk81ZEJ1QmVkdGY1cE1JdDBUQXVCdVNSSElNZDhjdFFkQi1mZ29LZUkzQ25aQlN5dHhhc1JhcVppeVRSZEgzV0VYdHR0a1gwT2NpNmpxcEpnSzVDUU00eVJrZ25MSDZLVU1pcXdHT3dqSE05VGdMLVpaQllaZHE2bjFURjF5c2JHdFluSGRHd09WaENCLUpnNjJya0d5U0prX1J5QQ?oc=5",
-     "date": "2026-12-18T18:47:45Z",
-     "source": "Le Mag IT",
+     "title": "Proxmox VE fixes five critical security vulnerabilities",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMGZCai1lRUVrRnNzTTRmSlNUd01LU1g5aFN0cTQ4RThONmxtNENfdFlYVGZpaC1rcVBkR3FvdGk5SVhodGs3b0g3TzAxUmF5bk5xbnVWQ2lmb0JMRlN1MHdabUI0RDhfUVAyS2djYkVzbEs2cVVSQXN0RWlTSDFuMnNPNFFHU0VETHFqdjRENVJ0c3RUY1hPcEtWTWp4Mm9ObUw0Wk51UGJaczhsQzRvcTBRUHdJeWw1T05KSw?oc=5",
+     "date": "2026-12-23T09:20:16Z",
+     "source": "KarloBag.eu",
      "summary": "",
-     "lang": "fr",
+     "lang": "en",
      "new": false
     },
     {
@@ -2723,25 +2709,6 @@
      "new": false
     },
     {
-     "title": "Microsoft Brings Dark Mode to Hyper-V Manager in Latest Windows 11 Preview",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNW9vbWVFYWc1aW43b0NUS0lSOGRXZGw5WDNENFNJZVZhWldlUkhSRDM0UTlNN3RoM09CeGctRlRXejRuWVZrcFIyb2ladVVoVmc2UlQ0ajRTSGFQS3BOaGJvWC11N041cWhHd3ktd2F4VmtqdWc?oc=5",
-     "date": "2026-12-28T08:54:30Z",
-     "source": "BigGo Finance",
-     "summary": "",
-     "lang": "en",
-     "also": [
-      {
-       "source": "Le Monde Informatique",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5"
-      },
-      {
-       "source": "The Register",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
-      }
-     ],
-     "new": false
-    },
-    {
      "title": "AltaStor Releases Free V2V Converter for VMware and Microsoft Hyper-V",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRTByNVhMSHR6cDdKWXhpV0RYTzc5RlhwVFJrRWR0RjFWQWFzWU9wX21TajJXNndUT0dMUGpXUHAwNEZ0aGFrUWNxekRIOHNEeFlISTNFS1dCb0VRRFVUWFdsamVBRW93M2w0VXFjUWtuMFlhbTNNYUxxSHIyUkhiNUdqZ1BHeFNzVFY2Z1hyM214SmFVakREQ1N3?oc=5",
      "date": "2026-12-21T18:15:39Z",
@@ -2751,10 +2718,25 @@
      "new": false
     },
     {
+     "title": "Red Hat élargit la migration des VM à Hyper-V",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0VvQW9oa3ozNEo5cGpWc21ZTWZSSm9yYkFSdG9yb0hBMHREbmR6dnBGRlU2VTR5bi1uVTBPOWNjTFZYTjBQNkNYMWUxekVySjNtWmpqN0Z1ZUdDcFBDWEpNV0RiUEpqNzhiY3Z3M1pzTkhaR1lmMk9NUGpYRGptM2djc0RDay05MU9IMFVUUEVLdmRKRFpMWGRrZU9DZTc1LVZB?oc=5",
+     "date": "2026-12-15T08:00:00Z",
+     "source": "Le Monde Informatique",
+     "summary": "",
+     "lang": "fr",
+     "also": [
+      {
+       "source": "The Register",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjdjUl81dGNybUNSZTN4UXNFa2hwZ2xWVXRyY25vaDRfTnJKdXFpY2pPTnRibTFtM00wcDNhTElJUy0ydlNYWnFFWWlaVzdHNy1pemFFN1dLR0p3SW1yR0VRckliSFVTNkV0Qk9MWGhCY0F6dDVxTVZGNmczQ0hwVzFIaUJLSVZzRXh4TkRWN2w0ZHBya1NGU3k5TUZndW13Qndld1pWSDRjRFh3ZGpRa3lZRTdHNUZkdXVwcW53?oc=5"
+      }
+     ],
+     "new": false
+    },
+    {
      "title": "Cirrus Data Solutions Launches Cross-Platform Disaster Recovery Eliminating Hypervisor Lock-In",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUDlrd0YyMWNBRmpoN1BrUFpFemFpQmtFV1hYbHhPdFpXR29yZXhLUTdmSWw2WDhZbHBNWnZKQ0U2OHJmRGlZVFJnVXc4SGhFcnpPNi1jWjdzV0ZfWXplMTRkYnBiLU5meVBlaEYyclpJNlRzZU1nVzdDYURJY25Kc0pUS3FzMmt6REFwUTdKWU9pWWZRR1lsendMYnF4a2NTd2d2c2xiclVPSmVQdVk3UmZOTlQ3OXZycjZUbG9tbUJKTVlxcHpQZnNEYW16UU90QUttQWhvMER3NzNl?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZW5PT1U1Qmo5S2JIQWpvSE5VMGlrT2NDQ01hNzNUaG9mRHVJN0lxSkdVNXNJakVsVzlUZDN5d25iNEFyVDQzSDA4RW9sQmlXdzE2a2xGOTlGdWMtQk1ZWGFIRWVLTEtKbVk3Ml9hcllYdmFZTFVxdXl3aGdUR0Z5cHFuZE90MVg1UlRta0hhRWdoOHFrN1QtOE9KQURFQ2NoNkVLYnlsUFNvSm8zN0REMVd1c3hHTFR2TzRjbDhQOVFmLTRZS2FfTnU1Y2FDYnhYNlc1Tk9tTkdCOVhZd0F1dmpad0FEZkk?oc=5",
      "date": "2026-12-09T08:00:00Z",
-     "source": "Detroit Free Press",
+     "source": "Press & Sun-Bulletin",
      "summary": "",
      "lang": "en",
      "new": true
@@ -2901,6 +2883,15 @@
      "new": false
     },
     {
+     "title": "Tailscale contre WireGuard natif pour accéder à son PC à distance",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Rsb19rRkRjSDNlUEpta2hXQVB4dkk5Szg2T0pkR1FBYXg3WHFVcnIwdDREOFlzcTdzTDJHWFFpdDhCZkNWTC1qQU16bWVsWnctMWM4WkxQV09FRDBIR0U0VFVacUF2TU5NTk1yYWw0VzNBSWpZZzZPd2xjNTcxYU4wRG5UR2NR?oc=5",
+     "date": "2026-12-15T08:00:00Z",
+     "source": "Linformatique.org",
+     "summary": "",
+     "lang": "fr",
+     "new": false
+    },
+    {
      "title": "WireGuard v2 : VPN et cryptographie post-quantique",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTkR0eEZFdTN4OFRXeU5zYS1icW45c05NLWVzZmxhb0kxbThMM1lLMHZKZThza3BYTGt1aWtzZTFHMmxLY2xpaXctbGRYcmgzMTJEenFhUlFfQlFQZm50QWJza05fY3F2ZGN4ZU80TjNhai05SlhTZXVDYUhwcVZHTWJqTVlwY3JfNTZ3U2Rvb0pCVUVVLUZBYUs4dXFzZ0tSckFkY2VYY1RtMkVCcjhVa19JUmRqRzhRM05HWEhQOA?oc=5",
      "date": "2026-12-05T08:00:00Z",
@@ -2932,7 +2923,7 @@
      "new": false
     }
    ],
-   "news_count": 2,
+   "news_count": 3,
    "links": [
     {
      "label": "Site officiel",
@@ -3100,7 +3091,7 @@
    "category": "Réseau & sécurité",
    "repo": "juanfont/headscale",
    "repo_meta": {
-    "stars": 47640,
+    "stars": 47641,
     "pushed": "2027-01-01T04:35:27Z",
     "url": "https://github.com/juanfont/headscale",
     "description": "An open source, self-hosted implementation of the Tailscale control server"
@@ -3180,7 +3171,7 @@
    "category": "Réseau & sécurité",
    "repo": "tailscale/tailscale",
    "repo_meta": {
-    "stars": 42241,
+    "stars": 42245,
     "pushed": "2027-01-01T14:57:59Z",
     "url": "https://github.com/tailscale/tailscale",
     "description": "The easiest, most secure way to use WireGuard and 2FA."
@@ -3335,10 +3326,6 @@
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZRWng5djhQTVpLNjdQVnNnZ0E0OFA0emlQOTlaYS12eWJsVFhncVNPa05iVlliUEJ3bkhvYUNBWnN4VVJpRUhHTjNZVGxhQnk3NGlTOUR0Sld5ekM4SVdSeWVoRTVFOEZmVk9WczdNVm1FQTAxcllnQktUS1lhV1FXZVIxWUJ1aElIMlBhdDh5UG5Z?oc=5"
       },
       {
-       "source": "TechSpot",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODREOXdRVTh1bjlyYllHRVVmRHp1UWc1WjFTd1JtdHBSQlMwcXUzd0tqb3hsdTRTWG91YWpLclJyWUFYTXEtbmZtM2tBaHZ0eGEtSkVabDhESnFqYVBhRnU2REx0elBObV94YWNnSjdHSTFpWU81TVJIQmpxOVRpOVNFZkt3OHJNQ3pMM3dJRTJoWXc?oc=5"
-      },
-      {
        "source": "Phoronix",
        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xc0E4elNBc3QzZVpUakxGcktPRmlZNlpXeHhqZXQ2WTZHM1BnUUQ4TjVXUWh0NlRwU18tRzNBbG1vUm1NbnNFcGFOenoyTzUyVjRaNkdVRHlLNEV0cmtFN2NR?oc=5"
       },
@@ -3474,7 +3461,7 @@
    "category": "Navigateurs & vie privée",
    "repo": "brave/brave-browser",
    "repo_meta": {
-    "stars": 24684,
+    "stars": 24685,
     "pushed": "2027-01-01T16:03:56Z",
     "url": "https://github.com/brave/brave-browser",
     "description": "Brave browser for Android, iOS, Linux, macOS, Windows."
@@ -3504,8 +3491,8 @@
    ],
    "news": [
     {
-     "title": "Fake Brave browser ads on Google, stealing your private information",
-     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQQURkSUljMVJpb2dRdFlWS2pGM0pNZGsxa0xTSExldTJlakc5VXBhcnAydkw2eEtzZFFWM3FRVWlQTXprbVlFSTZOaDI1eVlONnJzMG1Bc2J1bVBoaXk3b0JBanBicmN5Q3ZzZTE4MzNRNFZUVmlyZ3pRdEFiank0VzZhWUZCUGxLNkVVS2xUVnNiWTFRWVJCUjkwSWxHMXFXVTljV1ZvMWV1Y1gxSXlzR0c3bHduU2VySFIzc0M4WUlNb2ZPRjMzOHZPRWhyQlVMQ2ppbHA4RC1ZbUR2QjVkYndBMDBncXRVRHJ0ckZBWGZEQlNEMndlMnVUdGFxbnN3YUhfUUZGNm56MEVtYmdjai15ZV9SWS1zSnlVbmFBUWhrSGR3WFlnWnF5R0pEaXM1RlR6elBXTmwtaGR1RkE?oc=5",
+     "title": "Bug resolution for leaking user browsing history in Brave Browser",
+     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOcjJ2TWxoT2k5b3YwUTdqaXJuMy1kRXRHb1lRcnd3TWFkQzJodFh4a3hsYzQ0anE5ZE9seE5sTi1LYkxXWW1SNW9KN2RIRnBCc2NzR2wzQzRVemI5ODBMQXFqUkw3ajNoUUNobVQwdERYaUdLRHF5b0R2T0JkcC1kZ29SY1ZWWGVDOHdudjNxdUMxUFRqczNPYy14RXk1Q2tMSVQ4ZVdWT05QX1hHcjNMRGowUzZnU1JDcGh1SXFrcjB5VUtsNno1N1c3LXZ5RHI3dXM0ZExMRlZPNVlvcFJtc3FaOHh3ZEN0SUdxckFqWHdUaXNpelhHUnU1bDFvZG1WMkpmVEt3SlQ3VUVpd3Q4TFpGdktFS2N0QS0yY08tVHE0WUY2am5VY3pYbWR4SDZQSWw1aXFfbTBpVFhsVndocURRU3hXbGxj?oc=5",
      "date": "2026-12-23T08:00:00Z",
      "source": "TechPana",
      "summary": "",
@@ -3513,7 +3500,7 @@
      "also": [
       {
        "source": "TechPana",
-       "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOcjJ2TWxoT2k5b3YwUTdqaXJuMy1kRXRHb1lRcnd3TWFkQzJodFh4a3hsYzQ0anE5ZE9seE5sTi1LYkxXWW1SNW9KN2RIRnBCc2NzR2wzQzRVemI5ODBMQXFqUkw3ajNoUUNobVQwdERYaUdLRHF5b0R2T0JkcC1kZ29SY1ZWWGVDOHdudjNxdUMxUFRqczNPYy14RXk1Q2tMSVQ4ZVdWT05QX1hHcjNMRGowUzZnU1JDcGh1SXFrcjB5VUtsNno1N1c3LXZ5RHI3dXM0ZExMRlZPNVlvcFJtc3FaOHh3ZEN0SUdxckFqWHdUaXNpelhHUnU1bDFvZG1WMkpmVEt3SlQ3VUVpd3Q4TFpGdktFS2N0QS0yY08tVHE0WUY2am5VY3pYbWR4SDZQSWw1aXFfbTBpVFhsVndocURRU3hXbGxj?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQQURkSUljMVJpb2dRdFlWS2pGM0pNZGsxa0xTSExldTJlakc5VXBhcnAydkw2eEtzZFFWM3FRVWlQTXprbVlFSTZOaDI1eVlONnJzMG1Bc2J1bVBoaXk3b0JBanBicmN5Q3ZzZTE4MzNRNFZUVmlyZ3pRdEFiank0VzZhWUZCUGxLNkVVS2xUVnNiWTFRWVJCUjkwSWxHMXFXVTljV1ZvMWV1Y1gxSXlzR0c3bHduU2VySFIzc0M4WUlNb2ZPRjMzOHZPRWhyQlVMQ2ppbHA4RC1ZbUR2QjVkYndBMDBncXRVRHJ0ckZBWGZEQlNEMndlMnVUdGFxbnN3YUhfUUZGNm56MEVtYmdjai15ZV9SWS1zSnlVbmFBUWhrSGR3WFlnWnF5R0pEaXM1RlR6elBXTmwtaGR1RkE?oc=5"
       },
       {
        "source": "TechPana",
@@ -3947,7 +3934,7 @@
   "cves_affecting": 0,
   "exploited": 2,
   "cves_critical": 22,
-  "news": 92,
+  "news": 93,
   "new": 1,
   "releases_week": 2
  },
