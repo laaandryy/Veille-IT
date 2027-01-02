@@ -28,7 +28,7 @@ services:
     profiles: [https]
     depends_on: [web]
     environment:
-      VEILLE_DOMAIN: ${VEILLE_DOMAIN:-it.ldoriot.fr}
+      VEILLE_DOMAIN: ${VEILLE_DOMAIN:-veille.example.com}
     ports:
       - "80:80"
       - "443:443"
